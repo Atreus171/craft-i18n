@@ -592,7 +592,6 @@ certificate	Basic constraints	मूल बाधाएँ
 	Continue scanning fronts	Continue scanning fronts
 	Continue scanning reverse sides	Continue scanning reverse sides
 	Continuous scrolling	लगातार स्क्रॉलिंग
-	Contrast	Contrast
 	Convert colors	रंग रूपांतरित करें
 	Convert colours	रंग रूपांतरित करें
 	Convert colours…	रंग रूपांतरित करें…
@@ -2603,7 +2602,6 @@ action wizard	Start	प्रारंभ करें
 	Still printing; the job continues on the printer	अभी प्रिंट हो रहा है; जॉब प्रिंटर पर जारी है
 	Still rendering — this page is unusually complex…	अभी भी रेंडर हो रहा है — यह पृष्ठ असामान्य रूप से जटिल है…
 	Still waiting for your email app…	आपके ईमेल ऐप की प्रतीक्षा जारी है…
-	Stop	Stop
 	Stopped at {limit} matches.	Stopped at {limit} matches.
 	Stopped before the end.	Stopped before the end.
 	Stopped: too many files took too long to read.	Stopped: too many files took too long to read.

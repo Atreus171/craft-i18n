@@ -309,7 +309,6 @@ cameraRaw	Open	खोलें
 	Opened {name}	{name} खोला गया
 cameraRaw	Opened {name}	{name} खोला गया
 cameraRaw	Orange	नारंगी
-	Output	Output
 	Paint Bucket Tool	पेंट बकेट टूल
 	Paint Overlay	पेंट ओवरले
 cameraRaw	Paint Overlay	पेंट ओवरले
@@ -395,7 +394,6 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	इन सेटिं�
 	Select and Mask was closed: its document is no longer the active one	चयन और मास्क बंद कर दिया गया: उसका दस्तावेज़ अब सक्रिय नहीं है
 	Select and Mask…	चयन और मास्क…
 	Selected	चयनित
-	Selection	Selection
 	Set the aspect ratio for the crop box	क्रॉप फ़्रेम का पक्षानुपात सेट करें
 	Set the overlay options for the Crop Tool	क्रॉप ओवरले के विकल्प सेट करें
 	Shadow Clipping Warning (U)	शैडो क्लिपिंग चेतावनी (U)
