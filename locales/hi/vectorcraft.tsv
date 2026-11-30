@@ -1438,12 +1438,12 @@ file-filter	Flattener presets	फ़्लैटनर प्रीसेट्�
 	Graphics Processor	ग्राफ़िक्स प्रोसेसर
 	Graphics: {adapter}	ग्राफ़िक्स: {adapter}
 	Gravity	गुरुत्व
-	Grays	धूसर
-	Grays and Neutrals	धूसर और न्यूट्रल
+	Grays	ग्रे
+	Grays and Neutrals	ग्रे और न्यूट्रल
 	Grayscale images	ग्रेस्केल इमेज
 	Greek & Cyrillic	ग्रीक और सिरिलिक
 	Greeting Card	शुभकामना कार्ड
-	Grey	धूसर
+	Grey	ग्रे
 	Grid by Column	कॉलम के अनुसार ग्रिड
 	Grid by Row	पंक्ति के अनुसार ग्रिड
 	Grid Color & Opacity	ग्रिड रंग और अपारदर्शिता
@@ -2491,7 +2491,7 @@ imageTrace	Outline	आउटलाइन
 	Pattern Options	पैटर्न विकल्प
 	Pattern options are available in pattern editing mode.	पैटर्न विकल्प पैटर्न एडिटिंग मोड में उपलब्ध हैं।
 	Pattern Swatches	पैटर्न स्वॉच
-@msg	patterns nested too deeply are filled with mid-grey	बहुत गहराई तक नेस्ट पैटर्न मध्यम धूसर से भरे जाते हैं
+@msg	patterns nested too deeply are filled with mid-grey	बहुत गहराई तक नेस्ट पैटर्न मध्यम ग्रे से भरे जाते हैं
 	PDF 1.3 files have no transparency: the preset flattens it.	PDF 1.3 फ़ाइलों में पारदर्शिता नहीं होती: प्रीसेट इसे फ़्लैटन करता है।
 	PDF File	PDF फ़ाइल
 	PDF Info	PDF जानकारी
@@ -3236,7 +3236,7 @@ effect	Regular	सामान्य
 	Set Zoom	ज़ूम सेट करें
 	Setup…	सेटअप…
 	Shades	शेड
-	Shades of Gray	धूसर के शेड
+	Shades of Gray	ग्रे के शेड
 	Shading	छायांकन
 @msg	shadings of an unknown type were left out	अज्ञात प्रकार की शेडिंग छोड़ दी गईं
 @msg	shadings of more than 4096 patches or triangles were left out	4096 से ज़्यादा पैच या त्रिभुजों वाली शेडिंग छोड़ दी गईं
@@ -4290,7 +4290,7 @@ swatch	Espresso	एस्प्रेसो
 	Geometric Guides	ज्यामितीय गाइड्स
 	Graphic Pen	ग्राफ़िक पेन
 	Graphic Pen…	ग्राफ़िक पेन…
-swatch	Grays	धूसर
+swatch	Grays	ग्रे
 swatch	Green	हरा
 	Hide Live Paint Gaps	लाइव पेंट गैप छिपाएँ
 	Highlight:	हाइलाइट:
