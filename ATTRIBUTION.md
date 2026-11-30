@@ -63,6 +63,12 @@ Rows added from open WordCraft pull requests (the PR branch commit the rows were
 
 - storytold/Wordcraft#331 (`38253611d`, View > Window: Switch Windows, Arrange All, Side by Side, Synchronous Scrolling): written by vangel76 with Claude, AI-generated, not reviewed by a native speaker.
 
+## StencilCraft: initial locale catalogs
+
+| Locales | Credits | Source / review status |
+| --- | --- | --- |
+| `ar`, `bg`, `bn`, `bs`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `uk`, `vi`, `zh-hans`, `zh-hant` | Existing Craft translators credited above for reused, equivalent English-key rows; additional core StencilCraft labels drafted with OpenAI Codex (AI-assisted, no human translator inferred) | Initial partial catalogs from StencilCraft English interface at `66076d33bac03a29d7182c892d9d5ad1698e6682`; reused same-meaning rows in this repository, prioritizing VectorCraft, and English source keys from craft-i18n#552 as an additional inventory. Newly drafted translations and cross-app reuse have not been separately native-reviewed. Missing keys fall back to English. |
+
 ## WordCraft egui 0.37 migration additions
 
 @skylartaylor contributed the `Delete Around Caret in Equation` row in `bg`, `cs`, `da`,
