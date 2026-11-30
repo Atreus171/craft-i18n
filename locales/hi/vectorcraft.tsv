@@ -3170,7 +3170,6 @@ effect	Regular	सामान्य
 	Select Freeform Point	फ़्रीफ़ॉर्म पॉइंट चुनें
 	Select Gradient Stop	ग्रेडिएंट स्टॉप चुनें
 	Select Guides	गाइड्स चुनें
-	Select Objects	ऑब्जेक्ट्स चुनें
 	Select objects to see their CSS, or Generate CSS for the whole document.	उनकी CSS देखने के लिए ऑब्जेक्ट्स चुनें, या पूरे दस्तावेज़ के लिए CSS बनाएँ।
 @msg	select objects, not layers	ऑब्जेक्ट्स चुनें, लेयर्स नहीं
 @msg	select one path, or give its `id`	एक पाथ चुनें, या उसका `id` दें
@@ -3253,7 +3252,6 @@ effect	Regular	सामान्य
 	Shape Properties:	आकृति गुण:
 	Shaper	शेपर
 	Shaper Tool	शेपर टूल
-	Sharpen	शार्प करें
 	Shear	शियर
 	Shear Tool	शियर टूल
 	Shear:	तिरछापन:
@@ -3393,7 +3391,6 @@ effect	Regular	सामान्य
 	Social Square Post 1080×1080	सोशल स्क्वेयर पोस्ट 1080×1080
 	Social Story 1080×1920	सोशल स्टोरी 1080×1920
 	Social Tall Post 1000×1500	सोशल लंबी पोस्ट 1000×1500
-	Soft	मुलायम
 effect	Soft	मुलायम
 	Solid	ठोस
 3d	Solid	ठोस
@@ -3485,7 +3482,6 @@ effect	Soft	मुलायम
 	Style Attributes (Entity References)	स्टाइल एट्रिब्यूट्स (एंटिटी रेफ़रेंस)
 	Style Name:	शैली का नाम:
 	Styling:	स्टाइलिंग:
-	Stylize	शैलीबद्ध करें
 	Subsample	सबसैंपल
 	Subscript (on the roadmap)	सबस्क्रिप्ट (रोडमैप पर)
 	Subscript:	सबस्क्रिप्ट:
