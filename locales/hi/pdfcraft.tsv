@@ -729,7 +729,7 @@ key	Ctrl	Ctrl
 	Cut pages	पृष्ठ काटें
 	Cut {what}	काटा गया: {what}
 	Cuts each page to its printed area, turns it upright and fits it to the sheet without stretching. One label per sheet.	प्रत्येक पृष्ठ को उसके मुद्रित क्षेत्र तक काटता है, उसे सीधा करता है और बिना खिंचाव के शीट पर फ़िट करता है। प्रति शीट एक लेबल।
-	Dark gray theme	गहरी धूसर थीम
+	Dark gray theme	गहरी ग्रे थीम
 	Dark ink	गहरी स्याही
 	Dark theme	गहरी थीम
 	Data Encipherment	डेटा एन्सिफ़रमेंट
@@ -2560,7 +2560,7 @@ scroll speed	Slow	धीमी
 	Snapping	स्नैपिंग
 	Social Security Number	सामाजिक सुरक्षा संख्या
 	Social Security Numbers	सामाजिक सुरक्षा संख्याएँ
-	Soft dark gray	हल्का गहरा स्लेटी
+	Soft dark gray	हल्का गहरा ग्रे
 	Solid	सॉलिड
 	Some bookmarks are not shown here: the panel lists a limited number, nested a limited depth.	कुछ बुकमार्क यहाँ नहीं दिखाए गए हैं: पैनल सीमित संख्या में बुकमार्क, सीमित गहराई तक दिखाता है।
 	Some content could not be classified safely and was kept in the count.	कुछ सामग्री को सुरक्षित रूप से वर्गीकृत नहीं किया जा सका, इसलिए उसे गिनती में रखा गया।
@@ -3112,7 +3112,7 @@ signature pad	Type	टाइप करें
 	Use Flate to encode streams that are not encoded	जो स्ट्रीम एन्कोडेड नहीं हैं उन्हें Flate से एन्कोड करें
 	Use guided actions	गाइडेड एक्शन का उपयोग करें
 	Use image resolution	छवि का रेज़ोल्यूशन उपयोग करें
-	Use it when a printer skips text, shading or transparency. The print is no longer searchable text; with Print in grayscale, the pictures are grey.	जब प्रिंटर टेक्स्ट, छायांकन या पारदर्शिता छोड़ दे, तब इसका उपयोग करें। प्रिंट अब खोजने योग्य टेक्स्ट नहीं रहता; ग्रेस्केल में प्रिंट करने पर चित्र सलेटे होते हैं।
+	Use it when a printer skips text, shading or transparency. The print is no longer searchable text; with Print in grayscale, the pictures are grey.	जब प्रिंटर टेक्स्ट, छायांकन या पारदर्शिता छोड़ दे, तब इसका उपयोग करें। प्रिंट अब खोजने योग्य टेक्स्ट नहीं रहता; ग्रेस्केल में प्रिंट करने पर चित्र ग्रे होते हैं।
 	Use JavaScript	JavaScript का उपयोग करें
 	Use now	अभी उपयोग करें
 	Use overlay text	ओवरले पाठ का उपयोग करें
