@@ -7307,7 +7307,7 @@ liquify-tool	Scallop	تسنن
 @msg	scope must be selection or all (got {other})	يجب أن تكون قيمة scope إما selection أو all (القيمة المستلمة {other})
 @msg	scope {v} is not each|selected|all|missingInFolder	قيمة scope {v} ليست each|selected|all|missingInFolder
 	Scratch Disks	أقراص التخزين المؤقت
-	Screen	شاشة
+	Screen	مضاعفة عكسية
 	Screen Mode	وضع الشاشة
 	Screen:	الشاشة:
 	Screens	الشاشات
