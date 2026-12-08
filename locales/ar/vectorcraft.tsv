@@ -105,14 +105,11 @@
 	0.2 (quality) to 100 (speed)	0.2 (الجودة) إلى 100 (السرعة)
 	1 Color Job…	مهمة بلون واحد…
 	1 {unit} on the artboard stands for {real} {unit} in the scene.	1 {unit} على لوح التصميم يمثل {real} {unit} في المشهد.
-	16 bit	16 بت
 	2 Color Job…	مهمة بلونين…
 	2-Up Layout	تخطيط ثنائي
-	24 bits/pixel	24 بت/بكسل
 	3 Color Job…	مهمة بثلاثة ألوان…
 	3-Up Layout	تخطيط ثلاثي
 	30° Angles	زوايا 30°
-	32 bits/pixel	32 بت/بكسل
 	3D (Classic)	ثلاثي الأبعاد (كلاسيكي)
 	3D and Materials	ثلاثي الأبعاد والمواد
 	3D Box	صندوق ثلاثي الأبعاد
@@ -127,7 +124,6 @@
 	45° Angles	زوايا 45°
 	6-Up Layout	تخطيط سداسي
 	60° Angles	زوايا 60°
-	8 bit	8 بت
 	90° & 45° & 30° Angles	زوايا 90° و45° و30°
 	90° & 45° Angles	زوايا 90° و45°
 	90° Angles	زوايا 90°
@@ -1339,13 +1335,11 @@
 @msg	a {width} × {height} image is too large	صورة بأبعاد {width} × {height} كبيرة جدًا
 @msg	a {width} × {height} image: {e}	صورة بأبعاد {width} × {height}: {e}
 	About VectorCraft	حول VectorCraft
-	Absolute Colorimetric	قياس لوني مطلق
 @msg	absolute needs objects selected: ruler guides have no bounding box angle	يتطلب absolute تحديد كائنات: ليست لخطوط إرشاد المسطرة زاوية مربع إحاطة
 	Absolute Position	الموضع المطلق
 	Abutting	متلاصق
 	Accent Color	لون التمييز
 	Accented Edges…	حواف مبرزة…
-	Accurate	دقيق
 	Achromatopsia	عمى الألوان الكلي
 	Action	إجراء
 @msg	action is required	الإجراء مطلوب
@@ -1353,12 +1347,10 @@
 file-filter	Action sets	مجموعات الإجراءات
 @msg	action step {_1} (`{id}`) failed: {reason}	فشلت خطوة الإجراء {_1} (`{id}`): {reason}
 	Activate Document	تنشيط المستند
-	Activate Panel	تنشيط اللوحة
 	Active Artboard	لوح التصميم النشط
 	Active Artboard Only	لوح التصميم النشط فقط
 	Active Perspective Plane	مستوى المنظور النشط
 @msg	activeDataset must be a Dataset	يجب أن يكون activeDataset من النوع Dataset
-	Adaptive	تكيفي
 @msg	add a format to export	أضف تنسيقًا للتصدير
 	Add Anchor (Pen)	إضافة نقطة إرساء (القلم)
 	Add Anchor Point	إضافة نقطة إرساء
@@ -1411,13 +1403,11 @@ file-filter	Action sets	مجموعات الإجراءات
 	Add to Brushes	إضافة إلى الفرش
 	Add to Character Styles	إضافة إلى أنماط الأحرف
 	Add to Custom Dictionary	إضافة إلى القاموس المخصص
-	Add to Dictionary	إضافة إلى القاموس
 	Add to Graphic Styles	إضافة إلى الأنماط الرسومية
 	Add to Library	إضافة إلى المكتبة
 	Add to Profiles	إضافة إلى ملفات التعريف
 	Add to Profiles…	إضافة إلى ملفات التعريف…
 	Add to Selection	إضافة إلى التحديد
-	Add to Swatches	إضافة إلى عينات الألوان
 	Add to Symbols	إضافة إلى الرموز
 	Add Used Colors	إضافة الألوان المستخدمة
 @msg	add: give a list's items as an array	add: حدد عناصر القائمة كصفيفة
@@ -1432,7 +1422,6 @@ file-filter	Action sets	مجموعات الإجراءات
 	Adjust Horizontal Diacritic Position	ضبط الموضع الأفقي لعلامات التشكيل
 	Adjust Vertical Diacritic Position	ضبط الموضع العمودي لعلامات التشكيل
 	Adjustment	تعديل
-	Adjustments	التعديلات
 	Advanced Character Formats	تنسيقات الأحرف المتقدمة
 	Advanced Options	خيارات متقدمة
 	After First:	بعد الأول:
@@ -1460,7 +1449,6 @@ file-filter	Action sets	مجموعات الإجراءات
 	Align to Page	محاذاة إلى الصفحة
 	Align to Path	محاذاة إلى المسار
 	Align to Pixel Grid	محاذاة مع شبكة البكسلات
-	Align to Selection	محاذاة إلى التحديد
 	Align To:	محاذاة إلى:
 	Align Top	محاذاة للأعلى
 	Align:	محاذاة:
@@ -1468,15 +1456,11 @@ file-filter	Action sets	مجموعات الإجراءات
 @msg	alignToPixelGrid must be true or false	يجب أن تكون قيمة alignToPixelGrid هي true أو false
 	All Artboards	كل ألواح التصميم
 	All Artwork Above	كل العمل الفني أعلاه
-	All Caps	جميع الأحرف كبيرة
-	All Categories	كل الفئات
 	All Instances	كل المثيلات
-	All Layers	كل الطبقات
 	All on Active Artboard	الكل على لوح التصميم النشط
 	All on Same Layers	الكل على الطبقات نفسها
 file-filter	All placeable files	كل الملفات القابلة للإدراج
 file-filter	All readable files	كل الملفات القابلة للقراءة
-	All Slices	كل الشرائح
 	All Text Objects	كل الكائنات النصية
 	All the art	كل الرسوم
 	All Tools	كل الأدوات
@@ -1487,15 +1471,13 @@ file-filter	All readable files	كل الملفات القابلة للقراءة
 @msg	already editing an opacity mask	يتم تحرير قناع عتامة بالفعل
 @msg	already editing another object's opacity mask	يتم تحرير قناع عتامة لكائن آخر بالفعل
 @msg	already in pattern editing mode	في وضع تحرير النقشة بالفعل
-	Alt	Alt
 	Alt key toggles to Smooth Tool	مفتاح Alt يبدّل إلى أداة التنعيم
+	Alt:	بديل:
 	Alter Paths for Appearance	تعديل المسارات حسب المظهر
 	Always Allow This Script	السماح دائمًا بهذا البرنامج النصي
 	Always Export Group as Block Reference	تصدير المجموعة دائمًا كمرجع كتلة
 	Amber	كهرماني
 	Ambient Light	الإضاءة المحيطة
-	Amount	المقدار
-	Amount:	المقدار:
 @msg	an action in the action set file has more than 10,000 steps	يحتوي إجراء في ملف مجموعة الإجراءات على أكثر من 10,000 خطوة
 @msg	an action is already playing	يتم تشغيل إجراء بالفعل
 @msg	an action is already recording	يتم تسجيل إجراء بالفعل
@@ -1590,21 +1572,18 @@ file-filter	All readable files	كل الملفات القابلة للقراءة
 @msg	anchorPoint must be true or false	يجب أن تكون anchorPoint إما true أو false
 	Anchors selected: {count}	نقاط الإرساء المحددة: {count}
 	Anchors:	نقاط الإرساء:
-	Angle:	الزاوية:
 	Angled Strokes…	ضربات مائلة…
 	Angles	الزوايا
 @msg	angles must be a list as long as pins (degrees or null)	يجب أن تكون angles قائمة بطول pins (درجات أو null)
 @msg	Angles require two straight segments	تتطلب الزوايا مقطعين مستقيمين
 	Animated Zoom	تكبير/تصغير متحرك
 	Another edit was canceled. The stop is selected again.	أُلغي تحرير آخر. تم تحديد نقطة التوقف مرة أخرى.
-	Anti-Alias	إزالة التسنن
-	Anti-alias	إزالة التسنن
 	Anti-alias Rasters	تنعيم حواف الصور النقطية
 	Anti-aliased Artwork	عمل فني منعّم الحواف
 	Anti-aliasing:	تنعيم الحواف:
+	Any except extracting pages	أي شيء عدا استخراج الصفحات
 @msg	app.preferences holds at most {MAX_KEYS} keys	يحتوي app.preferences على {MAX_KEYS} مفتاح كحد أقصى
 @msg	app.preferences holds at most {MAX_TOTAL_BYTES} bytes	يحتوي app.preferences على {MAX_TOTAL_BYTES} بايت كحد أقصى
-theme	Appearance	المظهر
 	Appearance Attribute	سمة المظهر
 	Appearance Item	عنصر المظهر
 @msg	appearance must be flat|center|edge	يجب أن تكون appearance إحدى القيم flat|center|edge
@@ -1623,7 +1602,6 @@ file-filter	Applications	التطبيقات
 	Apply Bullets	تطبيق التعداد النقطي
 	Apply Character Style	تطبيق نمط الحرف
 	Apply Color Mask	تطبيق قناع اللون
-	Apply Data Set	تطبيق مجموعة البيانات
 	Apply Effect	تطبيق التأثير
 	Apply Fill to Stroke	تطبيق التعبئة على الحد
 	Apply Font	تطبيق الخط
@@ -1650,6 +1628,7 @@ file-filter	Applications	التطبيقات
 @msg	applyTo takes a TextRange or a TextFrame	يقبل applyTo كائن TextRange أو TextFrame
 	Approximate path	مسار تقريبي
 swatch	Aqua	أزرق مائي
+	Arabic	العربية
 	Arc Lower…	قوس سفلي…
 	Arc Segment Tool Options	خيارات أداة مقطع القوس
 	Arc Tool	أداة القوس
@@ -1670,7 +1649,6 @@ swatch	Aqua	أزرق مائي
 	Area Type Options…	خيارات نص المساحة…
 	Area Type Tool	أداة نص المساحة
 @msg	area type {_1} is named twice	اسم نص المساحة {_1} مستخدم مرتين
-	Arrange	ترتيب
 	Arrange by Column	ترتيب حسب العمود
 	Arrange by Row	ترتيب حسب الصف
 	Arrange in Grid	ترتيب في شبكة
@@ -1693,7 +1671,6 @@ swatch	Aqua	أزرق مائي
 @msg	art painted with `{name}` can't be its tile	لا يمكن أن يكون العمل الفني المرسوم بـ `{name}` هو بلاطته
 	Art Ribbons	شرائط فنية
 	Art using a deleted global swatch keeps its colour.	يحتفظ العمل الفني الذي يستخدم عينة لون عامة محذوفة بلونه.
-	Artboard	لوح التصميم
 	Artboard Guides with Cmd/Ctrl + Ruler Drag	خطوط توجيه لوح التصميم مع Cmd/Ctrl + سحب المسطرة
 @msg	artboard is a 0-based index	artboard فهرس يبدأ من 0
 	Artboard Layout	تخطيط ألواح التصميم
@@ -1724,8 +1701,6 @@ swatch	Aqua	أزرق مائي
 	Artboards:	ألواح التصميم:
 	Artboards: {n}	ألواح التصميم: {n}
 @msg	artboardSpacing must be from 0 to 100000 points	يجب أن تكون artboardSpacing من 0 إلى 100000 نقطة
-	ArtCraft Website	موقع ArtCraft
-	Artistic	فني
 	Artistic Brushes	فرش فنية
 	Artwork	العمل الفني
 	Artwork Cleanup	تنظيف العمل الفني
@@ -1736,7 +1711,6 @@ swatch	Aqua	أزرق مائي
 	Ask When Modified	السؤال عند التعديل
 	Ask When Opening	السؤال عند الفتح
 	Ask When Pasting	السؤال عند اللصق
-	Aspect Ratio	نسبة العرض إلى الارتفاع
 	Assamese	الأسامية
 @msg	asset `{_1}` has no art to export	لا يحتوي الأصل `{_1}` على عمل فني للتصدير
 	Asset Export	تصدير الأصول
@@ -1745,7 +1719,6 @@ swatch	Aqua	أزرق مائي
 @msg	asset {id} isn't a 3D asset	الأصل {id} ليس أصل 3D
 	Assets	الأصول
 	Assign Profile	تعيين ملف تعريف
-	Assign Profile…	تعيين ملف تعريف…
 	Assign:	تعيين:
 @msg	assigning a {l} is not available yet	تعيين {l} غير متاح بعد
 @msg	assignment to a constant binding	إسناد إلى ربط ثابت
@@ -1776,8 +1749,6 @@ swatch	Aqua	أزرق مائي
 	Attributes Panel Options	خيارات لوحة السمات
 @msg	attrs must be an object	يجب أن تكون attrs كائنًا
 	Author Title:	لقب المؤلف:
-	Author:	المؤلف:
-	Auto Color	لون تلقائي
 	Auto Grouping	التجميع التلقائي
 	Auto Leading:	تباعد الأسطر التلقائي:
 	Auto Size New Area Type	تحجيم تلقائي لنص المساحة الجديد
@@ -1794,8 +1765,6 @@ swatch	Aqua	أزرق مائي
 @msg	AutoCADColors.TrueColors needs AutoCADRelease18 or a later version	يتطلب AutoCADColors.TrueColors الإصدار AutoCADRelease18 أو إصدارًا أحدث
 @msg	AutoCADExportFileFormat.DWG needs AutoCADRelease15 or a later version	يتطلب AutoCADExportFileFormat.DWG الإصدار AutoCADRelease15 أو إصدارًا أحدث
 @msg	autoLeading cannot be turned off: the auto leading here is {bad} points, outside 0.1 to 5000	لا يمكن إيقاف autoLeading: تباعد الأسطر التلقائي هنا {bad} نقطة، خارج النطاق من 0.1 إلى 5000
-	Automate	أتمتة
-	Automatic	تلقائي
 	Automatic flatness	التسطيح التلقائي
 	Automatic Plane Positioning	تحديد موضع المستوى تلقائيًا
 @msg	Automatic Plane Positioning is off: turn on anchorPoint or gridlineIntersection (perspective.widget.options)	تحديد موضع المستوى تلقائيًا متوقف: شغّل anchorPoint أو gridlineIntersection (perspective.widget.options)
@@ -1810,10 +1779,10 @@ swatch	Aqua	أزرق مائي
 @msg	automation path rejected: {_1} isn't valid text	رُفض مسار الأتمتة: {_1} ليس نصًا صالحًا
 @msg	automation path rejected: {command} writes the Language packs into the font store the Craft apps share, outside the automation roots	رُفض مسار الأتمتة: يكتب {command} حزم اللغات في مخزن الخطوط الذي تتشاركه تطبيقات Craft، خارج جذور الأتمتة
 @msg	automation path rejected: {why}: {path}	رُفض مسار الأتمتة: {why}: {path}
-	Average	متوسط
 	Average & Join	توسيط وضم
 	Average & Join…	توسيط وضم…
 	Average…	توسيط…
+	Axis	المحور
 	Axis Angle	زاوية المحور
 @msg	axis must be "horizontal", "vertical" or an angle in degrees {range}, not `{given}`	يجب أن تكون axis إما "horizontal" أو "vertical" أو زاوية بالدرجات {range}، وليست `{given}`
 @msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{given}`	يجب أن تكون axis إما "vertical" أو "horizontal" أو زاوية بالدرجات، وليست `{given}`
@@ -1823,7 +1792,6 @@ swatch	Aqua	أزرق مائي
 	Back to Skills	العودة إلى المهارات
 	Back to skills	العودة إلى المهارات
 	Background Color:	لون الخلفية:
-	Background Contents	محتويات الخلفية
 @msg	background {v}: a color such as "#808080"	background {v}: لون مثل "#808080"
 	Background:	الخلفية:
 @msg	backgroundContents must be transparent or white	يجب أن تكون backgroundContents إما transparent أو white
@@ -1862,7 +1830,6 @@ swatch	Aqua	أزرق مائي
 @msg	bad {key} {v}	{key} غير صالح: {v}
 @msg	bad {k} colour	لون {k} غير صالح
 	Bake	تثبيت
-	Balance	التوازن
 @msg	balance must be between 0 and 100	يجب أن تكون قيمة balance بين 0 و100
 	Banner Hems and Grommets	حواف اللافتة والحلقات المعدنية
 	Banner Hems and Grommets…	حواف اللافتة والحلقات المعدنية…
@@ -1880,27 +1847,22 @@ swatch	Aqua	أزرق مائي
 @msg	baseFrame: the frame is in another document	baseFrame: الإطار موجود في مستند آخر
 @msg	baseFrame: type made from a path inside a compound path cannot be threaded	baseFrame: لا يمكن ربط نص منشأ من مسار داخل مسار مركب
 	Baseline Optimized	أساسي محسّن
-	Baseline Shift	إزاحة خط الأساس
 @msg	baselineShift must be from -1296 to 1296 points	يجب أن تكون قيمة baselineShift من -1296 إلى 1296 نقطة
-	Basic	أساسي
 	Basic Character Formats	تنسيقات الأحرف الأساسية
 	Basic Paragraph Formats	تنسيقات الفقرات الأساسية
 	Basic Shapes	أشكال أساسية
-	Batch	دفعة
 @msg	Batch cannot play an action with a stop	لا يمكن للدفعة تشغيل إجراء يحتوي على توقف
 @msg	Batch cannot play an action with a View menu step	لا يمكن للدفعة تشغيل إجراء يحتوي على خطوة من قائمة العرض
 @msg	batch step {_1} (`{id}`) failed: {e}	فشلت خطوة الدفعة {_1} (`{id}`): {e}
 	Batch Trace Folder	تتبع مجلد على دفعات
 @msg	Batch: {count} processed	الدفعة: تمت معالجة {count}
 @msg	batches cannot nest	لا يمكن تداخل الدفعات
-	Batch…	دفعة…
 	Before Last:	قبل الأخير:
 	Begin Recording	بدء التسجيل
 	Begin Undo Group	بدء مجموعة تراجع
 	Behind Object	خلف الكائن
 	Behind Selection	خلف التحديد
 	Below Object	أسفل الكائن
-	Bend:	الانحناء:
 	Bengali	البنغالية
 digits	Bengali	البنغالية
 	Best	الأفضل
@@ -1916,9 +1878,7 @@ digits	Bengali	البنغالية
 	Binary assets removed	الأصول الثنائية المحذوفة
 @msg	bind something to a variable first	اربط شيئًا بمتغير أولًا
 	Bind Variable	ربط المتغير
-	Bitmap	صورة نقطية
 swatch	Black	أسود
-	Black & White	أبيض وأسود
 	Black and White	أبيض وأسود
 	Black and white stay as they are. Dark colors become shades of the stroke color and light colors become tints of it.	يبقى الأسود والأبيض كما هما. تصبح الألوان الداكنة ظلالًا للون الحد، وتصبح الألوان الفاتحة درجات فاتحة منه.
 	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	يصبح الأسود بلون الحد ويبقى الأبيض أبيض. تصبح الألوان الأخرى درجات فاتحة من لون الحد بحسب درجة إضاءتها.
@@ -1933,7 +1893,6 @@ swatch	Black	أسود
 	Blend Front to Back	مزج من الأمام إلى الخلف
 	Blend Horizontally	مزج أفقيًا
 	Blend Info	معلومات المزج
-	Blend Mode	وضع المزج
 @msg	blend must be a mode name	يجب أن تكون قيمة blend اسم وضع
 	Blend Options	خيارات المزج
 @msg	Blend Options is no longer open	لم تعد خيارات المزج مفتوحة
@@ -1951,15 +1910,12 @@ liquify-tool	Bloat	تضخيم
 	Blob Brush	فرشاة التلطيخ
 	Blob Brush Tool	أداة فرشاة التلطيخ
 swatch	Blue	أزرق
-	Blur	ضبابية
 @msg	BMP depth {_1}: 1, 4, 8, 16, 24 or 32 bits per pixel	عمق BMP {_1}: يجب أن يكون 1 أو 4 أو 8 أو 16 أو 24 أو 32 بت لكل بكسل
 @msg	BMP encoding failed: {width} × {height} pixels doesn't fit the format or the pixel buffer	فشل ترميز BMP: الأبعاد {width} × {height} بكسل لا تناسب التنسيق أو مخزن البكسلات المؤقت
 @msg	Boolean.prototype.{name} was called on a value that is not a Boolean	تم استدعاء Boolean.prototype.{name} على قيمة ليست من نوع Boolean
 axis	Both	كلاهما
 @msg	both sides of an XPath | must select nodes	يجب أن يحدد طرفا العامل | في XPath عُقدًا
-	Bottom Left	أسفل اليسار
 	Bottom Left Corner	الزاوية السفلية اليسرى
-	Bottom Right	أسفل اليمين
 	Bottom Right Corner	الزاوية السفلية اليمنى
 	Bottom to Top	من الأسفل إلى الأعلى
 	Bottom-Justified Tab	علامة جدولة بمحاذاة سفلية
@@ -1968,6 +1924,7 @@ axis	Both	كلاهما
 	Bow	قوس
 	Box Channel	قناة مربعة
 	Box View	عرض المربع
+	Bracket	قوس معقوف
 	Bracket never closed	قوس لم يُغلق
 	Break Link to Graphic Style	فصل الارتباط بنمط الرسومات
 	Break Link to Symbol	فصل الارتباط بالرمز
@@ -1986,7 +1943,6 @@ axis	Both	كلاهما
 	Brightness:	السطوع:
 	Brights	الألوان الزاهية
 	Bring All to Front	إحضار الكل إلى الأمام
-	Bring Forward	إحضار للأمام
 	Bristle Brush	فرشاة الشعيرات
 	Bristle Brush Options	خيارات فرشاة الشعيرات
 	Bristle Brush Strokes	ضربات فرشاة الشعيرات
@@ -2000,7 +1956,6 @@ axis	Both	كلاهما
 	Brush Options	خيارات الفرشاة
 	Brush Options…	خيارات الفرشاة…
 	Brush Scale Options	خيارات مقياس الفرشاة
-	Brush Strokes	ضربات الفرشاة
 @msg	Brush.name is read-only	Brush.name للقراءة فقط
 @msg	Brush.remove is not available	Brush.remove غير متاح
 	Brushes	الفرش
@@ -2011,7 +1966,6 @@ axis	Both	كلاهما
 	Built-in presets don't change: New makes a copy you can edit.	لا تتغير الإعدادات المسبقة المضمّنة: ينشئ جديد نسخة يمكنك تحريرها.
 	Bulgarian	البلغارية
 	Bulge…	انتفاخ…
-	Bullet	تعداد نقطي
 	Bullet Character:	حرف التعداد النقطي:
 	Bullets	التعداد النقطي
 	Bullets and Numbering	التعداد النقطي والرقمي
@@ -2134,7 +2088,6 @@ axis	Both	كلاهما
 @msg	cannot use super property '{name}': the home object has no prototype	لا يمكن استخدام خاصية super '{name}': الكائن الأساسي ليس له نموذج أولي (prototype)
 @msg	Cannot write to the location of “{name}”; choose where to save it	لا يمكن الكتابة في موقع “{name}”؛ اختر مكان حفظه
 @msg	cannot {what} a revoked proxy	لا يمكن {what} وكيلًا (proxy) ملغى
-	Canvas	مساحة الرسم
 	Canvas Color	لون مساحة الرسم
 	Canvas display profile:	ملف تعريف عرض مساحة الرسم:
 	Cap	الطرف
@@ -2142,7 +2095,6 @@ axis	Both	كلاهما
 	Cap Height	ارتفاع الأحرف الكبيرة
 	Caps Lock Cursor State	حالة المؤشر مع Caps Lock
 	Capture Data Set	التقاط مجموعة البيانات
-	Cascade	تتالي
 	Case	حالة الأحرف
 @msg	case must be upper|lower|title|sentence	يجب أن تكون قيمة case هي upper|lower|title|sentence
 	Catalan	الكتالونية
@@ -2150,7 +2102,6 @@ axis	Both	كلاهما
 @msg	category `{c}`: one of {_1}	الفئة `{c}`: يجب أن تكون إحدى {_1}
 	Category Axis	محور الفئات
 @msg	CDR {version} drawings can't be opened: VectorCraft reads versions 1 to 27	لا يمكن فتح رسومات CDR {version}: يقرأ VectorCraft الإصدارات من 1 إلى 27
-	Cell Size	حجم الخلية
 	Cell Value	قيمة الخلية
 	Center	مركز
 	Center Artwork	توسيط العمل الفني
@@ -2163,12 +2114,8 @@ axis	Both	كلاهما
 	Centimeters	سنتيمترات
 	Chalk & Charcoal	طباشير وفحم
 	Chalk & Charcoal…	طباشير وفحم…
-	Change	تغيير
-	Change All	تغيير الكل
-	Change Case	تغيير حالة الأحرف
 	Change how the objects its effect is applied to are drawn	تغيير طريقة رسم الكائنات التي يُطبق عليها تأثيره
 	Change in Custom Dictionary	تغيير في القاموس المخصص
-	Change Panel Layout	تغيير تخطيط اللوحات
 	Change to Artboard Rulers	التغيير إلى مساطر لوح التصميم
 	Change to Global Rulers	التغيير إلى المساطر العامة
 	Change to Left-to-Right Layout	التغيير إلى تخطيط من اليسار إلى اليمين
@@ -2185,8 +2132,6 @@ axis	Both	كلاهما
 	Changes the reference app's preferences	يغيّر تفضيلات التطبيق المرجعي
 @msg	Changing guides on a path inside a compound path is not available yet	تغيير خطوط الإرشاد على مسار داخل مسار مركب غير متاح بعد
 	Changing these settings changes how raster effects look when exported, flattened or expanded.	يؤدي تغيير هذه الإعدادات إلى تغيير مظهر التأثيرات النقطية عند تصديرها أو تسطيحها أو توسيعها.
-	Channel	قناة
-	Character	حرف
 	Character / Paragraph	حرف / فقرة
 	Character Alignment	محاذاة الأحرف
 	Character Alternates	بدائل الأحرف
@@ -2213,7 +2158,6 @@ axis	Both	كلاهما
 	Check Script…	فحص البرنامج النصي…
 	Check Selection	فحص التحديد
 	Check Spelling	تدقيق إملائي
-	Check Spelling…	تدقيق إملائي…
 	Checked	محدد
 	Checks update after edits. Linked files are rechecked every two seconds.	تُحدَّث عمليات الفحص بعد التعديلات. يُعاد فحص الملفات المرتبطة كل ثانيتين.
 	Chinese	الصينية
@@ -2245,7 +2189,6 @@ axis	Both	كلاهما
 	Circle Through Points	دائرة عبر نقاط
 	Circle Tool	أداة الدائرة
 	Circle:	الدائرة:
-	Classic	كلاسيكي
 	Clean Up	تنظيف
 	Clean Up…	تنظيف…
 	Clear Actions	مسح الإجراءات
@@ -2274,7 +2217,8 @@ axis	Both	كلاهما
 	Click to place each file at 100%, or drag to size it; arrow keys switch files, Esc skips one.	انقر لوضع كل ملف بحجم 100%، أو اسحب لتحديد حجمه؛ تبدّل مفاتيح الأسهم بين الملفات، ويتخطى Esc ملفًا واحدًا.
 	Click to replace	انقر للاستبدال
 	Click to zoom in, Alt-click to zoom out, drag to pan, double-click to fit	انقر للتكبير، وانقر مع Alt للتصغير، واسحب للتحريك، وانقر نقرًا مزدوجًا للملاءمة
-	Clip	قص
+	Click, then press the new shortcut (Esc cancels)	انقر، ثم اضغط الاختصار الجديد (Esc للإلغاء)
+	Clip	مقطع
 	Clip Complex Regions	قص المناطق المعقدة
 @msg	clip must be true or false	يجب أن تكون قيمة clip هي true أو false
 	Clip to Art	قص إلى الرسم
@@ -2298,28 +2242,24 @@ axis	Both	كلاهما
 	Clockwise	باتجاه عقارب الساعة
 	Close Gaps With Paths	إغلاق الفجوات بمسارات
 	Close or Join	إغلاق أو ضم
-	Close Panel	إغلاق اللوحة
 	Close Path	إغلاق المسار
 	Close Path:	إغلاق المسار:
 	Close paths when ends are within:	إغلاق المسارات عندما تكون الأطراف ضمن:
 	Close Path…	إغلاق المسار…
 	Close the circular ends of open profiles. Partial sweeps also close their cut sides.	إغلاق الأطراف الدائرية للمقاطع الجانبية المفتوحة. تُغلق الدورانات الجزئية جوانبها المقطوعة أيضًا.
+	Closed	مغلق
 @msg	closed must be a boolean	يجب أن تكون قيمة closed منطقية
 	Closest Passing Color	أقرب لون يجتاز الاختبار
 	Closing bracket with no opening one	قوس إغلاق بلا قوس فتح
 @msg	closing needs three anchors	يحتاج closing إلى ثلاث نقاط إرساء
 	Cluster Width	عرض المجموعة العنقودية
-	Cmd	Cmd
 	CMYK	CMYK
-	CMYK Color	ألوان CMYK
 	CMYK colours print with their own values; off, they go through the colour settings too.	تُطبع ألوان CMYK بقيمها الخاصة؛ وعند إيقاف هذا الخيار، تمر عبر إعدادات الألوان أيضًا.
 	CMYK Images	صور CMYK
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	استُوردت بنظام RGB صور CMYK التي تعذرت قراءة عيناتها بنظام CMYK
 @msg	CMYK JPEG XL images can't be read	تتعذر قراءة صور JPEG XL بنظام CMYK
 	CMYK Policy:	سياسة CMYK:
 	CMYK Values	قيم CMYK
-	CMYK:	CMYK:
-	Coarse Dots	نقاط خشنة
 	Code	الرمز البرمجي
 	Coincidence	التطابق
 	Collapse Panel Group	طي مجموعة اللوحات
@@ -2336,7 +2276,6 @@ axis	Both	كلاهما
 @msg	color book version {version} isn't supported (only 1)	إصدار كتاب الألوان {version} غير مدعوم (المدعوم 1 فقط)
 @msg	color books in color space {other} aren't supported (only RGB, CMYK and Lab)	كتب الألوان في فضاء الألوان {other} غير مدعومة (المدعوم RGB وCMYK وLab فقط)
 	Color box	مربع اللون
-	Color Burn	حرق اللون
 	Color display	عرض الألوان
 	Color Dodge	تفادي اللون
 	Color Effects	تأثيرات الألوان
@@ -2349,24 +2288,16 @@ axis	Both	كلاهما
 	Color Guide Options…	خيارات دليل الألوان…
 	Color Halftone…	أنصاف ألوان…
 	Color Library…	مكتبة الألوان…
-	Color Management	إدارة الألوان
 	Color Mask	قناع اللون
 	Color Mask…	قناع اللون…
-	Color Mode	وضع الألوان
 	Color mode	وضع الألوان
 	Color Mode:	وضع الألوان:
 	Color Model:	نموذج الألوان:
 @msg	color must be an object with red, green and blue	يجب أن يكون color كائنًا يحتوي على red وgreen وblue
 	Color Panel Options	خيارات لوحة اللون
-	Color Picker	منتقي الألوان
 	Color Picker…	منتقي الألوان…
 	Color Reduction:	تقليل الألوان:
 	Color Scheme	نظام الألوان
-	Color Settings	إعدادات الألوان
-	Color Settings…	إعدادات الألوان…
-	Color Space	فضاء الألوان
-	Color Swatches	عينات الألوان
-	Color Table	جدول الألوان
 @plural	Color Table ({n} color)|Color Table ({n} colors)	جدول الألوان ({n} لون)|جدول الألوان ({n} لون)|جدول الألوان ({n} لونين)|جدول الألوان ({n} ألوان)|جدول الألوان ({n} لونًا)|جدول الألوان ({n} لون)
 	Color Theme Picker	منتقي سمات الألوان
 	Color Themes	سمات الألوان
@@ -2380,11 +2311,8 @@ axis	Both	كلاهما
 	Colored Pencil…	قلم رصاص ملون…
 	Colorization	التلوين
 	Colorization Tips	تلميحات التلوين
-	Colorize	تلوين
 @msg	colorMode must be rgb or cmyk, not `{m}`	يجب أن تكون قيمة colorMode هي rgb أو cmyk، وليس `{m}`
 @msg	colorModel must be {own} (the document's mode), grayscale or bitmap	يجب أن تكون قيمة colorModel هي {own} (وضع المستند) أو grayscale أو bitmap
-	Colors	الألوان
-	Colors:	الألوان:
 @msg	colorSpace must be a DocumentColorSpace value	يجب أن تكون قيمة colorSpace من قيم DocumentColorSpace
 @msg	colorTable.deleted: at least one color has to stay in the color table	colorTable.deleted: يجب أن يبقى لون واحد على الأقل في جدول الألوان
 @msg	colorTable.shifted: `{k}` names a color another key names	colorTable.shifted: يشير `{k}` إلى لون يشير إليه مفتاح آخر
@@ -2405,7 +2333,6 @@ axis	Both	كلاهما
 @msg	column: true floats the whole column and takes no onto, above or below	يجعل column: true العمود بأكمله عائمًا ولا يقبل onto أو above أو below
 	Columns	الأعمدة
 @msg	columns {first} and {column} both name the variable `{name}`	يشير العمودان {first} و{column} كلاهما إلى المتغير `{name}`
-	Columns:	الأعمدة:
 	Column…	عمود…
 	Combine Point Text	دمج نص النقطة
 	Combine Slices	دمج الشرائح
@@ -2427,7 +2354,6 @@ axis	Both	كلاهما
 	Comment not closed	تعليق غير مغلق
 	Common Tangents	المماسات المشتركة
 	Common Tangents…	المماسات المشتركة…
-	Community	المجتمع
 	Compact Tools	أدوات مضغوطة
 	Compare with Image	مقارنة بصورة
 @msg	comparing with an image file isn't available in the browser	المقارنة بملف صورة غير متاحة في المتصفح
@@ -2435,6 +2361,7 @@ axis	Both	كلاهما
 	Compiled or not text	مُجمَّع أو ليس نصًا
 	Compiled script: ask its author for the .jsx file	برنامج نصي مُجمَّع: اطلب ملف .jsx من مؤلفه
 	Complement	اللون المكمل
+	Complete	إكمال
 	Complexity:	التعقيد:
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	يجب أن تكون قيمة composer هي "singleLine" أو "everyLine" أو "standardSingleLine" أو "standardEveryLine"
 	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	تُحوَّل الألوان المركبة إليه؛ وتُفصل الفواصل اللونية به عندما يكون ملف تعريف CMYK.
@@ -2499,7 +2426,6 @@ file-filter	Composite fonts	الخطوط المركبة
 	Contour Tool	أداة المحيط
 @msg	Contour: select paths or shapes	المحيط: حدد مسارات أو أشكالًا
 @msg	Contour: the Offset Path effect is not available	المحيط: تأثير «إزاحة المسار» غير متاح
-	Contrast	التباين
 	Contrast Background	خلفية التباين
 	Contrast For	التباين لـ
 	Control	التحكم
@@ -2530,9 +2456,7 @@ file-filter	Composite fonts	الخطوط المركبة
 	Convert to Parametric Shape	تحويل إلى شكل بارامتري
 	Convert To Point Type	تحويل إلى نص نقطي
 	Convert to RGB	تحويل إلى RGB
-	Convert to Shape	تحويل إلى شكل
 @msg	Convert to Shape: no rectangles or ellipses selected	تحويل إلى شكل: لم يتم تحديد مستطيلات أو أشكال بيضاوية
-	Convert to sRGB	تحويل إلى sRGB
 	Convert to Straight Lines	تحويل إلى خطوط مستقيمة
 	Convert to Text	تحويل إلى نص
 	Convert to Working Space	تحويل إلى مساحة الألوان العاملة
@@ -2575,24 +2499,20 @@ swatch	Copper	نحاسي
 	Copy Width to Height	نسخ العرض إلى الارتفاع
 	Copy with Units	نسخ مع الوحدات
 @msg	copying a file isn't available on the web	نسخ ملف غير متاح على الويب
-	Copyright	حقوق النشر
 	Copyright and Contact Info	حقوق النشر ومعلومات الاتصال
 	Copyright Info URL:	عنوان URL لمعلومات حقوق النشر:
 	Copyright Notice:	إشعار حقوق النشر:
 	Copyright Status:	حالة حقوق النشر:
 	Copyright Symbol	رمز حقوق النشر
-	Copyrighted	محمي بحقوق النشر
 @msg	copyrightStatus must be unknown, copyrighted or publicDomain	يجب أن تكون قيمة copyrightStatus هي unknown أو copyrighted أو publicDomain
 @msg	copyrightUrl must be a URL (no spaces, at most 2048 characters)	يجب أن تكون قيمة copyrightUrl عنوان URL (بدون مسافات، 2048 حرفًا على الأكثر)
 	Coral	مرجاني
-	Corner	زاوية
 	Corner options	خيارات الزوايا
 	Corner Point Angle Threshold:	عتبة زاوية نقطة الزاوية:
 	Corner Radius	نصف قطر الزاوية
 	Corner Radius:	نصف قطر الزاوية:
 	Corner Tool	أداة الزاوية
 	Corner:	الزاوية:
-	Corners	الزوايا
 @msg	Corners edits the corners of a path	يحرّر أمر الزوايا زوايا المسار
 @msg	corners must be 4 [x, y] points (TL, TR, BR, BL)	يجب أن تكون corners أربع نقاط [x, y] (TL, TR, BR, BL)
 	Corners selected: {count}	الزوايا المحددة: {count}
@@ -2623,7 +2543,6 @@ swatch	Copper	نحاسي
 @msg	counterPer `{c}`: item or file	قيمة counterPer `{c}`: يجب أن تكون item أو file
 	Cove	تجويف
 	Craquelure…	تشققات…
-	Create Clipping Mask	إنشاء قناع اقتطاع
 	Create Compound Path From Ellipses	إنشاء مسار مركب من الأشكال البيضاوية
 	Create Dimension	إنشاء بُعد
 	Create Font Sheet	إنشاء ورقة خطوط
@@ -2667,7 +2586,7 @@ swatch	Copper	نحاسي
 	Croatian	الكرواتية
 	Crop	اقتصاص
 @msg	crop `{_1}`: only PDF pages have art, trim, bleed and media boxes; use "crop" or "bounding"	crop `{_1}`: صفحات PDF وحدها تحتوي على مربعات art وtrim وbleed وmedia؛ استخدم "crop" أو "bounding"
-	Crop Image	اقتصاص الصورة
+	Crop Image	قص الصورة
 	Crop Marks	علامات الاقتصاص
 @msg	crop rectangle doesn't overlap the image	مستطيل الاقتصاص لا يتداخل مع الصورة
 	Crop To	اقتصاص إلى
@@ -2676,10 +2595,8 @@ swatch	Copper	نحاسي
 @msg	Cross-document placement is not available	الإدراج بين المستندات غير متاح
 @msg	cross-reference and object streams aren't supported	جداول الإسناد الترافقي وتدفقات الكائنات غير مدعومة
 	Crosshatch…	تظليل متقاطع…
-	Crystallize	تبلور
 liquify-tool	Crystallize	تبلور
 	Crystallize Tool	أداة التبلور
-	Crystallize…	تبلور…
 	CSS code	تعليمات CSS البرمجية
 	CSS hsl()	CSS hsl()
 	CSS oklch()	CSS oklch()
@@ -2693,8 +2610,6 @@ liquify-tool	Crystallize	تبلور
 @msg	CSV is not UTF-16	ملف CSV ليس بترميز UTF-16
 @msg	CSV is not UTF-8	ملف CSV ليس بترميز UTF-8
 @msg	CSV would be larger than {MAX_CSV_BYTES} bytes	سيكون حجم ملف CSV أكبر من {MAX_CSV_BYTES} بايت
-	Ctrl	Ctrl
-	Current	الحالي
 	Current Brush	الفرشاة الحالية
 	Current Color	اللون الحالي
 @msg	Current Color needs a solid color in the active proxy	يحتاج اللون الحالي إلى لون خالص في مربع التعبئة أو الحد النشط
@@ -2703,16 +2618,12 @@ liquify-tool	Crystallize	تبلور
 	Current Size:	الحجم الحالي:
 	Current Symbol	الرمز الحالي
 	Cursor Swatch Preview	معاينة عينة اللون عند المؤشر
-	Curvature	الانحناء
 	Curvature Circle	دائرة الانحناء
 	Curvature Circle Tool	أداة دائرة الانحناء
 	Curvature Tool	أداة الانحناء
-	Curve	منحنى
 	Curve Tolerance:	تفاوت المنحنى:
 	Curved	منحنٍ
-	Curves…	المنحنيات…
 	Custom Transparency Flattener Options	خيارات تسوية الشفافية المخصصة
-	Customize…	تخصيص…
 	Custom…	مخصص…
 	Cut Artboard	قص لوح التصميم
 	Cut Path	قص المسار
@@ -2724,10 +2635,8 @@ swatch	Cyan	سماوي
 	Czech	التشيكية
 @msg	damaged compressed data: {e}	بيانات مضغوطة تالفة: {e}
 	Danish	الدنماركية
-	Dark Gray	رمادي داكن
 	Dark Rough	خشن داكن
 	Dark Strokes…	ضربات داكنة…
-	Darken	تغميق
 	Dash	شرطة
 @msg	dash lengths must be numbers, got {v}	يجب أن تكون أطوال dash أرقامًا، والقيمة المستلمة {v}
 @msg	dash must be a list of lengths or null, got {v}	يجب أن تكون قيمة dash قائمة أطوال أو null، والقيمة المستلمة {v}
@@ -2754,7 +2663,6 @@ swatch	Cyan	سماوي
 @msg	data set `{set}` holds a graph value for `{var}` with {_1}	تحتوي مجموعة البيانات `{set}` على قيمة رسم بياني لـ `{var}` مع {_1}
 @msg	data set `{set}` holds a value for `{_1}` that isn't {what}	تحتوي مجموعة البيانات `{set}` على قيمة لـ `{_1}` ليست {what}
 @msg	data set `{set}` holds a value for `{var}` that isn't a graph's `data` element	تحتوي مجموعة البيانات `{set}` على قيمة لـ `{var}` ليست عنصر `data` لرسم بياني
-	Data Sets	مجموعات البيانات
 @msg	data takes at most {MAX_DATA} keys at once	تقبل data {MAX_DATA} مفتاحًا على الأكثر في المرة الواحدة
 @msg	dataBase64 is not base64	قيمة dataBase64 ليست بترميز base64
 @msg	dataset `{name}` already exists	مجموعة البيانات `{name}` موجودة بالفعل
@@ -2774,7 +2682,6 @@ swatch	Cyan	سماوي
 @msg	decoded data is too large	البيانات بعد فك الترميز كبيرة جدًا
 	Decorative	زخرفي
 	Decrease Arc Size	تقليل حجم القوس
-	Decrease Font Size	تصغير حجم الخط
 	Decrease Font Size by Five Steps	تصغير حجم الخط بخمس خطوات
 	Deep Ungroup	فك التجميع العميق
 	Deep Ungroup…	فك التجميع العميق…
@@ -2804,7 +2711,6 @@ swatch	Cyan	سماوي
 	Delete Anchor Points	حذف نقاط الإرساء
 	Delete Artboard	حذف لوح التصميم
 	Delete Artboards	حذف لوحات العمل
-	Delete Brush	حذف الفرشاة
 	Delete Character Style	حذف نمط الأحرف
 	Delete Data Set	حذف مجموعة البيانات
 	Delete Data Sets	حذف مجموعات البيانات
@@ -2820,7 +2726,6 @@ swatch	Cyan	سماوي
 	Delete Graphic Style	حذف النمط الرسومي
 	Delete Graphic Style (Alt-click: without asking)	حذف النمط الرسومي (النقر مع Alt: دون سؤال)
 	Delete Graphic Styles	حذف الأنماط الرسومية
-	Delete Group	حذف المجموعة
 	Delete Guide	حذف خط التوجيه
 	Delete Guides	حذف خطوط التوجيه
 	Delete Image Trace Preset	حذف الإعداد المسبق لتتبع الصورة
@@ -2849,7 +2754,6 @@ swatch	Cyan	سماوي
 	Delete Spine Point	حذف نقطة العمود الفقري
 	Delete Stop	حذف نقطة التوقف
 	Delete Stroke	حذف الحد
-	Delete Style	حذف النمط
 	Delete Styles	حذف الأنماط
 	Delete SVG Filter	حذف فلتر SVG
 	Delete Swatch	حذف عينة اللون
@@ -2873,13 +2777,9 @@ swatch	Cyan	سماوي
 	Delete Variables	حذف المتغيرات
 	Delete View	حذف طريقة العرض
 	Delete Width Point	حذف نقطة العرض
-	Delete Workspace	حذف مساحة العمل
 	Delete “{name}”?	هل تريد حذف “{name}”؟
 	Deny	رفض
-	Depth	العمق
 	Depth:	العمق:
-	Desaturate	إزالة التشبع
-	Deselect	إلغاء التحديد
 	Deselect any selected blends before applying the options for new blends.	ألغِ تحديد أي عمليات دمج محددة قبل تطبيق خيارات عمليات الدمج الجديدة.
 	Designs	التصميمات
 	Design…	تصميم…
@@ -2894,7 +2794,6 @@ digits	Devanagari	الديفاناغارية
 	Device to Simulate:	الجهاز المراد محاكاته:
 	Devices	الأجهزة
 @msg	Dialog unavailable	مربع الحوار غير متاح
-	Diameter:	القطر:
 	Diamond	ماسي
 	Diamond Gradient	تدرج ماسي
 	Diamond gradient	تدرج ماسي
@@ -2904,11 +2803,10 @@ digits	Devanagari	الديفاناغارية
 @msg	different horizontalScale and verticalScale are not available yet	القيم المختلفة لـ horizontalScale وverticalScale غير متاحة بعد
 	Diffuse	انتشار
 	Diffuse Glow…	توهج منتشر…
-	Diffusion	الانتشار
 	Digits:	الأرقام:
 	Dim Copies to:	تعتيم النسخ إلى:
 	Dim Images to:	تعتيم الصور إلى:
-	Dimension	البُعد
+	Dimension	بُعد
 @msg	Dimension is locked or hidden	البُعد مقفل أو مخفي
 	Dimension Lines	خطوط الأبعاد
 @msg	Dimension mode does not match its source	وضع البُعد لا يطابق مصدره
@@ -2918,16 +2816,13 @@ digits	Devanagari	الديفاناغارية
 	Dimension Tool	أداة الأبعاد
 	Dimension Tool Options	خيارات أداة الأبعاد
 	Dimension Type	نوع البُعد
-	Dimensions	الأبعاد
 	Direct Entry	إدخال مباشر
 	Direct Selection	تحديد مباشر
-	Direct Selection Tool	أداة التحديد المباشر
 @msg	direct-select anchor points of a path	حدد نقاط الإرساء في مسار بالتحديد المباشر
 @msg	direct-select anchor points to cut at (not the end points of open paths)	حدد بالتحديد المباشر نقاط الإرساء التي يتم القص عندها (وليس نقاط نهاية المسارات المفتوحة)
 	Direct-select anchor points to edit them.	حدد نقاط الإرساء بالتحديد المباشر لتحريرها.
 @msg	direct-select the anchor points to remove	حدد بالتحديد المباشر نقاط الإرساء المراد إزالتها
 @msg	direct-select two or three anchor points, or give `points`	حدد بالتحديد المباشر نقطتي إرساء أو ثلاث نقاط، أو قدّم `points`
-	Direction	الاتجاه
 	Direction Handles	مقابض الاتجاه
 	Directives	التوجيهات
 	Disable and Continue	تعطيل ومتابعة
@@ -2938,9 +2833,7 @@ digits	Devanagari	الديفاناغارية
 	Discard Empty Type	حذف النص الفارغ
 	Discard Recovered Documents	تجاهل المستندات المستردة
 	Discard White Overprint in Output	تجاهل الطباعة الفوقية البيضاء في الإخراج
-	Discord	Discord
 	Discretionary Hyphen	واصلة اختيارية
-	Discretionary Ligatures	حروف مركبة اختيارية
 	Display All Blacks Accurately	عرض كل درجات الأسود بدقة
 	Display All Blacks as Rich Black	عرض كل درجات الأسود كأسود غني
 	Display Bitmaps as Anti-aliased Images	عرض الصور النقطية كصور مُنعَّمة الحواف
@@ -2950,7 +2843,6 @@ digits	Devanagari	الديفاناغارية
 	Distance from Object	المسافة من الكائن
 @msg	distance must be > 0	يجب أن تكون قيمة distance > 0
 	Distance:	المسافة:
-	Distort	تشويه
 	Distort & Transform	تشويه وتحويل
 	Distort Appearance	تشويه المظهر
 	Distort Linear Gradients	تشويه التدرجات الخطية
@@ -2976,7 +2868,6 @@ digits	Devanagari	الديفاناغارية
 	Divisions	التقسيمات
 	Do you want to reset profiles?	هل تريد إعادة تعيين ملفات التعريف؟
 	Dock Control Bar	إرساء شريط التحكم
-	Dock Panel	إرساء اللوحة
 	Dock to Bottom	إرساء في الأسفل
 	Dock to Top	إرساء في الأعلى
 	Dock Toolbar	إرساء شريط الأدوات
@@ -3005,7 +2896,6 @@ digits	Devanagari	الديفاناغارية
 @msg	DocumentPreviewMode.PixelPreview is not available yet	DocumentPreviewMode.PixelPreview غير متاح بعد
 	Don't Color Manage This Document	عدم إدارة ألوان هذا المستند
 	Don't Relink	عدم إعادة الربط
-	Don't Save	عدم الحفظ
 	Don't Show Center	عدم إظهار المركز
 	Done Editing Pattern	تم تحرير النقشة
 @msg	doScript needs the action's name and its set's name	يحتاج doScript إلى اسم الإجراء واسم مجموعته
@@ -3013,7 +2903,7 @@ digits	Devanagari	الديفاناغارية
 @msg	doScript takes an action's name, its set's name and dialogs	يأخذ doScript اسم الإجراء واسم مجموعته وdialogs
 @msg	doScript's dialogs must be true or false	يجب أن تكون قيمة dialogs في doScript هي true أو false
 	Dot Color from Art	لون النقطة من الرسم
-	Dots	نقاط
+	Double Bar	شريط مزدوج
 	Double Click To Isolate	النقر المزدوج للعزل
 	Double Column	عمود مزدوج
 	Double Left Quotation Marks	علامات الاقتباس اليسرى المزدوجة
@@ -3024,13 +2914,12 @@ digits	Devanagari	الديفاناغارية
 	Double-click to edit the characters' paint	انقر نقرًا مزدوجًا لتحرير ألوان الأحرف
 	Double-click to insert	انقر نقرًا مزدوجًا للإدراج
 	Double-click to insert {base} (U+{code}) instead: a presentation form does not join, the letter does.	انقر نقرًا مزدوجًا لإدراج {base} (U+{code}) بدلًا من ذلك: صيغة العرض لا تتصل بما يجاورها، أما الحرف فيتصل.
-	Double-click to rename	انقر نقرًا مزدوجًا لإعادة التسمية
+	Double-click to rename	انقر نقراً مزدوجاً لإعادة التسمية
 	Double-click to replace	انقر نقرًا مزدوجًا للاستبدال
 	Double-click to target the contents	انقر نقرًا مزدوجًا لاستهداف المحتويات
 	Download:	التنزيل:
 @msg	Downloaded {what}	تم تنزيل {what}
 	Downloading is off. Install or Refresh List turns it on, for every Craft app.	التنزيل متوقف. يشغّله الأمر تثبيت أو تحديث القائمة لكل تطبيقات Craft.
-	Draft	مسودة
 	Drag	سحب
 	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.	اسحب وجهًا أو حافة أو الحلقة للتدوير. مع Shift يكون الدوران حول محور واحد من محاور الشاشة.
 	Drag a handle	اسحب مقبضًا
@@ -3041,6 +2930,7 @@ digits	Devanagari	الديفاناغارية
 	Drag Direction	اتجاه السحب
 	Drag rings to rotate. Shift snaps to 15°.	اسحب الحلقات للتدوير. مع Shift يكون الالتقاط بخطوات 15°.
 	Drag the light, or its rings. Shift snaps to 15°.	اسحب الضوء أو حلقاته. مع Shift يكون الالتقاط بخطوات 15°.
+	Drag to move	اسحب للنقل
 	Drag values or labels. Double-click a value to type.	اسحب القيم أو التسميات. انقر نقرًا مزدوجًا على قيمة لكتابتها.
 	Draw (Pencil)	رسم (قلم رصاص)
 	Draw Dashed Lines as Solid Lines	رسم الخطوط المتقطعة كخطوط متصلة
@@ -3058,7 +2948,6 @@ digits	Devanagari	الديفاناغارية
 	Drop here to take it out of its group	أفلت هنا لإخراجه من مجموعته
 	Drop Script Engine	تحرير محرك البرامج النصية
 	Drop Shadow	ظل مسقط
-	Drop Shadow…	ظل مسقط…
 	Dry Brush…	فرشاة جافة…
 	Dry Media	الوسائط الجافة
 	Duotone Gradients	تدرجات ثنائية اللون
@@ -3075,7 +2964,6 @@ digits	Devanagari	الديفاناغارية
 	Duplicate Graphic Style	تكرار النمط الرسومي
 	Duplicate Item	تكرار العنصر
 	Duplicate Items	تكرار العناصر
-	Duplicate Layer	تكرار الطبقة
 @msg	duplicate needs a relative object for an insertionLocation	يحتاج duplicate إلى كائن مرجعي من أجل insertionLocation
 @msg	duplicate object id {id} in `ids`	معرّف كائن مكرر {id} في `ids`
 	Duplicate Paragraph Style	تكرار نمط الفقرة
@@ -3088,8 +2976,6 @@ digits	Devanagari	الديفاناغارية
 	Duplicate Symbol	تكرار الرمز
 	Duplicate Toolbar	تكرار شريط الأدوات
 @msg	Duplicating a path inside a compound path is not available yet	تكرار مسار داخل مسار مركب غير متاح بعد
-	Duplication	تكرار
-	Dutch	الهولندية
 	DWG Options	خيارات DWG
 @msg	DWG version `{_1}` can't be written: use {_2}	لا يمكن كتابة إصدار DWG `{_1}`: استخدم {_2}
 @msg	DWG: the file is cut short	DWG: الملف مقتطع
@@ -3152,8 +3038,6 @@ digits	Devanagari	الديفاناغارية
 @msg	easingType must be easeIn, easeOut, easeInOut or easeOutIn	يجب أن تكون قيمة easingType هي easeIn أو easeOut أو easeInOut أو easeOutIn
 	East Asian Composition Settings	إعدادات التركيب لشرق آسيا
 	East Asian Type	نصوص شرق آسيا
-	Edge	الحافة
-	Edge Only	الحافة فقط
 	Edge-to-Edge Lines	خطوط من حافة إلى حافة
 	Edit Arrowheads	تحرير رؤوس الأسهم
 	Edit Arrowheads…	تحرير رؤوس الأسهم…
@@ -3164,7 +3048,6 @@ digits	Devanagari	الديفاناغارية
 	Edit Clipping Path	تحرير مسار القطع
 	Edit Color Group	تحرير مجموعة الألوان
 	Edit Colors	تحرير الألوان
-	Edit Contents	تحرير المحتويات
 	Edit Custom Dictionary	تحرير القاموس المخصص
 	Edit Custom Dictionary…	تحرير القاموس المخصص…
 	Edit Data Set	تحرير مجموعة البيانات
@@ -3179,7 +3062,6 @@ digits	Devanagari	الديفاناغارية
 	Edit Opacity Mask	تحرير قناع العتامة
 	Edit or Apply Color Group	تحرير مجموعة الألوان أو تطبيقها
 	Edit or Apply Colors	تحرير الألوان أو تطبيقها
-	Edit Original	تحرير الأصل
 @msg	Edit Original opens image and document files only; “{name}” is not one	يفتح تحرير الأصل ملفات الصور والمستندات فقط، و“{name}” ليس منها
 	Edit Original with:	تحرير الأصل باستخدام:
 	Edit Paragraph Style	تحرير نمط الفقرة
@@ -3201,7 +3083,6 @@ digits	Devanagari	الديفاناغارية
 	Edit the stop	تحرير نقطة التوقف
 	Edit Theme	تحرير السمة
 	Edit theme	تحرير السمة
-	Edit Toolbar	تحرير شريط الأدوات
 	Edit type set in fonts that aren't available?	هل تريد تحرير النص المنسق بخطوط غير متاحة؟
 	Edit Views	تحرير طرق العرض
 	Edit Views…	تحرير طرق العرض…
@@ -3210,30 +3091,22 @@ digits	Devanagari	الديفاناغارية
 @msg	editingData must be true, false or "always"	يجب أن تكون قيمة editingData هي true أو false أو "always"
 @msg	edits overlap	التحريرات متداخلة
 @msg	edits too large	التحريرات كبيرة جدًا
-	Effect	تأثير
 	Effect Gallery	معرض التأثيرات
 	Effect Gallery Dialog	مربع حوار معرض التأثيرات
 	Effect Gallery…	معرض التأثيرات…
 	Effect Options	خيارات التأثير
 @msg	effect {k} is `{_1}`, not `{id}`	التأثير {k} هو `{_1}`، وليس `{id}`
 	Effective PPI	PPI الفعلي
-	Effects	التأثيرات
 @msg	effects of objects whose appearances differ can't be moved together	لا يمكن نقل تأثيرات الكائنات ذات المظاهر المختلفة معًا
 	Effect…	تأثير…
-	Eliminate	إزالة
 	Ellipse Properties:	خصائص الشكل البيضاوي:
-	Ellipse Tool	أداة الشكل البيضاوي
 @msg	ellipse with inscribed true is not available yet	الشكل البيضاوي مع inscribed بقيمة true غير متاح بعد
 	Ellipses	أشكال بيضاوية
 	Ellipse…	شكل بيضاوي…
-	Ellipsis	علامة الحذف
 	Em Box	مربع Em
 	Em Box Bottom/Left	أسفل/يسار مربع Em
 	Em Box Center	وسط مربع Em
 	Em Box Top/Right	أعلى/يمين مربع Em
-	Em Dash	شرطة Em
-	Em Space	مسافة Em
-	Embed	تضمين
 	Embed Fonts (for other applications)	تضمين الخطوط (للتطبيقات الأخرى)
 	Embed Fonts (Glyphs Used)	تضمين الخطوط (الحروف المستخدمة)
 	Embed ICC Profile	تضمين ملف تعريف ICC
@@ -3247,14 +3120,11 @@ digits	Devanagari	الديفاناغارية
 	embedding for editing	التضمين للتحرير
 	embedding for preview and print	التضمين للمعاينة والطباعة
 	embedding not allowed	التضمين غير مسموح
-	Emboss	نقش بارز
 @msg	empty brush stroke	ضربة فرشاة فارغة
 @msg	empty cutter	أداة قطع فارغة
 @msg	empty header in column {_1}	عنوان فارغ في العمود {_1}
 @msg	empty path	مسار فارغ
 	Emulsion:	المستحلب:
-	En Dash	شرطة En
-	En Space	مسافة En
 	En, Em Dashes	شرطات En وEm
 	Enable Background Export	تمكين التصدير في الخلفية
 	Enable Background Save	تمكين الحفظ في الخلفية
@@ -3284,14 +3154,15 @@ digits	Devanagari	الديفاناغارية
 	Ended with an error	انتهى بخطأ
 @msg	ends must be two of "first" and "last"	يجب أن تكون ends قيمتين من "first" و"last"
 	Energy Beams	أشعة الطاقة
+	English	إنجليزي
 	English: UK	الإنجليزية: المملكة المتحدة
 	English: USA	الإنجليزية: الولايات المتحدة
 	Engraving	حفر
 	Enhanced	محسّن
 	Enter Isolation Mode	الدخول إلى وضع العزل
 	Entire Document	المستند بالكامل
-	Entire Font	الخط بالكامل
 	Entry:	الإدخال:
+	Envelope #10	ظرف رقم 10
 	Envelope Distort	تشويه الظرف
 	Envelope Info	معلومات الظرف
 	Envelope Mesh	شبكة الظرف
@@ -3307,13 +3178,11 @@ liquify-kind	envelopes	الأظرف
 @msg	EPS Save writes all artwork: use document.export for selected-only EPS	يكتب حفظ EPS العمل الفني بالكامل: استخدم document.export لملف EPS يحتوي على المحدد فقط
 @msg	EPS {field} `{s}`: {allowed}	EPS {field} `{s}`: {allowed}
 	Equalize Handles	مساواة المقابض
-	Eraser Tool	أداة الممحاة
 @msg	Error.prototype.toString was called on a value that is not an object	استُدعي Error.prototype.toString على قيمة ليست كائنًا
 	Esc	Esc
 	Essentials	الأساسيات
 	Essentials Classic	الأساسيات الكلاسيكية
 	estimated memory {memory}	الذاكرة المقدرة {memory}
-	Even Fields	حقول زوجية
 @msg	event size ({len} bytes, limit {max})	حجم الحدث ({len} بايت، والحد {max})
 	Events	الأحداث
 	Every (minutes)	كل (دقائق)
@@ -3328,7 +3197,6 @@ liquify-kind	envelopes	الأظرف
 	Every Other Row	كل صف ثانٍ
 @msg	every pixel matches the background: no image would be left	كل البكسلات تطابق الخلفية: لن تبقى أي صورة
 	Every Style	كل الأنماط
-	Exact	دقيق
 	Exceptions (comma separated)	الاستثناءات (مفصولة بفواصل)
 	Exclude	استبعاد
 	Exclusion	استبعاد
@@ -3380,13 +3248,11 @@ liquify-kind	envelopes	الأظرف
 	Export All…	تصدير الكل…
 	Export and Clipboard Transparency Flattener Settings	إعدادات تسطيح الشفافية للتصدير والحافظة
 	Export Artboard	تصدير لوح التصميم
-	Export As	تصدير باسم
 	Export As PNG…	تصدير بتنسيق PNG…
 	Export As SVG…	تصدير بتنسيق SVG…
 	Export Asset	تصدير الأصل
 	Export Assets	تصدير الأصول
 	Export Asset…	تصدير الأصل…
-	Export As…	تصدير باسم…
 @msg	Export cancelled	تم إلغاء التصدير
 	Export Composite Fonts	تصدير الخطوط المركبة
 	Export CSS	تصدير CSS
@@ -3405,7 +3271,6 @@ liquify-kind	envelopes	الأظرف
 	Export Keyboard Shortcuts…	تصدير اختصارات لوحة المفاتيح…
 	Export Library	تصدير المكتبة
 	Export Option	خيار التصدير
-	Export PDF	تصدير PDF
 	Export PDF Presets	تصدير الإعدادات المسبقة لـ PDF
 	Export PDFs As:	تصدير ملفات PDF باسم:
 	Export Perspective Grid Presets	تصدير الإعدادات المسبقة لشبكة المنظور
@@ -3450,7 +3315,6 @@ file-filter	Export presets	الإعدادات المسبقة للتصدير
 	Eyedropper Applies:	تطبّق القطارة:
 	Eyedropper Options	خيارات القطارة
 	Eyedropper Picks Up:	تلتقط القطارة:
-	Eyedropper Tool	أداة القطارة
 	Eyedropper: click the art to sample the key color	القطارة: انقر على الرسم لأخذ عينة من اللون الرئيسي
 	Eyedropper: click the art to sample the point's colour	القطارة: انقر على الرسم لأخذ عينة من لون النقطة
 	Eyedropper: click the art to sample the stop's colour	القطارة: انقر على الرسم لأخذ عينة من لون نقطة التوقف
@@ -3458,7 +3322,6 @@ file-filter	Export presets	الإعدادات المسبقة للتصدير
 	Face	الوجه
 	Fade Region Outside Artboard	تعتيم المنطقة خارج لوح التصميم
 	Fail	فشل
-	Feather	تلاشي الحواف
 arrowhead	Feather	ريشة
 	Feather…	تلاشي الحواف…
 @msg	featureChanges lists at most {MAX_FEATURE_CHANGES} tags	يدرج featureChanges {MAX_FEATURE_CHANGES} من العلامات على الأكثر
@@ -3490,11 +3353,9 @@ arrowhead	Feather	ريشة
 @msg	File exceeds scoped read limit	يتجاوز الملف حد القراءة المسموح به
 	File Format:	تنسيق الملف:
 	File Formats	تنسيقات الملفات
-	File Handling	معالجة الملفات
 	File Info	معلومات الملف
 	File Info can only change the document it was opened for.	لا يمكن لـ «معلومات الملف» تغيير سوى المستند الذي فُتح له.
 	File Info Dialog	مربع حوار معلومات الملف
-	File Info…	معلومات الملف…
 	File Name and Date	اسم الملف والتاريخ
 @msg	file name too long to zip: {_1}	اسم الملف أطول من أن يُضغط بتنسيق zip: {_1}
 @msg	file name too long to zip: {name}	اسم الملف أطول من أن يُضغط بتنسيق zip: {name}
@@ -3510,7 +3371,6 @@ arrowhead	Feather	ريشة
 @msg	File: the host gave no path	File: لم يُرجع المضيف أي مسار
 @msg	fileNamePrefix is too long	fileNamePrefix طويل جدًا
 @msg	fileNamePrefix must be a string	يجب أن يكون fileNamePrefix سلسلة نصية
-	Files	الملفات
 @msg	files can't be read here	لا يمكن قراءة الملفات هنا
 @msg	files must be {{name, dataBase64}}	يجب أن تكون files بالشكل {{name, dataBase64}}
 	Fill & Stroke	التعبئة والحدود
@@ -3529,7 +3389,6 @@ arrowhead	Feather	ريشة
 	Fill the Artboard	تعبئة لوح التصميم
 	Fill Tint	درجة لون التعبئة
 	Fill with Placeholder Text	تعبئة بنص العنصر النائب
-	Fill:	التعبئة:
 	Filled Dot	نقطة معبأة
 	Filled Square	مربع معبأ
 	Fills	التعبئات
@@ -3537,8 +3396,8 @@ arrowhead	Feather	ريشة
 	Film Grain…	حبيبات الفيلم…
 	Filter	فلتر
 	Filter Layers Panel Rows	تصفية صفوف لوحة الطبقات
+	Filters	مرشحات
 @msg	finally table {t} out of range	جدول finally {t} خارج النطاق
-	Find	بحث
 	Find and Replace…	بحث واستبدال…
 	Find Font Files	البحث عن ملفات الخطوط
 	Find Fonts	البحث عن الخطوط
@@ -3551,11 +3410,9 @@ arrowhead	Feather	ريشة
 	Find more font matches	البحث عن مزيد من الخطوط المطابقة
 	Find Nearest Swatch	البحث عن أقرب عينة لون
 	Find Nearest Swatch…	البحث عن أقرب عينة لون…
-	Find Next	بحث عن التالي
 	Find Objects	البحث عن الكائنات
 	Finding printers. PDF File and Done are available.	جارٍ البحث عن الطابعات. يتوفر الخياران ملف PDF وتم.
 	Findings	النتائج
-	Fine Dots	نقاط دقيقة
 	Fine noise hides banding in the gradient fill	يُخفي التشويش الناعم ظهور الأشرطة في تعبئة التدرج
 @msg	finish `{id}` first (see learn.finish)	أنهِ `{id}` أولاً (انظر learn.finish)
 @msg	finish editing the pattern before filling artboards	أنهِ تحرير النقشة قبل تعبئة ألواح التصميم
@@ -3589,7 +3446,6 @@ arrowhead	Feather	ريشة
 	Fit All in Window	ملاءمة الكل في النافذة
 	Fit Artboard in Window	ملاءمة لوحة العمل مع النافذة
 	Fit Headline	ملاءمة العنوان الرئيسي
-	Fit in View	ملاءمة في العرض
 	Fit in Window	ملاءمة في النافذة
 @msg	fit must be none|autoHeight|shrinkText|block, got {id}	يجب أن تكون fit إحدى القيم none|autoHeight|shrinkText|block، وتم تلقي {id}
 	Fit on Screen	ملاءمة للشاشة
@@ -3601,7 +3457,6 @@ arrowhead	Feather	ريشة
 	Fix All Issues	إصلاح كل المشكلات
 	Fix Issues	إصلاح المشكلات
 	Fix Selected	إصلاح المحدد
-	Fixed	ثابت
 	Fixed Number of Digits	عدد ثابت من الأرقام
 @msg	flags cannot be given with a RegExp object	لا يمكن تمرير flags مع كائن RegExp
 	Flag…	علم…
@@ -3625,7 +3480,6 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 @msg	flattener: {e}	flattener: {e}
 @msg	flattenerPreset `{name}`: high, medium, low or a saved one (see flattener.presets.list)	flattenerPreset `{name}`: high أو medium أو low أو إعداد محفوظ (انظر flattener.presets.list)
 @msg	flattens the object to a line or a point	يسطّح الكائن إلى خط أو نقطة
-	Flip	قلب
 	Flip Across	قلب عبر
 	Flip Along	قلب على طول
 	Flip Along Horizontal Axis	قلب على طول المحور الأفقي
@@ -3658,7 +3512,6 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 	Font List	قائمة الخطوط
 	Font Names Containing:	أسماء الخطوط التي تحتوي على:
 	Font Preview Size	حجم معاينة الخط
-	Font Size	حجم الخط
 	Font Style	نمط الخط
 	Font Style:	نمط الخط:
 	Fonts added in the last 30 days	الخطوط المضافة خلال آخر 30 يومًا
@@ -3686,13 +3539,10 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 @msg	formats must be an array of rows, not {v}	يجب أن تكون formats صفيفة من الصفوف، وليس {v}
 	Formats:	التنسيقات:
 	Fractional Widths	عروض كسرية
-	Fractions	كسور
 @msg	frame {_1} already has a next frame: break that link first	الإطار {_1} له إطار تالٍ بالفعل: افصل هذا الارتباط أولاً
 @msg	frame {_1} already has a previous frame: break that link first	الإطار {_1} له إطار سابق بالفعل: افصل هذا الارتباط أولاً
-	Free	حر
 	Free Distort	تشويه حر
 	Free Distort…	تشويه حر…
-	Free Transform	تحويل حر
 	Free Transform Tool	أداة التحويل الحر
 	Freeform	حر الشكل
 	Freeform Gradient	تدرج حر الشكل
@@ -3701,19 +3551,16 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 @msg	freeform line {i}: {e}	الخط الحر {i}: {e}
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	تحتاج النقطة الحرة {i} إلى `at` [x, y] و`color` صالح
 @msg	freeform point {i}: {e}	النقطة الحرة {i}: {e}
-	French	الفرنسية
 	Frequencies and angles are the output device's to apply.	يطبّق جهاز الإخراج الترددات والزوايا.
-	Frequency	التردد
 @msg	frequency must be between 1 and 300 lines per inch	يجب أن يكون التردد بين 1 و300 خط لكل بوصة
 	Fresco…	فريسكو…
 @msg	from and to must be finite	يجب أن تكون from وto قيمًا محدودة
 @msg	from must be [x0, y0, x1, y1]	يجب أن تكون from بالشكل [x0, y0, x1, y1]
 	From Selection	من التحديد
 	From:	من:
-	Front	الأمام
+	Front	أمامي
 	Full Document	المستند الكامل
 	Full Justify	ضبط كامل
-	Full Screen Mode	وضع ملء الشاشة
 	Full Screen Mode with Menu Bar	وضع ملء الشاشة مع شريط القوائم
 	Full Tone	درجة كاملة
 	Fully Enclosed	محاط بالكامل
@@ -3722,9 +3569,7 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 	Fuzziness:	التضبيب:
 	Game HUD	واجهة HUD للألعاب
 	Game Trails	مسارات الألعاب
-	Gamma	غاما
 	Gamut Check	فحص النطاق اللوني
-	Gamut Warning	تحذير النطاق اللوني
 	Gap	فجوة
 	Gap Detection	اكتشاف الفجوات
 	Gap Length	طول الفجوة
@@ -3734,7 +3579,6 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 	Gap Preview Color	لون معاينة الفجوة
 	Gap:	الفجوة:
 @msg	gaps and margin must be finite	يجب أن تكون gaps وmargin قيمًا محدودة
-	Gaussian Blur…	ضبابية غاوسية…
 	Generate	إنشاء
 	Generate Art	إنشاء رسم
 	Generate Concept to Vector Styles	إنشاء أنماط من الفكرة إلى المتجه
@@ -3744,7 +3588,6 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 @msg	generators need the ECMAScript 2015 built-ins, and this realm was made without them	تحتاج المولّدات إلى الكائنات المضمّنة في ECMAScript 2015، وقد أُنشئ هذا النطاق (realm) بدونها
 	Geometric Guides	خطوط توجيه هندسية
 	Geometric Patterns	نقشات هندسية
-	German	الألمانية
 	German: Swiss	الألمانية: السويسرية
 	Get Preferences	الحصول على التفضيلات
 	Get started	ابدأ
@@ -3878,7 +3721,6 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 @msg	Global Edit works on paths, compound paths, symbol instances and groups of them	يعمل التحرير العام على المسارات والمسارات المركبة ونسخ الرموز ومجموعاتها
 @msg	global must be true or false	يجب أن تكون قيمة global true أو false
 	Global Process Color	لون معالجة عام
-	Glow	توهج
 	Glowing Edges…	حواف متوهجة…
 	Glyph Bounds	حدود المحارف
 	Glyph Categories	فئات المحارف
@@ -3891,7 +3733,6 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 breakText	Glyphs	رموز حرفية
 	Go to Artboard	الانتقال إلى لوح التصميم
 	Go To Link	الانتقال إلى الارتباط
-	Good	جيد
 	GPL palettes keep solid colours only, as RGB.	تحتفظ لوحات ألوان GPL بالألوان المصمتة فقط، بصيغة RGB.
 	GPU Performance	أداء GPU
 	Grab bag	مزيج عشوائي
@@ -3906,12 +3747,8 @@ breakText	Glyphs	رموز حرفية
 @msg	gradient must be "objects" or "mesh"	يجب أن تكون قيمة gradient "objects" أو "mesh"
 	Gradient Presets	إعدادات التدرج المسبقة
 	Gradient swatches	عينات ألوان التدرج
-	Gradient Tool	أداة التدرج
 	Gradient Vector	متجه التدرج
 	Gradient within stroke	تدرج داخل الحدود
-	Gradients	التدرجات
-	Grain	حبيبات
-	Grainy Dots	نقاط حبيبية
 	Grain…	حبيبات…
 	Graph	رسم بياني
 	Graph Column	عمود الرسم البياني
@@ -3934,14 +3771,12 @@ variable-kind	Graph Data	بيانات الرسم البياني
 	Graphic Style Options…	خيارات النمط الرسومي…
 	Graphic Styles	الأنماط الرسومية
 	Graphic Styles Options	خيارات الأنماط الرسومية
-	Graphics	الرسومات
 @msg	Graphics map onto the Plane, Extrude, Revolve and Inflate object types	تُعيَّن الرسومات على أنواع الكائنات مستوٍ وبثق ودوران ونفخ
 	Graphics map onto the Plane, Extrude, Revolve and Inflate object types.	تُعيَّن الرسومات على أنواع الكائنات مستوٍ وبثق ودوران ونفخ.
 	Graphics Processor	معالج الرسومات
 	Graphics: {adapter}	الرسومات: {adapter}
 liquify-kind	graphs	الرسوم البيانية
 	Gravity	الجاذبية
-	Gray Gamma 2.2	رمادي غاما 2.2
 	Grays	الرماديات
 	Grays and Neutrals	الرماديات والألوان المحايدة
 @msg	grays must be "profile" or "black", not `{g}`	يجب أن تكون قيمة grays "profile" أو "black"، وليس `{g}`
@@ -3956,10 +3791,8 @@ swatch	Green	أخضر
 	Grid Colors:	ألوان الشبكة:
 	Grid Colors: {number}	ألوان الشبكة: {number}
 	Grid Repeat	تكرار الشبكة
-	Grid Size:	حجم الشبكة:
 	Grid View	عرض الشبكة
 @msg	gridColors must be a preset name or two colours	يجب أن تكون قيمة gridColors اسم إعداد مسبق أو لونين
-	Gridline every	خط الشبكة كل
 	Gridline every:	خط شبكة كل:
 @msg	gridlineIntersection must be true or false	يجب أن تكون قيمة gridlineIntersection true أو false
 @msg	gridPlane must be a PerspectiveGridPlaneType value	يجب أن تكون قيمة gridPlane قيمة من PerspectiveGridPlaneType
@@ -3974,7 +3807,6 @@ swatch	Green	أخضر
 	Group Overlapping Objects	تجميع الكائنات المتداخلة
 	Group Selection	تحديد مجموعة
 	Group Selection Tool	أداة تحديد المجموعة
-	Group with	تجميع مع
 	Growth:	النمو:
 	Guide Label:	تسمية خط التوجيه:
 @msg	guide {g} is not selected	خط التوجيه {g} غير محدد
@@ -3990,15 +3822,13 @@ digits	Gurmukhi	الغورموخية
 	GyomatsuYakumonoZenkaku	GyomatsuYakumonoZenkaku
 	H or V Style	نمط أفقي أو رأسي
 	H Spacing:	التباعد الأفقي:
-	H:	H:
+	H:	ع:
 	Ha	Ha
 	Hair Space	مسافة شعرية
 	Hairline Slivers…	شظايا شعرية…
-	Halftone Pattern	نقشة أنصاف الألوان
 	Halftone Pattern…	نقشة نصف تونية…
 	Halo	هالة
 	Hand	اليد
-	Hand Tool	أداة اليد
 	Hand-Drawn	مرسوم يدويًا
 @msg	handle must be 0..3	يجب أن تكون قيمة handle من 0 إلى 3
 @msg	handle must be in or out	يجب أن تكون قيمة handle in أو out
@@ -4013,7 +3843,6 @@ digits	Gurmukhi	الغورموخية
 @msg	handles[{i}]: object {id} has no anchor {ai} in subpath {si}	handles[{i}]: لا يحتوي الكائن {id} على نقطة الإرساء {ai} في المسار الفرعي {si}
 @msg	handles[{i}]: object {id} is not a path	handles[{i}]: الكائن {id} ليس مسارًا
 	Hanging Punctuation	علامات الترقيم المعلقة
-	Hard	صلب
 	Hard Light	ضوء ساطع
 	Hard Mix	مزج صلب
 	Hard Shadow	ظل حاد
@@ -4034,14 +3863,11 @@ digits	Gurmukhi	الغورموخية
 	Hex Color	لون سداسي عشري
 	Hex or CSS color	لون سداسي عشري أو CSS
 	Hex with Alpha	سداسي عشري مع ألفا
-	Hexagon	سداسي
-	Hidden	مخفي
 	Hidden Layer	طبقة مخفية
 	Hidden Objects:	الكائنات المخفية:
 @msg	hiddenLayers applies to a PSD file placed with layers: true	ينطبق hiddenLayers على ملف PSD مُدرج مع layers: true
 @msg	hiddenLayers must be true or false	يجب أن تكون قيمة hiddenLayers true أو false
 @msg	hiddenObjects {v}: "layer" (the default), "omit" or "visible"	hiddenObjects {v}: يجب أن تكون "layer" (الافتراضي) أو "omit" أو "visible"
-	Hide	إخفاء
 	Hide Artboards	إخفاء ألواح التصميم
 	Hide Bounding Box	إخفاء مربع الإحاطة
 	Hide Code	إخفاء الرمز البرمجي
@@ -4052,7 +3878,6 @@ digits	Gurmukhi	الغورموخية
 	Hide Effect	إخفاء التأثير
 	Hide Fill	إخفاء التعبئة
 	Hide Gradient Annotator	إخفاء مُعلِّم التدرج
-	Hide Grid	إخفاء الشبكة
 	Hide Guides	إخفاء خطوط التوجيه
 	Hide Hidden Characters	إخفاء الأحرف المخفية
 	Hide Live Paint Gaps	إخفاء فجوات الطلاء الحي
@@ -4093,7 +3918,6 @@ digits	Gurmukhi	الغورموخية
 @msg	highlight two or more rows in one layer or group	ميّز صفين أو أكثر في طبقة أو مجموعة واحدة
 @msg	highlight two or more rows to merge	ميّز صفين أو أكثر لدمجها
 	Highlight Variable	تمييز المتغير
-	Hindi	الهندية
 	History	السجل
 	History Options…	خيارات السجل…
 @msg	History Options… is not available	خيارات السجل… غير متاحة
@@ -4135,12 +3959,10 @@ effect	Horizontal	أفقي
 	Hue Jitter	تذبذب درجة اللون
 	Hue Shift	إزاحة درجة اللون
 	Hue/Saturation	درجة اللون/التشبع
-	Hue/Saturation…	درجة اللون/التشبع…
 @msg	hvcC	hvcC
 	Hyphen Limit:	حد الواصلات:
 	Hyphenate	وصل الكلمات
 	Hyphenate Capitalized Words	وصل الكلمات ذات الأحرف الكبيرة
-	Hyphenation	الوصل بالمكspace
 	Hyphenation Zone:	منطقة الوصل:
 	Hyphenation…	الوصل…
 	ICF Bottom/Left	أسفل/يسار ICF
@@ -4165,8 +3987,6 @@ effect	Horizontal	أفقي
 @msg	Identify Objects By is XML ID: the name must be a valid XML ID (start with a letter, underscore or colon; no spaces)	تعريف الكائنات حسب مضبوط على XML ID: يجب أن يكون الاسم XML ID صالحًا (يبدأ بحرف أو شرطة سفلية أو نقطتين؛ بدون مسافات)
 @msg	ids must contain 1–10000 object ids	يجب أن تحتوي ids على 1–10000 معرّف كائن
 	If a drawing tablet's pen doesn't draw, choose an X11 (XWayland) option.	إذا لم يرسم قلم لوح الرسم، فاختر أحد خيارات X11 (XWayland).
-	Ignore	تجاهل
-	Ignore All	تجاهل الكل
 	Ignore Artboards (all the art as one page)	تجاهل ألواح التصميم (كل العناصر الفنية كصفحة واحدة)
 	Ignore Color	تجاهل اللون
 	Image Brush	فرشاة الصور
@@ -4179,7 +3999,6 @@ effect	Horizontal	أفقي
 	Image Options	خيارات الصورة
 	Image Resolution	دقة الصورة
 	Image resolution is below the minimum	دقة الصورة أقل من الحد الأدنى
-	Image Size	حجم الصورة
 	Image Tools	أدوات الصور
 	Image Trace	تتبع الصورة
 	Image Trace (Make and Expand)	تتبع الصورة (إنشاء وتوسيع)
@@ -4237,7 +4056,6 @@ liquify-kind	images	الصور
 @msg	Imported {what}: {_1}	تم استيراد {what}: {_1}
 @msg	importSlices must be true or false	يجب أن تكون قيمة importSlices هي true أو false
 @msg	importSlices: a linked PSD file is placed as its flat image; give link: false to embed it with its slices	importSlices: يُدرج ملف PSD المرتبط كصورته المسطحة؛ أعطِ link: false لتضمينه مع شرائحه
-	Import…	استيراد…
 	in	بوصة
 	In Merge Mode, Clicking Stroke Splits the Path	في وضع الدمج، يؤدي النقر على الحد إلى تقسيم المسار
 	In Tangent Handles	مقابض المماس الداخلة
@@ -4275,10 +4093,8 @@ liquify-kind	images	الصور
 @msg	indexes may hold at most {MAX_GUIDE_INDEXES} entries	يمكن أن يحتوي indexes على {MAX_GUIDE_INDEXES} إدخال على الأكثر
 @msg	indexes must be an array of guide indexes	يجب أن يكون indexes صفيفة من فهارس خطوط التوجيه
 swatch	Indigo	نيلي
-	Inflate	نفخ
 @msg	Inflate maps graphics onto its front and back, not onto a side	يعيّن النفخ الرسومات على وجهيه الأمامي والخلفي، وليس على جانب
 	Inflate…	نفخ…
-	Info	معلومات
 	Ink	الحبر
 	Ink and Wash	حبر وغسيل لوني
 	Ink Outlines…	حدود الحبر الخارجية…
@@ -4286,7 +4102,6 @@ swatch	Indigo	نيلي
 	Inks	الأحبار
 @msg	inline graphics can't be added, removed, reordered or changed	لا يمكن إضافة الرسومات المضمّنة في السطر أو إزالتها أو إعادة ترتيبها أو تغييرها
 	Inner Corner Tile	تجانب الزاوية الداخلية
-	Inner Glow…	توهج داخلي…
 @msg	input contains NaN or infinite coordinates	يحتوي الإدخال على إحداثيات NaN أو لا نهائية
 @msg	input path could not be closed	تعذر إغلاق مسار الإدخال
 	Inseparable Characters	الأحرف غير القابلة للفصل
@@ -4311,14 +4126,11 @@ swatch	Indigo	نيلي
 @msg	insertionLocation must be an ElementPlacement value	يجب أن تكون insertionLocation قيمة ElementPlacement
 @msg	insertionLocation must be PLACEBEFORE, PLACEAFTER, PLACEATBEGINNING or PLACEATEND	يجب أن تكون insertionLocation هي PLACEBEFORE أو PLACEAFTER أو PLACEATBEGINNING أو PLACEATEND
 	Inset:	الإزاحة الداخلية:
-	Inside	داخل
-	Inspect Document	فحص المستند
 	Inspect Object	فحص الكائن
 	Inspect Plug-in	فحص المكون الإضافي
 	Install	تثبيت
 	Install Language Pack	تثبيت حزمة اللغة
 	Install Plug-in	تثبيت مكون إضافي
-	Install Plug-in…	تثبيت مكون إضافي…
 	Install “{name}” in place of the plug-in with the same ID?	هل تريد تثبيت “{name}” بدلًا من المكون الإضافي الذي له المعرّف نفسه؟
 	Install “{name}”, which asks for a heavy budget?	هل تريد تثبيت “{name}”، الذي يطلب ميزانية كبيرة؟
 	Install “{name}”, which asks for these permissions?	هل تريد تثبيت “{name}”، الذي يطلب هذه الأذونات؟
@@ -4331,16 +4143,13 @@ swatch	Indigo	نيلي
 @msg	instruction out of range	التعليمة خارج النطاق
 @msg	instruction {pc} ({op}) pops below the stack	التعليمة {pc} ({op}) تسحب إلى ما دون قاع المكدس
 @msg	instruction {pc} reached with stack depths {seen} and {d}	تم الوصول إلى التعليمة {pc} بعمقي مكدس {seen} و{d}
-	Intensity	الشدة
 	Intensity:	الشدة:
 	Intent:	الغرض:
-	Interlaced	متشابك
 @msg	internal error in `{cmd}`: {msg} (the document was left as it was before; please report this bug)	خطأ داخلي في `{cmd}`: {msg} (بقي المستند كما كان من قبل؛ يرجى الإبلاغ عن هذا الخطأ)
 @msg	Internal error: {msg} (please report this bug)	خطأ داخلي: {msg} (يرجى الإبلاغ عن هذا الخطأ)
 @msg	internal error: {msg} (please report this bug)	خطأ داخلي: {msg} (يرجى الإبلاغ عن هذا الخطأ)
-	Internet Standard RGB (sRGB)	RGB القياسي للإنترنت (sRGB)
+	Internet Standard RGB (sRGB)	RGB قياسي للإنترنت (sRGB)
 	Interpolate Control Points When Moving Anchors	استيفاء نقاط التحكم عند تحريك نقاط الإرساء
-	Interpolation	الاستيفاء
 	Intersection of Gridlines	تقاطع خطوط الشبكة
 	Intertwine	تشابك
 @msg	invalid 16-bit pixel buffer	مخزن بكسلات 16 بت غير صالح
@@ -4385,7 +4194,6 @@ swatch	Indigo	نيلي
 	Inventory Icons	أيقونات المخزون
 	Inverse	عكس التحديد
 	Invert Colors	عكس الألوان
-	Invert Mask	عكس القناع
 	Invert Pie	عكس القطاع الدائري
 	Inverted Round	دائري معكوس
 	Invisible Geometry	هندسة غير مرئية
@@ -4427,7 +4235,6 @@ swatch	Indigo	نيلي
 @msg	it is read-only	للقراءة فقط
 @msg	it isn't a file	ليس ملفًا
 @msg	it names {_1} plates, and at most {MAX_PLATES} are read	يذكر {_1} لوح طباعة، ولا يُقرأ منها سوى {MAX_PLATES} على الأكثر
-	Italian	الإيطالية
 @msg	items: give a list's items as an array	items: أعطِ عناصر القائمة في صفيفة
 @msg	itemToExport must be an ExportForScreensItemToExport object	يجب أن يكون itemToExport كائن ExportForScreensItemToExport
 @msg	its 3D effect builds no solid	لا ينشئ تأثير 3D الخاص به أي مجسم
@@ -4459,7 +4266,6 @@ swatch	Indigo	نيلي
 @msg	its tag table lists the `{_1}` tag more than once	يدرج جدول العلامات الخاص به العلامة `{_1}` أكثر من مرة
 @msg	its type is to come in as outlines, which only its page has	يجب أن يُستورد نصه كمخططات تفصيلية، وهي متوفرة في صفحته فقط
 @msg	its zlib compression is damaged	ضغط zlib الخاص به تالف
-	Japanese	اليابانية
 mark-style	Japanese	ياباني
 	JavaScript Files	ملفات JavaScript
 @msg	JavaScript Files has no field `{field}`	لا يحتوي ملفات JavaScript على الحقل `{field}`
@@ -4482,7 +4288,6 @@ mark-style	Japanese	ياباني
 @msg	JSON.parse: {why} (at offset {at})	JSON.parse: {why} (عند الإزاحة {at})
 @msg	JSON.stringify cannot write a structure that contains itself	لا يمكن لـ JSON.stringify كتابة بنية تحتوي على نفسها
 @msg	jump to {pc}, past the end	قفز إلى {pc}، بعد النهاية
-	Justification	الضبط
 @msg	justification must be a Justification value	يجب أن تكون justification قيمة Justification
 	Justification…	ضبط النص…
 	Justify all lines	ضبط جميع الأسطر
@@ -4518,14 +4323,11 @@ digits	Kannada	الكانادية
 	Keyboard Increment	مقدار الزيادة بلوحة المفاتيح
 	Keyboard Shortcut Conflicts	تعارضات اختصارات لوحة المفاتيح
 	Keyboard Shortcut Set	مجموعة اختصارات لوحة المفاتيح
-	Keyboard Shortcuts	اختصارات لوحة المفاتيح
 @msg	Keyboard Shortcuts closed before the set was read	أُغلقت اختصارات لوحة المفاتيح قبل قراءة المجموعة
 @msg	Keyboard Shortcuts is open: change the shortcuts there	اختصارات لوحة المفاتيح مفتوحة: غيّر الاختصارات هناك
-	Keyboard Shortcuts…	اختصارات لوحة المفاتيح…
 @msg	keywords must be a list of words or a comma-separated string	يجب أن تكون قيمة keywords قائمة كلمات أو سلسلة مفصولة بفواصل
 @msg	keywords must be at most {MAX_KEYWORD} characters, without control characters	يجب ألا تتجاوز keywords {MAX_KEYWORD} حرفًا، دون أحرف تحكم
 	Keywords:	الكلمات المفتاحية:
-	Kind	النوع
 @msg	kind must be 1, 2 or 3, or give a preset `name` (see perspective.presets.list)	يجب أن تكون قيمة kind هي 1 أو 2 أو 3، أو حدد `name` لإعداد مسبق (انظر perspective.presets.list)
 @msg	kind must be a VariableKind value	يجب أن تكون قيمة kind إحدى قيم VariableKind
 @msg	kind must be graphic, fillColor, strokeColor, fillGradient, strokeGradient, fillPattern, strokePattern, charStyle or paraStyle	يجب أن تكون قيمة kind هي graphic أو fillColor أو strokeColor أو fillGradient أو strokeGradient أو fillPattern أو strokePattern أو charStyle أو paraStyle
@@ -4543,24 +4345,20 @@ digits	Kannada	الكانادية
 	Korean Composition Settings	إعدادات التركيب الكوري
 	Korean Line Break Anywhere	كسر السطر الكوري في أي موضع
 	Kurikaeshi Moji Shori	Kurikaeshi Moji Shori
-	Lab	Lab
 	Lab Spot Colors:	الألوان الموضعية Lab:
 	Label Each Font	تسمية كل خط
 @msg	label must be a string (got {v})	يجب أن تكون قيمة label سلسلة (القيمة المستلمة {v})
 	Label:	التسمية:
 @msg	lang must be one of {_1}	يجب أن تكون قيمة lang إحدى القيم {_1}
-	Language Options	خيارات اللغة
 	Language Packs	حزم اللغات
 	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.	تضيف حزم اللغات التدقيق الإملائي والواصلة للغات غير الإنجليزية. وتتشاركها تطبيقات Craft الأخرى.
 	Language packs aren't available: there is no font store folder for this user.	حزم اللغات غير متاحة: لا يوجد مجلد لمخزن الخطوط لهذا المستخدم.
 	Language packs can't be installed in the browser yet: only English is spell-checked here.	لا يمكن تثبيت حزم اللغات في المتصفح بعد: يُدقَّق إملاء الإنجليزية فقط هنا.
-	Language:	اللغة:
-	Large	كبير
 	Large Tabs	علامات تبويب كبيرة
+	Large Thumbnails	صور مصغرة كبيرة
 @msg	larger than 256 MB	أكبر من 256 MB
 	Largest:	الأكبر:
 	Lasso	حبل التحديد
-	Lasso Tool	أداة الحبل
 	Last Artboard	آخر لوح تصميم
 	Last Effect: {name}	آخر تأثير: {name}
 	Last Effect…	آخر تأثير…
@@ -4581,9 +4379,7 @@ digits	Kannada	الكانادية
 @msg	layers: a linked PSD file is placed as its flat image; leave link out or give link: false	layers: يُدرج ملف PSD المرتبط كصورته المسطحة؛ احذف link أو اضبط link: false
 @msg	layout must be gridByRow, gridByColumn, row or column	يجب أن تكون قيمة layout هي gridByRow أو gridByColumn أو row أو column
 	Layout Order:	ترتيب التخطيط:
-	Layout:	التخطيط:
 	Leader:	الحرف الموجّه:
-	Leading	تباعد الأسطر
 @msg	leading must be a number or "auto"	يجب أن تكون قيمة leading رقمًا أو "auto"
 @msg	leading must be from 0.1 to 5000 points	يجب أن تكون قيمة leading من 0.1 إلى 5000 نقطة
 	Leading Zeros	الأصفار البادئة
@@ -4594,7 +4390,6 @@ digits	Kannada	الكانادية
 	Left Indent	المسافة البادئة اليسرى
 	Left Indent:	المسافة البادئة اليسرى:
 	Left Plane	المستوى الأيسر
-	Left to Right	من اليسار إلى اليمين
 	Left-Justified Tab	علامة جدولة بمحاذاة لليسار
 	Left-to-Right Paragraph Direction	اتجاه الفقرة من اليسار إلى اليمين
 @msg	left/right must be non-negative widths	يجب أن تكون قيمتا left/right عرضين غير سالبين
@@ -4602,7 +4397,7 @@ digits	Kannada	الكانادية
 	Left:	يسار:
 	Legacy (version 7)	قديم (الإصدار 7)
 	Legacy .ai Options	خيارات .ai القديمة
-	Legacy Macintosh RGB (Gamma 1.8)	RGB لنظام Macintosh القديم (غاما 1.8)
+	Legacy Macintosh RGB (Gamma 1.8)	RGB ماكنتوشي قديم (غاما 1.8)
 	Legacy vector clipboard	حافظة المتجهات القديمة
 	Legacy vector clipboard (no transparency)	حافظة المتجهات القديمة (بدون شفافية)
 @msg	legacyNameEncoding must be one of {_1}	يجب أن تكون قيمة legacyNameEncoding إحدى القيم {_1}
@@ -4610,17 +4405,11 @@ digits	Kannada	الكانادية
 @msg	length must be a whole number from 0 to {left}	يجب أن تكون قيمة length عددًا صحيحًا من 0 إلى {left}
 	Length X-Axis:	طول المحور X:
 	Length Y-Axis:	طول المحور Y:
-	Length:	الطول:
-	Less	أقل
-	Letter	Letter
 	Letter Spacing	المسافة بين الحروف
 	Letter Spacing:	المسافة بين الحروف:
 @msg	level `{t}`: 2 or 3	level `{t}`: 2 أو 3
 	Level:	المستوى:
 	Levels	المستويات
-	Levels…	المستويات…
-	Libraries	المكتبات
-	Library	المكتبة
 @msg	library panel `{given}` isn't missing its library	لا تفتقد لوحة المكتبة `{given}` مكتبتها
 @msg	library panel `{given}` isn't open	لوحة المكتبة `{given}` غير مفتوحة
 	Library Panel Options	خيارات لوحة المكتبة
@@ -4631,17 +4420,11 @@ digits	Kannada	الكانادية
 lighting	Light	إضاءة
 @msg	light behind must be true or false	يجب أن تكون قيمة الإضاءة من الخلف true أو false
 	Light behind the object	الإضاءة خلف الكائن
-	Light Blue	أزرق فاتح
 @msg	light color must use opaque #rrggbb	يجب أن يستخدم لون الإضاءة صيغة #rrggbb معتمة
-	Light Direction	اتجاه الضوء
-	Light Gray	رمادي فاتح
 	Light Rough	خشن خفيف
 	Light Settings	إعدادات الإضاءة
 @msg	light {key} must be a number from {min} to {max}	يجب أن تكون قيمة {key} للإضاءة رقمًا من {min} إلى {max}
 @msg	lightColor must be an opaque RGB color in #rrggbb form	يجب أن تكون قيمة lightColor لون RGB معتمًا بصيغة #rrggbb
-	Lighten	تفتيح
-	Lighting	الإضاءة
-	Lightness	الإضاءة
 	Lights	المناطق الفاتحة
 @msg	lights must contain one to ten lights	يجب أن تحتوي lights على إضاءة واحدة إلى عشر إضاءات
 	Limit Color Guide to Library	قصر دليل الألوان على المكتبة
@@ -4679,10 +4462,8 @@ lighting	Light	إضاءة
 @msg	line {line}: value for `{var}` must be true or false	السطر {line}: يجب أن تكون قيمة `{var}` هي true أو false
 @msg	line {line}: value for `{var}` must match its variable kind	السطر {line}: يجب أن تطابق قيمة `{var}` نوع متغيرها
 	Line-end Punctuation Half Width	علامات الترقيم في نهاية السطر بنصف العرض
-	Linear Gradient	تدرج خطي
 	Linear gradient	تدرج خطي
 @msg	lineEndings `{other}`: lf or crlf	lineEndings `{other}`: lf أو crlf
-	Lines	خطوط
 breakText	Lines	الأسطر
 	lines {lines}	الأسطر {lines}
 	Lines:	خطوط:
@@ -4710,7 +4491,6 @@ variable-kind	Linked File	ملف مرتبط
 @msg	linkPages takes true, false or null	يأخذ linkPages القيمة true أو false أو null
 @msg	linkPages: `{file}` is over {_1} MB	linkPages: `{file}` أكبر من {_1} MB
 @msg	linkPages: `{file}` isn't a PDF or a PDF-compatible .ai file	linkPages: `{file}` ليس ملف PDF ولا ملف .ai متوافقًا مع PDF
-	Links	الارتباطات
 	Linux Display Server	خادم عرض Linux
 	Liquify	تسييل
 	List Data Sets	سرد مجموعات البيانات
@@ -4729,7 +4509,6 @@ variable-kind	Linked File	ملف مرتبط
 	List Toolbars	سرد أشرطة الأدوات
 	List Tutorials	سرد البرامج التعليمية
 	List Variables	سرد المتغيرات
-	List View	عرض القائمة
 	List Workspaces	سرد مساحات العمل
 	Live curve fitting	ملاءمة المنحنيات الحية
 	Live Paint	التلوين الحي
@@ -4778,7 +4557,6 @@ variable-kind	Linked File	ملف مرتبط
 	Locate Object	تحديد موقع الكائن
 	Locate Selected Objects	تحديد موقع الكائنات المحددة
 	Locate…	تحديد الموقع…
-	Location:	الموقع:
 	Lock (⌘2)	قفل (⌘2)
 	Lock All	قفل الكل
 	Lock All Except Selected	قفل الكل باستثناء المحدد
@@ -4788,18 +4566,14 @@ variable-kind	Linked File	ملف مرتبط
 	Lock Guides by Default	قفل خطوط الإرشاد افتراضيًا
 	Lock Others	قفل الأخرى
 	Lock Selected	قفل المحدد
-	Lock Slices	قفل الشرائح
 	Lock Station Point	قفل نقطة الرصد
 	Lock Variables	قفل المتغيرات
 	Long	طويل
-	Long Lines	خطوط طويلة
-	Long Strokes	ضربات طويلة
 	Longest:	الأطول:
 	Low	منخفض
 	Low Color	اللون المنخفض
 	Low Resolution	دقة منخفضة
 	Low-Latency Drawing	رسم منخفض زمن الاستجابة
-	lowercase	أحرف صغيرة
 	lpi	lpi
 	Luminosity	السطوع
 	LZW Compression	ضغط LZW
@@ -4807,7 +4581,6 @@ swatch	Magenta	أرجواني
 	Magic Wand	العصا السحرية
 	Magic Wand Options	خيارات العصا السحرية
 	Magic Wand Settings	إعدادات العصا السحرية
-	Magic Wand Tool	أداة العصا السحرية
 	Maintain Envelope Shape	الحفاظ على شكل الظرف
 	Make	الشركة المصنعة
 	Make a theme on Create and save it.	أنشئ سمة في «إنشاء» واحفظها.
@@ -4883,7 +4656,6 @@ digits	Malayalam	المالايالامية
 	Marker…	العلامة…
 	Marks	العلامات
 	Marquee Selection	التحديد بالمستطيل
-	Mask	قناع
 @msg	mask art ends outside a mask dictionary	ينتهي رسم القناع خارج قاموس القناع
 	Match	مطابقة
 @msg	match applies only with scope {scopes}	لا تنطبق match إلا مع النطاق {scopes}
@@ -4916,12 +4688,10 @@ digits	Malayalam	المالايالامية
 	Media Controls	عناصر التحكم في الوسائط
 	Medium	متوسط
 	Medium Dark	داكن متوسط
-	Medium Dots	نقاط متوسطة
-	Medium Gray	رمادي متوسط
 	Medium Light	فاتح متوسط
-	Medium Lines	خطوط متوسطة
 	Medium Resolution	دقة متوسطة
 	Medium Strokes	ضربات متوسطة
+	Medium Thumbnails	صور مصغرة متوسطة
 @msg	member is for order front, forward, backward or back	member مخصص للترتيب front أو forward أو backward أو back
 @msg	memory budget (object {_1} needs {size} bytes of input, {left} left)	ميزانية الذاكرة (يحتاج الكائن {_1} إلى {size} بايت من الإدخال، والمتبقي {left})
 @msg	memory budget (the module's initial memory is {initial} bytes, limit {max_memory_bytes})	ميزانية الذاكرة (الذاكرة الأولية للوحدة {initial} بايت، والحد {max_memory_bytes})
@@ -4929,33 +4699,27 @@ digits	Malayalam	المالايالامية
 	memory unavailable	الذاكرة غير متاحة
 	Menu commands	أوامر القائمة
 	Menu Dialog	مربع حوار القائمة
-	Merge	دمج
 	Merge Graphic Styles	دمج الأنماط الرسومية
 	Merge Graphic Styles…	دمج الأنماط الرسومية…
-	Merge Layers	دمج الطبقات
 	Merge Live Paint	دمج التلوين الحي
 	Merge only with selection	الدمج مع التحديد فقط
 	Merge Selected	دمج المحدد
 	Merge Shared Edge	دمج الحافة المشتركة
 	Merge Swatches	دمج عينات الألوان
 	Merged PRs	طلبات السحب المدمجة
-	Mesh	شبكة
 	Mesh Point Color	لون نقطة الشبكة
 	Mesh Tool	أداة الشبكة
 liquify-kind	meshes	الشبكات
 @msg	message must be text	يجب أن تكون قيمة message نصًا
-	Message:	الرسالة:
 	Metadata Templates	قوالب البيانات الوصفية
 	Metallic	معدني
 	Metallic Gradients	تدرجات معدنية
 	Meters	أمتار
-	Method	الطريقة
-	Method:	الطريقة:
-	Mezzotint…	ميزوتينت…
 	Middle Eastern & South Asian Every-line Composer	مُنضِّد كل الأسطر للشرق الأوسط وجنوب آسيا
 	Middle Eastern & South Asian Single-line Composer	مُنضِّد السطر الواحد للشرق الأوسط وجنوب آسيا
 	Millimeters	مليمترات
 	Minify	تصغير الحجم
+	Minimal	أدنى
 	Minimum	الحد الأدنى
 	Minimum must not exceed Desired, nor Desired Maximum.	يجب ألا يتجاوز الحد الأدنى القيمة المطلوبة، وألا تتجاوز القيمة المطلوبة الحد الأقصى.
 	Minimum PPI:	الحد الأدنى لـ PPI:
@@ -4965,7 +4729,6 @@ liquify-kind	meshes	الشبكات
 	Mirror & Cut	الانعكاس والقص
 	Mirror & Cut Tool	أداة الانعكاس والقص
 	Mirror Repeat	تكرار معكوس
-	Missing	مفقود
 	missing	مفقود
 @msg	missing `align`	`align` مفقود
 @msg	missing `angle`	`angle` مفقود
@@ -5085,15 +4848,12 @@ liquify-kind	meshes	الشبكات
 	Mixed Appearances	مظاهر مختلطة
 	Mixed line endings	نهايات أسطر مختلطة
 	Mobile	الجوال
-	Mode	الوضع
 @msg	mode is set, add or toggle, not `{other}`	قيمة mode هي set أو add أو toggle، وليست `{other}`
 @msg	mode must be "cmyk" or "rgb"	يجب أن تكون قيمة mode هي "cmyk" أو "rgb"
 @msg	mode must be area|onPath, got {o}	يجب أن تكون قيمة mode هي area|onPath، والقيمة المستلمة {o}
 @msg	mode must be replace or append	يجب أن تكون قيمة mode هي replace أو append
 @msg	mode must be replace, keep or append	يجب أن تكون قيمة mode هي replace أو keep أو append
-	Mode:	الوضع:
 	Model	الطراز
-	Modern	حديث
 	Modified since it was read: {path}	تم تعديله منذ قراءته: {path}
 	Modified:	معدَّل:
 @msg	module file limit ({MAX_FILES}) reached	تم بلوغ حد ملفات الوحدة ({MAX_FILES})
@@ -5104,9 +4864,7 @@ liquify-kind	meshes	الشبكات
 @msg	module search limit ({MAX_PROBES} paths) reached	تم بلوغ حد البحث عن الوحدات ({MAX_PROBES} مسار)
 @msg	module specifier '{specifier}' {why}	محدد الوحدة '{specifier}' {why}
 	Mojikumi Set	مجموعة Mojikumi
-	Monitor RGB	RGB الشاشة
 	Monochromatic	أحادي اللون
-	Monochrome	أحادي اللون
 	More Options	خيارات إضافية
 	More Paragraph options	خيارات فقرة إضافية
 	More Settings	إعدادات إضافية
@@ -5152,7 +4910,6 @@ liquify-kind	meshes	الشبكات
 	Move Mesh Points	تحريك نقاط الشبكة
 @msg	move needs a relative object	يحتاج move إلى كائن مرجعي
 	Move Object on Path	تحريك الكائن على المسار
-	Move Panel	تحريك اللوحة
 	Move Plane	تحريك المستوى
 	Move Plane and Copy Objects	تحريك المستوى ونسخ الكائنات
 	Move Plane and Objects	تحريك المستوى والكائنات
@@ -5200,7 +4957,6 @@ liquify-kind	meshes	الشبكات
 @msg	Namespace.prototype.toString needs a Namespace	يحتاج Namespace.prototype.toString إلى Namespace
 	Nature Icons	أيقونات الطبيعة
 	Navigate	التنقل
-	Navigator	الملاح
 	Navigator Panel Options	خيارات لوحة الملاح
 @msg	need `anchor` or `segment` + `t`	يلزم `anchor` أو `segment` + `t`
 @msg	need at least one anchor	يلزم نقطة إرساء واحدة على الأقل
@@ -5254,11 +5010,9 @@ liquify-kind	meshes	الشبكات
 	New from Template…	جديد من قالب…
 	New Graphic Style	نمط رسومي جديد
 	New Graphic Style (Alt-click to name it)	نمط رسومي جديد (انقر مع Alt لتسميته)
-	New Group	مجموعة جديدة
 	New Group…	مجموعة جديدة…
 	New Guide	خط توجيه جديد
 	New Layer Options…	خيارات الطبقة الجديدة…
-	New Layer…	طبقة جديدة…
 	New Library Group	مجموعة مكتبة جديدة
 	New Name	اسم جديد
 	New Opacity Masks Are Clipping	تكون أقنعة العتامة الجديدة قاصّة
@@ -5271,7 +5025,6 @@ liquify-kind	meshes	الشبكات
 	New Sublayer…	طبقة فرعية جديدة…
 	New SVG Filter	مرشح SVG جديد
 	New Swatch	عينة لون جديدة
-	New Swatch…	عينة لون جديدة…
 	New Symbol	رمز جديد
 	New Symbols from Layers	رموز جديدة من الطبقات
 	New Symbol…	رمز جديد…
@@ -5282,17 +5035,12 @@ liquify-kind	meshes	الشبكات
 	New Variable…	متغير جديد…
 	New View	طريقة عرض جديدة
 	New View…	طريقة عرض جديدة…
-	New Window	نافذة جديدة
 	New Without Dialog	جديد بدون مربع حوار
-	New Workspace	مساحة عمل جديدة
-	New Workspace…	مساحة عمل جديدة…
-	New…	جديد…
 	Next Artboard	لوح التصميم التالي
 	Next Data Set	مجموعة البيانات التالية
 	Next Document	المستند التالي
 	Next Object Above	الكائن التالي في الأعلى
 	Next Object Below	الكائن التالي في الأسفل
-	Next Page	الصفحة التالية
 	Next Segment	المقطع التالي
 	Next Surface	السطح التالي
 	Next Tutorial	البرنامج التعليمي التالي
@@ -5349,7 +5097,6 @@ liquify-kind	meshes	الشبكات
 @msg	no circle passes through these points: two are the same or all three lie on one line	لا توجد دائرة تمر عبر هذه النقاط: نقطتان متطابقتان أو تقع النقاط الثلاث على خط واحد
 @msg	no circle touches these shapes	لا توجد دائرة تلامس هذه الأشكال
 @msg	no clock to keep a heartbeat by	لا توجد ساعة لإرسال نبضات الاتصال وفقًا لها
-	No Color	بلا لون
 @msg	no color group `{name}` in the document (see swatch.list)	لا توجد مجموعة ألوان `{name}` في المستند (انظر swatch.list)
 	No colors to recolor (preserved colors are left out).	لا توجد ألوان لإعادة تلوينها (تُستثنى الألوان المحفوظة).
 @msg	no colour	لا يوجد لون
@@ -5380,13 +5127,9 @@ liquify-kind	meshes	الشبكات
 @msg	no design named `{n}`	لا يوجد تصميم باسم `{n}`
 @msg	no design named `{old}`	لا يوجد تصميم باسم `{old}`
 @msg	no dialog open	لا يوجد مربع حوار مفتوح
-	No Dither	بلا ترقيش
-	No Document	لا يوجد مستند
-	No document	لا يوجد مستند
 @msg	No document	لا يوجد مستند
 	no document	لا يوجد مستند
 @msg	no document	لا يوجد مستند
-	No document open	لا يوجد مستند مفتوح
 @msg	no document open	لا يوجد مستند مفتوح
 	No document open.	لا يوجد مستند مفتوح.
 @msg	no drawing	لا يوجد رسم
@@ -5469,6 +5212,7 @@ liquify-kind	meshes	الشبكات
 @msg	no map value {key}	لا توجد قيمة في الخريطة للمفتاح {key}
 @msg	no match of `find` at bytes {_1}..{_2} of object {_3}	لا توجد مطابقة لـ `find` عند البايتات {_1}..{_2} من الكائن {_3}
 @msg	No matches found	لم يتم العثور على أي تطابقات
+	No matching fonts	لا خطوط مطابقة
 	No matching images	لا توجد صور مطابقة
 	No menu item	بلا عنصر قائمة
 @msg	no menu item that can be inserted runs this command	لا يوجد عنصر قائمة قابل للإدراج يشغّل هذا الأمر
@@ -5564,7 +5308,6 @@ liquify-kind	meshes	الشبكات
 @msg	no selected object fits on the sheet	لا يتسع أي كائن محدد على الورقة
 @msg	no selected or given object has a visible 3D effect	لا يحتوي أي كائن محدد أو معطى على تأثير ثلاثي الأبعاد مرئي
 @msg	no selected slice in the image: select slices, or save all of them	لا توجد شريحة محددة في الصورة: حدد شرائح، أو احفظها جميعًا
-	No Selection	لا يوجد تحديد
 @msg	no selection bounds	لا توجد حدود للتحديد
 @msg	no series {i}	لا توجد سلسلة {i}
 	No Shading	بلا تظليل
@@ -5638,6 +5381,7 @@ liquify-kind	meshes	الشبكات
 	No text selected	لم يُحدد أي نص
 @msg	no thread was left to load it	لم يتبقَّ أي مؤشر ترابط لتحميله
 @msg	no threaded text selected	لم يُحدد أي نص مترابط
+	No Thumbnails	بلا صور مصغرة
 @msg	No tool is named "{name}"	لا توجد أداة باسم "{name}"
 @msg	no toolbar named `{_1}`	لا يوجد شريط أدوات باسم `{_1}`
 @msg	no toolbar named `{bar}`	لا يوجد شريط أدوات باسم `{bar}`
@@ -5674,13 +5418,12 @@ liquify-kind	meshes	الشبكات
 @msg	node {_1} is not type	العقدة {_1} ليست كائنًا نصيًا
 	Noise	تشويش
 @msg	Non-finite dimension	بُعد غير منتهٍ
-	Nonbreaking Hyphen	واصلة غير قابلة للكسر
+	Nonbreaking Hyphen	واصلة غير منقسمة
 	Nonbreaking Space	مسافة غير قابلة للكسر
 	None	بلا
 @msg	none of the fonts could be loaded	تعذّر تحميل أي من الخطوط
 @msg	None of these issues are left: check again	لم تتبقَّ أي من هذه المشكلات: تحقق مرة أخرى
 	None.	لا شيء.
-	Normal	عادي
 	Normal Screen Mode	وضع الشاشة العادي
 	Norwegian	النرويجية
 @msg	not a blend	ليس كائن مزج
@@ -5796,8 +5539,7 @@ liquify-kind	meshes	الشبكات
 @msg	nothing to undo	لا يوجد ما يمكن التراجع عنه
 @msg	nothing to warp	لا يوجد شيء لتطبيق الالتواء عليه
 @msg	nothing to wrap	لا يوجد شيء لتطبيق الالتفاف عليه
-	NTSC Colors	ألوان NTSC
-	Nudge	دفع
+	Nudge	دفع بسيط
 	Nudge in Perspective	الدفع في المنظور
 @msg	numArtBoards must be a whole number from 1 to 100	يجب أن تكون قيمة numArtBoards عددًا صحيحًا من 1 إلى 100
 	Number of Colors:	عدد الألوان:
@@ -5889,9 +5631,9 @@ liquify-kind	meshes	الشبكات
 	Objects with Color Effects	الكائنات ذات تأثيرات الألوان
 	Objects with Spot Colors	الكائنات ذات الألوان الموضعية
 	Ocean Ripple…	تموّج المحيط…
-	Odd Fields	حقول فردية
 	Odia	الأوديا
 digits	Odia	الأوديا
+	of	من
 	of {count}	من {count}
 	Off	إيقاف
 	Off-Axis Back	خلفي خارج المحور
@@ -5913,7 +5655,6 @@ digits	Odia	الأوديا
 @msg	Offset Path: the path is too complex to offset	إزاحة المسار: المسار معقد جدًا بحيث تتعذر إزاحته
 @msg	Offset Path: {e}	إزاحة المسار: {e}
 	Offset Path…	إزاحة المسار…
-	Offset:	الإزاحة:
 	Ogee	منحنى أوجي
 @msg	OK was not filed	لم يتم تسجيل OK
 	OKLCH needs sRGB as the working RGB space	يتطلب OKLCH أن تكون sRGB مساحة RGB العاملة
@@ -5965,7 +5706,6 @@ digits	Odia	الأوديا
 @msg	Only the person at the keyboard can turn off the external script warning	الشخص الموجود أمام لوحة المفاتيح وحده يمكنه إيقاف تحذير البرنامج النصي الخارجي
 @msg	only this Affinity file's embedded preview could be read: use File › Open to see it with its warning, or export SVG or PDF from Affinity first	أمكن قراءة المعاينة المضمّنة فقط من ملف Affinity هذا: استخدم ملف › فتح لعرضها مع تحذيرها، أو صدّر SVG أو PDF من Affinity أولًا
 @msg	only this Affinity file's embedded preview could be read; use File › Open to see it with its warning	أمكن قراءة المعاينة المضمّنة فقط من ملف Affinity هذا؛ استخدم ملف › فتح لعرضها مع تحذيرها
-	Only Web Colors	ألوان الويب فقط
 @msg	onto, above, below, icon and a column place belong to window.panel.float and window.panel.dock	تنتمي onto وabove وbelow وicon وموضع العمود إلى window.panel.float وwindow.panel.dock
 @msg	onto, above, below, icon and a column place take no anchor, side, zone or before	لا تقبل onto وabove وbelow وicon وموضع العمود anchor أو side أو zone أو before
 @msg	onto, above, below, icon and a column place take no x, y, width or height	لا تقبل onto وabove وbelow وicon وموضع العمود x أو y أو width أو height
@@ -6052,14 +5792,12 @@ digits	Odia	الأوديا
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	عند فتحه استُبعد ما لا يستطيع VectorCraft قراءته بعد ({what})، لذا يؤدي استبداله إلى فقدان ذلك نهائيًا. احفظه باسم آخر للاحتفاظ به.
 	Opens files in other apps	يفتح الملفات في تطبيقات أخرى
 	Opens network connections	يفتح اتصالات الشبكة
-	OpenType	OpenType
 	OpenType Features	ميزات OpenType
 @msg	operand too large	المعامل كبير جدًا
 	Optical Effects	التأثيرات البصرية
 	Optical Margin Alignment	محاذاة الهامش البصرية
 	Optimize to File Size	التحسين حسب حجم الملف
 @msg	Optimize to File Size: there is no image to measure	التحسين حسب حجم الملف: لا توجد صورة لقياسها
-	Optimized	محسّن
 @msg	option: one of {_1}	الخيار: إحدى القيم {_1}
 	Options for Selection…	خيارات التحديد…
 @msg	options for {_1} are not available yet	خيارات {_1} غير متاحة بعد
@@ -6072,9 +5810,7 @@ swatch	Orange	برتقالي
 @msg	order is a whole number from 0 to {_1}, not `{v}`	قيمة order عدد صحيح من 0 إلى {_1}، وليست `{v}`
 @msg	order must be leftToRight or rightToLeft	يجب أن تكون قيمة order إما leftToRight أو rightToLeft
 	Order:	الترتيب:
-	Ordinals	أرقام ترتيبية
 	Organic Fades	تلاشيات عضوية
-	Orientation	الاتجاه
 @msg	orientation must be a TextOrientation value	يجب أن تكون قيمة orientation قيمة TextOrientation
 @msg	orientation must be page or path	يجب أن تكون قيمة orientation إما page أو path
 @msg	orientation must be portrait or landscape, not `{o}`	يجب أن تكون قيمة orientation إما portrait أو landscape، وليس `{o}`
@@ -6082,7 +5818,6 @@ swatch	Orange	برتقالي
 	Original	الأصلي
 	Ornamental	زخرفي
 	Ornaments	الزخارف
-	Other	أخرى
 	Other Layers	الطبقات الأخرى
 	Other Library…	مكتبة أخرى…
 	Other Script…	برنامج نصي آخر…
@@ -6093,7 +5828,6 @@ swatch	Orange	برتقالي
 	Out of Web Color Warning	تحذير خارج ألوان الويب
 	Out Tangent Handles	مقابض المماس الخارجة
 	Outer Corner Tile	بلاطة الزاوية الخارجية
-	Outer Glow…	توهج خارجي…
 	Outgoing	صادر
 	Outline	مخطط تفصيلي
 imageTrace	Outline	مخطط تفصيلي
@@ -6110,6 +5844,7 @@ imageTrace	Outline	مخطط تفصيلي
 	Output All Blacks Accurately	إخراج جميع الألوان السوداء بدقة
 	Output All Blacks as Rich Black	إخراج جميع الألوان السوداء كأسود غني
 @msg	output destinations resolve to the same file	تشير وجهات الإخراج إلى الملف نفسه
+	Output intent profile:	ملف تعريف هدف الإخراج:
 @msg	output intent profile: {e}	ملف تعريف هدف الإخراج: {e}
 @msg	output must be pdf, print or screen	يجب أن تكون قيمة output إحدى القيم pdf أو print أو screen
 @msg	output size ({what} is {len} bytes, limit {max})	حجم الإخراج ({what} يبلغ {len} بايت، والحد {max})
@@ -6117,8 +5852,6 @@ imageTrace	Outline	مخطط تفصيلي
 @msg	output.destination: {_1} files are CMYK, and “{name}” is an RGB profile	output.destination: ملفات {_1} بنظام CMYK، و“{name}” ملف تعريف RGB
 @msg	output.destination: {e}	output.destination: {e}
 @msg	output.inks: no ink is set to print	output.inks: لم يتم تعيين أي حبر للطباعة
-	Output:	الإخراج:
-	Outside	خارج
 	Outside the document	خارج المستند
 	Overlap	تداخل
 @msg	overlap: {o} pt is half a tile or more	التداخل: {o} pt يساوي نصف بلاطة أو أكثر
@@ -6146,7 +5879,6 @@ imageTrace	Outline	مخطط تفصيلي
 @plural	Packaged {n} file {note} in {folder}|Packaged {n} files {note} in {folder}	تم تجميع {n} ملف {note} في {folder}|تم تجميع {n} ملف {note} في {folder}|تم تجميع {n} ملفين {note} في {folder}|تم تجميع {n} ملفات {note} في {folder}|تم تجميع {n} ملفًا {note} في {folder}|تم تجميع {n} ملف {note} في {folder}
 @plural	Packaged {n} file {note}|Packaged {n} files {note}	تم تجميع {n} ملف {note}|تم تجميع {n} ملف {note}|تم تجميع {n} ملفين {note}|تم تجميع {n} ملفات {note}|تم تجميع {n} ملفًا {note}|تم تجميع {n} ملف {note}
 @plural	Packaged {n} file|Packaged {n} files	تم تجميع {n} ملف|تم تجميع {n} ملف|تم تجميع {n} ملفين|تم تجميع {n} ملفات|تم تجميع {n} ملفًا|تم تجميع {n} ملف
-	Package…	تجميع الحزمة…
 	Packaging Tools	أدوات التجميع
 	Packs come from a test list: {source}	الحزم مأخوذة من قائمة اختبار: {source}
 	Pad	حشو
@@ -6157,6 +5889,7 @@ imageTrace	Outline	مخطط تفصيلي
 @msg	page art is missing pattern {name}	رسم الصفحة تنقصه النقشة {name}
 @msg	page art is missing swatch {name}	رسم الصفحة تنقصه عينة اللون {name}
 	Page Information	معلومات الصفحة
+	Page information	معلومات الصفحة
 	Page Isolated Blending	مزج معزول للصفحة
 	Page Knockout Group	مجموعة إخفاء للصفحة
 @msg	page must be a whole number from 1	يجب أن تكون الصفحة عددًا صحيحًا يبدأ من 1
@@ -6183,8 +5916,6 @@ imageTrace	Outline	مخطط تفصيلي
 	Palette:	لوحة الألوان:
 	Panel	لوحة
 @msg	panel is required	اللوحة مطلوبة
-	Panel menu	قائمة اللوحة
-	Panel Options…	خيارات اللوحة…
 @msg	panel position must be finite	يجب أن يكون موضع اللوحة محدودًا
 @msg	panels can't be shown in Presentation Mode	لا يمكن إظهار اللوحات في وضع العرض التقديمي
 	Panels Except Tools and Control	اللوحات باستثناء الأدوات والتحكم
@@ -6192,10 +5923,8 @@ imageTrace	Outline	مخطط تفصيلي
 @msg	panicked while loading: {what}	حدث عطل مفاجئ أثناء التحميل: {what}
 	Paper Cutouts	قصاصات الورق
 @msg	paper must be a printer driver's paper keyword, such as `Letter` or `CR80`, not {v}	يجب أن يكون الورق كلمة مفتاحية للورق من برنامج تشغيل الطابعة، مثل `Letter` أو `CR80`، وليس {v}
-	Paragraph	فقرة
 	Paragraph options	خيارات الفقرة
 	Paragraph Style Options	خيارات نمط الفقرة
-	Paragraph Styles	أنماط الفقرات
 	Paragraph Symbol	رمز الفقرة
 	Paragraph:	الفقرة:
 @msg	parameter `{k}`: {what}	المعامل `{k}`: {what}
@@ -6235,7 +5964,6 @@ imageTrace	Outline	مخطط تفصيلي
 @msg	path is empty	المسار فارغ
 @msg	path must be a list of child indices	يجب أن يكون المسار قائمة بفهارس العناصر الفرعية
 	Path Precision Tools	أدوات دقة المسار
-	Path:	المسار:
 	Pathfinder	مستكشف المسارات
 @msg	Pathfinder effects are not allowed in returned effects; a piece is one path, with nothing to combine	تأثيرات مستكشف المسارات غير مسموح بها في التأثيرات المُرجعة؛ القطعة مسار واحد، ولا يوجد ما يمكن دمجه
 	Pathfinder Options	خيارات مستكشف المسارات
@@ -6281,23 +6009,17 @@ file-filter	PDF-compatible .ai	ملف .ai متوافق مع PDF
 @msg	pdfCompatible: false needs the artboards to keep the editable artwork when useArtboards is false	يتطلب pdfCompatible: false أن تحتفظ لوحات التصميم بالعمل الفني القابل للتحرير عندما تكون قيمة useArtboards هي false
 @msg	pdfs `single` writes artboards as the pages of one PDF: assets, layers and selection `each` write a PDF each	pdfs: يكتب `single` لوحات التصميم كصفحات ملف PDF واحد: أما الأصول والطبقات والتحديد فيكتب `each` ملف PDF لكل منها
 @msg	pdfs `{m}`: single or multiple	pdfs `{m}`: single أو multiple
-	Pen	القلم
 	Pen color	لون القلم
 	Pen Table	جدول الأقلام
-	Pen Tool	أداة القلم
-	Pencil	قلم رصاص
-	Pencil Tool	أداة القلم الرصاص
 	Pens:	الأقلام:
 @msg	percent must be above 0 and at most 6400, not {p}	يجب أن تكون النسبة المئوية أكبر من 0 و6400 كحد أقصى، وليس {p}
 	Perceptual	إدراكي
 	Perceptual Scales	مقاييس إدراكية
-	Performance	الأداء
 @msg	permission `{permission}` needs plug-in API level {PROGRESS_API}: give `api` {PROGRESS_API}	يحتاج الإذن `{permission}` إلى مستوى واجهة API للمكونات الإضافية {PROGRESS_API}: حدّد `api` {PROGRESS_API}
 @msg	permission `{shown}` doesn't apply to a plug-in of kind `{_1}`	لا ينطبق الإذن `{shown}` على مكون إضافي من النوع `{_1}`
 @msg	permission `{shown}` is listed twice	الإذن `{shown}` مدرج مرتين
 @msg	permission `{shown}` is reserved for a later plug-in API; this host doesn't grant it	الإذن `{shown}` محجوز لواجهة API لاحقة للمكونات الإضافية؛ لا يمنحه هذا المضيف
 @msg	Persistent libraries not found: {files}	لم يتم العثور على المكتبات الدائمة: {files}
-	Perspective	منظور
 	Perspective Distort	تشويه المنظور
 	Perspective Grid	شبكة المنظور
 	Perspective Grid Options	خيارات شبكة المنظور
@@ -6308,9 +6030,7 @@ file-filter	PDF-compatible .ai	ملف .ai متوافق مع PDF
 	Perspective Plane Options can only change the document where it was opened.	لا يمكن لخيارات مستوى المنظور تغيير سوى المستند الذي فُتحت فيه.
 	Perspective Plane Options…	خيارات مستوى المنظور…
 	Perspective Selection Tool	أداة تحديد المنظور
-	Photocopy	نسخ ضوئي
 	Photocopy…	نسخة ضوئية…
-	Picas	بيكا
 @msg	pick a colour, gradient or pattern to save as a swatch	اختر لونًا أو تدرجًا أو نقشة لحفظها كعينة لون
 	Pick a graphic above to map it onto the object.	اختر رسمًا أعلاه لتعيينه على الكائن.
 	Pick Color From	اختيار اللون من
@@ -6328,12 +6048,9 @@ file-filter	PDF-compatible .ai	ملف .ai متوافق مع PDF
 @msg	pins must be finite	يجب أن تكون قيم pins محدودة
 	Pivot	المحور
 	Pivot:	المحور:
-	Pixel	بكسل
 	Pixel Preview	معاينة البكسل
 	Pixel Snapping Options	خيارات المحاذاة إلى البكسل
 	Pixel Snapping Options…	خيارات المحاذاة إلى البكسل…
-	Pixelate	بكسلة
-	Pixels	بكسل
 	Place	إدراج
 	Place Brush Art	إدراج رسم الفرشاة
 	Place DXF	إدراج DXF
@@ -6381,7 +6098,6 @@ liquify-kind	placed documents	المستندات المُدرجة
 @msg	plug-in parameters: {0}	معاملات المكون الإضافي: {0}
 @msg	plug-in trapped: {0}	توقف المكون الإضافي بخطأ: {0}
 @msg	Plug-in “{name}”: {notice}	المكون الإضافي “{name}”: {notice}
-	Plug-ins	المكونات الإضافية
 	Plug-ins & Scratch Disks	المكونات الإضافية وأقراص العمل المؤقتة
 @msg	Plug-ins can't be loaded from {path}: {e}	لا يمكن تحميل المكونات الإضافية من {path}: {e}
 	Plug-ins loaded on retry: {loaded} of {count}	المكونات الإضافية التي تم تحميلها عند إعادة المحاولة: {loaded} من {count}
@@ -6400,7 +6116,6 @@ liquify-kind	placed documents	المستندات المُدرجة
 	Point Text Objects	كائنات نص النقطة
 @msg	point x must be a number	يجب أن يكون x للنقطة رقمًا
 @msg	point y must be a number	يجب أن يكون y للنقطة رقمًا
-	Pointillize…	تنقيط…
 	Points	نقاط
 effect	Points	نقاط
 @msg	points must be [t, left, right] with non-negative widths	يجب أن تكون النقاط بالشكل [t, left, right] بعروض غير سالبة
@@ -6421,15 +6136,11 @@ anchor	Points:	النقاط:
 	Polar Grid Tool Options	خيارات أداة الشبكة القطبية
 	Polish	تلميع
 	Polygon Properties:	خصائص المضلع:
-	Polygon Tool	أداة المضلع
 	Polygonal Lasso	حبل التحديد المضلع
 	Polygonal Lasso Tool	أداة حبل التحديد المضلع
-	Portuguese	البرتغالية
 @msg	position must be normal, superscript or subscript	يجب أن يكون الموضع normal أو superscript أو subscript
 @msg	position must be topLeft, topRight, bottomLeft or bottomRight	يجب أن يكون الموضع topLeft أو topRight أو bottomLeft أو bottomRight
-	Position:	الموضع:
 @msg	positions must be between 0 and 100000 pt	يجب أن تكون المواضع بين 0 و100000 pt
-	Postcard	بطاقة بريدية
 	Poster Edges…	حواف الملصق…
 @msg	PostScript prints only to a file: set jobOptions.file	تتم طباعة PostScript إلى ملف فقط: عيّن jobOptions.file
 	PostScript:	PostScript:
@@ -6449,7 +6160,6 @@ file-filter	Preferences	التفضيلات
 	Preflight updates when the edit finishes.	يتم تحديث الفحص المسبق عند انتهاء التحرير.
 	Presentation Mode	وضع العرض التقديمي
 @msg	Presentation Mode hides the toolbars: change the screen mode to show them	يخفي وضع العرض التقديمي أشرطة الأدوات: غيّر وضع الشاشة لإظهارها
-	Preserve	الاحتفاظ
 @msg	preserve `{v}` is not transforms|bounds|fileDimensions|fit|fill	preserve `{v}` ليس transforms|bounds|fileDimensions|fit|fill
 	Preserve Alpha Transparency	الاحتفاظ بشفافية ألفا
 	Preserve Appearance and Overprints	الاحتفاظ بالمظهر والطباعة الفوقية
@@ -6474,16 +6184,11 @@ file-filter	Preferences	التفضيلات
 @msg	preset must be the name of a print preset	يجب أن تكون قيمة preset اسم إعداد طباعة مسبق
 	Preset Name	اسم الإعداد المسبق
 @msg	preset {_1} has no name	الإعداد المسبق {_1} ليس له اسم
-	Preset:	الإعداد المسبق:
 @msg	presetCategory needs a preset	تحتاج presetCategory إلى إعداد مسبق
 @msg	presetName must be a string	يجب أن تكون قيمة presetName سلسلة نصية
-	Presets	إعدادات مسبقة
-	Presets:	الإعدادات المسبقة:
 @msg	presetSettings must be a DocumentPreset	يجب أن تكون قيمة presetSettings من النوع DocumentPreset
 	Press 	اضغط 
 	Press and hold to view the source image	اضغط مع الاستمرار لعرض الصورة المصدر
-	Press keys…	اضغط المفاتيح…
-	Pressure	الضغط
 	Pressure Sensitive	حساس للضغط
 	Preview (1 inch on the page)	معاينة (1 بوصة على الصفحة)
 	Preview All Layers	معاينة كل الطبقات
@@ -6498,7 +6203,6 @@ file-filter	Preferences	التفضيلات
 	Previous Artboard	لوح التصميم السابق
 	Previous Data Set	مجموعة البيانات السابقة
 	Previous Document	المستند السابق
-	Previous Page	الصفحة السابقة
 	Previous Surface	السطح السابق
 	Primary	أساسي
 	Print as Bitmap	طباعة كصورة نقطية
@@ -6521,7 +6225,6 @@ file-filter	Print presets	إعدادات الطباعة المسبقة
 @msg	printAllArtboards	printAllArtboards
 @msg	PrintColorManagementOptions.name must name a color profile for CUSTOMPROFILE	يجب أن تحدد PrintColorManagementOptions.name ملف تعريف ألوان لـ CUSTOMPROFILE
 @msg	PrintCoordinateOptions.{name} above {MAX_PRINT_SCALE} is not available yet	قيمة PrintCoordinateOptions.{name} الأعلى من {MAX_PRINT_SCALE} غير متاحة بعد
-	Printer	الطابعة
 	Printer profile:	ملف تعريف الطابعة:
 	Printer Setup…	إعداد الطابعة…
 	Printer's Marks Type:	نوع علامات الطابعة:
@@ -6539,11 +6242,9 @@ file-filter	Print presets	إعدادات الطباعة المسبقة
 @msg	procedures nest too deeply	تداخل الإجراءات عميق جدًا
 	Process Color	لون العملية
 	Production Preflight	الفحص المسبق للإنتاج
-	Profile	ملف التعريف
 @msg	profile colour space {other} is not RGB, CMYK or Gray	مساحة ألوان ملف التعريف {other} ليست RGB أو CMYK أو رمادي
 	Profile Mismatches:	عدم تطابق ملفات التعريف:
 	Profile:	ملف التعريف:
-	Progressive	تدريجي
 	Prominent Colors	الألوان البارزة
 @msg	Promise must be called with new	يجب استدعاء Promise باستخدام new
 @msg	Promise.prototype.finally was called on a value that is not an object	تم استدعاء Promise.prototype.finally على قيمة ليست كائنًا
@@ -6551,7 +6252,6 @@ file-filter	Print presets	إعدادات الطباعة المسبقة
 @msg	Promise.{_1}: the constructor's resolve is not a function	Promise.{_1}: قيمة resolve الخاصة بالمُنشئ ليست دالة
 @msg	Promise.{name} was called on a value that is not a constructor	تم استدعاء Promise.{name} على قيمة ليست مُنشئًا
 	Proof Colors	ألوان المعاينة الطباعية
-	Proof Setup	إعداد المعاينة الطباعية
 	Properties	الخصائص
 @msg	properties: give the creation properties as an object	properties: قدّم خصائص الإنشاء ككائن
 	Proportional Metrics	المقاييس التناسبية
@@ -6562,12 +6262,10 @@ file-filter	Print presets	إعدادات الطباعة المسبقة
 @msg	PSD encoding failed: the pixel buffer doesn't match the image size	فشل ترميز PSD: لا يتطابق مخزن البكسلات المؤقت مع حجم الصورة
 	PSD Import Options	خيارات استيراد PSD
 	PSD Info	معلومات PSD
-	Public Domain	ملكية عامة
 	Pucker	انكماش
 liquify-tool	Pucker	انكماش
 	Pucker & Bloat…	انكماش وانتفاخ…
 	Pucker Tool	أداة الانكماش
-	Punctuation	علامات الترقيم
 	Punctuation Space	مسافة علامات الترقيم
 	Punjabi	البنجابية
 	Puppet Warp	التواء الدمية
@@ -6581,7 +6279,6 @@ swatch	Purple	بنفسجي
 @msg	QName.prototype.toString needs a QName	تحتاج QName.prototype.toString إلى QName
 	Quality:	الجودة:
 	Quarter Space	ربع مسافة
-	Quick Actions	إجراءات سريعة
 	Quick Pen	القلم السريع
 	Quick Pen Tool	أداة القلم السريع
 	Quick Pen Toolbar	شريط أدوات القلم السريع
@@ -6592,19 +6289,14 @@ swatch	Purple	بنفسجي
 @msg	quotes.{k} must be an opening and a closing quote, e.g. "“”"	يجب أن تكون quotes.{k} علامة اقتباس افتتاحية وعلامة اقتباس ختامية، مثل "“”"
 	Radar Graph	رسم بياني راداري
 	Radar Graph Tool	أداة الرسم البياني الراداري
-	Radial	شعاعي
 gradient-kind	Radial	شعاعي
-	Radial Blur…	ضبابية شعاعية…
 	Radial Dividers:	الفواصل الشعاعية:
 	Radial Glows	التوهجات الشعاعية
-	Radial Gradient	تدرج شعاعي
 	Radial gradient	تدرج شعاعي
 	Radial Repeat	تكرار شعاعي
-	Radius:	نصف القطر:
 	Rainbow	قوس قزح
 	Ramp:	التدرج:
 @msg	Ran {name}	تم تشغيل {name}
-	Random	عشوائي
 	Randomize Colors	توزيع الألوان عشوائيًا
 	Randomize Fill Colors	توزيع ألوان التعبئة عشوائيًا
 	Randomize Fill Colors…	توزيع ألوان التعبئة عشوائيًا…
@@ -6615,14 +6307,12 @@ gradient-kind	Radial	شعاعي
 @msg	range `{s}`: `{part}` runs backwards	النطاق `{s}`: `{part}` معكوس الترتيب
 @msg	range `{s}`: `{t}` is not a number from 1 to {count}	النطاق `{s}`: `{t}` ليس رقمًا من 1 إلى {count}
 @msg	range out of order in character class	نطاق غير مرتب في فئة الأحرف
-	Range:	النطاق:
 	Raster Effects	التأثيرات النقطية
 	Raster File Format:	تنسيق الملف النقطي:
 	Raster Sample Size:	حجم العينة النقطية:
 	Raster Settings	الإعدادات النقطية
 	Raster/Vector Balance:	التوازن بين النقطي والمتجهي:
 @msg	rasterEffectsPpi must be 1–2400 (72 screen, 150 medium, 300 high)	يجب أن تكون قيمة rasterEffectsPpi من 1–2400 (72 للشاشة، 150 متوسطة، 300 عالية)
-	Rasterize	تنقيط
 @msg	rasterize needs at least one page item	تحتاج rasterize إلى عنصر صفحة واحد على الأقل
 @msg	rasterize needs the source art, a page item or a list of them	تحتاج rasterize إلى العمل الفني المصدر أو عنصر صفحة أو قائمة منها
 @msg	rasterize takes at most {MAX_LISTED} objects	تقبل rasterize {MAX_LISTED} كائنًا كحد أقصى
@@ -6632,7 +6322,6 @@ gradient-kind	Radial	شعاعي
 	Rasters	الصور النقطية
 @msg	rating must be a whole number from 0 to {MAX_RATING}	يجب أن تكون قيمة rating عددًا صحيحًا من 0 إلى {MAX_RATING}
 	Rating:	التقييم:
-	Ratio	النسبة
 	Rays	الأشعة
 	Reach:	المدى:
 	Read Action Set File	قراءة ملف مجموعة الإجراءات
@@ -6655,8 +6344,6 @@ gradient-kind	Radial	شعاعي
 	Rearrange Artboards can only change the document where it was opened.	لا يمكن لإعادة ترتيب لوحات العمل تغيير سوى المستند الذي فُتحت فيه.
 	Rearrange…	إعادة ترتيب…
 	Recall Selection	استدعاء التحديد
-	Recent Colors	الألوان الأخيرة
-	Recent Files	الملفات الأخيرة
 	Recent Font 1	الخط الأخير 1
 	Recent Font 10	الخط الأخير 10
 	Recent Font 11	الخط الأخير 11
@@ -6689,7 +6376,6 @@ gradient-kind	Radial	شعاعي
 	Rectangle Cut	قطع مستطيل
 	Rectangle Cut Tool	أداة القطع المستطيل
 	Rectangle Properties:	خصائص المستطيل:
-	Rectangle Tool	أداة المستطيل
 	Rectangle…	مستطيل…
 	Rectangular Grid	شبكة مستطيلة
 	Rectangular Grid Tool	أداة الشبكة المستطيلة
@@ -6734,10 +6420,10 @@ swatch	Red	أحمر
 @msg	RegExp.prototype.{name} was called on a value that is not a RegExp object	تم استدعاء RegExp.prototype.{name} على قيمة ليست كائن RegExp
 	Registered Trademark Symbol	رمز العلامة التجارية المسجلة
 	Registration Marks	علامات التسجيل
+	Registration marks	علامات التسجيل
 @msg	registration must be 0..8	يجب أن تكون قيمة registration من 0..8
 	Registration:	التسجيل:
 @msg	registrationPoint must be a SymbolRegistrationPoint value	يجب أن تكون قيمة registrationPoint من قيم SymbolRegistrationPoint
-	Regular	عادي
 effect	Regular	عادي
 @msg	regular expression flag '{_1}' given twice	تم تحديد علامة التعبير النمطي '{_1}' مرتين
 	Regular expression not closed	التعبير النمطي غير مغلق
@@ -6745,7 +6431,6 @@ effect	Regular	عادي
 	Rejoin Path Pieces	إعادة ربط أجزاء المسار
 @msg	Rejoin Path Pieces: too many paths to rejoin at once	إعادة ربط أجزاء المسار: عدد المسارات المراد ربطها دفعة واحدة كبير جدًا
 	Rejoin Path Pieces…	إعادة ربط أجزاء المسار…
-	Relative Colorimetric	قياس لوني نسبي
 @msg	relativeObject must be a TextRange or a TextFrame	يجب أن تكون قيمة relativeObject من النوع TextRange أو TextFrame
 @msg	relativeObject must be text of the same text frame	يجب أن تكون قيمة relativeObject نصًا من إطار النص نفسه
 	Release	تحرير
@@ -6786,7 +6471,6 @@ effect	Regular	عادي
 	Remember Import Matches	تذكر مطابقات الاستيراد
 	Remove Anchor Points	إزالة نقاط الإرساء
 	Remove Asset	إزالة الأصل
-	Remove Background	إزالة الخلفية
 	Remove Background…	إزالة الخلفية…
 	Remove blank lines between paragraphs	إزالة الأسطر الفارغة بين الفقرات
 	Remove Breaks	إزالة الفواصل
@@ -6814,6 +6498,7 @@ effect	Regular	عادي
 	Remove Selected Assets	إزالة الأصول المحددة
 	Remove Selected Entry	إزالة الإدخال المحدد
 	Remove Strokes	إزالة الحدود
+	Remove the shortcut	إزالة الاختصار
 	Remove Threading	إزالة ربط النص
 	Remove Unused Texts	إزالة النصوص غير المستخدمة
 	Remove {count} Assets	إزالة {count} من الأصول
@@ -6828,13 +6513,11 @@ effect	Regular	عادي
 	Rename Data Set	إعادة تسمية مجموعة البيانات
 	Rename Design	إعادة تسمية التصميم
 	Rename Graphic Style	إعادة تسمية النمط الرسومي
-	Rename Group…	إعادة تسمية المجموعة…
 	Rename Library	إعادة تسمية المكتبة
 	Rename Library Group	إعادة تسمية مجموعة المكتبة
 	Rename Library Item	إعادة تسمية عنصر المكتبة
 	Rename Paragraph Style	إعادة تسمية نمط الفقرة
 	Rename Profile	إعادة تسمية ملف التعريف
-	Rename Style	إعادة تسمية النمط
 	Rename Toolbar	إعادة تسمية شريط الأدوات
 	Rename Variable	إعادة تسمية المتغير
 	Rename View	إعادة تسمية العرض
@@ -6858,7 +6541,6 @@ diagnostics	render	العرض
 	Reorder Appearance Item	إعادة ترتيب عنصر المظهر
 	Reorder Artboards	إعادة ترتيب ألواح التصميم
 @msg	Reordering a path inside a compound path is not available yet	إعادة ترتيب مسار داخل مسار مركب غير متاحة بعد
-	Repeat	تكرار
 	Repeat Options	خيارات التكرار
 	Repeat Pathfinder	تكرار مستكشف المسارات
 	Repeat {name}	تكرار {name}
@@ -6883,15 +6565,13 @@ liquify-kind	repeats	التكرارات
 	Replace with Top Object	الاستبدال بالكائن العلوي
 	Replace with Top Object…	الاستبدال بالكائن العلوي…
 	Replace “{name}”, the file this document was opened from?	هل تريد استبدال «{name}»، الملف الذي فُتح منه هذا المستند؟
-	Replace:	استبدال:
 @msg	replace: select the one object to replace	replace: حدد الكائن الواحد المراد استبداله
 @msg	replace: the object to replace was changed or deleted	replace: تم تغيير الكائن المراد استبداله أو حذفه
 	Replace…	استبدال…
 	Report Results	الإبلاغ عن النتائج
-	Reselect	إعادة التحديد
 	Reset	إعادة تعيين
 	Reset Actions	إعادة تعيين الإجراءات
-	Reset all	إعادة تعيين الكل
+	Reset all	إعادة ضبط الكل
 	Reset all 3D settings to their defaults.	إعادة تعيين كل الإعدادات ثلاثية الأبعاد إلى قيمها الافتراضية.
 	Reset all Revolve settings to their defaults.	إعادة تعيين كل إعدادات الدوران إلى قيمها الافتراضية.
 	Reset All Warning Dialogs	إعادة تعيين كل مربعات حوار التحذير
@@ -6907,7 +6587,6 @@ liquify-kind	repeats	التكرارات
 	Reset Learn Progress	إعادة تعيين تقدم التعلّم
 	Reset OpenType Features	إعادة تعيين ميزات OpenType
 	Reset Panel	إعادة تعيين اللوحة
-	Reset Preferences	إعادة تعيين التفضيلات
 	Reset Profile	إعادة تعيين ملف التعريف
 	Reset Profiles	إعادة تعيين ملفات التعريف
 	Reset progress	إعادة تعيين التقدم
@@ -6918,6 +6597,7 @@ liquify-kind	repeats	التكرارات
 	Reset Text Transform	إعادة تعيين تحويل النص
 	Reset Text Transform and Scale	إعادة تعيين تحويل النص والمقياس
 	Reset to Default	إعادة تعيين إلى الافتراضي
+	Reset to Defaults	إعادة تعيين إلى الافتراضيات
 	Reset to Inverse	إعادة التعيين إلى معكوس
 	Reset to Linear	إعادة التعيين إلى خطي
 	Reset to White, Black	إعادة التعيين إلى الأبيض والأسود
@@ -7032,25 +6712,21 @@ liquify-kind	repeats	التكرارات
 @msg	Revolve visibility requires convex cap sectors	تتطلب رؤية الدوران قطاعات غطاء محدبة
 @msg	Revolve visibility requires finite projected faces	تتطلب رؤية الدوران أوجهًا مُسقَطة منتهية
 	Revolve…	دوران…
-	RGB	RGB
-	RGB Color	ألوان RGB
 	RGB Images	صور RGB
 	RGB Policy:	سياسة RGB:
-	RGB:	RGB:
 	Right Axis	المحور الأيمن
 	Right Indent	المسافة البادئة اليمنى
 	Right Plane	المستوى الأيمن
 	Right to Left	من اليمين إلى اليسار
 	Right-Justified Tab	علامة جدولة بمحاذاة يمنى
 	Right-to-Left Paragraph Direction	اتجاه الفقرة من اليمين إلى اليسار
-	Right:	يمين:
 	Rings	الحلقات
 	Rise…	صعود…
 	Role Swatches	عينات ألوان الأدوار
 	Role Swatches…	عينات ألوان الأدوار…
 	Roman	روماني
 	Roman Baseline	خط الأساس الروماني
-	Roman Hanging Punctuation	علامات الترقيم المعلقة الرومانية
+	Roman Hanging Punctuation	ترقيم لاتيني معلق
 	Roman Italics	مائل روماني
 	Rotate (Classic)…	تدوير (كلاسيكي)…
 	Rotate 180°	تدوير 180°
@@ -7075,12 +6751,11 @@ liquify-kind	repeats	التكرارات
 	Roughness	الخشونة
 	Round	مستديرة
 	Round Corners…	زوايا مستديرة…
+	Rounded	مستدير
 3d	Rounded	مستدير
-	Rounded Rectangle	مستطيل مستدير الزوايا
 	Rounded Rectangle Tool	أداة المستطيل مستدير الزوايا
 	Rounded Rectangle…	مستطيل مستدير الزوايا…
 	Rounding	الاستدارة
-	Roundness:	الاستدارة:
 	Row Size:	حجم الصف:
 @msg	rows and cols must be 1..50	يجب أن تكون rows و cols ضمن 1..50
 @msg	rows and columns must be 1..500	يجب أن تكون الصفوف والأعمدة ضمن 1..500
@@ -7093,7 +6768,6 @@ liquify-kind	repeats	التكرارات
 	Ruler Origin	أصل المسطرة
 @msg	rulerPAR must be from 0.1 to 10	يجب أن تكون rulerPAR من 0.1 إلى 10
 	Rulers	المساطر
-	Rulers & Grids	المساطر والشبكات
 	Run	تشغيل
 	Run on its own when the selection, a document or a layer changes	التشغيل تلقائيًا عند تغيّر التحديد أو مستند أو طبقة
 	Run Plug-in	تشغيل المكون الإضافي
@@ -7101,7 +6775,6 @@ liquify-kind	repeats	التكرارات
 	Run Startup Scripts	تشغيل البرامج النصية لبدء التشغيل
 	Run these commands on the document: {ids}	تشغيل هذه الأوامر على المستند: {ids}
 	Runs code the checker can't read	يشغّل تعليمات برمجية لا يستطيع المدقق قراءتها
-	Russian	الروسية
 	Safe Mode	الوضع الآمن
 @msg	Safe Mode is on: plug-ins don't load or run until VectorCraft starts normally	الوضع الآمن قيد التشغيل: لا يتم تحميل المكونات الإضافية أو تشغيلها حتى يبدأ VectorCraft بشكل عادي
 	Safe Mode…	الوضع الآمن…
@@ -7116,17 +6789,11 @@ liquify-kind	repeats	التكرارات
 	Sanskrit	السنسكريتية
 	Saturate	زيادة التشبع
 	Saturate…	زيادة التشبع…
-	Saturation	التشبع
 	Saturation Jitter	تذبذب التشبع
-	Save a Copy	حفظ نسخة
-	Save a Copy…	حفظ نسخة…
 	Save a Timestamped Copy	حفظ نسخة بطابع زمني
 	Save Actions…	حفظ الإجراءات…
 	Save All Colors	حفظ كل الألوان
 	Save as PDF…	حفظ بصيغة PDF…
-	Save as Template	حفظ كقالب
-	Save as Template…	حفظ كقالب…
-	Save As…	حفظ باسم…
 	Save Brush Library	حفظ مكتبة الفرش
 	Save Brush Library…	حفظ مكتبة الفرش…
 	Save Brushes…	حفظ الفرش…
@@ -7158,15 +6825,12 @@ liquify-kind	repeats	التكرارات
 	Save PDF Preset	حفظ الإعداد المسبق لـ PDF
 	Save Perspective Grid Preset	حفظ الإعداد المسبق لشبكة المنظور
 	Save Preset	حفظ الإعداد المسبق
-	Save Preset…	حفظ الإعداد المسبق…
 	Save Print Preset	حفظ إعداد الطباعة المسبق
 	Save Prominent Colors	حفظ الألوان البارزة
 	Save Proof Setup…	حفظ إعداد المعاينة الطباعية…
 	Save Recovery Data	حفظ بيانات الاسترداد
 	Save Save for Web Preset	حفظ الإعداد المسبق لحفظ للويب
 	Save selected colors as swatches	حفظ الألوان المحددة كعينات ألوان
-	Save Selection	حفظ التحديد
-	Save Selection…	حفظ التحديد…
 	Save Summary…	حفظ الملخص…
 	Save Swatch Library	حفظ مكتبة عينات الألوان
 	Save Swatch Library…	حفظ مكتبة عينات الألوان…
@@ -7250,9 +6914,10 @@ liquify-kind	repeats	التكرارات
 @msg	Saved {_1}	تم حفظ {_1}
 @msg	Saved {name}	تم حفظ {name}
 @msg	Saved {n} files beside {path}	تم حفظ {n} من الملفات بجانب {path}
+	Saved {path}	تم الحفظ في {path}
 @msg	Saved {path}	تم حفظ {path}
 @msg	savedPreset: {e}	savedPreset: {e}
-	Save…	حفظ…
+	Saving	الحفظ
 @msg	scale `{s}`: a factor such as 2x, a width (100w), a height (100h) or a resolution (72ppi)	scale `{s}`: يجب أن يكون معاملًا مثل 2x، أو عرضًا (100w)، أو ارتفاعًا (100h)، أو دقة (72ppi)
 	Scale Artwork with Artboard	تحجيم العمل الفني مع لوح التصميم
 	Scale at Center	تحجيم من المركز
@@ -7285,7 +6950,6 @@ liquify-kind	repeats	التكرارات
 @msg	scaleTypeValue must be {range} with ExportForScreensScaleType.{how}	يجب أن تكون قيمة scaleTypeValue {range} مع ExportForScreensScaleType.{how}
 @msg	scaleX and scaleY must not be 0	يجب ألا تساوي scaleX وscaleY القيمة 0
 	Scale…	تحجيم…
-	Scaling	التحجيم
 	Scaling:	التحجيم:
 	Scallop	تسنن
 liquify-tool	Scallop	تسنن
@@ -7306,9 +6970,7 @@ liquify-tool	Scallop	تسنن
 @msg	scope must be "one", "connected" or "samePaint"	يجب أن تكون قيمة scope "one" أو "connected" أو "samePaint"
 @msg	scope must be selection or all (got {other})	يجب أن تكون قيمة scope إما selection أو all (القيمة المستلمة {other})
 @msg	scope {v} is not each|selected|all|missingInFolder	قيمة scope {v} ليست each|selected|all|missingInFolder
-	Scratch Disks	أقراص التخزين المؤقت
 	Screen	مضاعفة عكسية
-	Screen Mode	وضع الشاشة
 	Screen:	الشاشة:
 	Screens	الشاشات
 @msg	scribble is too long	الخربشة طويلة جدًا
@@ -7550,7 +7212,7 @@ liquify-tool	Scallop	تسنن
 	Select the original artwork to export it, or reopen Text Export Options.	حدد العمل الفني الأصلي لتصديره، أو أعد فتح «خيارات تصدير النص».
 	Select the original blends before applying these options.	حدد عمليات المزج الأصلية قبل تطبيق هذه الخيارات.
 	Select the original image to create the mosaic.	حدد الصورة الأصلية لإنشاء الفسيفساء.
-	Select Tool	اختيار أداة
+	Select Tool	أداة التحديد
 @msg	select two closed paths	حدد مسارين مغلقين
 @msg	select two open path ends, or two open paths, to average and join	حدد طرفين مفتوحين من أطراف المسارات، أو مسارين مفتوحين، لحساب المتوسط والربط
 @msg	select two or more circles to bridge	حدد دائرتين أو أكثر لوصلها بجسور
@@ -7569,7 +7231,6 @@ liquify-tool	Scallop	تسنن
 @msg	select type on a path	حدد نصًا على مسار
 @msg	select type on a path or area type	حدد نصًا على مسار أو نص مساحة
 	Select Unused	تحديد غير المستخدم
-	Select:	التحديد:
 	Selected Artboards: {n}	ألواح التصميم المحددة: {n}
 	Selected Artwork	العمل الفني المحدد
 	Selected Brushes Only	الفرش المحددة فقط
@@ -7589,12 +7250,9 @@ liquify-tool	Scallop	تسنن
 @msg	selection has no bounds	ليس للتحديد حدود إحاطة
 	Selection Only	التحديد فقط
 	Selection Size in Units	حجم التحديد بالوحدات
-	Selection Tool	أداة التحديد
 	Selection Tools	أدوات التحديد
 @msg	selection: give an item of this list, its index or null	selection: قدّم عنصرًا من هذه القائمة أو فهرسه أو null
-	Selective	انتقائي
 @msg	selectTool needs a tool name, as a string	يحتاج selectTool إلى اسم أداة، كسلسلة نصية
-	Send Backward	إرسال للخلف
 	Send PDF directly (bypass driver)	إرسال PDF مباشرة (تجاوز برنامج التشغيل)
 	Send to Back	إرسال إلى المؤخرة
 	Send to Current Layer	إرسال إلى الطبقة الحالية
@@ -7610,7 +7268,6 @@ liquify-tool	Scallop	تسنن
 	Set Anchor	تعيين نقطة الإرساء
 	Set Anchors	تعيين نقاط الإرساء
 	Set As Base Color	تعيين كلون أساسي
-	Set as Default	تعيين كافتراضي
 	Set Bounds	تعيين حدود الإحاطة
 	Set Corners	تعيين الزوايا
 	Set Corners…	تعيين الزوايا…
@@ -7634,7 +7291,6 @@ liquify-tool	Scallop	تسنن
 	Set the selected color to the current color	تعيين اللون المحدد إلى اللون الحالي
 	Set Zoom	تعيين التكبير/التصغير
 	Set {n}	المجموعة {n}
-	Set:	المجموعة:
 @msg	setBooleanPreference needs true or false	يحتاج setBooleanPreference إلى true أو false
 @msg	setEntirePath needs an array of [x, y] points	يحتاج setEntirePath إلى صفيفة من نقاط [x, y]
 @msg	setEntirePath takes at most {MAX_POINTS} points	يقبل setEntirePath {MAX_POINTS} نقطة على الأكثر
@@ -7643,7 +7299,6 @@ liquify-tool	Scallop	تسنن
 @msg	setStringPreference needs a string	يحتاج setStringPreference إلى سلسلة نصية
 @msg	settings is an object of document.exportForScreens params	settings كائن من معاملات document.exportForScreens
 @msg	settings must be an object	يجب أن تكون settings كائنًا
-	Settings…	إعدادات…
 	Shade Artwork	تظليل العمل الفني
 	Shading	التظليل
 	Shading Color	لون التظليل
@@ -7659,18 +7314,15 @@ liquify-tool	Scallop	تسنن
 	Shape Builder Tool	أداة منشئ الأشكال
 @msg	Shape Builder: no region under the pointer	منشئ الأشكال: لا توجد منطقة أسفل المؤشر
 @msg	Shape Builder: select paths or compound paths	منشئ الأشكال: حدد مسارات أو مسارات مركبة
-	Shape Effects	تأثيرات الشكل
 	Shape Mode	وضع الشكل
 	Shape Mode Buttons Make Compound Shapes	أزرار وضع الشكل تُنشئ أشكالًا مركبة
 	Shape Modes:	أوضاع الشكل:
 	Shape Properties	خصائص الشكل
 	Shape Properties:	خصائص الشكل:
 	Shape widgets	عناصر الشكل
-	Shape:	الشكل:
 	Shaper	Shaper
 @msg	Shaper needs 1–64 source paths	يحتاج Shaper إلى 1–64 من المسارات المصدر
 	Shaper Tool	أداة Shaper
-	Shapes	الأشكال
 	Shapes past the first 2,048, or more than 16 groups deep, were not compared.	لم تتم مقارنة الأشكال التي تتجاوز أول 2,048 شكلًا، أو المتداخلة بعمق يزيد على 16 مجموعة.
 	Shared Edge Merge Tool	أداة دمج الحواف المشتركة
 	Shared Edges	الحواف المشتركة
@@ -7683,14 +7335,11 @@ antiAlias	Sharp	حاد
 	Shear…	قص مائل…
 	Shell Lower…	الصدفة السفلية…
 	Shell Upper…	الصدفة العلوية…
-	Shift	Shift
 	Shift to Color…	إزاحة إلى اللون…
 	Shift:	إزاحة:
 	Shifts the tints of global and spot colors; other colors stay.	يُزيح درجات الصبغة للألوان العامة والموضعية؛ وتبقى الألوان الأخرى كما هي.
 	Short	قصير
 	Short hands-on tutorials for the essential tools, grouped by skill. Choose a skill to see its tutorials.	دروس تطبيقية قصيرة للأدوات الأساسية، مجمعة حسب المهارة. اختر مهارة لرؤية دروسها.
-	Short Lines	خطوط قصيرة
-	Short Strokes	ضربات قصيرة
 @msg	shortcut for `{k}` must be a string	يجب أن يكون اختصار `{k}` سلسلة نصية
 @msg	show `{show}`: all, missing, modified or embedded	show `{show}`: all أو missing أو modified أو embedded
 	Show Active Plane Widget	إظهار عنصر المستوى النشط
@@ -7725,7 +7374,6 @@ antiAlias	Sharp	حاد
 	Show Fill	إظهار التعبئة
 	Show Font Names in English	إظهار أسماء الخطوط بالإنجليزية
 	Show Gradient Annotator	إظهار مُعلِّم التدرج
-	Show Grid	إظهار الشبكة
 	Show Guides	إظهار خطوط الإرشاد
 	Show handles when multiple anchors are selected	إظهار المقابض عند تحديد عدة نقاط إرساء
 	Show Harmony	إظهار التناغم
@@ -7734,7 +7382,6 @@ antiAlias	Sharp	حاد
 	Show Hidden Panels at Edge	إظهار اللوحات المخفية عند الحافة
 	Show Images in Outline Mode	إظهار الصور في وضع المخطط التفصيلي
 	Show in Browser	إظهار في المتصفح
-	Show in Folder	إظهار في المجلد
 	Show Indic Options	إظهار خيارات اللغات الهندية
 	Show Issue	إظهار المشكلة
 	Show its progress, see Cancel and write log lines	إظهار تقدمه ورؤية «إلغاء» وكتابة أسطر في السجل
@@ -7744,7 +7391,6 @@ antiAlias	Sharp	حاد
 	Show Link Info	إظهار معلومات الارتباط
 	Show List View	إظهار عرض القائمة
 	Show Live Paint Gaps	إظهار فجوات الطلاء الحي
-	Show Mesh	إظهار الشبكة
 	Show Message	إظهار الرسالة
 	Show Missing Links	إظهار الارتباطات المفقودة
 @msg	show must be true or false	يجب أن تكون قيمة show هي true أو false
@@ -7762,7 +7408,6 @@ antiAlias	Sharp	حاد
 	Show Plate	إظهار اللوح
 	Show Presets	إظهار الإعدادات المسبقة
 	Show Print Tiling	إظهار تجانب الطباعة
-	Show Rulers	إظهار المساطر
 	Show Sample	إظهار العينة
 	Show samples on white	إظهار العينات على الأبيض
 	Show saturation and hue on wheel	إظهار التشبع ودرجة اللون على العجلة
@@ -7784,7 +7429,6 @@ antiAlias	Sharp	حاد
 	Show Tool Cards	إظهار بطاقات الأدوات
 	Show Tool Group Labels	إظهار تسميات مجموعات الأدوات
 	Show Tool Location	إظهار موقع الأداة
-	Show Tool Tips	إظهار تلميحات الأدوات
 	Show Toolbar	إظهار شريط الأدوات
 	Show Transparency Grid	إظهار شبكة الشفافية
 	Show Tutorial	إظهار البرنامج التعليمي
@@ -7820,9 +7464,7 @@ antiAlias	Sharp	حاد
 	Side Length	طول الضلع
 	Side Tile	تجانب الجانب
 	Sides	الأضلاع
-	Sides:	الأضلاع:
 	Simple	بسيط
-	Simplify	تبسيط
 	Simplify Anchors (Keep Shape)	تبسيط نقاط الإرساء (الحفاظ على الشكل)
 	Simplify Anchors (Keep Shape)…	تبسيط نقاط الإرساء (الحفاظ على الشكل)…
 @msg	Simplify Anchors: the paths have too many anchors to simplify at once	تبسيط نقاط الإرساء: تحتوي المسارات على عدد كبير جدًا من نقاط الإرساء لتبسيطها دفعة واحدة
@@ -7846,12 +7488,9 @@ antiAlias	Sharp	حاد
 @msg	size must be from 0.1 to 1296 points	يجب أن تكون قيمة size من 0.1 إلى 1296 نقطة
 	Size Tile to Art	تحجيم المربع المتجانب ليلائم العمل الفني
 	Size/Leading	الحجم/تباعد الأسطر
-	Size:	الحجم:
 	Size: {size}  Tracking: {tracking}	الحجم: {size}  تباعد الأحرف: {tracking}
 @msg	sizeMode is {MODES}, not `{other}`	قيمة sizeMode هي {MODES}، وليس `{other}`
 @msg	sizeMode is {MODES}, not {other}	قيمة sizeMode هي {MODES}، وليس {other}
-	Sketch	رسم تخطيطي
-	Skew	إمالة
 	Skew:	إمالة:
 	Skill Icons	أيقونات المهارات
 	Skills	المهارات
@@ -7860,23 +7499,17 @@ antiAlias	Sharp	حاد
 	Skip Objects with Spot Colors	تخطي الكائنات ذات الألوان الموضعية
 	Skip Spaces	تخطي المسافات
 	Sky Gradients	تدرجات السماء
-	Slice	شريحة
-	Slice Options	خيارات الشريحة
-	Slice Options…	خيارات الشريحة…
+	Slash	شرطة مائلة
 	Slice Selection Tool	أداة تحديد الشريحة
-	Slice Tool	أداة الشريحة
 @msg	slice {number} has no finite bounds and can't be written to PSD	لا تملك الشريحة {number} حدودًا محدودة ولا يمكن كتابتها إلى PSD
-	Slices	الشرائح
 	Slide Anchor Along Path	تحريك نقطة الإرساء على طول المسار
 	Sliding	انزلاق
 	Slope:	الميل:
 	slowest: {commands}	الأبطأ: {commands}
-	Small	صغير
-	Small Caps	أحرف استهلالية صغيرة
 	Small Caps:	أحرف استهلالية صغيرة:
+	Small Thumbnails	صور مصغرة صغيرة
 @msg	smallCaps must be true or false	يجب أن تكون قيمة smallCaps true أو false
 	Smaller ↔ Larger	أصغر ↔ أكبر
-	Smart Blur…	ضبابية ذكية…
 	Smart Guides	خطوط الإرشاد الذكية
 	Smart Guides (View → Smart Guides)	خطوط الإرشاد الذكية (عرض → خطوط الإرشاد الذكية)
 	Smart Pen	القلم الذكي
@@ -7906,15 +7539,13 @@ antiAlias	Sharp	حاد
 	Snap Tolerance:	تفاوت المحاذاة:
 	Snap When Smart Guides Are Off	المحاذاة عند إيقاف خطوط الإرشاد الذكية
 	Snap Where the Arc Continues a Path	المحاذاة حيث يكمل القوس مسارًا
-	Snapping	المحاذاة
+	Snapping	الانجذاب
 	Snapping Tolerance	تفاوت المحاذاة
-	Soft	ناعم
 effect	Soft	ناعم
 	Soft Blur	ضبابية ناعمة
 	Soft Light	ضوء خافت
 	Soft Mix	مزج ناعم
 	Soft Shadow	ظل ناعم
-	Softness	النعومة
 	Solid	مصمت
 3d	Solid	مصمت
 	Some affected artwork could not be selected. Unlock it or its artboard, or leave isolation mode, then try again.	تعذّر تحديد بعض العمل الفني المتأثر. ألغِ قفله أو قفل لوح التصميم الخاص به، أو اخرج من وضع العزل، ثم حاول مرة أخرى.
@@ -7929,7 +7560,6 @@ effect	Soft	ناعم
 	Sort Objects…	فرز الكائنات…
 	Sort Swatches	فرز عينات الألوان
 	Sort Variables	فرز المتغيرات
-	Source code on GitHub	الشيفرة المصدرية على GitHub
 	Source Image	الصورة المصدر
 @msg	source must be the id of a Shaper Group's original shape	يجب أن تكون قيمة source معرّف الشكل الأصلي لمجموعة Shaper
 @msg	source paths are too large for Shaper	المسارات المصدر كبيرة جدًا على Shaper
@@ -7937,16 +7567,12 @@ effect	Soft	ناعم
 3d	Space	تباعد
 	Space After Paragraph	المسافة بعد الفقرة
 	Space Before Paragraph	المسافة قبل الفقرة
-	Spaces	المسافات
-	Spacing	التباعد
 	Spacing Guides	خطوط إرشاد التباعد
-	Spacing:	التباعد:
 @msg	span must be "object" or "selection", got {v}	يجب أن تكون قيمة span "object" أو "selection"، والقيمة المعطاة {v}
 @msg	span: "selection" places a `gradient`, not a swatch	span: "selection" يضع `gradient`، وليس عينة لون
 @msg	span: "selection" places a gradient: give `gradient`	span: "selection" يضع تدرجًا: أدخل `gradient`
 @msg	span: "selection" places a linear, radial, conic or diamond gradient, not a freeform one	span: "selection" يضع تدرجًا خطيًا أو شعاعيًا أو مخروطيًا أو ماسيًا، وليس تدرجًا حر الشكل
 @msg	span: "selection" places the gradient itself: leave out `start` and `end` (they already place it in document coordinates)	span: "selection" يضع التدرج نفسه: احذف `start` و`end` (فهما يضعانه بالفعل في إحداثيات المستند)
-	Spanish	الإسبانية
 	Sparkle	بريق
 	Spatter…	رذاذ…
 	Specify:	تحديد:
@@ -7974,7 +7600,6 @@ effect	Soft	ناعم
 	Sponge	إسفنجة
 	Sponge…	إسفنجة…
 	spot	موضعي
-	Spot Color	لون موضعي
 	Spot Colors	الألوان الموضعية
 	Spot Colors…	الألوان الموضعية…
 	Spot Ink Names	أسماء الأحبار الموضعية
@@ -8008,7 +7633,6 @@ effect	Soft	ناعم
 @msg	Stale {_1}	{_1} لم يعد صالحًا
 	Stamp…	ختم…
 	Standard Every-line Composer	مُنضِّد كل الأسطر القياسي
-	Standard Ligatures	حروف مركبة قياسية
 	Standard Single-line Composer	مُنضِّد السطر الواحد القياسي
 	Standard Vertical Roman Alignment	المحاذاة القياسية للأحرف اللاتينية الرأسية
 	standing alone	منفردًا
@@ -8017,7 +7641,6 @@ effect	Soft	ناعم
 	Start	البداية
 @msg	start	البداية
 	Start arrowhead	رأس السهم في البداية
-	Start at:	البدء عند:
 	Start Global Edit	بدء التحرير العام
 	Start in Safe Mode	البدء في الوضع الآمن
 	Start Lists From Typed Markers	بدء القوائم من العلامات المكتوبة
@@ -8046,7 +7669,6 @@ effect	Soft	ناعم
 @msg	steps must be 1..{MAX_STEPS}	يجب أن تكون قيمة steps ضمن 1..{MAX_STEPS}
 	Steps:	الخطوات:
 	Stipple	تنقيط
-	Stop	إيقاف
 	Stop Editing Opacity Mask	إيقاف تحرير قناع العتامة
 @msg	stop editing the opacity mask first	أوقف تحرير قناع العتامة أولًا
 	Stop Global Edit	إيقاف التحرير العام
@@ -8065,7 +7687,6 @@ effect	Soft	ناعم
 	Straight Line	خط مستقيم
 	Straight or Curved Segment	مقطع مستقيم أو منحنٍ
 	Stray Points	النقاط الشاردة
-	Strength	القوة
 	Stretch Between Guides	تمديد بين خطوط الإرشاد
 	Stretch to fit	تمديد للملاءمة
 	Stretch to Fit Stroke Length	تمديد لملاءمة طول الحد
@@ -8075,15 +7696,13 @@ effect	Soft	ناعم
 @msg	String.prototype[Symbol.iterator] was called on null or undefined	استُدعيت String.prototype[Symbol.iterator] على null أو undefined
 	Stroke	الحد
 @msg	stroke cannot be set on a symbol instance	لا يمكن تعيين الحد على مثيل رمز
-	Stroke Color	لون الحد
-	Stroke Options	خيارات الحدود
 	Stroke options	خيارات الحدود
 	Stroke Tint	درجة لون الحد
 	Stroke Weight	سمك الحد
 	Stroke Weight Down	إنقاص سمك الحد
 	Stroke Weight Up	زيادة سمك الحد
 	Stroke When Editable	إضافة حد عندما يكون قابلًا للتحرير
-	Stroke:	حدود:
+	Stroke Width	سماكة الحد
 @msg	strokeCap must be a StrokeCap value	يجب أن تكون قيمة strokeCap من قيم StrokeCap
 @msg	strokeDashOffset must be from -1000000 to 1000000 points	يجب أن تكون قيمة strokeDashOffset من -1000000 إلى 1000000 نقطة
 @msg	strokeDashOffset needs strokeDashes first	تحتاج strokeDashOffset إلى strokeDashes أولًا
@@ -8100,14 +7719,11 @@ effect	Soft	ناعم
 @msg	style must be "pencil" or "brush"	يجب أن تكون قيمة style "pencil" أو "brush"
 @msg	style must be a string	يجب أن تكون قيمة style سلسلة نصية
 	Style Name:	اسم النمط:
-	Style:	النمط:
-	Styles	الأنماط
 	Styling:	التنسيق:
 	Stylistic	أسلوبي
 	Stylistic Alternates	بدائل أسلوبية
 	Stylistic Sets	مجموعات أسلوبية
 	Stylize	تنميط
-	Subdivisions	التقسيمات الفرعية
 @msg	subpath {si} is not an open subpath	المسار الفرعي {si} ليس مسارًا فرعيًا مفتوحًا
 @msg	subpaths required when joining the same path	المسارات الفرعية مطلوبة عند ضم المسار نفسه
 	Subscript	منخفض
@@ -8118,7 +7734,6 @@ effect	Soft	ناعم
 	Sumi-e…	سومي-إي…
 @msg	super() needs new.target	يحتاج super() إلى new.target
 @msg	super() was already called	تم استدعاء super() بالفعل
-	Superscript	نص مرتفع
 	Superscript Position:	موضع النص المرتفع:
 	Superscript Size:	حجم النص المرتفع:
 	Surface	السطح
@@ -8149,7 +7764,6 @@ file-filter	Swatch libraries	مكتبات عينات الألوان
 	Swatch Strip	شريط عينات الألوان
 	Swatch:	عينة اللون:
 @msg	swatchConflict must be "merge" or "add", not {v}	يجب أن تكون قيمة swatchConflict "merge" أو "add"، وليس {v}
-	Swatches	عينات الألوان
 	Swedish	السويدية
 @msg	switch back to the document where this style was opened	عد إلى المستند الذي فُتح فيه هذا النمط
 	Switch back to the document where you clicked to draw the shape	عد إلى المستند الذي نقرت فيه لرسم الشكل
@@ -8159,7 +7773,6 @@ file-filter	Swatch libraries	مكتبات عينات الألوان
 	Switch Units	تبديل الوحدات
 	Switch x/y	تبديل x/y
 @msg	Switch x/y is for scatter graphs	«تبديل x/y» مخصص للرسوم البيانية المبعثرة
-	Symbol	رمز
 	Symbol Instance	مثيل رمز
 	Symbol Instance Appearance	مظهر مثيل الرمز
 	Symbol Libraries	مكتبات الرموز
@@ -8191,7 +7804,6 @@ file-filter	Swatch libraries	مكتبات عينات الألوان
 @msg	Symbol.prototype.{name} was called on a value that is not a Symbol	استُدعي Symbol.prototype.{name} على قيمة ليست Symbol
 	Symbolism Tool	أداة الرموز
 	Symbolism Tools Options	خيارات أدوات الرموز
-	Symbols	الرموز
 liquify-kind	symbols	الرموز
 @msg	symbols.add needs the source art	يحتاج symbols.add إلى الرسم المصدر
 	Syntax newer than ES3	صياغة أحدث من ES3
@@ -8205,6 +7817,7 @@ liquify-kind	symbols	الرموز
 @msg	table budget (the module defines {count} tables, the largest with {largest} elements; limit {MAX_TABLES} tables of {MAX_TABLE_ELEMENTS} elements)	ميزانية الجداول (تعرّف الوحدة {count} من الجداول، أكبرها يضم {largest} عنصرًا؛ الحد {MAX_TABLES} جدول من {MAX_TABLE_ELEMENTS} عنصر)
 @msg	table must be true or false	يجب أن تكون قيمة table true أو false
 	Tabs	علامات الجدولة
+	Tag	العلامة
 @msg	takes one name	يأخذ اسمًا واحدًا
 	Tamil	التاميلية
 digits	Tamil	التاميلية
@@ -8212,10 +7825,8 @@ digits	Tamil	التاميلية
 	Tangent Circle Tool	أداة الدائرة المماسة
 	Tangent Circle…	دائرة مماسة…
 	Tangents:	المماسات:
-	Taper	التناقص التدريجي
 @msg	Targa depth {_1}: 16, 24 or 32 bits per pixel	عمق Targa {_1}: 16 أو 24 أو 32 بت لكل بكسل
 @msg	Targa encoding failed: the pixel buffer doesn't match the image size	فشل ترميز Targa: لا يطابق مخزن البكسلات حجم الصورة
-	Target	الهدف
 	Target appearance: not targeted, additional appearance or transparency	مظهر الهدف: غير مستهدف، مظهر إضافي أو شفافية
 	Target appearance: not targeted, basic appearance	مظهر الهدف: غير مستهدف، مظهر أساسي
 	Target appearance: targeted, additional appearance or transparency	مظهر الهدف: مستهدف، مظهر إضافي أو شفافية
@@ -8223,7 +7834,6 @@ digits	Tamil	التاميلية
 	Target Contents	محتويات الهدف
 @msg	target text transform is collapsed or unrepresentable	تحويل النص الهدف منهار أو لا يمكن تمثيله
 	Target {row}	الهدف {row}
-	Target:	الهدف:
 	Targets:	الأهداف:
 	Tate-chu-yoko Left/Right	تاتي-تشو-يوكو يسار/يمين
 	Tate-chu-yoko Settings	إعدادات تاتي-تشو-يوكو
@@ -8233,7 +7843,6 @@ digits	Tamil	التاميلية
 	Tech Circuit	دارة تقنية
 	Telugu	التيلوغوية
 digits	Telugu	التيلوغوية
-	Temperature	درجة الحرارة
 	Temperature/Tint…	درجة الحرارة/الصبغة…
 	Template	قالب
 	Template literal not closed	قالب السلسلة الحرفي غير مغلق
@@ -8260,19 +7869,18 @@ file-filter	Templates	القوالب
 @msg	Text Wrap: select a wrap object	التفاف النص: حدد كائن التفاف
 @msg	text.replaceSpaces must be a whole number from 2 to 100	يجب أن تكون قيمة text.replaceSpaces عددًا صحيحًا من 2 إلى 100
 @msg	text.{key} `{v}`: use "{_1}" or "{_2}"	text.{key} `{v}`: استخدم "{_1}" أو "{_2}"
-	Text:	النص:
 @msg	textAs is not a text choice	textAs ليس خيارًا نصيًا
 @msg	textFont must be a TextFont	يجب أن يكون textFont من النوع TextFont
 @msg	textFont: the font has no glyph for {kept} {noun} font because Missing Glyph Protection is on	textFont: لا يحتوي الخط على رموز حرفية لـ {kept} {noun}، فبقي الخط السابق لأن «حماية الرموز الحرفية المفقودة» مفعّلة
 @msg	textFont: {w}	textFont: {w}
 @msg	TextFrames: path positions are not available yet	TextFrames: مواضع المسارات غير متاحة بعد
 @msg	textPath must be a PathItem	يجب أن يكون textPath من النوع PathItem
-	Texture	الملمس
 @msg	texture too large	النسيج كبير جدًا
 @msg	textureImage: give {{path}} or {{name, dataBase64}} of an image file, or a texture as effect.list gives it	textureImage: أعطِ {{path}} أو {{name, dataBase64}} لملف صورة، أو نسيجًا كما يعطيه effect.list
 @msg	textureImage: {e}	textureImage: {e}
 	Textures	الأنسجة
 	Texturizer…	إضافة نسيج…
+	Thai	التايلاندية
 @msg	that anchor can't slide: an end of an open path has nowhere to go	لا يمكن انزلاق نقطة الإرساء هذه: لا مكان تذهب إليه نهاية مسار مفتوح
 @msg	that document is no longer open	لم يعد ذلك المستند مفتوحًا
 	That history state is no longer available.	لم تعد حالة السجل تلك متاحة.
@@ -9173,7 +8781,6 @@ file-filter	Templates	القوالب
 @msg	three shapes set the radius themselves: leave `radius` out	تعيّن ثلاثة أشكال نصف القطر بنفسها: احذف `radius`
 	Three-Point Arc	قوس بثلاث نقاط
 	Three-Point Arc Tool	أداة القوس بثلاث نقاط
-	Threshold	العتبة
 @msg	through applies to scope "connected"	ينطبق through على النطاق "connected"
 @msg	through must be an array of at most 4096 edge ids	يجب أن يكون through صفيفة تضم 4096 معرّف حافة على الأكثر
 @msg	through: {id} is not an edge of {g}, or is given twice	through: {id} ليس حافة في {g}، أو مُعطى مرتين
@@ -9187,7 +8794,6 @@ file-filter	Templates	القوالب
 	Tick Width or Height.	ضع علامة على العرض أو الارتفاع.
 @msg	TIFF colour profile: {e}	ملف تعريف ألوان TIFF: {e}
 @msg	TIFF encoding failed: the pixel buffer doesn't match the image size	فشل ترميز TIFF: لا يطابق مخزن البكسلات المؤقت حجم الصورة
-	Tile	تجانب
 	Tile All Horizontally	تجانب الكل أفقيًا
 	Tile All Vertically	تجانب الكل عموديًا
 	Tile Edge Color	لون حافة المربع المتجانب
@@ -9202,7 +8808,6 @@ file-filter	Templates	القوالب
 @msg	tiling	التجانب
 @msg	time budget	الميزانية الزمنية
 	time unavailable	الوقت غير متاح
-	Tint	صبغة
 @msg	tintReduction must be from 0 to 100 %	يجب أن تكون قيمة tintReduction من 0 إلى 100 %
 	Tints	الدرجات الفاتحة
 	Tints and Shades	الدرجات الفاتحة والداكنة
@@ -9225,10 +8830,8 @@ file-filter	Templates	القوالب
 	Toggle RGB Percent	تبديل نسبة RGB المئوية
 	Toggle Selection	تبديل التحديد
 @msg	toISOString is not a function	toISOString ليست دالة
-	Tolerance	التفاوت
 @msg	tolerance must be 0 or more	يجب أن تكون قيمة tolerance 0 أو أكثر
 @msg	tolerance must be a number from 0 to 0.05	يجب أن تكون قيمة tolerance رقمًا من 0 إلى 0.05
-	Tolerance:	التفاوت:
 	Tone 1	الدرجة المعتدلة 1
 	Tone 2	الدرجة المعتدلة 2
 	Tone 3	الدرجة المعتدلة 3
@@ -9278,16 +8881,12 @@ file-filter	Templates	القوالب
 	Toolbar: Reset	شريط الأدوات: إعادة تعيين
 	Toolbar: Show Controls	شريط الأدوات: إظهار عناصر التحكم
 	Toolbar: Single/Double Column	شريط الأدوات: عمود مفرد/مزدوج
-	Toolbars	أشرطة الأدوات
-	Top Left	أعلى اليسار
 	Top Left Corner	الزاوية العلوية اليسرى
-	Top Right	أعلى اليمين
 	Top Right Corner	الزاوية العلوية اليمنى
 @msg	top scope out of range	النطاق العلوي خارج الحدود
 	Top to Bottom	من الأعلى إلى الأسفل
 	Top-Justified Tab	علامة جدولة بمحاذاة علوية
 	Top-to-Top Leading	تباعد الأسطر من أعلى إلى أعلى
-	Top:	أعلى:
 @msg	toPrecision() argument must be between 1 and 21	يجب أن تكون وسيطة toPrecision() بين 1 و21
 	Torn Edges	حواف ممزقة
 	Torn Edges…	حواف ممزقة…
@@ -9302,7 +8901,6 @@ file-filter	Templates	القوالب
 @msg	toSource: the value is nested too deep	toSource: القيمة متداخلة بعمق كبير جدًا
 @msg	toString is not a function	toString ليست دالة
 	Total Width	العرض الكلي
-	Total:	الإجمالي:
 	Touch	لمس
 	Touch Type	كتابة باللمس
 	Touch Type Tool	أداة الكتابة باللمس
@@ -9336,7 +8934,6 @@ file-filter	Tracing presets	الإعدادات المسبقة للتتبع
 	Trackpad Gesture to Rotate View	إيماءة لوحة اللمس لتدوير العرض
 	Trademark Symbol	رمز العلامة التجارية
 	Trailing Zeros	الأصفار اللاحقة
-	Transform	تحويل
 	Transform Again	تحويل مرة أخرى
 	Transform Both	تحويل كليهما
 	Transform Each	تحويل كلٍّ على حدة
@@ -9360,7 +8957,6 @@ file-filter	Tracing presets	الإعدادات المسبقة للتتبع
 	Transparency Info	معلومات الشفافية
 	Transparency is flattened with the preset. Type is written as outlines; gradients as bands of colour.	تُسطَّح الشفافية باستخدام الإعداد المسبق. يُكتب النص كمخططات؛ وتُكتب التدرجات كشرائط من الألوان.
 	Transparency is flattened with the preset. Type is written as outlines; gradients stay smooth.	تُسطَّح الشفافية باستخدام الإعداد المسبق. يُكتب النص كمخططات؛ وتبقى التدرجات سلسة.
-	Transparent	شفاف
 	Transparent Background	خلفية شفافة
 	Transparent Images:	الصور الشفافة:
 	Transparent, or overlaps transparent objects: check its separations	شفاف، أو يتداخل مع كائنات شفافة: تحقق من فواصله اللونية
@@ -9370,14 +8966,13 @@ file-filter	Tracing presets	الإعدادات المسبقة للتتبع
 @msg	Trap: more than {_1} pairs of objects lie close enough to trap, or too many objects share a horizontal range; trap fewer objects at a time	التراكب: يوجد أكثر من {_1} زوج من الكائنات متقاربة بما يكفي للتراكب، أو تشترك كائنات كثيرة جدًا في نطاق أفقي واحد؛ طبّق التراكب على عدد أقل من الكائنات في كل مرة
 @msg	Trap: no edges of different colours meet among the selected objects	التراكب: لا تلتقي حواف بألوان مختلفة بين الكائنات المحددة
 @msg	Trap: select two or more objects filled with solid colours	التراكب: حدد كائنين أو أكثر معبأين بألوان خالصة
-	Trap…	حصر الألوان…
-	Triangle	مثلث
 	Trim	قص الحواف
 	Trim at Crossings	القص عند التقاطعات
 	Trim at Crossings Tool	أداة القص عند التقاطعات
 @msg	trim keeps the image's pixels as they are: leave out ppi	يحتفظ trim ببكسلات الصورة كما هي: احذف ppi
 	Trim Mark Weight:	سُمك علامات القص:
 	Trim Marks	علامات القص
+	Trim marks	علامات القص
 	Trim View	عرض القص
 @msg	Trim View hides the guides and the grid; turn it off first	يُخفي «عرض القص» خطوط التوجيه والشبكة؛ أوقف تشغيله أولًا
 	Tritanopia	عمى اللون الأزرق
@@ -9394,11 +8989,9 @@ file-filter	Tracing presets	الإعدادات المسبقة للتتبع
 	Turn the Contour into plain paths	تحويل المحيط إلى مسارات عادية
 @msg	tutorial `{id}` has no practice sample	البرنامج التعليمي `{id}` لا يحتوي على عينة للتدريب
 	Tweak…	تعديل طفيف…
-	Twirl	دوامة
 liquify-tool	Twirl	دوامة
 	Twirl Rate:	معدل الدوامة:
 	Twirl Tool	أداة الدوامة
-	Twist	لف
 	Twist…	لف…
 @msg	two character sets are named `{name}`	توجد مجموعتا أحرف باسم `{name}`
 @msg	two composite fonts are named `{_1}`	يوجد خطان مركبان باسم `{_1}`
@@ -9440,15 +9033,12 @@ liquify-kind	type	نص
 	Type Tool	أداة النص
 	Type Tools	أدوات النص
 	Type your text to preview	اكتب النص لمعاينته
-	Type:	النوع:
 @msg	TypedArray cannot be called or constructed; use a typed array constructor such as Uint8Array	لا يمكن استدعاء TypedArray أو إنشاؤه؛ استخدم دالة إنشاء صفيفة محددة النوع مثل Uint8Array
 @msg	TypedArray.from must be called on a typed array constructor	يجب استدعاء TypedArray.from على دالة إنشاء صفيفة محددة النوع
 @msg	TypedArray.of must be called on a typed array constructor	يجب استدعاء TypedArray.of على دالة إنشاء صفيفة محددة النوع
 @msg	TypedArray.prototype.{name} was called on a value that is not a typed array	تم استدعاء TypedArray.prototype.{name} على قيمة ليست صفيفة محددة النوع
 @msg	TypedArray.{name} constructor returned a typed array that is too short	أعادت دالة الإنشاء TypedArray.{name} صفيفة محددة النوع أقصر من اللازم
 @msg	TypedArray.{name} must be called on a typed array constructor	يجب استدعاء TypedArray.{name} على دالة إنشاء صفيفة محددة النوع
-	Type…	النص…
-	Typing	الكتابة
 @msg	typing in progress isn't in what the plug-in was given: nothing was changed	الكتابة الجارية ليست ضمن ما تلقاه المكون الإضافي: لم يتم تغيير أي شيء
 	Typography	فن الطباعة
 diagnostics	ui	واجهة المستخدم
@@ -9469,7 +9059,6 @@ diagnostics	ui	واجهة المستخدم
 @msg	unexpected resources	موارد غير متوقعة
 	Ungroup Color Group	فك تجميع مجموعة الألوان
 	Unicode	Unicode
-	Uniform	منتظم
 @msg	Uniform stays first in the Profile list	يبقى Uniform أولًا في قائمة ملفات التعريف
 	Uniformly Scaled	تحجيم منتظم
 	Unit	الوحدة
@@ -9654,7 +9243,6 @@ variable-kind	Unknown	غير معروف
 @msg	unsupported: {0}	غير مدعوم: {0}
 @msg	unterminated character class	فئة أحرف غير مغلقة
 @msg	unterminated group	مجموعة غير مغلقة
-	Untitled	بدون عنوان
 	Up/Down:	أعلى/أسفل:
 	Update Changed Links	تحديث الارتباطات المتغيرة
 	Update check is not supported in the web browser.	التحقق من التحديثات غير مدعوم في متصفح الويب.
@@ -9666,7 +9254,6 @@ variable-kind	Unknown	غير معروف
 	Update Selection	تحديث التحديد
 	Update While Dragging	التحديث أثناء السحب
 @msg	update: this is not a ScriptUI window or container	update: هذه ليست نافذة ScriptUI أو حاوية
-	UPPERCASE	أحرف كبيرة
 	Urdu	الأردية
 	URL:	عنوان URL:
 	Use 	استخدام 
@@ -9674,7 +9261,6 @@ variable-kind	Unknown	غير معروف
 	Use at most 255 characters for the layer name.	استخدم 255 حرفًا على الأكثر لاسم الطبقة.
 	Use Black Point Compensation	استخدام تعويض النقطة السوداء
 	Use Compression	استخدام الضغط
-	Use Default	استخدام الافتراضي
 	Use document bleed settings	استخدام إعدادات النزف في المستند
 	Use Document Raster Effects Resolution	استخدام دقة التأثيرات النقطية للمستند
 	Use Even-Odd Fill Rule	استخدام قاعدة التعبئة زوجي-فردي
@@ -9811,7 +9397,6 @@ effect	Vertical	عمودي
 	Vertical Align Bottom	محاذاة عمودية إلى الأسفل
 	Vertical Align Center	محاذاة عمودية إلى الوسط
 	Vertical Align Top	محاذاة عمودية إلى الأعلى
-	Vertical Alignment	المحاذاة العمودية
 	Vertical Area Type Tool	أداة نص المساحة العمودي
 	Vertical Distribute Bottom	توزيع عمودي حسب الأسفل
 	Vertical Distribute Center	توزيع عمودي حسب الوسط
@@ -9821,12 +9406,9 @@ effect	Vertical	عمودي
 	Vertical Gap	الفجوة العمودية
 	Vertical Scale	المقياس العمودي
 	Vertical Type on a Path Tool	أداة النص العمودي على مسار
-	Vertical Type Tool	أداة النص العمودي
 	Vertical:	عمودي:
 	Vertically Scaled	مُحجَّم عموديًا
 @msg	verticalScale	verticalScale
-	Very High	عالٍ جدًا
-	Video	فيديو
 	Video Ruler Pixel Aspect Ratio:	نسبة العرض إلى الارتفاع لبكسل مسطرة الفيديو:
 @msg	videoRulerPixelAspectRatio must be a number from 0.1 to 10	يجب أن تكون قيمة videoRulerPixelAspectRatio رقمًا من 0.1 إلى 10
 	View Artboard Contents Only	عرض محتويات لوح التصميم فقط
@@ -9835,20 +9417,17 @@ effect	Vertical	عمودي
 @msg	view must be one of {_1}	يجب أن تكون قيمة view إحدى {_1}
 	View Opacity Mask	عرض قناع العتامة
 @msg	view.curvatureComb takes no parameters	لا تأخذ view.curvatureComb أي معاملات
+	View:	العرض:
 @msg	viewed must be true or false	يجب أن تكون قيمة viewed هي true أو false
 	Viewing Angle:	زاوية العرض:
 	Viewing Distance:	مسافة العرض:
-	Violet	بنفسجي
 swatch	Violet	بنفسجي
-	Visibility	الرؤية
 variable-kind	Visibility	الظهور
-	Volume	الحجم
-	W:	العرض:
+	Volume	مستوى الصوت
 	W: {:.1}%\nH: {:.1}%	العرض: {:.1}%\nالارتفاع: {:.1}%
 	Warichu Settings	إعدادات Warichu
 	Warichu Settings can only change the document where it was opened.	لا يمكن لإعدادات Warichu تغيير سوى المستند الذي فُتحت فيه.
 	Warichu Settings…	إعدادات Warichu…
-	Warp	التواء
 liquify-tool	Warp	التواء
 	Warp Options	خيارات الالتواء
 	Warp Tool	أداة الالتواء
@@ -9856,9 +9435,7 @@ liquify-tool	Warp	التواء
 	Water Paper	ورق مائي
 	Water Paper…	ورق مائي…
 	Watercolor…	ألوان مائية…
-	Wave…	موجة…
 	Weather Icons	أيقونات الطقس
-	Web	الويب
 	Web Safe 216	216 آمنة للويب
 @msg	WebP colour profile: {e}	ملف تعريف ألوان WebP: {e}
 @msg	WebP encoding failed: the image is too large for lossy WebP: lower the resolution or choose Lossless	فشل ترميز WebP: الصورة كبيرة جدًا على WebP مع فقدان: خفّض الدقة أو اختر Lossless
@@ -9866,7 +9443,6 @@ liquify-tool	Warp	التواء
 	Weed Box and Lines	مربع وخطوط التفريغ
 @msg	Weed Box and Lines: no weeding line fits outside the art, and the weed box is off	مربع وخطوط التفريغ: لا يتسع أي خط تفريغ خارج العمل الفني، ومربع التفريغ متوقف
 	Weed Box and Lines…	مربع وخطوط التفريغ…
-	Weight	الوزن
 	Weight:	السمك:
 	Welcome to VectorCraft	مرحبًا بك في VectorCraft
 	Wheel View	عرض العجلة
@@ -9875,7 +9451,6 @@ swatch	White	أبيض
 	Wide Blurry	عريض ضبابي
 	Wide Sharp	عريض حاد
 	Widget Position:	موضع عنصر واجهة المستخدم:
-	Width and Height	العرض والارتفاع
 @msg	width and height are at least 1 pixel	يكون العرض والارتفاع 1 بكسل على الأقل
 @msg	width and height must be more than 0 and at most {limit}	يجب أن يكون العرض والارتفاع أكبر من 0 وبحد أقصى {limit}
 @msg	width and height must be positive	يجب أن يكون العرض والارتفاع موجبين
@@ -9891,7 +9466,6 @@ swatch	White	أبيض
 	Width: Maximum	العرض: الحد الأقصى
 	Width: Mode	العرض: الوضع
 @msg	Window: a palette needs a named engine, which keeps its controls and handlers after the script ends; put a #targetengine line with a name other than main at the top of the script	Window: تحتاج اللوحة العائمة إلى محرك مسمى يحتفظ بعناصر التحكم والمعالجات الخاصة بها بعد انتهاء البرنامج النصي؛ ضع سطر #targetengine باسم غير main في أعلى البرنامج النصي
-	Windows	Windows
 	Wireframe	إطار سلكي
 @msg	with New Art Has Basic Appearance off, new art takes the selected object's appearance: deselect it or turn the option on	عند إيقاف خيار “للرسم الجديد مظهر أساسي”، يأخذ العمل الفني الجديد مظهر الكائن المحدد: ألغِ تحديده أو شغّل الخيار
 @msg	with no hem and no grommets there is nothing to mark	بدون حافة مثنية وبدون حلقات معدنية لا يوجد ما يمكن تعليمه
@@ -9901,10 +9475,8 @@ swatch	White	أبيض
 breakText	Words	الكلمات
 	Words Longer Than:	الكلمات الأطول من:
 @msg	words of {_1} overlap at byte {a}	تتداخل كلمات {_1} عند البايت {a}
-	Working CMYK	مساحة عمل CMYK
 	Working CMYK: {name}	CMYK العمل: {name}
 	Working RGB: {name}	RGB العمل: {name}
-	Workspace	مساحة العمل
 	Wrinkle	تجعد
 liquify-tool	Wrinkle	تجعيد
 	Wrinkle Tool	أداة التجعيد
@@ -9947,7 +9519,6 @@ swatch	Yellow	أصفر
 @msg	zoom must be from {min} to {max}	يجب أن تكون قيمة zoom من {min} إلى {max}
 @msg	zoom must be positive	يجب أن تكون قيمة zoom موجبة
 	Zoom to Selection	التكبير إلى التحديد
-	Zoom Tool	أداة التكبير/التصغير
 	Zoom with Mouse Wheel	التكبير/التصغير بعجلة الماوس
 @msg	zOrder needs a ZOrderMethod value	تحتاج zOrder إلى قيمة ZOrderMethod
 liquify-list-end	{0}, {1}	{0}، {1}
@@ -10248,8 +9819,6 @@ variable-list-two	{0}, {1}	{0}، {1}
 @plural	{n} glyph|{n} glyphs	{n} محرف|{n} محرف|{n} محرفين|{n} محارف|{n} محرفًا|{n} محرف
 @plural	{n} host call|{n} host calls	{n} استدعاء للمضيف|{n} استدعاء للمضيف|{n} استدعاءان للمضيف|{n} استدعاءات للمضيف|{n} استدعاءً للمضيف|{n} استدعاء للمضيف
 @plural	{n} instance|{n} instances	{n} مثيل|{n} مثيل|{n} مثيلان|{n} مثيلات|{n} مثيلًا|{n} مثيل
-@plural	{n} item|{n} items	{n} عنصر|{n} عنصر|{n} عنصران|{n} عناصر|{n} عنصرًا|{n} عنصر
-@plural	{n} Layer|{n} Layers	{n} طبقة|{n} طبقة|{n} طبقتان|{n} طبقات|{n} طبقةً|{n} طبقة
 @plural	{n} line cut|{n} lines cut	تم قص {n} سطر|تم قص {n} سطر|تم قص {n} سطرين|تم قص {n} أسطر|تم قص {n} سطرًا|تم قص {n} سطر
 @plural	{n} linked file not found|{n} linked files not found	لم يتم العثور على {n} ملف مرتبط|لم يتم العثور على {n} ملف مرتبط|لم يتم العثور على {n} ملفين مرتبطين|لم يتم العثور على {n} ملفات مرتبطة|لم يتم العثور على {n} ملفًا مرتبطًا|لم يتم العثور على {n} ملف مرتبط
 @plural	{n} linked image changed on disk. Show the new version?|{n} linked images changed on disk. Show the new versions?	تغيّرت {n} صورة مرتبطة على القرص. هل تريد إظهار الإصدارات الجديدة؟|تغيّرت {n} صورة مرتبطة على القرص. هل تريد إظهار الإصدار الجديد؟|تغيّرت {n} صورتان مرتبطتان على القرص. هل تريد إظهار الإصدارات الجديدة؟|تغيّرت {n} صور مرتبطة على القرص. هل تريد إظهار الإصدارات الجديدة؟|تغيّرت {n} صورةً مرتبطة على القرص. هل تريد إظهار الإصدارات الجديدة؟|تغيّرت {n} صورة مرتبطة على القرص. هل تريد إظهار الإصدارات الجديدة؟
