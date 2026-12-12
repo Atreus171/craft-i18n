@@ -552,3 +552,15 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## Hebrew FontCraft catalog
+
+874 clean-room Hebrew (`he`) rows in `locales/he/fontcraft.tsv` were drafted with AI assistance from
+the official English source in `storytold/fontcraft` (`main` at
+`c58010dc90ca1e03ccb9ebe493e2f9d20735cc06`: `apps/fontcraft/words.rs` and
+`crates/library/src/commands.rs`), excluding shared strings already covered identically by
+`locales/he/common.tsv`. No other product's localisation, string table, or translated UI was
+consulted. 832 rows are listed in `drafts/he/fontcraft.tsv` as Drafts pending independent
+native-speaker review and live RTL validation; the other 42 rows (4 domain-specific overrides of
+`locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
+locales' `common.tsv`) cannot be listed in an app draft file.
