@@ -2753,40 +2753,6 @@ licence = "MIT AND CC-BY-4.0"
 class = "Embeddable"
 
 
-# kn
-[[file]]
-locale = "kn"
-kind = "spelling-aff"
-url = "https://raw.githubusercontent.com/shantanuo/gamabhana/80cd740cbb4cdebb798427f5538128064abbb084/usr/share/hunspell/kn_IN.aff"
-commit = "80cd740cbb4cdebb798427f5538128064abbb084"
-sha256 = "fb798ef1d1a23718694c03793fd5b74cfc41c2009f242f0394d8764501d0935a"
-size = 9374
-licence = "GPL-3.0-only"
-class = "Download-only"
-name = "ಕನ್ನಡ"
-note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, the kn_IN.aff header says “Released under LGPL” without a version. The root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The file-specific notice and repository licence conflict, and the grant is unresolved; this file remains Download-only under ADR 0004."
-
-[[file]]
-locale = "kn"
-kind = "spelling-dic"
-url = "https://raw.githubusercontent.com/shantanuo/gamabhana/80cd740cbb4cdebb798427f5538128064abbb084/usr/share/hunspell/kn_IN.dic"
-commit = "80cd740cbb4cdebb798427f5538128064abbb084"
-sha256 = "9c02e401a4aa26bec76bca045af4a58d322c371a4267e8f1b062450001b29f51"
-size = 94099
-licence = "GPL-3.0-only"
-class = "Download-only"
-note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md describes the Indian spell checker and the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The paired kn_IN.aff has a conflicting, version-unspecified LGPL notice; see that entry. This pair remains Download-only under ADR 0004."
-
-[[file]]
-locale = "kn"
-kind = "licence"
-url = "https://raw.githubusercontent.com/shantanuo/gamabhana/80cd740cbb4cdebb798427f5538128064abbb084/LICENSE"
-commit = "80cd740cbb4cdebb798427f5538128064abbb084"
-sha256 = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
-size = 35149
-licence = "GPL-3.0-only"
-class = "Download-only"
-
 # ko
 [[file]]
 locale = "ko"
