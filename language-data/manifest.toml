@@ -2761,10 +2761,10 @@ url = "https://raw.githubusercontent.com/shantanuo/gamabhana/80cd740cbb4cdebb798
 commit = "80cd740cbb4cdebb798427f5538128064abbb084"
 sha256 = "fb798ef1d1a23718694c03793fd5b74cfc41c2009f242f0394d8764501d0935a"
 size = 9374
-licence = "GPL-3.0-only OR LGPL-2.1-or-later"
+licence = "GPL-3.0-only"
 class = "Download-only"
 name = "ಕನ್ನಡ"
-note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The kn_IN.aff header says “Built from scratch for MySpell. Released under LGPL.”; recorded as LGPL-2.1-or-later per operator direction. The root LICENSE says GPL-3.0-only; both licence statements are retained."
+note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, the kn_IN.aff header says “Released under LGPL” without a version. The root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The file-specific notice and repository licence conflict, and the grant is unresolved; this file remains Download-only under ADR 0004."
 
 [[file]]
 locale = "kn"
@@ -2775,7 +2775,7 @@ sha256 = "9c02e401a4aa26bec76bca045af4a58d322c371a4267e8f1b062450001b29f51"
 size = 94099
 licence = "GPL-3.0-only"
 class = "Download-only"
-note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The paired kn_IN.aff LGPL notice is recorded on that file."
+note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md describes the Indian spell checker and the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The paired kn_IN.aff has a conflicting, version-unspecified LGPL notice; see that entry. This pair remains Download-only under ADR 0004."
 
 [[file]]
 locale = "kn"
