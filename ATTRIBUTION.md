@@ -595,9 +595,11 @@ Seventeen more rows were added from the plain meaning of their English source te
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
 
-## WordCraft recent document dates in Russian
+## WordCraft recent document dates
 
-OpenAI Codex assisted with four Russian rows in `locales/ru/wordcraft.tsv` for the Last Modified
-heading and short relative times. The wording follows the English source and the abbreviations in
-the Russian shared catalog. No native speaker has reviewed these rows. The heading and both
-plural rows are listed in `drafts/ru/wordcraft.tsv`. Draft lists exclude `@id` rows.
+OpenAI Codex assisted with four translations in each of the 38 WordCraft catalogs
+(`locales/<locale>/wordcraft.tsv`). They cover the Last Modified heading and short relative
+times for just now, minutes ago and hours ago. The wording follows the English source in
+the app and existing Craft translations where available. These drafts have not had native
+speaker review. Each `drafts/<locale>/wordcraft.tsv` lists the heading and both plural rows.
+Draft lists exclude the `@id` row for `age.nowShort`.
