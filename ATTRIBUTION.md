@@ -624,3 +624,9 @@ Twelve app-specific entries are listed in `drafts/te/vectorcraft.tsv` for
 Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
+
+## Slovak additions for four apps
+
+@lachyboy used OpenAI Codex to translate 521 Craft Launcher, 209 VectorCraft, 165 CADCraft and
+51 FilmCraft strings from English and correct the FilmCraft Script panel name. The contributor
+is a native Slovak speaker. These changes have not had manual native-speaker review.
