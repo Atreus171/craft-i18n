@@ -5,7 +5,6 @@
 	Production Preflight
 	Findings
 	Missing font; fallback will be used
-	Missing font style; closest style will be used
 	Use document bleed settings
 preflight-output	Screen
 @plural	{n} folder|{n} folders
