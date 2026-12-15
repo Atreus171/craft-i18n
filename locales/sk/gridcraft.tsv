@@ -10,28 +10,28 @@
 # Clean room: every entry was written from the plain meaning of the English text in ordinary
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
-# Quick Analysis (gridcraft#795)
-	Quick Analysis (Ctrl+Q)	Rýchla analýza (Ctrl+Q)
-	Formatting	Formátovanie
-	Charts	Grafy
-	Recommended Charts	Odporúčané grafy
-	Totals	Súčty
-	Color Scale	Farebná škála
-	Icon Set	Množina ikon
-	Greater Than…	Väčšie ako…
-	Clear Rules	Vymazať pravidlá
-	Clustered Column	Zoskupený stĺpcový
-	Line	Čiarový
-	Pie	Koláčový
-	Bar	Pruhový
-	Scatter	Bodový
+
 	% Total	% z celku
-	Running Total	Priebežný súčet
-	By Column	Podľa stĺpcov
-	By Row	Podľa riadkov
+	Bar	Pruhový graf
+	Blue-White-Red Scale	Modro-bielo-červená škála
+	By Column	Podľa stĺpca
+	By Row	Podľa riadka
+	Charts	Grafy
+	Clear Rules	Vymazať pravidlá
+	Clustered Column	Skupinový stĺpcový graf
+	Color Scale	Farebná škála
 	Column	Stĺpec
-	Win/Loss	Výhra/prehra
-	Green Data Bars	Zelené údajové pruhy
-	Blue-White-Red Scale	Škála modrá – biela – červená
-	White-Green Scale	Škála biela – zelená
 	Duplicate Values	Duplicitné hodnoty
+	Formatting	Formátovanie
+	Greater Than…	Väčšie ako…
+	Green Data Bars	Zelené údajové pruhy
+	Icon Set	Súprava ikon
+	Line	Čiarový graf
+	Pie	Koláčový graf
+	Quick Analysis (Ctrl+Q)	Rýchla analýza (Ctrl+Q)
+	Recommended Charts	Odporúčané grafy
+	Running Total	Priebežný súčet
+	Scatter	Bodový graf
+	Totals	Súčty
+	White-Green Scale	Bielo-zelená škála
+	Win/Loss	Výhra/prehra
