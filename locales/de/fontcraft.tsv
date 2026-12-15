@@ -984,3 +984,31 @@
 @plural	{n} style|{n} styles	{n} Schriftschnitt|{n} Schriftschnitte
 @plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden	{n} Symbol-, Mathematik- oder Emoji-Schrift ausgeblendet|{n} Symbol-, Mathematik- und Emoji-Schriften ausgeblendet
 @id	fontLibrary.tagScript	Schreibschrift
+	Import folder	Importordner
+	Fonts you import or drop on the window are copied into this folder. A folder outside the library is added to it. With none chosen, FontCraft uses its own folder, shown here.	Importierte oder auf das Fenster gezogene Schriften werden in diesen Ordner kopiert. Ein Ordner außerhalb der Bibliothek wird ihr hinzugefügt. Ist keiner gewählt, verwendet FontCraft seinen eigenen Ordner, der hier angezeigt wird.
+	(FontCraft’s own folder)	(eigener Ordner von FontCraft)
+	Copy it into this folder too	Auch in diesen Ordner kopieren
+	Replace the file in the import folder	Datei im Importordner ersetzen
+	The folder {folder} is missing, so nothing was imported.	Der Ordner {folder} fehlt, daher wurde nichts importiert.
+	Fonts you import or drop on the window are copied into your import folder ({folder}). Fonts dropped on a folder in the sidebar are copied into that folder. Folders you add with “Add Folder” stay where they are. You can choose another import folder in Settings › Library.	Importierte oder auf das Fenster gezogene Schriften werden in deinen Importordner ({folder}) kopiert. Schriften, die du auf einen Ordner in der Seitenleiste ziehst, werden in diesen Ordner kopiert. Ordner, die du mit „Ordner hinzufügen“ hinzufügst, bleiben, wo sie sind. Einen anderen Importordner kannst du unter Einstellungen › Bibliothek wählen.
+	Fonts you import or drop on the window are copied into the import folder, which you can choose in Settings › Library. Fonts dropped on a folder in the sidebar are copied into that folder.	Importierte oder auf das Fenster gezogene Schriften werden in den Importordner kopiert, den du unter Einstellungen › Bibliothek wählen kannst. Schriften, die du auf einen Ordner in der Seitenleiste ziehst, werden in diesen Ordner kopiert.
+	After importing	Nach dem Import
+	Activate imported fonts	Importierte Schriften aktivieren
+	Show a report after importing	Nach dem Import einen Bericht anzeigen
+	Off, the report shows only when something went wrong.	Aus: Der Bericht erscheint nur, wenn etwas schiefgegangen ist.
+	Put imported fonts into a new collection (“Imported” with the date)	Importierte Schriften in eine neue Sammlung legen („Importiert“ mit Datum)
+	When importing folders	Beim Importieren von Ordnern
+	Add the folder to the library where it is (nothing is copied)	Ordner dort zur Bibliothek hinzufügen, wo er liegt (es wird nichts kopiert)
+	Copy all its fonts into the import folder, together	Alle Schriften zusammen in den Importordner kopieren
+	Copy its fonts into the import folder and keep its folder structure	Schriften in den Importordner kopieren und die Ordnerstruktur beibehalten
+	Fonts already in the library	Schriften, die schon in der Bibliothek sind
+	Don't ask if a font is already in the library from the same place	Nicht fragen, wenn eine Schrift schon vom selben Ort in der Bibliothek ist
+	Don't ask if a font is already in the library	Nicht fragen, wenn eine Schrift schon in der Bibliothek ist
+	Read the font again (it may have changed)	Schrift erneut einlesen (sie kann sich geändert haben)
+	Import the font as a duplicate	Schrift als Duplikat importieren
+	Replace the font in the import folder with the new one	Schrift im Importordner durch die neue ersetzen
+	Skip the font	Schrift überspringen
+	“From the same place” means the file you import is the very file the library already reads, such as a font in one of your library folders or in the import folder. “Already in the library” means the library has the same font in another file: the same content, or the same PostScript name and version.\nWhen FontCraft asks, the choice above is ready in the question. Replace only writes over files in the import folder; your own font files elsewhere are never changed.	„Vom selben Ort“ heißt: Die importierte Datei ist genau die Datei, die die Bibliothek schon liest, etwa eine Schrift in einem deiner Bibliotheksordner oder im Importordner. „Schon in der Bibliothek“ heißt: Die Bibliothek hat dieselbe Schrift in einer anderen Datei, mit demselben Inhalt oder demselben PostScript-Namen und derselben Version.\nWenn FontCraft fragt, ist die Auswahl oben in der Frage schon vorbelegt. „Ersetzen“ überschreibt nur Dateien im Importordner; deine eigenen Schriftdateien an anderen Orten werden nie verändert.
+	Imported {date}	Importiert {date}
+@plural	{n} font you are importing is already in the library from the same place.|{n} fonts you are importing are already in the library from the same place.	{n} Schrift, die du importierst, ist schon vom selben Ort in der Bibliothek.|{n} Schriften, die du importierst, sind schon vom selben Ort in der Bibliothek.
+	What to do with the fonts from the same place	Was mit den Schriften vom selben Ort geschehen soll

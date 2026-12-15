@@ -958,3 +958,31 @@
 @plural	{n} style installed|{n} styles installed
 @plural	{n} style|{n} styles
 @plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden
+	Import folder
+	Fonts you import or drop on the window are copied into this folder. A folder outside the library is added to it. With none chosen, FontCraft uses its own folder, shown here.
+	(FontCraft’s own folder)
+	Copy it into this folder too
+	Replace the file in the import folder
+	The folder {folder} is missing, so nothing was imported.
+	Fonts you import or drop on the window are copied into your import folder ({folder}). Fonts dropped on a folder in the sidebar are copied into that folder. Folders you add with “Add Folder” stay where they are. You can choose another import folder in Settings › Library.
+	Fonts you import or drop on the window are copied into the import folder, which you can choose in Settings › Library. Fonts dropped on a folder in the sidebar are copied into that folder.
+	After importing
+	Activate imported fonts
+	Show a report after importing
+	Off, the report shows only when something went wrong.
+	Put imported fonts into a new collection (“Imported” with the date)
+	When importing folders
+	Add the folder to the library where it is (nothing is copied)
+	Copy all its fonts into the import folder, together
+	Copy its fonts into the import folder and keep its folder structure
+	Fonts already in the library
+	Don't ask if a font is already in the library from the same place
+	Don't ask if a font is already in the library
+	Read the font again (it may have changed)
+	Import the font as a duplicate
+	Replace the font in the import folder with the new one
+	Skip the font
+	“From the same place” means the file you import is the very file the library already reads, such as a font in one of your library folders or in the import folder. “Already in the library” means the library has the same font in another file: the same content, or the same PostScript name and version.\nWhen FontCraft asks, the choice above is ready in the question. Replace only writes over files in the import folder; your own font files elsewhere are never changed.
+	Imported {date}
+@plural	{n} font you are importing is already in the library from the same place.|{n} fonts you are importing are already in the library from the same place.
+	What to do with the fonts from the same place
