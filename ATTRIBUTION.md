@@ -404,7 +404,7 @@ The two panel layout recovery messages were migrated from PhotoCraft commit `786
 
 ## Italian Craft Anything wording and additional strings
 
-- Locale: `it`, app: `craft-anything`; contributor: @arloo with OpenAI Codex, AI-assisted, native-speaker review pending.
+- Locale: `it`, app: `craft-anything`; @arloo prepared the translations with OpenAI Codex assistance. As a native Italian speaker, @arloo personally reviewed and approved all 368 entries. An independent Italian lawyer also reviewed the translations to provide a second linguistic opinion.
 - Source: English app strings at `storytold/craft-anything@eef222591de04eb8d2224e6a6eb33429bdac00dc`; wording prepared in `storytold/craft-anything#2601` and redirected here following maintainer review.
 - Partial catalog: 368 app-specific rows covering the 219 revised UI values, all 148 prepared additional strings and the corrected capture-inventory noun phrase. 0 equivalent rows are supplied by the existing Italian common catalog and are not duplicated.
 - Keys, placeholders, escapes and trailing ellipses are preserved; technical terms stay in English. Written from the meaning of the English, without consulting another product's localisation.
