@@ -927,3 +927,11 @@
 	Languages · {n}	Idiomas · {n}
 	{list} and {n} more	{list} e mais {n}
 	{what} {percent}	{what} {percent}
+# Overrides of shared words that have another meaning in type.
+	Black	Ultranegrito
+	Display	Display
+	Light	Leve
+	Medium	Médio
+	Scripts	Escritas
+	Tracking	Espaçamento entre letras
+	Weight	Peso
