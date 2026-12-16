@@ -885,3 +885,53 @@
 @plural	{n} style couldn't be activated|{n} styles couldn't be activated	לא ניתן היה להפעיל {n} סגנון|לא ניתן היה להפעיל {n} סגנונות|לא ניתן היה להפעיל {n} סגנונות
 @plural	{n} style|{n} styles	{n} סגנון|{n} סגנונות|{n} סגנונות
 @plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden	{n} גופן של סמלים, מתמטיקה או אמוג׳י מוסתר|{n} גופנים של סמלים, מתמטיקה ואמוג׳י מוסתרים|{n} גופנים של סמלים, מתמטיקה ואמוג׳י מוסתרים
+@id	fontsPanel.panel	גופנים
+@id	fontsPanel.sansSerif	סנס-סריף
+@id	fontsPanel.serif	סריף
+@id	fontsPanel.display	ראווה
+@id	fontsPanel.system	מערכת
+@id	fontsBrowse.tabs	גופנים
+@id	fontsBrowse.tabInstalled	מותקנים
+@id	fontsBrowse.search	חיפוש
+@id	fontsBrowse.filters	מסננים
+@id	fontsBrowse.systemFonts	גופני מערכת
+@id	fontsBrowse.category	קטגוריה
+@id	fontsBrowse.language	שפה
+@id	fontsBrowse.anyLanguage	כל שפה
+@id	fontsBrowse.script	כתב
+@id	fontsBrowse.source	מקור
+@id	fontsBrowse.show	הצגה
+@id	fontsBrowse.installed	מותקנים
+@id	fontsBrowse.sample	דוגמה
+@id	fontsBrowse.numerals	ספרות
+@id	fontsBrowse.sampleText	טקסט דוגמה
+@id	fontsBrowse.size	גודל
+@id	fontsBrowse.cards	משפחות
+@id	fontsBrowse.remove	הסרה
+@id	fontsBrowse.cardSample	דוגמה
+@id	fontDetails.installing	התקנה
+@id	fontDetails.removing	הסרה
+@id	fontDetails.downloading	הורדה
+@id	fontDetails.updatingSystemFonts	עדכון גופני מערכת
+@id	fontDetails.installed	מותקן
+@id	fontDetails.installAllApps	התקנה לכל היישומים
+@id	fontDetails.installCraftApps	התקנה ליישומי Craft בלבד
+@id	fontDetails.preview	תצוגה מקדימה
+@id	fontDetails.install	התקנה
+@id	fontDetails.remove	הסרה
+@id	fontDetails.defaultStyle	ברירת מחדל
+@id	fontDetails.notCurated	לא נבדק
+@id	fontDetails.couldntInstall	ההתקנה נכשלה
+@id	fontDetails.couldntRemove	ההסרה נכשלה
+@id	fontDetails.couldntDownload	ההורדה נכשלה
+@id	fontDetails.couldntUpdateSystemFonts	עדכון גופני המערכת נכשל
+@id	fontDetails.retry	ניסיון חוזר
+@id	fontDetails.source	מקור
+@id	fontDetails.designer	מעצב
+@id	fontDetails.stylesFact	סגנונות
+@id	fontDetails.scripts	כתבים
+@id	fontDetails.progressUnknown	{what}…
+@id	common.cancel	ביטול
+@id	common.close	סגירה
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	לא ניתן היה לטעון {n} מקור גופנים|לא ניתן היה לטעון {n} מקורות גופנים|לא ניתן היה לטעון {n} מקורות גופנים
+@plural	{n} style installed|{n} styles installed	{n} סגנון מותקן|{n} סגנונות מותקנים|{n} סגנונות מותקנים
