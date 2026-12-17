@@ -625,6 +625,20 @@ Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 
+## WordCraft recent document dates
+
+OpenAI Codex assisted with four translations in each of the 38 WordCraft catalogs
+(`locales/<locale>/wordcraft.tsv`). They cover the Last Modified heading and short relative
+times for just now, minutes ago and hours ago. The wording follows the English source in
+the app and existing Craft translations where available. All four translations in each
+locale await independent native-speaker review.
+
+Each `drafts/<locale>/wordcraft.tsv` lists the heading and both plural rows for review in
+Weblate. Weblate omits `@id` rows. Native speakers can review `age.nowShort` directly in
+`locales/<locale>/wordcraft.tsv`. It means “Just now” in WordCraft’s Recent list.
+To record a review, open a pull request that adds the locale and review outcome to
+this section and includes any correction to the catalog.
+
 ## German FontCraft catalog
 
 974 clean-room German (`de`) rows in `locales/de/fontcraft.tsv` were drafted by @DomiLuebben with
