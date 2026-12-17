@@ -630,9 +630,14 @@ listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 OpenAI Codex assisted with four translations in each of the 38 WordCraft catalogs
 (`locales/<locale>/wordcraft.tsv`). They cover the Last Modified heading and short relative
 times for just now, minutes ago and hours ago. The wording follows the English source in
-the app and existing Craft translations where available. These drafts have not had native
-speaker review. Each `drafts/<locale>/wordcraft.tsv` lists the heading and both plural rows.
-Draft lists exclude the `@id` row for `age.nowShort`.
+the app and existing Craft translations where available. All four translations in each
+locale await independent native-speaker review.
+
+Each `drafts/<locale>/wordcraft.tsv` lists the heading and both plural rows for review in
+Weblate. Weblate omits `@id` rows. Native speakers can review `age.nowShort` directly in
+`locales/<locale>/wordcraft.tsv`. It means “Just now” in WordCraft’s Recent list.
+To record a review, open a pull request that adds the locale and review outcome to
+this section and includes any correction to the catalog.
 
 ## German FontCraft catalog
 
