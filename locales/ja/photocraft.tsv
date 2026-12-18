@@ -3410,7 +3410,7 @@ fontWeight	Thin	極細
 	↑↓ navigate   ↵ run   esc close	↑↓ 移動   ↵ 実行   esc 閉じる
 	Actual Pixels	実際のピクセル
 	Add Mask	マスクを追加
-	Adjustment Layers	調整レイヤー
+	Adjustment Layers	色調補正レイヤー
 	Apply Mask	マスクを適用
 	A:	A:
 	About {app}	{app} について
@@ -3420,7 +3420,6 @@ fontWeight	Thin	極細
 	Adwaita (Dark)	Adwaita (Dark)
 	Adwaita (Light)	Adwaita (Light)
 	After	後
-	All shortcuts reset to Photoshop defaults.	すべてのショートカットを Photoshop のデフォルトにリセットしました。
 shape	Appearance	外観
 	Apply to All	すべてに適用
 	Apply {option}: {state}	{option} を適用: {state}
@@ -3482,12 +3481,10 @@ cameraRaw	Contrast	コントラスト
 	Create…	作成…
 cameraRaw	Curve	カーブ
 	Cw	時計回り
-cameraRaw	Darks	シャドウ
 	Data Set: {name}  ({index}/{total})	データセット: {name}  ({index}/{total})
 	Decrease Type Size	文字サイズを縮小
 	Decrease Type Size by 10	文字サイズを 10 縮小
 	Deep	ディープ
-	Default Photoshop Size	デフォルトの Photoshop サイズ
 	Defaults	デフォルト
 	Degrees	度
 cameraRaw	Dehaze	かすみの除去
@@ -3506,7 +3503,7 @@ cameraRaw	Detail	ディテール
 	Drag: draw freehand · Release on the start point: close	ドラッグ: フリーハンドで描画 · 始点で離す: 閉じる
 	Driver: {driver}	ドライバー: {driver}
 @id	edit.purge.undo	取り消し
-@id	edit.stroke	ストローク
+@id	edit.stroke	境界線を描く…
 @id	edit.transform.scale	拡大・縮小
 cameraRaw	Effects	エフェクト
 	Enable Mask	マスクを有効化
@@ -3518,7 +3515,6 @@ cameraRaw	Effects	エフェクト
 	Exported presets to {path}	{path} にプリセットを書き出しました
 	Exported {path} ({size})	{path} ({size}) を書き出しました
 	Exporting…	書き出し中…
-cameraRaw	Exposure	露出
 	Failed	失敗しました
 	Failed to open file	ファイルを開けませんでした
 	Failed to save file	ファイルを保存できませんでした
@@ -3552,7 +3548,6 @@ cameraRaw	Global	グローバル
 	Graphics adapter: {adapter}	グラフィックスアダプター: {adapter}
 	gray	グレー
 	Gray-gamma-2.2	グレー (ガンマ 2.2)
-cameraRaw	Green	グリーン
 	green	グリーン
 	Group · {n} layer	グループ · {n} レイヤー
 	Guide Layout…	ガイドレイアウト…
@@ -3673,7 +3668,6 @@ cameraRaw	Radius	半径
 	Rec2020	Rec2020
 	Reconstruct All	すべて再構築
 	Recovered {name}	{name} を復元しました
-cameraRaw	Red	レッド
 layerLabel	Red	赤
 	red	赤
 	Remove All	すべて削除
@@ -3730,11 +3724,11 @@ cameraRaw	Texture	テクスチャ
 	The file could not be opened.	ファイルを開けませんでした。
 	The file could not be saved.	ファイルを保存できませんでした。
 	This adjustment ({key}) is kept as imported and can't be edited yet.	この調整 ({key}) はインポートされたまま保持されており、まだ編集できません。
-	This fill layer must be rasterized before proceeding. Its fill content will no longer be editable. Rasterize the layer?	続行する前にこの塗りつぶしレイヤーをラスタライズする必要があります。塗りつぶしの内容は編集できなくなります。レイヤーをラスタライズしますか?
+	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	続行する前にこのレイヤーの塗りつぶしをラスタライズする必要があります。塗りつぶしとして編集できなくなります。塗りつぶしをラスタライズしますか?
 	This layer must be rasterized before proceeding.	続行する前にこのレイヤーをラスタライズする必要があります。
 	This session: {reason}	このセッション: {reason}
 	This shape layer must be rasterized before proceeding. It will no longer be editable as a shape. Rasterize the shape?	続行する前にこのシェイプレイヤーをラスタライズする必要があります。シェイプとして編集できなくなります。シェイプをラスタライズしますか?
-	This Smart Object must be rasterized before proceeding. Its contents will no longer be editable. Rasterize the Smart Object?	このスマートオブジェクトは、続行する前にラスタライズする必要があります。内容は編集できなくなります。スマートオブジェクトをラスタライズしますか?
+	This smart object must be rasterized before proceeding. Edit Contents will no longer be available. Rasterize the smart object?	このスマートオブジェクトは、続行する前にラスタライズする必要があります。「コンテンツを編集」は使用できなくなります。スマートオブジェクトをラスタライズしますか?
 	This type layer must be rasterized before proceeding. Its text will no longer be editable. Rasterize the type?	このタイプレイヤーは、続行する前にラスタライズする必要があります。テキストは編集できなくなります。タイプをラスタライズしますか?
 cameraRaw	Tint	色合い
 	Toggle Layer Mask Overlay	レイヤーマスクオーバーレイを切り替え
@@ -3752,7 +3746,6 @@ cameraRaw	Tint	色合い
 cameraRaw	Vibrance	自然な彩度
 	violet	バイオレット
 	Warming Filter (85)	暖色フィルター (85)
-cameraRaw	Whites	ホワイト
 	Whole Word	単語単位
 	Window renderer: {renderer}	ウィンドウレンダラー: {renderer}
 	Working Cmyk	作業用 CMYK
