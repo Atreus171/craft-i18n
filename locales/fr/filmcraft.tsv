@@ -3040,8 +3040,8 @@
 	0 fastest, 8 smallest	0 le plus rapide, 8 le plus petit
 	A file dialog is already open	Une boîte de dialogue de fichier est déjà ouverte
 	Compression Level	Niveau de compression
-	Couldn't open your web browser	Impossible d’ouvrir votre navigateur web
-	Docking Action	Action d'accrochage
+	Couldn't open your web browser	Impossible d'ouvrir votre navigateur web
+	Docking Action	Action d'ancrage
 	DPX	DPX
 	DPX Sequence	Séquence DPX
 	FLAC	FLAC
@@ -3052,7 +3052,7 @@
 	Hide FilmCraft	Masquer FilmCraft
 	JPEG	JPEG
 	JPEG Sequence	Séquence JPEG
-	More transport controls	Plus de commandes de lecture
+	More transport controls	Plus de commandes de transport
 	Numbered DPX stills (10-bit RGB)	Images fixes DPX numérotées (10 bits RGB)
 	Numbered JPEG stills (quality 90)	Images fixes JPEG numérotées (qualité 90)
 	Numbered OpenEXR stills (half float, linear, uncompressed)	Images fixes OpenEXR numérotées (flottant demi-précision, linéaire, non compressées)
