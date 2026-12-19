@@ -1,0 +1,967 @@
+# Drafts of locales/ka/materialcraft.tsv: rows not yet accepted by a Reviewer.
+	$pos
+	$size
+	(checker)
+	1-click
+	1024 px
+	16 bit floating point
+	16 bits
+	16 bits per channel
+	16 bits per channel float (HDR)
+	2048 px
+	256 px
+	2D View
+	2D view
+	2D view display
+	2D view tools
+	2Pow
+	32 bit floating point
+	32 bits float
+	32 bits per channel float (HDR)
+	3D View
+	3D pan limit (mesh radii)
+	3D pan speed
+	3D view
+	3D view display
+	3D view menu
+	3D view part
+	3D view state
+	3D view tools
+	512 px
+	8 bits
+	8 bits per channel
+	9 spp
+	A bitmap resource of the package, resampled to the node size.
+	A color image input of the graph.
+	A grayscale image input of the graph.
+	A material export is running
+	A reroute point for wires.
+	A saved default is in use
+	A single color or gray value.
+	A small graph of atomic nodes working together
+	A typed value input of the graph.
+	ACES sRGB (default)
+	AI Agents
+	Abbe number
+	About MaterialCraft...
+	Absorption color
+	Absorption distance
+	Accent color
+	Actual pixels
+	Add (Linear dodge)
+	Add Comment
+	Add Dot node
+	Add Frame
+	Add Navigation pin
+	Add Sub
+	Add comment
+	Add frame around the selection
+	Add navigation pin
+	Add node
+	Add to Favorites
+	Add to graph
+	Add value input
+	Adjust hue, saturation and lightness around the midpoint of each slider.
+	Agents can connect on 127.0.0.1:{port}.
+	Agents can't connect: Allow Agent Control is off.
+	Align centers horizontally
+	Align centers vertically
+	Align top
+	All Craft apps
+	All Craft apps...
+	All templates
+	Alpha blending
+	Alpha channel
+	Alpha interpretation
+	Alpha weight
+	Amber
+	Ambient
+	Ambient Light
+	Ambient occlusion rays
+	An AI agent can't do this
+	An AI agent can't export from this window: it writes outside the agent folders
+	An AI agent opened
+	An AI agent saved
+	An empty function graph: a value computed from function nodes
+	An empty material graph
+	An input already uses this identifier.
+	An open-source Crafting App by the ArtCraft team and community.
+	An output of the graph: a material channel (usage) or any image.
+	And
+	Angle above the horizon
+	Angle around the scene
+	Anisotropy
+	Anisotropy angle
+	Anisotropy level
+	Arc tangent 2
+	ArtCraft website...
+	As JSON
+	Assign an image with View in 3D view, or connect Output nodes with material usages
+	Atomic nodes
+	Attributes
+	Author URL
+	Auto backup
+	Automatic (16-bit data, 8-bit color)
+	Automatic Clip Planes
+	Automatic export when outputs change
+	Automation documentation...
+	Autosave every (minutes, 0 = off)
+	Axis
+	Back
+	Back to the selection's properties
+	Backface culling
+	Background Type
+	Background color
+	Background image...
+	Bad function
+	Base color
+	Base color, normal, roughness, metallic, height and ambient occlusion outputs with inputs already connected
+	Base parameters
+	Bell
+	Bilinear
+	Bilinear with mipmaps
+	Bind to input
+	Binormal
+	Bit depth
+	Bitmap resource
+	Blending
+	Blending mask
+	Blending mode
+	Blends a foreground over a background with a blending mode, weighted by opacity and an optional mask.
+	Blue weight
+	Blurs
+	Blurs along one direction.
+	Boolean
+	Bottom left
+	Bottom right
+	Bounding box
+	Box blur with fractional pixel coverage.
+	Branch offset
+	Bricks
+	Browse...
+	Build tileable materials from noises, patterns and filters, see them live in 2D and 3D, and export the maps for any engine.
+	Builds a color image from any channels of two inputs.
+	Bump
+	CPU ray tracer
+	Camera
+	Camera tool
+	Camera: drag to orbit, pan and zoom (C)
+	Cancel rendering
+	Capsule
+	Cartesian
+	Cast
+	Ceil
+	Change Preview size while editing in Edit > Preferences. Exports use each node's configured output size.
+	Changes take effect when the graph input is created.
+	Channels shown
+	Channels shuffle
+	Chebyshev
+	Check at least one output to export
+	Check for updates...
+	Child
+	Choose a folder to export to
+	Choose a package
+	Choose a root graph
+	Choose an export destination
+	Choose an output of the expected type and connect it to a value source, such as a constant or variable input
+	Clamp
+	Clamp intermediate values
+	Clear cache
+	Clear material assignments
+	Clear nodes thumbnails
+	Clear recent packages
+	Click a node to show it here
+	Clip planes
+	Close all
+	Close package
+	Cloth
+	Coat
+	Coat color
+	Coat index of refraction
+	Coat normal
+	Coat opacity
+	Coat roughness
+	Coat specular level
+	Color / luminosity
+	Color burn
+	Color dodge
+	Color output
+	Color sampler tool
+	Color space
+	Combine distance with source
+	Common
+	Community (Discord)
+	Community (Discord)...
+	Component Usage
+	Compute graph
+	Compute nodes thumbnails
+	Compute outputs
+	Computed {count} graph(s) in {ms} ms
+	Computes a typed value with a function graph.
+	Computes every pixel with a function graph ($pos, $size; sample the inputs).
+	Computing...
+	Concrete
+	Connect an input to see its histogram
+	Console
+	Constant
+	Constant value
+	Conversion
+	Converts a height map to a tangent-space normal map.
+	Cooker
+	Copper
+	Copy Render to Clipboard
+	Copy image to the clipboard
+	Copy info to clipboard
+	Copy selection
+	Coral
+	Cosine
+	Could not show the package file
+	Couldn't export
+	Couldn't load
+	Couldn't open
+	Couldn't save
+	Create graph from selection
+	Create graph in
+	Create nodes by dropping a wire on empty canvas
+	Crescent
+	Cull outside
+	Cylinder
+	Darkening
+	Default 3D view
+	Default color
+	Default environment
+	Default lighting state
+	Default value
+	Delete and relink
+	Delete input
+	Delete link
+	Delete preset
+	Delete selected links
+	Delete selection
+	Dependency manager...
+	Diffuse
+	Diffuse roughness
+	DirectX (Y-)
+	Directional blur
+	Directional warp
+	Disable selection
+	Disc
+	Disk limit (MiB, 0 = off)
+	Dispersion scale
+	Displacement
+	Displacement scale
+	Display UVs in 2D View
+	Display settings
+	Distance metric
+	Distorts the input along the slopes of a gradient map.
+	Distribute horizontally
+	Distribute vertically
+	Division
+	Documentation
+	Documentation...
+	Dot node
+	Dot product
+	Downloaded
+	Downloads the SBS and resources together in a ZIP.
+	Draw the UV layout of the 3D view's mesh over the image
+	Draws text with the selected package font or the built-in single-stroke font. \\n starts a new line.
+	Drop down list
+	Drop files to open
+	Drop to apply graph outputs
+	Duplicate selection
+	Duplicate selection without link
+	Easings
+	Edit exposed input
+	Edit function
+	Edit function graph...
+	Edit graph
+	Edit node graph
+	Edit properties
+	Edit settings
+	Emission
+	Empty
+	Empty function
+	Empty package
+	Enable physical size from graph
+	Enabled
+	Engine
+	Engine suspended: choose Suspend engine in the Tools menu again (Shift+Escape) to resume
+	Environment
+	Environment image
+	Environment shown behind the mesh by default
+	Equal
+	Euclidean
+	Expected output
+	Explorer
+	Exponential
+	Export Tessellated Geometry...
+	Export log...
+	Export material...
+	Export options
+	Export outputs
+	Export outputs...
+	Export settings saved
+	Export tabs
+	Export with dependencies...
+	Exported
+	Exported color space
+	Exported without shader connections
+	Exporting material
+	Expose Parameter
+	Expose as new graph input
+	FX-Map
+	FX-Map graph
+	FX-Map nodes
+	Fabric
+	False
+	Far Clip Plane
+	Favorite
+	Filtering
+	Flatten alpha
+	Flip normal map Y (DirectX)
+	Float
+	Float2
+	Float3
+	Float4
+	Floor
+	Focal Length (mm)
+	Folder menu
+	Font reference
+	For the material graph: press the keys over the graph to add the node under the pointer
+	Frame Color
+	Frame all
+	Frame all (F)
+	Frame all / the selection
+	Frame graph
+	Frames per second
+	From file
+	From graph
+	Full size
+	Function Graph
+	Function JSON
+	Function graph
+	Function nodes
+	Fuzz
+	FxMap nodes
+	Gaussian
+	Get Boolean
+	Get Float
+	Get Float2
+	Get Float3
+	Get Float4
+	Get Integer
+	Get Integer2
+	Get Integer3
+	Get Integer4
+	Get String
+	Give feedback...
+	Glossiness
+	Gradation
+	Gradient (Dynamic)
+	Gradient map
+	Graph context menu
+	Graph instance
+	Graph items
+	Graph menu
+	Graph output
+	Graph path
+	Graph tools
+	Graph's size
+	Graph...
+	Grayscale conversion
+	Greater
+	Greater or equal
+	Green weight
+	Grid snap size
+	Grows white areas of a mask into a distance gradient; with a source, spreads its colors outward.
+	H and V tiling
+	HDRI environments
+	HDRI tools
+	HSL
+	Half bell
+	Hard light
+	Height in alpha
+	Height level
+	Height scale
+	Height technique
+	Hemisphere
+	High (16 spp)
+	Highlight color
+	Histogram bit depth
+	Histogram channel
+	Histogram plot
+	Hollow box
+	Home screen...
+	Horizontal tiling
+	IOR
+	Identifier
+	If...Else
+	Ignore alpha
+	Image copied to the clipboard
+	Image filtering
+	Image information
+	Image input
+	Image options
+	Import bitmap...
+	Import vector graphics...
+	Imported
+	Index of refraction
+	Inherit random seed
+	Inner box
+	Input 1 alpha
+	Input 1 blue
+	Input 1 green
+	Input 1 red
+	Input 2 alpha
+	Input 2 blue
+	Input 2 green
+	Input 2 red
+	Input color
+	Input field
+	Input grayscale
+	Input image
+	Input parameters
+	Input previews
+	Input value
+	Insert reroute dot
+	Install...
+	Instance parameters
+	Integer
+	Integer2
+	Integer3
+	Integer4
+	Interface scale
+	Invert zoom in views
+	Is defined
+	Iterate
+	Iterations
+	Keep the width and height the same
+	Keep the zoom when the image size changes; off keeps the image's size on screen
+	Keep up to
+	Last compute
+	Learn
+	Let AI agents use this window
+	Level in high
+	Level in low
+	Level in mid
+	Level out high
+	Level out low
+	Library categories
+	Library divider
+	Library entries
+	Library entry
+	Library preview cache
+	Light angle
+	Light tool
+	Light: drag to move the first point light, which switches it on (L)
+	Lights the input with the relief of a height map.
+	Limit values to Min and Max
+	Linear interpolation
+	Link width and height
+	Load State File With Mesh...
+	Load State File...
+	Load mesh...
+	Loaded
+	Logarithm
+	Logarithm base 2
+	Low (1 spp)
+	Lower
+	Lower or equal
+	MCF functions
+	MCMAT
+	MISSING
+	Main toolbar
+	Manage parameters
+	Managed by the launch options (--control).
+	Manhattan
+	Maps a grayscale input through the colors of a row of a gradient image.
+	Maps grayscale values to colors along a gradient.
+	Mask generators
+	Mat ball
+	Material
+	Material exported
+	Material filters
+	Material graph
+	MaterialCraft Project (*.mcraft)
+	MaterialCraft was started with --control; start it normally to change Let AI agents use this window
+	MaterialX
+	Materials
+	Maths
+	Matte color
+	Matte level
+	Max (Lighten)
+	Maximum distance
+	Maximum stored previews
+	Medium (4 spp)
+	Medium dark
+	Medium light
+	Mesh Info
+	Mesh-based generators
+	Meshes
+	Metal
+	Metallic
+	Metallic Roughness
+	Metallic Roughness - Coated
+	Metallic Roughness - SSS
+	Metalness
+	Meters per scene unit
+	Min (Darken)
+	Min must not exceed Max.
+	Mipmap level
+	Mipmap mode
+	Misc
+	Missing function operation
+	Missing resource
+	Modulo
+	Move the pointer over the image to read its pixels
+	Multiplication
+	Navigation Pin
+	Near Clip Plane
+	Nearest
+	Nearest filtering
+	Negation
+	New function graph
+	New graph
+	New graph...
+	New package
+	New random seed
+	Next pin
+	Night
+	No graph is open
+	No graph with outputs
+	No matching node
+	No plugins are installed. MaterialCraft does not load plugins yet.
+	No presets yet
+	No tiling
+	Node colour
+	Node creation shortcuts
+	Node graph
+	Node label
+	Node search (over the graph)
+	Node-based procedural materials, built in pure Rust.
+	Noises
+	Normal map
+	Not applied: the active graph or package changed while the file dialog was open
+	Not available yet
+	Not equal
+	Not in MaterialCraft yet
+	Not saved:
+	Nothing in this category yet
+	Nothing matches
+	Off: agents can't use this window.
+	Offset gradation
+	Offsets the input along a direction, by an intensity map.
+	Once
+	Open a function graph or a processor's function to add this
+	Open a graph to add this
+	Open an FX-Map to add this
+	Open dependencies
+	Open graph
+	Open node search
+	Open node search (Tab)
+	Open package...
+	Open reference
+	Open...
+	OpenGL (Y+)
+	OpenGL normals
+	Opened
+	Opened with
+	Operators
+	Or
+	Orthographic
+	Output format
+	Output height
+	Output node
+	Output size
+	Output width
+	Output's format
+	Outputs
+	Overcast
+	Override Render Resolution
+	PBR materials
+	PBR utilities
+	Package
+	Package menu
+	Pan the camera
+	Pan the graph
+	Paraboloid
+	Parallax Occlusion
+	Parameter actions
+	Parameters
+	Parent graph
+	Parent height
+	Parent size
+	Parent size:
+	Parent width
+	Parity
+	Paste without link
+	Path tools
+	Pattern offset
+	Pattern rotation
+	Pattern size
+	Pattern variation
+	Pavement
+	Per pixel function
+	Phong tessellation
+	Phong tessellation factor
+	Pick an image file (a mesh map baked in TextureCraft)
+	Pixel processor
+	Pixel ratio
+	Pixel size
+	Places patterns using Quadrant, Switch and Iterate nodes.
+	Plane
+	Plane (hi-res)
+	Plot the square root of the counts, so small counts stay visible
+	Plugin Manager
+	Plugin Manager...
+	Plugins are not supported yet
+	Point Light 1
+	Point Light 2
+	Port menu
+	Pow
+	Premultiplied
+	Premultiplied image
+	Preset name
+	Press keys, Backspace to clear, Esc to cancel
+	Preview limit
+	Preview resolution
+	Preview size
+	Preview size while editing
+	Previews rebuild as they come into view.
+	Previous pin
+	Primitives
+	Projection
+	Projects
+	Quadrant
+	Quick nodes
+	RGBA weights
+	Radius scale
+	Raise the mesh by the height output
+	Rebuild thumbnails
+	Recent documents
+	Recent packages
+	Recent packages list contains
+	Red weight
+	Relative to input
+	Relative to parent
+	Release notes...
+	Reload library
+	Reload resources
+	Remaps the input range, midtones and output range.
+	Remaps values through a tone curve.
+	Remove every node creation shortcut
+	Remove the background image
+	Remove the color sampler
+	Render copied to the clipboard
+	Render height
+	Render region
+	Render resolution
+	Render resolution scale
+	Render time
+	Render width
+	Rendered frame
+	Renderer
+	Renderer settings
+	Renders an SVG resource from the package.
+	Repeat the image to check its tiling
+	Report a bug
+	Report a bug...
+	Report a problem
+	Reset Common Parameters
+	Reset Environment
+	Reset Lights
+	Reset Material
+	Reset Position
+	Reset Scene
+	Reset Selected
+	Reset and view in 3D view
+	Reset and view outputs in 3D view
+	Reset layout
+	Reset parameters
+	Reset scene
+	Reset to default
+	Resource menu
+	Resources
+	Return to parent graph
+	Ridged bell
+	Right branch
+	Right-click a node parameter > Expose as graph input
+	Root graph
+	Root node
+	Roughness
+	Rounded cube
+	Rounded cylinder
+	SBS XML Package (*.sbs)
+	SVG
+	SVG resource
+	Sample color
+	Sample count
+	Sample gray
+	Samplers
+	Samples per pixel side
+	Save Current State As Default
+	Save Current State As Default, in the 3D view's Scene menu, saves the whole view here
+	Save Current State...
+	Save Render...
+	Save a copy as...
+	Save all
+	Save image...
+	Save package
+	Save preset
+	Save settings
+	Saved as the default 3D view
+	Saving a render needs the desktop app; copy it to the clipboard instead
+	Scalar multiplication
+	Scan processing
+	Scattering
+	Scattering color
+	Scattering distance
+	Scattering distance scale
+	Scene
+	Scene browser
+	Scene stats
+	Search FX-Map nodes
+	Search by shortcut
+	Search functions
+	Search nodes...
+	Search the library
+	Select a node
+	Select a node to edit its parameters
+	Select all
+	Select an entry and click the star to add it to Favorites
+	Select downstream nodes
+	Select output
+	Select upstream nodes
+	Select: click the mesh (Shift+click with any tool)
+	Selected
+	Selected max
+	Selected pixels
+	Selected range
+	Send to
+	Send to TextureCraft
+	Sent to TextureCraft: find it on the shelf under My smart materials
+	Sequence
+	Set a node as the root
+	Set as output node
+	Set as root
+	Shader
+	Shadow color
+	Sharpens local contrast with a four-neighbor Laplacian.
+	Sheen color
+	Sheen opacity
+	Sheen roughness
+	Shortcut for {label}
+	Shortcuts list...
+	Show a checkerboard behind transparent pixels
+	Show all assigned
+	Show at startup
+	Show in folder...
+	Show in the 2D view
+	Show node thumbnails
+	Show nodes for other graph types
+	Show nodes not in MaterialCraft yet
+	Show the environment behind the mesh
+	Show the image in the proportions of the graph's physical size
+	Show the library as a list
+	Showing
+	Shown on the mesh
+	Sine
+	Slider
+	Snap to grid
+	Source alpha
+	Source normals
+	Specific parameters
+	Specular Glossiness
+	Specular edge color
+	Specular level
+	Sphere
+	Sphere 2 tiles
+	Spline & Path tools
+	Spline tools
+	Sqrt
+	Square root
+	Start export
+	Start from a template
+	Status bar
+	Step must be greater than zero.
+	Stone
+	Stored with the state; this renderer does not show it
+	Straight
+	String
+	Studio Backdrop
+	Subsurface
+	Subtraction
+	Sunset
+	Suspend engine
+	Swap links
+	Switch
+	Swizzle Float1
+	Swizzle Float2
+	Swizzle Float3
+	Swizzle Float4
+	Swizzle Integer1
+	Swizzle Integer2
+	Swizzle Integer3
+	Swizzle Integer4
+	Tab key shows the node search
+	Tangent
+	Technical requirements...
+	Tessellation
+	Tessellation + Displacement
+	Texture generators
+	Textures
+	The 3D view has not drawn a mesh yet
+	The AI agent settings were not saved
+	The background image could not be shown
+	The built-in default is in use
+	The colors are already multiplied by their alpha
+	The copies are numbered files in
+	The export package changed. Reopen the Export window
+	The file dialog could not be shown
+	The image could not be copied
+	The input could not be added.
+	The instanced graph is missing
+	The interface could not start completely: {error}
+	The log could not be saved
+	The material export stopped unexpectedly
+	The package chosen for the graph is no longer open
+	The pixel under the color sampler
+	The pixel under the pointer
+	The point lights cast shadows
+	The render could not be copied: {reason}
+	The values are sRGB encoded; off shows them as linear light
+	Thin walled
+	Thin-film
+	This function can't use this node
+	This graph exposes no inputs
+	This graph has no outputs
+	This package
+	This shader has no parameters
+	Thorn
+	Tiled view
+	Tiles
+	Tiling
+	Tiling mode
+	Tiling region
+	Title Visible
+	To Float
+	To Float2
+	To Float3
+	To Float4
+	To Integer
+	To Integer2
+	To Integer3
+	To Integer4
+	Toggle
+	Top right
+	Torus
+	Transform matrix
+	Transformation
+	Transformation 2D
+	Transforms
+	Transforms the input with an offset and a 2 by 2 matrix.
+	Translucency
+	Transmissive
+	Transparency (alpha)
+	Triangles
+	Troubleshooting...
+	True
+	Turn the environment
+	Tutorials
+	Tutorials...
+	UV Tile
+	UV scale U
+	UV scale V
+	UVs
+	Undo history (steps)
+	Uniform Color
+	Uniform color
+	Unlit
+	Updates are managed by ArtCraft Launcher
+	Use Save as for:
+	Use letters, digits and underscores for the identifier.
+	Use the built-in default
+	Use this parameter; off reads as if the material had none
+	Use viewport resolution
+	Use {group} {label}
+	Used range
+	User 0
+	User 1
+	User 2
+	User 3
+	User 4
+	User 5
+	User 6
+	User 7
+	User Data
+	Utilities
+	Value inputs
+	Value processor
+	Value type
+	Variable name
+	Various
+	Vector
+	Vector Float2
+	Vector Float3
+	Vector Float4
+	Vector Integer2
+	Vector Integer3
+	Vector Integer4
+	Vector graphics
+	Vertex Color
+	Vertex tangent space
+	Vertical tiling
+	Vertices
+	View in 2D view
+	View in 3D view
+	View output in 2D view
+	View outputs in 3D view
+	View outputs in 3D view when opening a graph
+	Viewpoint
+	Views
+	Warp angle
+	Waves
+	Weathering
+	Weighted sum of the RGBA channels.
+	Welcome to MaterialCraft
+	What's new
+	What's new...
+	While loop
+	Wireframe
+	Wood
+	Zoom the graph and the views
+	a dialog
+	a file dialog
+	an AI agent is using the window; press the button again once it has finished
+	an update window
+	bits
+	color space
+	files
+	full size
+	function nodes
+	missing node(s), see the Console
+	node(s) failed
+	not available yet
+	packages
+	packages saved
+	placeholder node(s) stand in for nodes MaterialCraft doesn't have yet (see the warnings above)
+	sRGB
+	the unsaved-changes prompt
+	threads
+	unavailable
+	units
+	versions
+	warnings: see the Console
+	{count} node(s) failed: see the graph
+	{format} export isn't available yet
+	{label} inheritance: {mode}
+	{label}:
+	{label}: {ms} ms
+	{name}: {count} entries
+	{n} cm
+	{n} m
+	{n} mm
+	{scale} %
+	{size} px
+	{text} is already the shortcut of {command}
+	{width} × {height} px
