@@ -263,7 +263,7 @@ theme	Appearance	દેખાવ
 #	Corners	
 #	Correction	
 	Couldn't open {name}: {e}	{name} ખોલી શકાયું નહીં: {e}
-#@msg	Couldn't open {name}: {e}	
+@msg	Couldn't open {name}: {e}	{name} ખોલી શકાયું નહીં: {e}
 #	Country	
 #	Crack Brightness	
 #	Crack Depth	
