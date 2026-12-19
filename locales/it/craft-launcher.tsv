@@ -97,7 +97,7 @@ month	Feb	feb
 	Hide App	Nascondi app
 photocraft	Image editing	Ritocco immagini
 	Include pre-releases (betas and release candidates)	Includi pre-release (beta e release candidate)
-	Inspired by	Ispirato a
+	Inspired by	Ispirata a
 	Install	Installa
 	Install cancelled	Installazione annullata
 	Install cancelled. The download is kept for the next try.	Installazione annullata. Il download è conservato per il prossimo tentativo.
@@ -106,7 +106,7 @@ photocraft	Image editing	Ritocco immagini
 	Installed	Installata
 column	Installed	Installata
 filter	Installed	Installate
-	installed	installato
+	installed	installata
 	Installed apps with a newer version	App installate con una versione più recente
 	Installed version	Versione installata
 	Installed · latest {latest}	Installata · ultima {latest}
@@ -144,9 +144,10 @@ month	Mar	mar
 month	May	mag
 effectcraft	Motion graphics and visual effects	Motion graphics ed effetti visivi
 	NEW	NOVITÀ
+	New	Novità
 	New apps	Nuove app
 	New installs use this folder. Updates stay in their current location.	Le nuove installazioni usano questa cartella. Gli aggiornamenti mantengono la loro posizione attuale.
-	Newest release	Versione più recente
+	Newest release	Pubblicazione più recente
 	Next picture (→)	Immagine successiva (→)
 	No apps match	Nessuna applicazione corrisponde
 	No downloads for this system	Nessun download per questo sistema
@@ -199,11 +200,11 @@ month	Sep	set
 	Show in Files	Mostra in File
 	Show in Finder	Mostra nel Finder
 	Show the window on the current desktop	Mostra la finestra sul desktop attuale
-@id	sort.inspired	Ispirato a
+@id	sort.inspired	Ispirata a
 @id	sort.installed	Versione installata
 @id	sort.latest	Ultima versione
 @id	sort.name	Nome
-@id	sort.released	Versione più recente
+@id	sort.released	Pubblicazione più recente
 @id	sort.status	Stato
 @id	sort.suite	Ordine suite
 gridcraft	Spreadsheets and data	Fogli di calcolo e dati
@@ -371,7 +372,7 @@ wordcraft	Writing and document design	Scrittura e progettazione documenti
 	Retry available in {minutes} min	Nuovo tentativo disponibile tra {minutes} min
 	Retry update	Riprova aggiornamento
 	Separate flags with spaces. Quote a value that has spaces in it.	Separa i flag con spazi. Metti tra virgolette un valore che contiene spazi.
-	Separate installs, settings and data. Turning this off keeps installed copies and their data.	Separa installazioni, impostazioni e dati. Disattivando questa opzione, le copie installate e i relativi dati vengono conservati.
+	Separate installs, settings and data. Turning this off keeps installed copies and their data.	Installazioni, impostazioni e dati separati. Disattivando questa opzione, le copie installate e i relativi dati vengono conservati.
 	Set by {name} in the environment.	Impostato da {name} nell'ambiente.
 	Show font previews	Mostra anteprime dei font
 	Show installed copy	Mostra copia installata
