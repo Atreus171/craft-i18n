@@ -3858,7 +3858,7 @@ calendar date	December	12月
 	DeviceCMYK is used, but the PDF/A output intent isn't a CMYK profile	DeviceCMYK が使用されていますが、PDF/A の出力インテントが CMYK プロファイルではありません
 	DeviceRGB is used, but the PDF/A output intent isn't an RGB profile	DeviceRGB が使用されていますが、PDF/A の出力インテントが RGB プロファイルではありません
 	Digital Signature	デジタル署名
-	Document properties (⌘D)	ドキュメントのプロパティ (⌘D)
+	Document properties (⌘D)	文書のプロパティ（⌘D）
 	document security store	ドキュメントセキュリティストア
 	document structure	ドキュメント構造
 comment menu	Edit	編集
@@ -4026,7 +4026,7 @@ calendar weekday	Th	木
 	The timestamp's byte range does not exclude exactly its contents.	タイムスタンプのバイト範囲が、その内容を正確に除外していません。
 	The timestamp's byte range does not match the file.	タイムスタンプのバイト範囲がファイルと一致しません。
 	The window shows the file name, not the title (Initial View > Show)	このウィンドウにはタイトルではなくファイル名が表示されます（初期表示 > 表示）
-	There is no folder to save the digital ID in.	デジタル ID を保存するためのフォルダがありません。
+	There is no folder to save the digital ID in.	デジタル ID を保存するためのフォルダーがありません。
 	This document has not been modified since this signature was applied.	このドキュメントは、この署名が適用されてから変更されていません。
 	This document has not been modified since this timestamp was applied.	このドキュメントは、このタイムスタンプが適用されてから変更されていません。
 	This form has too many fields, or a field name too long, for PdfCraft to read them all. Any signature among the rest is not listed, so the document is treated as signed.	このフォームは、フィールドが多すぎるか、フィールド名が長すぎるため、PdfCraft ですべてを読み取ることができません。その他の署名はリストに表示されないため、ドキュメントは署名済みとして扱われます。
@@ -4141,7 +4141,7 @@ certificate	Version	バージョン
 	A {} annotation lies inside the trim	{} 注釈がトリム内にあります
 	A {} annotation lies within the BleedBox	{} 注釈がBleedBox内にあります
 	A {} colour space's parameters can't be read	{} カラースペースのパラメータを読み取れません
-	Accessibility Checker rules	アクセシビリティ・チェッカーのルール
+	Accessibility Checker rules	アクセシビリティチェックのルール
 	An image has a soft mask	画像にソフトマスクが含まれています
 	An image or form has OPI information	画像またはフォームにOPI情報が含まれています
 	An image uses {} colour	画像に {} 色が使用されています
@@ -4265,7 +4265,7 @@ certificate	Version	バージョン
 	Remove JavaScript and actions	JavaScript とアクションを削除
 	Role map entry {} leads round in a circle	ロールマップのエントリ {} がループしています
 	Rule	ルール
-	Runs the Accessibility Checker's rules	アクセシビリティチェッカーのルールを実行
+	Runs the Accessibility Checker's rules	アクセシビリティチェックのルールを実行
 	Security handler	セキュリティハンドラー
 	Set missing TrimBoxes from the CropBox	CropBox から不足している TrimBox を設定
 	Set Trapped to False	Trapped を False に設定
@@ -4346,7 +4346,7 @@ certificate	Version	バージョン
 	There is more than one PDF/X output intent	PDF/X 出力インテントが複数存在します
 	There is no PDF/X output intent (GTS_PDFX)	PDF/X 出力インテント (GTS_PDFX) がありません
 	Thinnest line	最も細い線
-	This check needs the Accessibility Checker, which isn't available here	このチェックにはアクセシビリティ・チェッカーが必要ですが、ここでは利用できません
+	This check needs the Accessibility Checker, which isn't available here	このチェックにはアクセシビリティチェックが必要ですが、ここでは利用できません
 	Trapped is {}, but it must be /True or /False	Trapped は {} ですが、/True または /False である必要があります
 	Trapped key	Trapped キー
 	Verifies the file against the standard, without changing it	ファイルを変更せずに標準に準拠しているか検証します
@@ -4377,8 +4377,8 @@ certificate	Version	バージョン
 	 ({n} left as they are)	 ({n} 件はそのまま保持)
 	; 1 image downsampled	; 1 枚の画像をダウンサンプリング
 	; 1 signed file kept its images	; 1 件の署名済みファイルは画像を保持しました
-	; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A	; {level} に変換されましたが、まだ完全には準拠していません ({first})。PDF標準を適用 → PDF/Aとして保存 を参照してください
-	; not PDF/A yet: {list} (open them in Apply PDF standards ▸ Save as PDF/A)	; まだ PDF/A ではありません: {list} (PDF標準を適用 → PDF/Aとして保存 で開いてください)
+	; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A	; {level} に変換されましたが、まだ完全には準拠していません ({first})。PDF 規格を適用 → PDF/A として保存 を参照してください
+	; not PDF/A yet: {list} (open them in Apply PDF standards ▸ Save as PDF/A)	; まだ PDF/A ではありません: {list} (PDF 規格を適用 → PDF/A として保存 で開いてください)
 	; not saved as {level}: {why}	; {level} として保存されていません: {why}
 	; saved as {level}	; {level} として保存
 	; the document is signed, so its images were left as they are	; ドキュメントに署名があるため、画像はそのまま保持されます
@@ -4403,7 +4403,7 @@ certificate	Version	バージョン
 	Drag a guide to move it. Drag it back onto a ruler, or off the page, to remove it.	ガイドをドラッグして移動します。ルーラーに戻すか、ページの外へドラッグすると削除されます。
 	Drag from a ruler onto a page to place a guide: from the top ruler for a horizontal one, from the left ruler for a vertical one. Hold Shift as you drop it to put it on every page.	ルーラーからページへドラッグしてガイドを配置します。上のルーラーからは水平ガイド、左のルーラーからは垂直ガイドが配置されます。Shift を押しながらドロップすると、すべてのページに配置されます。
 	Each set is a text file in	各セットは次のフォルダー内のテキストファイルです：
-	Each set is a text file in the guide-set folder (Preferences ▸ Units and guides ▸ Open folder). Edit it in any text editor, send it to others, or drop theirs into the folder, then click Reload. Distances are measured from the edge you name, so a set fits other page sizes.	各セットはガイドセットフォルダ（環境設定 → 単位とガイド → フォルダを開く）内のテキストファイルです。テキストエディタで編集して他の人に送ることもできますし、他の人のファイルをフォルダにドラッグ＆ドロップして「再読み込み」をクリックすることもできます。距離は指定した端からの距離で測定されるため、セットは他のページサイズにも適合します。
+	Each set is a text file in the guide-set folder (Preferences ▸ Units and guides ▸ Open folder). Edit it in any text editor, send it to others, or drop theirs into the folder, then click Reload. Distances are measured from the edge you name, so a set fits other page sizes.	各セットはガイドセットフォルダー（環境設定 → 単位とガイド → フォルダーを開く）内のテキストファイルです。テキストエディタで編集して他の人に送ることもできますし、他の人のファイルをフォルダーにドラッグ＆ドロップして「再読み込み」をクリックすることもできます。距離は指定した端からの距離で測定されるため、セットは他のページサイズにも適合します。
 	Edge shadow removal	端の影を削除
 	Edit in document	ドキュメント内で編集
 	Enhance	補正
@@ -4417,7 +4417,7 @@ certificate	Version	バージョン
 	Filters	フィルター
 	Flatten curved page	湾曲したページを平坦化
 	For scripts and AI agents	スクリプトおよびAIエージェント用
-	For the rulers, the grid, page sizes and margins. Clicking the corner between the rulers steps to the next unit.	定規、グリッド、ページサイズ、および余白用。定規の交差する角をクリックすると、次の単位に切り替わります。
+	For the rulers, the grid, page sizes and margins. Clicking the corner between the rulers steps to the next unit.	ルーラー、グリッド、ページサイズ、および余白用。ルーラーの交差する角をクリックすると、次の単位に切り替わります。
 	Grey	グレー
 	Grid lines	グリッド線
 	Grid offset from left edge	左端からのグリッドオフセット
@@ -4436,7 +4436,7 @@ certificate	Version	バージョン
 	Millimetres	ミリメートル
 	No guide set has the shortcut {n}	ショートカット {n} を持つガイドセットはありません
 	No saved sets yet	保存されたセットはありません
-	No saved sets yet. Right-click a ruler ▸ Save guides as a set…, or put a set file in the folder.	保存されたセットはありません。定規を右クリックして「ガイドをセットとして保存…」を選択するか、セットファイルをフォルダに入れてください。
+	No saved sets yet. Right-click a ruler ▸ Save guides as a set…, or put a set file in the folder.	保存されたセットはありません。ルーラーを右クリックして「ガイドをセットとして保存…」を選択するか、セットファイルをフォルダーに入れてください。
 	No scanned pages were cleaned up.	スキャンされたページはクリーニングされませんでした。
 	On every page	すべてのページに適用
 	Open Units and guides	単位とガイドを開く
@@ -4448,12 +4448,12 @@ certificate	Version	バージョン
 	Replace this document's guides with the set's, to move and change them	ドキュメントのガイドをセットのガイドに置き換えて、移動や変更を可能にします
 	Restore defaults	デフォルトを復元
 	Right-click a guide for a colour, Properties… (colour, thickness, label, every page) and Delete. Double-click opens Properties too.	ガイドを右クリックすると、色、プロパティ…（色、太さ、ラベル、すべてのページ）、および削除のオプションが表示されます。ダブルクリックでもプロパティを開けます。
-	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	定規を右クリック → 「ガイドをセットとして保存…」を使用すると、ガイド、単位、および（必要に応じて）グリッドを名前とショートカットで保存できます。{first} … {last} は、どのドキュメントに対してもセットを表示または非表示にします。「ドキュメント内で編集」を選択すると、再び移動可能なガイドに戻ります。
-	Rulers, guides and grid	定規、ガイド、グリッド
+	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	ルーラーを右クリック → 「ガイドをセットとして保存…」を使用すると、ガイド、単位、および（必要に応じて）グリッドを名前とショートカットで保存できます。{first} … {last} は、どのドキュメントに対してもセットを表示または非表示にします。「ドキュメント内で編集」を選択すると、再び移動可能なガイドに戻ります。
+	Rulers, guides and grid	ルーラー、ガイド、グリッド
 	Save guides as a set	ガイドをセットとして保存
 	Save guides as a set…	ガイドをセットとして保存…
 	Saved guide set to {path}	ガイドセットを {path} に保存しました
-	Saves the guides, the unit and, if ticked, the grid as one set: a text file in the guide-set folder that can be edited, copied and shared.	ガイド、単位、および（チェックを入れた場合）グリッドを 1 つのセットとして保存します。ガイドセット フォルダ内に、編集、コピー、共有が可能なテキストファイルとして保存されます。
+	Saves the guides, the unit and, if ticked, the grid as one set: a text file in the guide-set folder that can be edited, copied and shared.	ガイド、単位、および（チェックを入れた場合）グリッドを 1 つのセットとして保存します。ガイドセット フォルダー内に、編集、コピー、共有が可能なテキストファイルとして保存されます。
 	Scanned pages are already being enhanced	スキャンされたページは、現在補正中です
 	Show grid	グリッドを表示
 	Show guides	ガイドを表示
@@ -4462,7 +4462,7 @@ certificate	Version	バージョン
 	Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight	湾曲、折り曲げ、または斜めに撮影されたページを補正し、テキスト行をまっすぐにします
 	The document changed while its text was being recognized, so nothing was added. Run Recognize text again.	テキスト認識中にドキュメントが変更されたため、何も追加されませんでした。もう一度「テキストを認識」を実行してください。
 	The edited text is set in {font} instead of its own font.	編集されたテキストは、元のフォントではなく {font} で設定されています。
-	the page flattening model is not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds it)	ページをフラット化するモデルがインストールされていません（PdfCraftを再インストールするか、PDFCRAFT_MODELSをモデルが格納されているフォルダに設定してください）
+	the page flattening model is not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds it)	ページをフラット化するモデルがインストールされていません（PdfCraftを再インストールするか、PDFCRAFT_MODELSをモデルが格納されているフォルダーに設定してください）
 	The text's own font can't show {chars}, so the edited text is set in {font}.	テキストのフォントでは {chars} を表示できないため、編集後のテキストは {font} に設定されます。
 	Tint Strength	ティントの強さ
 	Units and guides	単位とガイド
@@ -4473,7 +4473,7 @@ certificate	Version	バージョン
 	Warm Sepia	ウォームセピア
 	With the control channel on, ui.state lists every guide (in the set format, and where it lies on screen) and the sets with their files and errors. ui.set document-guides <set as JSON or TOML> replaces the document's guides, guide-set <name>:on|off|toggle shows a set, guide-set-file <set> saves one, and guides, grid and snap-to-grid take on or off.	コントロールチャンネルがオンの場合、ui.state はすべてのガイド（セット形式および画面上の位置）と、ファイルおよびエラーを含むセットをリスト表示します。ui.set document-guides <JSONまたはTOML形式のセット> はドキュメントのガイドを置換し、guide-set <name>:on|off|toggle はセットを表示し、guide-set-file <set> は1つのセットを保存します。また、guides、grid、snap-to-grid は on または off に設定できます。
 	{first} … {last} shows and hides the set with that shortcut. Set files can be edited in any text editor and shared with others; click Reload after changing them.	{first} … {last} は、そのショートカットでセットの表示/非表示を切り替えます。セットファイルは任意のテキストエディタで編集して他のユーザーと共有できます。変更した後は「再読み込み」をクリックしてください。
-@plural	{n} image was left as it was (page {p}: {why}).|{n} images were left as they were (page {p}: {why}, …).	{n} 枚の画像はそのままの状態にされました (ページ {p}: {why})。
+@plural	{n} image was left as it was (page {p}: {why}).|{n} images were left as they were (page {p}: {why}, …).	{n} 枚の画像はそのままの状態にされました (ページ {p}: {why}、…)。
 	Delete graphic	グラフィックを削除
 	Plugins are sandboxed WebAssembly packages. They survive PdfCraft updates as long as their API version is supported.	プラグインはサンドボックス化された WebAssembly パッケージです。API バージョンがサポートされている限り、PdfCraft のアップデート後もそのまま使用できます。
 	Hide community card	コミュニティカードを非表示にする
@@ -4503,9 +4503,9 @@ certificate	Version	バージョン
 	Keychain  ·	キーチェーン  ·
 	Page order	ページ順
 	This page couldn't be displayed.\\n{e}	このページを表示できませんでした。\\n{e}
-	Windows store  ·	Windows Store  · 
-	· not fixable here	 · ここでは修正できません
-	· password-protected	 · パスワード保護あり
+	Windows store  ·	Windows Store  ·
+	· not fixable here	· ここでは修正できません
+	· password-protected	· パスワード保護あり
 	A signature is still waiting for its approval.	署名が承認待ちです。
 	Approve the signature on the device (for mSzafir: in CloudSigner's window and the mSzafir app)…	デバイス上で署名を承認してください（mSzafir の場合は、CloudSigner のウィンドウまたは mSzafir アプリで）…
 	Signed and saved to {path}. The document changed while the signature was being approved; those changes aren't in the signed file.	署名され、{path} に保存されました。署名承認中にドキュメントが変更されたため、それらの変更は署名済みファイルには反映されていません。
@@ -4538,7 +4538,7 @@ certificate	Version	バージョン
 	The height follows the text. Widen the box or use one line to reduce it.	高さはテキストに連動します。ボックスを広げるか、1行にして高さを抑えてください。
 	The token PIN is incorrect.	トークンのPINが正しくありません。
 	The token PIN is locked. PUK is required.	トークンのPINがロックされています。PUKが必要です。
-	Trust selected ({n})	選択済み ({n})
+	Trust selected ({n})	選択項目を信頼 ({n})
 	Valid from {from} to {to}	有効期間: {from} ～ {to}
 	Scanning isn't available in the web version	ウェブ版ではスキャン機能は利用できません
 	Auto Detect	自動検出
