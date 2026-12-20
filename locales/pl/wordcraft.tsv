@@ -1192,6 +1192,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Largest Only	Tylko największa strona
 	Lasso Select	Zaznaczanie lassem
 	Last Column	Ostatnia kolumna
+	Last Modified	Ostatnia modyfikacja
 	Last Name	Nazwisko
 	Last Record	Ostatni rekord
 	Last, First; Last, First	Nazwisko, Imię; Nazwisko, Imię
@@ -2180,7 +2181,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Structure Actions	Działania na strukturze
 	Structures	Struktury
 	Studio cover	Okładka Studio
-	Studio handbook (sample)	Podręcznik Studio (przykład)
+	Studio handbook	Podręcznik Studio
 	Style based on:	Styl bazuje na:
 	Style Inspector	Inspektor stylów
 	Style name:	Nazwa stylu:
@@ -2715,13 +2716,17 @@ preview	Title	Tytuł
 @msg	unknown decorative text style `{id}`	nieznany styl tekstu ozdobnego `{id}`
 	select a shape or decorative text first	najpierw zaznacz kształt lub tekst ozdobny
 
+@id	age.nowShort	przed chwilą
+@plural	{n} h ago|{n} h ago	{n} godz. temu|{n} godz. temu|{n} godz. temu
+@plural	{n} min ago|{n} min ago	{n} min temu|{n} min temu|{n} min temu
+
 # WordCraft Polish interface updates.
 	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Plik ze słownikiem własnych wyrazów (.dic lub zwykły tekst), używany razem ze słownikiem głównym. Jeśli pole jest puste, używany jest plik custom-dictionary.txt.
 @id	age.yesterday	Wczoraj
 @id	agents.allowAgentControl	Zezwalaj agentom na sterowanie aplikacją
 @id	agents.controlPort	Port sterowania
 	Check Again	Sprawdź ponownie
-@id	comments.mark	Oznacz znacznikiem wyboru
+@id	comments.mark	Dodaj znacznik wyboru
 @id	comments.post	Opublikuj
 @id	comments.reply	Dodaj odpowiedź
 @id	comments.resolve	Rozwiąż komentarz
@@ -2747,14 +2752,14 @@ preview	Title	Tytuł
 	Not set: the system's choice	Nie ustawiono: decyduje system
 	Number of columns	Liczba kolumn
 	Number of rows	Liczba wierszy
-	Open, and Save As for a document you have not saved yet, start in this folder.	To folder, w którym otwierają się okna „Otwórz” oraz „Zapisz jako” dla dokumentu, który nie był jeszcze zapisany.
-	Own name and code	Nazwa w swoim języku i kod
+	Open, and Save As for a document you have not saved yet, start in this folder.	W tym folderze otwiera się okno „Otwórz”, a przy pierwszym zapisie dokumentu także okno „Zapisz jako”.
+	Own name and code	Nazwa w danym języku i kod
 @id	paneArea.menu	Opcje panelu
 	Paragraph Tools	Narzędzia akapitu
 @id	paragraphDialog.afterText	Za tekstem
 @id	paragraphDialog.at	Wartość
 @id	paragraphDialog.beforeText	Przed tekstem
-@id	paragraphDialog.by	O
+@id	paragraphDialog.by	Wielkość wcięcia
 @id	paragraphDialog.double	Podwójna
 @id	paragraphDialog.hanging	Wysunięcie
 @id	paragraphDialog.multiple	Wielokrotna
@@ -2770,7 +2775,7 @@ kerningThreshold	Points and above	Minimalny rozmiar czcionki dla kerningu
 	Provider	Dostawca
 	Reopen this comment to recover its draft.	Otwórz ponownie ten komentarz, aby odzyskać jego wersję roboczą.
 	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Tylko na ekranie. Tło dokumentu, wydruki i eksport zachowują swoje kolory. Ciemna strona i kolory ustawione w trybie czytania mają pierwszeństwo.
-	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Tylko na ekranie. Wygładzanie subpikselowe zapewnia gładsze krawędzie tekstu w poziomie, z subtelnymi obwódkami w kolorze, lecz wydłuża wyświetlanie. Nie wpływa na wydruki ani eksport.
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Tylko na ekranie. Wygładzanie subpikselowe zwiększa precyzję rysowania krawędzi tekstu w poziomie, ale dodaje delikatne kolorowe obwódki i wydłuża czas renderowania. Nie wpływa na wydruki ani eksport.
 	Screen paper color:	Kolor strony na ekranie:
 	Screen text smoothing:	Wygładzanie tekstu na ekranie:
 	Scrolling	Przewijanie
@@ -2779,15 +2784,15 @@ kerningThreshold	Points and above	Minimalny rozmiar czcionki dla kerningu
 	Status bar count:	Licznik na pasku stanu:
 template	Studio handbook	Podręcznik studia
 	Tell me when a document's missing fonts can be downloaded	Powiadamiaj, gdy można pobrać brakujące czcionki użyte w dokumencie
-	Text properties only: Word's number, date and yes-no types aren't offered.	Dostępne są tylko właściwości tekstowe. Typy liczbowe, daty i wartości tak/nie używane w programie Word nie są obsługiwane.
+	Text properties only: Word's number, date and yes-no types aren't offered.	Można dodawać i edytować tylko właściwości tekstowe. Typów używanych w programie Word (liczba, data, tak/nie) nie można tu wybrać.
 	The comment was removed. Its draft could not be saved.	Komentarz został usunięty. Nie udało się zapisać jego wersji roboczej.
-	This comment is resolved. Reopen it to save the draft.	Ten wątek jest rozwiązany. Otwórz go ponownie, aby zapisać wersję roboczą.
+	This comment is resolved. Reopen it to save the draft.	Ten komentarz został rozwiązany. Otwórz go ponownie, aby zapisać wersję roboczą.
 	This document has no custom properties.	Ten dokument nie zawiera właściwości niestandardowych.
 @id	updateDialog.upToDate	{app} {running} jest najnowszą wersją.
 	You can also right-click the count in the status bar to change it.	Aby zmienić licznik, możesz też kliknąć go prawym przyciskiem myszy na pasku stanu.
 @plural	{n} day ago|{n} days ago	{n} dzień temu|{n} dni temu|{n} dni temu
-	Fit One Page	Zmieść na jednej stronie
-	Fit\nOne Page	Zmieść na\njednej stronie
+	Fit One Page	Skróć o jedną stronę
+	Fit\nOne Page	Skróć\no jedną stronę
 	Paragraph\nTools	Narzędzia\nakapitu
 	Delete All Comments in Document	Usuń wszystkie komentarze w dokumencie
 	Delete All Resolved Comments	Usuń wszystkie rozwiązane komentarze
@@ -2799,4 +2804,4 @@ spacing	Open	Luźne
 	<<Selection in document>>	<<Zaznaczenie w dokumencie>>
 	Update automatically	Aktualizuj automatycznie
 @id	unsaved.closing	Czy chcesz zapisać zmiany w dokumencie „{name}” przed jego zamknięciem?
-	Check your browser for the font download page.	Sprawdź w przeglądarce stronę pobierania czcionek.
+	Check your browser for the font download page.	Sprawdź, czy w przeglądarce otworzyła się strona pobierania czcionki.
