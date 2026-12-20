@@ -1,0 +1,238 @@
+# ગુજરાતી (gu) interface catalog for WordCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	1.5 Line Spacing	1.5 લીટી-અંતર
+	Add Font…	ફૉન્ટ ઉમેરો…
+	Add Object to Selection	ઑબ્જેક્ટને પસંદગીમાં ઉમેરો
+	Add Space Before Paragraph	ફકરા પહેલાં જગ્યા ઉમેરો
+	Add a Table	કોષ્ટક ઉમેરો
+	Add to Style Gallery	શૈલી ગૅલેરીમાં ઉમેરો
+	Added Fonts	ઉમેરેલા ફૉન્ટ
+	Advanced Find	વિગતવાર શોધ
+	Advanced Find…	વિગતવાર શોધ…
+	All Borders	બધી બોર્ડર
+	Apply Style	શૈલી લાગુ કરો
+	Apply Styles	શૈલીઓ લાગુ કરો
+	Article I.	કલમ I.
+	Asian Typography	એશિયન ટાઇપોગ્રાફી
+	AutoText	ઑટોટેક્સ્ટ
+	Blank	ખાલી
+	Blank (Three Columns)	ખાલી (ત્રણ કૉલમ)
+	Blank Page	ખાલી પાનું
+	Body text in a short paragraph to show spacing.	અંતર બતાવવા માટે નાના ફકરામાં મુખ્ય લખાણ.
+	Bookmark	બુકમાર્ક
+	Borders and Shading…	બોર્ડર અને છાયા…
+	Bottom Border	નીચેની બોર્ડર
+	Bottom of Page	પાનાની નીચે
+	Bullet Library	બુલેટ લાઇબ્રેરી
+	Bullets	બુલેટ
+	Calendar	કૅલેન્ડર
+	Capitalize Each Word	દરેક શબ્દનો પહેલો અક્ષર કૅપિટલ
+	Change List Level	યાદીનું સ્તર બદલો
+	Chapter 1	પ્રકરણ 1
+	Character Border	અક્ષરની બોર્ડર
+	Character Position	અક્ષરનું સ્થાન
+	Character Scale	અક્ષરનો સ્કેલ
+	Character Shading	અક્ષરની છાયા
+	Character Spacing	અક્ષર-અંતર
+	Chart	ચાર્ટ
+	Chart Design	ચાર્ટ ડિઝાઇન
+	Clear All Formatting	બધું ફૉર્મેટિંગ દૂર કરો
+	Clear Formatting Level	ફૉર્મેટિંગનું સ્તર દૂર કરો
+	Clipboard Items	ક્લિપબોર્ડની આઇટમો
+	Clipboard Pane	ક્લિપબોર્ડ ફલક
+	Convert Text to Table	લખાણને કોષ્ટકમાં બદલો
+	Convert Text to Table…	લખાણને કોષ્ટકમાં બદલો…
+	Copy Formatting	ફૉર્મેટિંગની નકલ કરો
+	Copyright Sign	કૉપિરાઇટ ચિહ્ન
+	Cover Page	મુખપૃષ્ઠ
+	Create a Style	શૈલી બનાવો
+	Cross-reference	ક્રૉસ-રેફરન્સ
+	Current Position	હાલનું સ્થાન
+	Curved Arrow Connector	વળાંકવાળું તીર કનેક્ટર
+	Curved Connector	વળાંકવાળું કનેક્ટર
+	Date & Time	તારીખ અને સમય
+	Decorative Text	સુશોભિત લખાણ
+	Decrease Indent	ઇન્ડેન્ટ ઘટાડો
+	Define New Bullet	નવું બુલેટ વ્યાખ્યાયિત કરો
+	Define New Multilevel List	નવી બહુસ્તરીય યાદી વ્યાખ્યાયિત કરો
+	Define New Multilevel List…	નવી બહુસ્તરીય યાદી વ્યાખ્યાયિત કરો…
+	Define New Number Format	નવું સંખ્યા ફૉર્મેટ વ્યાખ્યાયિત કરો
+	Delete Bookmark	બુકમાર્ક કાઢી નાખો
+	Delete Clipboard Item	ક્લિપબોર્ડ આઇટમ કાઢી નાખો
+	Diagram	આકૃતિ
+	Dictate	બોલીને લખાવો
+	Distributed	સરખું વહેંચેલું
+	Document Property	દસ્તાવેજ ગુણધર્મ
+	Dot-dash	ટપકું-ડૅશ
+	Dot-dot-dash	ટપકું-ટપકું-ડૅશ
+	Double Spacing	બમણું લીટી-અંતર
+	Double Strikethrough	બેવડી સ્ટ્રાઇકથ્રૂ
+	Double Underline	બેવડી અન્ડરલાઇન
+	Draw Table	કોષ્ટક દોરો
+	Drawing Canvas	ડ્રૉઇંગ કૅનવાસ
+	Drop Cap	ડ્રૉપ કૅપ
+	Drop Cap Options…	ડ્રૉપ કૅપના વિકલ્પો…
+	Dropped	અંદર ઉતારેલું
+	Edit Document	દસ્તાવેજ સંપાદિત કરો
+	Edit Field Code	ફીલ્ડ કોડ સંપાદિત કરો
+	Edit Footer	ફૂટર સંપાદિત કરો
+	Edit Header	હેડર સંપાદિત કરો
+	Editor	સંપાદક
+	Elbow Arrow Connector	ખૂણાવાળું તીર કનેક્ટર
+	Elbow Connector	ખૂણાવાળું કનેક્ટર
+	Enclose Characters	અક્ષરોને ઘેરો
+	Engrave	કોતરણી
+	Equation	સમીકરણ
+	Field…	ફીલ્ડ…
+	Find Previous	પાછલું શોધો
+	Font Color	ફૉન્ટનો રંગ
+	Font Dialog	ફૉન્ટ સંવાદ
+	Footer	ફૂટર
+	Format Page Numbers	પાના નંબરનું ફૉર્મેટ
+	Format Page Numbers…	પાના નંબરનું ફૉર્મેટ…
+	Format Painter	ફૉર્મેટ પેઇન્ટર
+	Formatting at Selection	પસંદગી પરનું ફૉર્મેટિંગ
+	Go To	પર જાઓ
+	Go To…	પર જાઓ…
+	Grow Font 1 Point	ફૉન્ટ 1 પૉઇન્ટ મોટો કરો
+	Hanging Indent	હેંગિંગ ઇન્ડેન્ટ
+	Header	હેડર
+	Header & Footer	હેડર અને ફૂટર
+	Heading 1	મથાળું 1
+	Heading 2	મથાળું 2
+	Heading 3	મથાળું 3
+	Horizontal Line	આડી લીટી
+	Icons	આઇકન
+	Illustrations	ચિત્રાંકન
+	In margin	હાંસિયામાં
+	Increase Indent	ઇન્ડેન્ટ વધારો
+	Insert Date Field	તારીખ ફીલ્ડ દાખલ કરો
+	Insert Page Field	પાના ફીલ્ડ દાખલ કરો
+	Insert Table	કોષ્ટક દાખલ કરો
+	Insert Table…	કોષ્ટક દાખલ કરો…
+	Insert Time Field	સમય ફીલ્ડ દાખલ કરો
+	Inside Borders	અંદરની બોર્ડર
+	Inspect Styles at Selection	પસંદગી પરની શૈલીઓ તપાસો
+	Keep Lines Together	લીટીઓ સાથે રાખો
+	Keep Text Only	માત્ર લખાણ રાખો
+	Keep with Next	આગલા સાથે રાખો
+	Left Border	ડાબી બોર્ડર
+	Left-to-Right Text Direction	ડાબેથી જમણે લખાણની દિશા
+	Line Spacing Options…	લીટી-અંતરના વિકલ્પો…
+	Line and Paragraph Spacing	લીટી અને ફકરા વચ્ચેનું અંતર
+	List Definition	યાદીની વ્યાખ્યા
+	Load System Installed Fonts…	સિસ્ટમમાં ઇન્સ્ટૉલ કરેલા ફૉન્ટ લોડ કરો…
+	Lock Fields	ફીલ્ડ લૉક કરો
+	Manage Styles	શૈલીઓનું સંચાલન
+	Matrix	મૅટ્રિક્સ
+	Merge Formatting	ફૉર્મેટિંગ ભેળવો
+	Modify Style	શૈલીમાં ફેરફાર કરો
+	Modify…	ફેરફાર કરો…
+	More Symbols…	વધુ ચિહ્નો…
+	More Underlines…	વધુ અન્ડરલાઇન…
+	Move Paragraph Down	ફકરો નીચે ખસેડો
+	Move Paragraph Up	ફકરો ઉપર ખસેડો
+	Multilevel List	બહુસ્તરીય યાદી
+	Multilevel List Library	બહુસ્તરીય યાદી લાઇબ્રેરી
+	Narrow	સાંકડું
+	New Documents Based on This Template	આ ટેમ્પ્લેટ પર આધારિત નવા દસ્તાવેજો
+	New Drawing Canvas	નવું ડ્રૉઇંગ કૅનવાસ
+	Next Field	આગલું ફીલ્ડ
+	No Border	બોર્ડર નહીં
+	Nonbreaking Hyphen	ન તૂટતું હાઇફન
+	Normal Style	સામાન્ય શૈલી
+	Numbering	ક્રમાંકન
+	Optional Hyphen	વૈકલ્પિક હાઇફન
+	Outline Level	રૂપરેખાનું સ્તર
+	Outlining	રૂપરેખા
+	Outside Borders	બહારની બોર્ડર
+	Page Break	પાના-વિરામ
+	Page Break Before	પહેલાં પાના-વિરામ
+	Page Number	પાના નંબર
+	Page X of Y	Yમાંથી પાનું X
+	Page color	પાનાનો રંગ
+	Page\nNumber	પાના\nનંબર
+	Paragraph Settings	ફકરાનાં સેટિંગ્સ
+	Paste All	બધું ચોંટાડો
+	Paste Clipboard Item	ક્લિપબોર્ડ આઇટમ ચોંટાડો
+	Paste Formatting	ફૉર્મેટિંગ ચોંટાડો
+	Paste Special…	વિશેષ રીતે ચોંટાડો…
+	Paste: Keep Text Only	ચોંટાડો: માત્ર લખાણ રાખો
+	Paste: Merge Formatting	ચોંટાડો: ફૉર્મેટિંગ ભેળવો
+	Phonetic Guide	ઉચ્ચાર માર્ગદર્શિકા
+	Pictures	ચિત્રો
+	Previous Field	પાછલું ફીલ્ડ
+	Quick Parts	ઝડપી ભાગો
+	Quick Tables	ઝડપી કોષ્ટકો
+	Reading Mode	વાંચન મોડ
+	Reduce Hanging Indent	હેંગિંગ ઇન્ડેન્ટ ઘટાડો
+	Registered Sign	રજિસ્ટર્ડ ચિહ્ન
+	Remove Added Font	ઉમેરેલો ફૉન્ટ દૂર કરો
+	Remove Footer	ફૂટર દૂર કરો
+	Remove Header	હેડર દૂર કરો
+	Remove Hyperlink	હાઇપરલિંક દૂર કરો
+	Remove Space After Paragraph	ફકરા પછીની જગ્યા દૂર કરો
+	Replace All	બધું બદલો
+	Reset Character Formatting	અક્ષરનું ફૉર્મેટિંગ રીસેટ કરો
+	Reset Paragraph Formatting	ફકરાનું ફૉર્મેટિંગ રીસેટ કરો
+	Restart at 1	1થી ફરી શરૂ કરો
+	Right Border	જમણી બોર્ડર
+	Right-to-Left Text Direction	જમણેથી ડાબે લખાણની દિશા
+	Section 1.01	વિભાગ 1.01
+	Select Text with Similar Formatting	મળતું ફૉર્મેટિંગ ધરાવતું લખાણ પસંદ કરો
+	Selected Fields	પસંદ કરેલાં ફીલ્ડ
+	Sentence case.	વાક્ય પ્રમાણે કેસ.
+	Set As Default (Font)	ડિફૉલ્ટ તરીકે સેટ કરો (ફૉન્ટ)
+	Set As Default (Paragraph)	ડિફૉલ્ટ તરીકે સેટ કરો (ફકરો)
+	Set Character Formatting	અક્ષરનું ફૉર્મેટિંગ સેટ કરો
+	Set Numbering Value	ક્રમાંકનનું મૂલ્ય સેટ કરો
+	Set Paragraph Formatting	ફકરાનું ફૉર્મેટિંગ સેટ કરો
+	Shape Format	આકાર ફૉર્મેટ
+	Show or Hide Style	શૈલી બતાવો કે છુપાવો
+	Show/Hide ¶	બતાવો/છુપાવો ¶
+	Shrink Font 1 Point	ફૉન્ટ 1 પૉઇન્ટ નાનો કરો
+	Signature Line	સહીની લીટી
+	Single	એકવડી
+	Single Spacing	એકવડું લીટી-અંતર
+	Spreadsheet Table	સ્પ્રેડશીટ કોષ્ટક
+	Straight Arrow Connector	સીધું તીર કનેક્ટર
+	Straight Connector	સીધું કનેક્ટર
+	Studio cover	સ્ટુડિયો મુખપૃષ્ઠ
+	Style Inspector	શૈલી નિરીક્ષક
+	Styles Pane	શૈલીઓનું ફલક
+	Styles Pane Position	શૈલીઓના ફલકનું સ્થાન
+	Table Design	કોષ્ટક ડિઝાઇન
+	Table Layout	કોષ્ટક લેઆઉટ
+	Tabular List	કોષ્ટકરૂપ યાદી
+	Text Box	ટેક્સ્ટ બૉક્સ
+	Text Effects	લખાણની અસરો
+	Text Effects and Typography	લખાણની અસરો અને ટાઇપોગ્રાફી
+	Text Highlight Color	લખાણ હાઇલાઇટનો રંગ
+	Text from File	ફાઇલમાંથી લખાણ
+	Text size	લખાણનું કદ
+	Text\nBox	ટેક્સ્ટ\nબૉક્સ
+preview	Title	શીર્ષક
+	Toggle Field Codes	ફીલ્ડ કોડ બતાવો/છુપાવો
+	Top Border	ઉપરની બોર્ડર
+	Top of Page	પાનાની ઉપર
+	Trademark Sign	ટ્રેડમાર્ક ચિહ્ન
+	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	કોઈ પણ એકમમાં કદ લખો, જેમ કે 5 cm અથવા 300 px. બીજી બાજુ આપમેળે બદલાય છે, જેથી ચિત્રનું પ્રમાણ જળવાઈ રહે.
+	Underline Color	અન્ડરલાઇનનો રંગ
+	Underline Words Only	માત્ર શબ્દોને અન્ડરલાઇન
+	Unlink Fields	ફીલ્ડની લિંક તોડો
+	Unlock Fields	ફીલ્ડ અનલૉક કરો
+	Update Style to Match Selection	શૈલીને પસંદગી મુજબ અપડેટ કરો
+	Widow/Orphan Control	એકલી લીટીનું નિયંત્રણ
+	Words only	માત્ર શબ્દો
+	tOGGLE cASE	કેસ ઉલટાવો
