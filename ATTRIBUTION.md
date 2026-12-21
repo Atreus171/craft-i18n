@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+### Hebrew FontCraft Browse catalog additions (2026-12-21)
+
+55 rows from the English FontCraft source `edb80a5e25f00508b16aca0c1eed45003dd118c2`, AI-assisted (OpenAI ChatGPT), clean-room. Qwen Compact terminology suggestions were reviewed; no model-generated translation batch was accepted. 54 app-specific rows are listed as Drafts; `Browse` is shared in other locales and cannot be listed as an app Draft. Three placeholder-only templates intentionally preserve the source formatting. Independent native-speaker review and live RTL validation remain pending.
