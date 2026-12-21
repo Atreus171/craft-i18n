@@ -1906,3 +1906,60 @@
 	◀ Previous	◀ წინა
 	◉ on	◉ ჩართული
 	✏ on	✏ ჩართულია
+	(missing)	(ვერ მოიძებნა)
+dash style	Dash	ტირე
+	Go to slide	გადასვლა სლაიდზე
+	Has animation or transition	შეიცავს ანიმაციას ან გადასვლას
+	Masters	მასტერ-სლაიდები
+	Measurement units	საზომი ერთეულები
+	No glow	ნათების გარეშე
+	No soft edges	რბილი კიდეების გარეშე
+	Presentation Views	პრეზენტაციის ხედები
+	Remove Section && Slides	სექციისა და სლაიდების წაშლა
+	Reuse Slides (Keep Source Formatting)…	სლაიდების ხელახლა გამოყენება (წყაროს ფორმატირების შენარჩუნებით)…
+	Rotation {rot}°, brightness {brightness}, contrast {contrast}	შემობრუნება {rot}°, სიკაშკაშე {brightness}, კონტრასტი {contrast}
+	Slide	სლაიდი
+	Slide show	სლაიდშოუ
+	Slide {number}	სლაიდი {number}
+	Slide {n} of {N}	სლაიდი {n} / {N}
+	Slide {slide}   Total {total}	სლაიდი {slide}   სულ {total}
+	Slide {slide} changed	სლაიდი {slide} შეიცვალა
+	Slide {slide} deleted	სლაიდი {slide} წაიშალა
+	Slide {slide} of {count}	სლაიდი {slide} / {count}
+	This slide has no title placeholder.	ამ სლაიდს სათაურის შესავსები ველი არ აქვს.
+	Your name (comments)	თქვენი სახელი (კომენტარებისთვის)
+	{label} color	{label}: ფერი
+	{language} (not checked)	{language} (არ შემოწმებულა)
+	{name} Slide Master	მასტერ-სლაიდი: {name}
+	{radius} pt glow	{radius} პტ ნათება
+	{radius} pt soft edges	{radius} პტ რბილი კიდეები
+	{title} — Edited	{title} — შეცვლილია
+	1 slide per page	1 სლაიდი გვერდზე
+	2 slides per page	2 სლაიდი გვერდზე
+	3 slides per page	3 სლაიდი გვერდზე
+	4 slides per page	4 სლაიდი გვერდზე
+	6 slides per page	6 სლაიდი გვერდზე
+	9 slides per page	9 სლაიდი გვერდზე
+	Animation Painter	ანიმაციის ფუნჯი
+	Body	ძირითადი ტექსტი
+	Briefing	ბრიფინგი
+	Check Accessibility	ხელმისაწვდომობის შემოწმება
+	Choose a Diagram Graphic	აირჩიეთ სქემა
+	Edit Diagram Text	სქემის ტექსტის რედაქტირება
+	Ember	ნაკვერჩხალი
+	Evening Talk	საღამოს მოხსენება
+	Field Notes	საველე ჩანაწერები
+	Format Painter	ფორმატის ფუნჯი
+	Harbor	ნავსადგური
+	Ink to Math	მელნიდან ფორმულა
+	Ink to Text	მელნიდან ტექსტი
+	Insert Picture in Diagram	სურათის ჩასმა სქემაში
+	Insert Picture in Diagram…	სურათის ჩასმა სქემაში…
+	Lesson	გაკვეთილი
+	Meadow	მდელო
+	Nocturne	ნოქტიურნი
+	picking a Diagram picture needs the desktop app	სქემის სურათის არჩევას სამაგიდო აპლიკაცია სჭირდება
+	Pitch	შეთავაზება
+	Quarterly	კვარტალური ანგარიში
+	Selection Pane	მონიშვნის პანელი
+	Slate	ფიქალი
