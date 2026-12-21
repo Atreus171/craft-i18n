@@ -453,7 +453,6 @@
 	Hide Array Handles
 	History Panel
 	Hold each mouth
-	Hold Keyframes
 	Hold or open the tool menu for more tools.
 	Holds each key until the next one (no ease)
 	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner
@@ -998,7 +997,6 @@
 	Swatches Panel
 	Swatches set the
 	Swatches: the web-safe palette, the colours used lately and the document's swatches
-	Sweep
 	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again
 	Taper at the end
 	Taper at the start
@@ -2998,7 +2996,6 @@ right channel	R
 	Transform on Multiple Frames
 	Turn off on Linux desktops without an XDG desktop portal; AniCraft then asks for a path instead.
 	Turn the object as its motion path turns
-	Turn the selected raw shapes into a drawing object
 	Turn with the motion guide as it bends
 	Turns a flattened tip (clockwise)
 	Turns the stroke into straight segments.
