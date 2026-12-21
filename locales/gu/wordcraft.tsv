@@ -772,7 +772,7 @@ numerals	Context	સંદર્ભ મુજબ
 	Edit Recipient List	પ્રાપ્તકર્તાઓની યાદી સંપાદિત કરો
 	Edit Source	સ્રોત સંપાદિત કરો
 	Edit\nData	ડેટા\nસંપાદિત કરો
-	Edit\nRecipient List	પ્રાપ્તકર્તા યાદી\nસંપાદિત કરો
+	Edit\nRecipient List	પ્રાપ્તકર્તાઓની યાદી\nસંપાદિત કરો
 	Edited	સંપાદિત
 	Editing endnote	એન્ડનોટ સંપાદિત થઈ રહી છે
 	Editing footnote	ફૂટનોટ સંપાદિત થઈ રહી છે
@@ -906,6 +906,7 @@ numerals	Context	સંદર્ભ મુજબ
 	Flat OpenDocument Text (*.fodt)	ફ્લૅટ OpenDocument લખાણ (*.fodt)
 	Float	તરતું રાખો
 	Floor	ફ્લોર
+	Focus	ફોકસ
 	Folder path	ફોલ્ડરનો પાથ
 	Follow number with:	નંબર પછી:
 	Font Color	ફૉન્ટનો રંગ
@@ -1438,7 +1439,7 @@ template	Letter	પત્ર
 	Move Paragraph Down	ફકરો નીચે ખસેડો
 	Move Paragraph Up	ફકરો ઉપર ખસેડો
 	Move Past Citation	ઉદ્ધરણ પછી ખસો
-	Move Past\nCitation	ઉદ્ધરણની\nઆગળ જાઓ
+	Move Past\nCitation	ઉદ્ધરણ\nપછી ખસો
 	Move Selected Ink	પસંદ કરેલી શાહી ખસેડો
 	Move Table by Dragging	ખેંચીને કોષ્ટક ખસેડો
 	Move in Equation	સમીકરણમાં ખસો
@@ -1541,7 +1542,7 @@ template	Letter	પત્ર
 	Normal Style	સામાન્ય શૈલી
 	Normal Table	સામાન્ય કોષ્ટક
 	Normal Text	સામાન્ય લખાણ
-	Normal Word Document	સામાન્ય દસ્તાવેજ
+	Normal Word Document	સામાન્ય Word દસ્તાવેજ
 	Normal probability density	સામાન્ય સંભાવના ઘનતા
 	Normal speed	સામાન્ય ઝડપ
 	North	ઉત્તર
@@ -1636,7 +1637,7 @@ spacing	Open	ખુલ્લું
 	Order	ક્રમ
 	Ordinals (1st) as superscript	ક્રમવાચક (1st)ને સુપરસ્ક્રિપ્ટમાં
 	Organizer	ઑર્ગેનાઇઝર
-	Organizer…	આયોજક…
+	Organizer…	ઑર્ગેનાઇઝર…
 	Original document	મૂળ દસ્તાવેજ
 	Original size	મૂળ કદ
 	Other Large Operators	અન્ય મોટા સંકારકો
@@ -1718,7 +1719,7 @@ spacing	Open	ખુલ્લું
 	Paste All	બધું ચોંટાડો
 	Paste Clipboard Item	ક્લિપબોર્ડ આઇટમ ચોંટાડો
 	Paste Formatting	ફૉર્મેટિંગ ચોંટાડો
-	Paste Special…	વિશેષ રીતે ચોંટાડો…
+	Paste Special…	ખાસ રીતે ચોંટાડો…
 	Paste as Nested Table	અંદરના કોષ્ટક તરીકે ચોંટાડો
 	Paste as:	આ રીતે ચોંટાડો:
 	Paste function:	વિધેય ચોંટાડો:
@@ -2338,7 +2339,7 @@ numerals	System	સિસ્ટમ મુજબ
 	Table of Contents Options	અનુક્રમણિકાના વિકલ્પો
 	Table of Contents Styles	અનુક્રમણિકાની શૈલીઓ
 	Table of Figures	આકૃતિઓનું કોષ્ટક
-	Table of\nContents	અનુક્રમ-\nણિકા
+	Table of\nContents	અનુક્રમણિકા
 	Table size	કોષ્ટકનું કદ
 	Table styles are edited from Table Design.	કોષ્ટક શૈલીઓ કોષ્ટક ડિઝાઇનમાંથી સંપાદિત થાય છે.
 	Tabs…	ટૅબ…
