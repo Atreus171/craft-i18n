@@ -653,7 +653,6 @@
 	Couldn't save the render: {error}
 	Couldn't save {name}: {error}
 	Count per stamp
-	Coverage Rule
 	CPU
 	CPU compositing
 	CPU is selected for layer compositing in Settings.
@@ -932,7 +931,6 @@
 	Fold or unfold these effects
 	Folders
 	Follow Newest Map
-	Follow Path
 	Follow path
 	For the whole project: how normal map images set as mesh maps are read (set them again after a change), and the default for export
 	Free and open source (MIT OR Apache-2.0), written in Rust.
