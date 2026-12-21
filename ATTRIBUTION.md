@@ -667,3 +667,11 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## VectorCraft Chinese interface additions (vectorcraft#12810)
+
+Ported 323 Simplified Chinese and 327 Traditional Chinese rows contributed by
+@oksandao in [VectorCraft #12810](https://github.com/storytold/vectorcraft/pull/12810)
+under MIT OR Apache-2.0. The port preserves the contributor's wording and the
+existing shared and VectorCraft catalog entries. No additional translation or
+native-speaker review was performed during the port.
