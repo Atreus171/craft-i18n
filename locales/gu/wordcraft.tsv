@@ -13,6 +13,7 @@
 
 	1.5 Line Spacing	1.5 લીટી-અંતર
 	ASAP	જલદીથી
+	Above Chart	ચાર્ટની ઉપર
 	Accept	સ્વીકારો
 	Accept All Changes	બધા ફેરફારો સ્વીકારો
 	Accept All Changes and Stop Tracking	બધા ફેરફારો સ્વીકારો અને ટ્રૅકિંગ બંધ કરો
@@ -22,6 +23,8 @@
 	Add Font…	ફૉન્ટ ઉમેરો…
 	Add New Source…	નવો સ્રોત ઉમેરો…
 	Add Object to Selection	ઑબ્જેક્ટને પસંદગીમાં ઉમેરો
+	Add Pen	પેન ઉમેરો
+	Add Shape	આકાર ઉમેરો
 	Add Space Before Paragraph	ફકરા પહેલાં જગ્યા ઉમેરો
 	Add Text	લખાણ ઉમેરો
 	Add a Table	કોષ્ટક ઉમેરો
@@ -29,25 +32,50 @@
 	Add/Edit\nBibliography	ગ્રંથસૂચિ\nઉમેરો/સંપાદિત કરો
 	Add/Edit\nCitation	ઉદ્ધરણ\nઉમેરો/સંપાદિત કરો
 	Add\nNote	નોંધ\nઉમેરો
+	Add\nPen	પેન\nઉમેરો
+	Add\nShape	આકાર\nઉમેરો
 	Added Fonts	ઉમેરેલા ફૉન્ટ
+	Address Block	સરનામા બ્લૉક
+	Address\nBlock	સરનામા\nબ્લૉક
 	Advanced Find	વિગતવાર શોધ
 	Advanced Find…	વિગતવાર શોધ…
 	After:	પછી:
 	Agents	એજન્ટ
+	Align Bottom Center	નીચે મધ્યમાં ગોઠવો
+	Align Bottom Left	નીચે ડાબે ગોઠવો
+	Align Bottom Right	નીચે જમણે ગોઠવો
+	Align Center	મધ્યમાં ગોઠવો
+	Align Center Left	મધ્યમાં ડાબે ગોઠવો
+	Align Center Right	મધ્યમાં જમણે ગોઠવો
+	Align Top Center	ઉપર મધ્યમાં ગોઠવો
+	Align Top Left	ઉપર ડાબે ગોઠવો
+	Align Top Right	ઉપર જમણે ગોઠવો
 	All Borders	બધી બોર્ડર
 	All Levels	બધાં સ્તર
 	All Markup	બધું માર્કઅપ
+	Alt Text	વૈકલ્પિક લખાણ
 	Alt Text Pane	વૈકલ્પિક લખાણ ફલક
+	Alt text	વૈકલ્પિક લખાણ
+	Alt:	વૈકલ્પિક:
+	Alt\nText	વૈકલ્પિક\nલખાણ
 	Apply Style	શૈલી લાગુ કરો
 	Apply Styles	શૈલીઓ લાગુ કરો
 	Arrange All	બધું ગોઠવો
 	Arrange\nAll	બધું\nગોઠવો
 	Article I.	કલમ I.
+	Artistic Effects	કલાત્મક અસરો
 	Asian Typography	એશિયન ટાઇપોગ્રાફી
+	AutoFit	આપમેળે બંધબેસાડો
+	AutoFit Column by Double-Clicking	ડબલ-ક્લિકથી કૉલમ આપમેળે બંધબેસાડો
+	AutoFit Contents	સામગ્રી મુજબ આપમેળે બંધબેસાડો
+	AutoFit Window	વિન્ડો મુજબ આપમેળે બંધબેસાડો
 	AutoText	ઑટોટેક્સ્ટ
 	Automatic Table 1 (3 levels)	આપમેળે બનતું કોષ્ટક 1 (3 સ્તર)
 	Automatic Table 2 (2 levels)	આપમેળે બનતું કોષ્ટક 2 (2 સ્તર)
+	Banded Columns	પટ્ટાવાળી કૉલમ
+	Banded Rows	પટ્ટાવાળી હરોળો
 	Before:	પહેલાં:
+	Behind Text	લખાણની પાછળ
 	Bibliography	ગ્રંથસૂચિ
 	Blank	ખાલી
 	Blank (Three Columns)	ખાલી (ત્રણ કૉલમ)
@@ -56,17 +84,34 @@
 	Body Text	મુખ્ય લખાણ
 	Body text in a short paragraph to show spacing.	અંતર બતાવવા માટે નાના ફકરામાં મુખ્ય લખાણ.
 	Bookmark	બુકમાર્ક
+	Border Painter	બોર્ડર પેઇન્ટર
+	Border\nPainter	બોર્ડર\nપેઇન્ટર
 	Borders and Shading…	બોર્ડર અને છાયા…
+	Both Sides	બંને બાજુ
 	Bottom Border	નીચેની બોર્ડર
 	Bottom of Page	પાનાની નીચે
 	Breaks	વિરામ
+	Brighter +20%	વધુ તેજસ્વી +20%
+	Brightness, contrast and sharpness	તેજ, કૉન્ટ્રાસ્ટ અને તીક્ષ્ણતા
 	Bullet Library	બુલેટ લાઇબ્રેરી
 	Bullets	બુલેટ
 	CONFIDENTIAL	ગોપનીય
 	Calendar	કૅલેન્ડર
+	Canvas Member	કૅનવાસનો ભાગ
 	Capitalize Each Word	દરેક શબ્દનો પહેલો અક્ષર કૅપિટલ
 	Captions	કૅપ્શન
+	Cell Margins	કોષના હાંસિયા
+	Cell\nMargins	કોષના\nહાંસિયા
+	Change Chart Type	ચાર્ટનો પ્રકાર બદલો
+	Change Colors	રંગો બદલો
+	Change Layout	લેઆઉટ બદલો
 	Change List Level	યાદીનું સ્તર બદલો
+	Change Picture	ચિત્ર બદલો
+	Change Shape	આકાર બદલો
+	Change Structure	માળખું બદલો
+	Change to Display	અલગ લીટીના સ્વરૂપમાં બદલો
+	Change\nChart Type	ચાર્ટનો પ્રકાર\nબદલો
+	Change\nColors	રંગો\nબદલો
 	Changes	ફેરફારો
 	Chapter 1	પ્રકરણ 1
 	Character Border	અક્ષરની બોર્ડર
@@ -76,7 +121,10 @@
 	Character Spacing	અક્ષર-અંતર
 	Chart	ચાર્ટ
 	Chart Design	ચાર્ટ ડિઝાઇન
+	Chart Layouts	ચાર્ટ લેઆઉટ
+	Chart Title	ચાર્ટનું શીર્ષક
 	Check Accessibility	સુલભતા તપાસો
+	Check for Errors	ભૂલો તપાસો
 	Check for\nUpdates…	અપડેટ્સ માટે\nતપાસો…
 	Check\nAccessibility	સુલભતા\nતપાસો
 	Citation Style	ઉદ્ધરણની શૈલી
@@ -86,22 +134,30 @@
 	Clear Formatting Level	ફૉર્મેટિંગનું સ્તર દૂર કરો
 	Clipboard Items	ક્લિપબોર્ડની આઇટમો
 	Clipboard Pane	ક્લિપબોર્ડ ફલક
+	Close Header and Footer	હેડર અને ફૂટર બંધ કરો
 	Column	કૉલમ
 	Column Break	કૉલમ-વિરામ
 	Commands	આદેશો
 	Comments Pane	ટિપ્પણીઓનું ફલક
 	Community\nDiscord	કૉમ્યુનિટી\nDiscord
 	Compact	સઘન
+	Compress Pictures	ચિત્રો સંકુચિત કરો
+	Connect Shapes	આકારો જોડો
 	Continuous	સળંગ
 	Controls	નિયંત્રણો
 	Convert Notes	નોંધો બદલો
 	Convert Text to Table	લખાણને કોષ્ટકમાં બદલો
 	Convert Text to Table…	લખાણને કોષ્ટકમાં બદલો…
+	Convert to Shapes	આકારોમાં રૂપાંતરિત કરો
+	Convert to Text	લખાણમાં રૂપાંતરિત કરો
 	Copy Formatting	ફૉર્મેટિંગની નકલ કરો
 	Copy Styles	શૈલીઓની નકલ કરો
 	Copy to	અહીં નકલ કરો
 	Copyright Sign	કૉપિરાઇટ ચિહ્ન
+	Corrections	સુધારા
 	Cover Page	મુખપૃષ્ઠ
+	Create Graphic	ગ્રાફિક બનાવો
+	Create Link	લિંક બનાવો
 	Create a Style	શૈલી બનાવો
 	Cross-reference	ક્રૉસ-રેફરન્સ
 	Current Position	હાલનું સ્થાન
@@ -113,20 +169,40 @@
 	DO NOT COPY	નકલ કરશો નહીં
 	DRAFT	મુસદ્દો
 	Dark Mode	ડાર્ક મોડ
+	Dark Variations	ઘેરા પ્રકારો
+	Darker −20%	વધુ ઘેરું −20%
+	Data Labels	ડેટા લેબલ
 	Date & Time	તારીખ અને સમય
 	Decorative Text	સુશોભિત લખાણ
+	Decorative Text Styles	સુશોભિત લખાણ શૈલીઓ
 	Decrease Indent	ઇન્ડેન્ટ ઘટાડો
 	Define New Bullet	નવું બુલેટ વ્યાખ્યાયિત કરો
 	Define New Multilevel List	નવી બહુસ્તરીય યાદી વ્યાખ્યાયિત કરો
 	Define New Multilevel List…	નવી બહુસ્તરીય યાદી વ્યાખ્યાયિત કરો…
 	Define New Number Format	નવું સંખ્યા ફૉર્મેટ વ્યાખ્યાયિત કરો
+	Delete Around Caret in Equation	સમીકરણમાં કર્સરની આસપાસ કાઢી નાખો
+	Delete Back in Equation	સમીકરણમાં પાછળનું કાઢી નાખો
 	Delete Bookmark	બુકમાર્ક કાઢી નાખો
+	Delete Cells	કોષો કાઢી નાખો
 	Delete Clipboard Item	ક્લિપબોર્ડ આઇટમ કાઢી નાખો
+	Delete Columns	કૉલમ કાઢી નાખો
 	Delete Comment	ટિપ્પણી કાઢી નાખો
+	Delete Rows	હરોળો કાઢી નાખો
+	Delete Selected Ink	પસંદ કરેલી શાહી કાઢી નાખો
+	Delete Table	કોષ્ટક કાઢી નાખો
+	Delete Table Style	કોષ્ટક શૈલી કાઢી નાખો
+	Delete in Equation	સમીકરણમાં કાઢી નાખો
+	Demote	નીચલા સ્તરે લઈ જાઓ
 	Design Mode	ડિઝાઇન મોડ
 	Diagram	આકૃતિ
+	Diagram Styles	આકૃતિ શૈલીઓ
 	Dictate	બોલીને લખાવો
+	Different First Page	પહેલું પાનું જુદું
+	Different Odd & Even Pages	એકી અને બેકી પાનાં જુદાં
+	Directory	નિર્દેશિકા
 	Display for Review	સમીક્ષા માટેનું દૃશ્ય
+	Distribute Columns	કૉલમ સરખી વહેંચો
+	Distribute Rows	હરોળો સરખી વહેંચો
 	Distributed	સરખું વહેંચેલું
 	Do Not Show in TOC	અનુક્રમણિકામાં ન બતાવો
 	Document Formatting	દસ્તાવેજનું ફૉર્મેટિંગ
@@ -139,26 +215,52 @@
 	Double Spacing	બમણું લીટી-અંતર
 	Double Strikethrough	બેવડી સ્ટ્રાઇકથ્રૂ
 	Double Underline	બેવડી અન્ડરલાઇન
+	Draw Ink	શાહીથી દોરો
 	Draw Table	કોષ્ટક દોરો
+	Draw\nTable	કોષ્ટક\nદોરો
 	Drawing Canvas	ડ્રૉઇંગ કૅનવાસ
+	Drawing Tools	દોરવાનાં સાધનો
+	Drawing\nCanvas	ડ્રૉઇંગ\nકૅનવાસ
 	Drop Cap	ડ્રૉપ કૅપ
 	Drop Cap Options…	ડ્રૉપ કૅપના વિકલ્પો…
 	Dropped	અંદર ઉતારેલું
+	E-mail Messages	ઈ-મેઇલ સંદેશા
 	Edit Comment	ટિપ્પણી સંપાદિત કરો
+	Edit Data	ડેટા સંપાદિત કરો
 	Edit Document	દસ્તાવેજ સંપાદિત કરો
+	Edit Equation	સમીકરણ સંપાદિત કરો
 	Edit Field Code	ફીલ્ડ કોડ સંપાદિત કરો
 	Edit Footer	ફૂટર સંપાદિત કરો
 	Edit Header	હેડર સંપાદિત કરો
+	Edit Individual Documents…	અલગ અલગ દસ્તાવેજો સંપાદિત કરો…
+	Edit Items	આઇટમ સંપાદિત કરો
+	Edit Recipient List	પ્રાપ્તકર્તાઓની યાદી સંપાદિત કરો
+	Edit\nData	ડેટા\nસંપાદિત કરો
+	Edit\nRecipient List	પ્રાપ્તકર્તા યાદી\nસંપાદિત કરો
 	Editor	સંપાદક
 	Elbow Arrow Connector	ખૂણાવાળું તીર કનેક્ટર
 	Elbow Connector	ખૂણાવાળું કનેક્ટર
 	Enclose Characters	અક્ષરોને ઘેરો
 	Engrave	કોતરણી
+	Enter in Equation	સમીકરણમાં Enter દબાવો
+	Envelopes	પરબીડિયાં
 	Equation	સમીકરણ
+	Equation Gallery	સમીકરણ ગૅલેરી
+	Equation Info	સમીકરણની માહિતી
+	Equation Number	સમીકરણ નંબર
+	Erase Ink	શાહી ભૂંસો
 	Even Page	બેકી પાનું
 	Field Codes	ફીલ્ડ કોડ
 	Field…	ફીલ્ડ…
+	Filter Recipients	પ્રાપ્તકર્તાઓ ફિલ્ટર કરો
 	Find Previous	પાછલું શોધો
+	Find Recipient	પ્રાપ્તકર્તા શોધો
+	Finish & Merge	પૂર્ણ કરો અને મર્જ કરો
+	Finish &\nMerge	પૂર્ણ કરો અને\nમર્જ કરો
+	First Column	પહેલી કૉલમ
+	First Record	પહેલો રેકોર્ડ
+	Fix Position on Page	પાના પર સ્થાન સ્થિર રાખો
+	Fixed Column Width	નિશ્ચિત કૉલમ પહોળાઈ
 	Font Color	ફૉન્ટનો રંગ
 	Font Dialog	ફૉન્ટ સંવાદ
 	Footer	ફૂટર
@@ -167,46 +269,80 @@
 	Format Page Numbers	પાના નંબરનું ફૉર્મેટ
 	Format Page Numbers…	પાના નંબરનું ફૉર્મેટ…
 	Format Painter	ફૉર્મેટ પેઇન્ટર
+	Format Shape Pane	આકાર ફૉર્મેટ ફલક
 	Formatting at Selection	પસંદગી પરનું ફૉર્મેટિંગ
+	Formula	સૂત્ર
+	Frames and effects	ફ્રેમ અને અસરો
+	Full Saturation 100%	પૂર્ણ સંતૃપ્તિ 100%
 	Full Screen View	પૂર્ણ સ્ક્રીન દૃશ્ય
 	Full\nScreen	પૂર્ણ\nસ્ક્રીન
+	Glow Colors	ચમકના રંગો
 	Go To	પર જાઓ
 	Go To…	પર જાઓ…
+	Go to Record	રેકોર્ડ પર જાઓ
+	Gray 0%	રાખોડી 0%
+	Greeting Line	અભિવાદનની લીટી
+	Greeting\nLine	અભિવાદનની\nલીટી
 	Gridlines	ગ્રિડલાઇન
 	Grow Font 1 Point	ફૉન્ટ 1 પૉઇન્ટ મોટો કરો
 	Hanging Indent	હેંગિંગ ઇન્ડેન્ટ
 	Header	હેડર
 	Header & Footer	હેડર અને ફૂટર
+	Header Row	હેડર હરોળ
+	Header/Footer Position	હેડર/ફૂટરનું સ્થાન
 	Heading 1	મથાળું 1
 	Heading 2	મથાળું 2
 	Heading 3	મથાળું 3
 	Hide Ink	શાહી છુપાવો
 	Hide White Space	ખાલી જગ્યા છુપાવો
 	Hide\nInk	શાહી\nછુપાવો
+	Highlight Merge Fields	મર્જ ફીલ્ડ હાઇલાઇટ કરો
+	Highlight\nMerge Fields	મર્જ ફીલ્ડ\nહાઇલાઇટ કરો
+	Highlighter	હાઇલાઇટર
 	Horizontal Line	આડી લીટી
 	Hyphenation Options…	હાઇફનેશનના વિકલ્પો…
+	Icon Color	આઇકનનો રંગ
 	Icons	આઇકન
+	If…Then…Else…	જો…તો…નહીં તો…
 	Illustrations	ચિત્રાંકન
 	Immersive	તલ્લીન
 	Immersive Reader	તલ્લીન વાચક
 	Immersive\nReader	તલ્લીન\nવાચક
+	In Front of Text	લખાણની આગળ
+	In Line with Text	લખાણની સાથે લીટીમાં
 	In margin	હાંસિયામાં
 	Increase Indent	ઇન્ડેન્ટ વધારો
 	Indent	ઇન્ડેન્ટ
 	Indents	ઇન્ડેન્ટ
 	Ink	શાહી
+	Ink Replay	શાહી રીપ્લે
+	Ink to Shape	શાહીથી આકાર
+	Ink to\nMath	શાહીથી\nગણિત
+	Ink to\nShape	શાહીથી\nઆકાર
+	Ink\nReplay	શાહી\nરીપ્લે
+	Input Format	ઇનપુટ ફૉર્મેટ
+	Insert Above	ઉપર દાખલ કરો
+	Insert Below	નીચે દાખલ કરો
 	Insert Caption	કૅપ્શન દાખલ કરો
 	Insert Citation	ઉદ્ધરણ દાખલ કરો
 	Insert Date Field	તારીખ ફીલ્ડ દાખલ કરો
 	Insert Endnote	એન્ડનોટ દાખલ કરો
 	Insert Footnote	ફૂટનોટ દાખલ કરો
 	Insert Index	સૂચિ દાખલ કરો
+	Insert Left	ડાબે દાખલ કરો
+	Insert Merge Field	મર્જ ફીલ્ડ દાખલ કરો
+	Insert Merge\nField	મર્જ ફીલ્ડ\nદાખલ કરો
 	Insert Page Field	પાના ફીલ્ડ દાખલ કરો
+	Insert Right	જમણે દાખલ કરો
+	Insert Row or Column by Clicking	ક્લિક કરીને હરોળ કે કૉલમ દાખલ કરો
+	Insert Structure	માળખું દાખલ કરો
+	Insert Symbol	ચિહ્ન દાખલ કરો
 	Insert Table	કોષ્ટક દાખલ કરો
 	Insert Table of Authorities	સંદર્ભ-સ્રોતોનું કોષ્ટક દાખલ કરો
 	Insert Table of Figures	આકૃતિઓનું કોષ્ટક દાખલ કરો
 	Insert Table…	કોષ્ટક દાખલ કરો…
 	Insert Time Field	સમય ફીલ્ડ દાખલ કરો
+	Insert\nAbove	ઉપર\nદાખલ કરો
 	Insert\nCaption	કૅપ્શન\nદાખલ કરો
 	Insert\nCitation	ઉદ્ધરણ\nદાખલ કરો
 	Insert\nFootnote	ફૂટનોટ\nદાખલ કરો
@@ -216,13 +352,25 @@
 	Keep Lines Together	લીટીઓ સાથે રાખો
 	Keep Text Only	માત્ર લખાણ રાખો
 	Keep with Next	આગલા સાથે રાખો
+	Largest Only	માત્ર મોટી બાજુએ
+	Lasso Select	લાસો પસંદગી
+	Last Column	છેલ્લી કૉલમ
+	Last Record	છેલ્લો રેકોર્ડ
+	Layouts	લેઆઉટ
+	Leave Equation	સમીકરણમાંથી બહાર નીકળો
 	Left Border	ડાબી બોર્ડર
+	Left Only	માત્ર ડાબે
 	Left-to-Right Text Direction	ડાબેથી જમણે લખાણની દિશા
+	Legend	લેજન્ડ
+	Less Contrast −20%	ઓછો કૉન્ટ્રાસ્ટ −20%
+	Letters	પત્રો
 	Level {n}	સ્તર {n}
+	Light Variations	આછા પ્રકારો
 	Line Numbering Options…	લીટી ક્રમાંકનના વિકલ્પો…
 	Line Numbers	લીટી નંબર
 	Line Spacing Options…	લીટી-અંતરના વિકલ્પો…
 	Line and Paragraph Spacing	લીટી અને ફકરા વચ્ચેનું અંતર
+	Link to Previous	પાછલા સાથે જોડો
 	List Definition	યાદીની વ્યાખ્યા
 	Load System Installed Fonts…	સિસ્ટમમાં ઇન્સ્ટૉલ કરેલા ફૉન્ટ લોડ કરો…
 	Lock Fields	ફીલ્ડ લૉક કરો
@@ -235,42 +383,62 @@
 	Mark Entry	પ્રવિષ્ટિ ચિહ્નિત કરો
 	Mark\nCitation	ઉદ્ધરણ\nચિહ્નિત કરો
 	Mark\nEntry	પ્રવિષ્ટિ\nચિહ્નિત કરો
+	Match Fields	ફીલ્ડ મેળવો
 	Matrix	મૅટ્રિક્સ
 	Merge Formatting	ફૉર્મેટિંગ ભેળવો
+	Merge Record #	મર્જ રેકોર્ડ #
 	Mirrored	અરીસા જેવું
 	Moderate	મધ્યમ
 	Modify Style	શૈલીમાં ફેરફાર કરો
+	Modify Table Style	કોષ્ટક શૈલીમાં ફેરફાર કરો
+	Modify Table Style…	કોષ્ટક શૈલીમાં ફેરફાર કરો…
 	Modify…	ફેરફાર કરો…
 	More Columns…	વધુ કૉલમ…
+	More Contrast +20%	વધુ કૉન્ટ્રાસ્ટ +20%
+	More Gradients…	વધુ ગ્રેડિયન્ટ…
 	More Symbols…	વધુ ચિહ્નો…
 	More Underlines…	વધુ અન્ડરલાઇન…
 	Move Paragraph Down	ફકરો નીચે ખસેડો
 	Move Paragraph Up	ફકરો ઉપર ખસેડો
 	Move Past\nCitation	ઉદ્ધરણની\nઆગળ જાઓ
+	Move Selected Ink	પસંદ કરેલી શાહી ખસેડો
+	Move Table by Dragging	ખેંચીને કોષ્ટક ખસેડો
+	Move in Equation	સમીકરણમાં ખસો
 	Move or Resize	ખસેડો કે કદ બદલો
 	Move with Text	લખાણ સાથે ખસે
 	Multilevel List	બહુસ્તરીય યાદી
 	Multilevel List Library	બહુસ્તરીય યાદી લાઇબ્રેરી
 	Multiple Pages	અનેક પાનાં
+	Muted 50%	મંદ 50%
 	Narrow	સાંકડું
 	Narrow  {size} all	સાંકડું  બધી બાજુ {size}
 	Navigation Pane	નેવિગેશન ફલક
 	New Comment	નવી ટિપ્પણી
 	New Documents Based on This Template	આ ટેમ્પ્લેટ પર આધારિત નવા દસ્તાવેજો
 	New Drawing Canvas	નવું ડ્રૉઇંગ કૅનવાસ
+	New Table Style	નવી કોષ્ટક શૈલી
+	New Table Style…	નવી કોષ્ટક શૈલી…
 	New\nComment	નવી\nટિપ્પણી
 	New\nWindow	નવી\nવિન્ડો
 	Next Comment	આગલી ટિપ્પણી
 	Next Field	આગલું ફીલ્ડ
 	Next Footnote	આગલી ફૂટનોટ
+	Next Record	આગલો રેકોર્ડ
+	Next Section	આગલો વિભાગ
 	Next Sentence	આગલું વાક્ય
 	No Border	બોર્ડર નહીં
+	No Glow	ચમક નહીં
+	No Gradient	ગ્રેડિયન્ટ નહીં
 	No Markup	માર્કઅપ નહીં
 	No Paragraph Space	ફકરા વચ્ચે જગ્યા નહીં
+	No Shadow	પડછાયો નહીં
+	No Soft Edges	નરમ કિનારી નહીં
 	No other WordCraft windows are open.	WordCraftની બીજી કોઈ વિન્ડો ખુલ્લી નથી.
 	Nonbreaking Hyphen	ન તૂટતું હાઇફન
 	Normal  {size} all	સામાન્ય  બધી બાજુ {size}
 	Normal Style	સામાન્ય શૈલી
+	Normal Text	સામાન્ય લખાણ
+	Normal Word Document	સામાન્ય દસ્તાવેજ
 	Nudge	સહેજ ખસેડો
 	Numbering	ક્રમાંકન
 	Odd Page	એકી પાનું
@@ -307,13 +475,25 @@
 	Paste: Keep Text Only	ચોંટાડો: માત્ર લખાણ રાખો
 	Paste: Merge Formatting	ચોંટાડો: ફૉર્મેટિંગ ભેળવો
 	Phonetic Guide	ઉચ્ચાર માર્ગદર્શિકા
+	Picture Border	ચિત્રની બોર્ડર
+	Picture Format	ચિત્ર ફૉર્મેટ
+	Picture Styles	ચિત્ર શૈલીઓ
+	Picture border	ચિત્રની બોર્ડર
+	Picture transparency	ચિત્રની પારદર્શકતા
 	Pictures	ચિત્રો
 	Play/Pause	ચલાવો/થોભો
+	Preview Results	પરિણામોનું પૂર્વાવલોકન
+	Preview\nResults	પરિણામોનું\nપૂર્વાવલોકન
 	Previous Comment	પાછલી ટિપ્પણી
 	Previous Field	પાછલું ફીલ્ડ
+	Previous Record	પાછલો રેકોર્ડ
+	Previous Section	પાછલો વિભાગ
 	Previous Sentence	પાછલું વાક્ય
+	Print Documents	દસ્તાવેજો છાપો
+	Print Documents…	દસ્તાવેજો છાપો…
 	Print Layout	પ્રિન્ટ લેઆઉટ
 	Print\nLayout	પ્રિન્ટ\nલેઆઉટ
+	Promote	ઉપલા સ્તરે લઈ જાઓ
 	Proofing	પ્રૂફિંગ
 	Proofing Issues	પ્રૂફિંગની સમસ્યાઓ
 	Quick Parts	ઝડપી ભાગો
@@ -323,8 +503,14 @@
 	Read Mode	વાંચન મોડ
 	Read\nAloud	મોટેથી\nવાંચો
 	Read\nMode	વાંચન\nમોડ
+	Reading Column Width	વાંચનમાં કૉલમની પહોળાઈ
+	Reading Line Spacing	વાંચનમાં લીટી-અંતર
 	Reading Mode	વાંચન મોડ
+	Reading Page Color	વાંચનમાં પાનાનો રંગ
 	Reading Speed	વાંચનની ઝડપ
+	Reading Text Size	વાંચનમાં લખાણનું કદ
+	Recolor Selected Ink	પસંદ કરેલી શાહી ફરી રંગો
+	Recolor a one-color picture, such as an icon	એક રંગના ચિત્રને ફરી રંગો, જેમ કે આઇકન
 	Record Macro	મૅક્રો રેકોર્ડ કરો
 	Reduce Hanging Indent	હેંગિંગ ઇન્ડેન્ટ ઘટાડો
 	Registered Sign	રજિસ્ટર્ડ ચિહ્ન
@@ -337,14 +523,22 @@
 	Remove Footer	ફૂટર દૂર કરો
 	Remove Header	હેડર દૂર કરો
 	Remove Hyperlink	હાઇપરલિંક દૂર કરો
+	Remove Pen	પેન દૂર કરો
 	Remove Space After Paragraph	ફકરા પછીની જગ્યા દૂર કરો
 	Remove Table of Contents	અનુક્રમણિકા દૂર કરો
 	Remove Watermark	વૉટરમાર્ક દૂર કરો
+	Repeat Header Rows	હેડર હરોળો પુનરાવર્તિત કરો
 	Replace All	બધું બદલો
+	Replay	રીપ્લે
 	Research	સંશોધન
 	Researcher	સંશોધક
 	Reset Character Formatting	અક્ષરનું ફૉર્મેટિંગ રીસેટ કરો
+	Reset Crop	ક્રૉપ રીસેટ કરો
+	Reset Graphic	ગ્રાફિક રીસેટ કરો
 	Reset Paragraph Formatting	ફકરાનું ફૉર્મેટિંગ રીસેટ કરો
+	Reset Picture	ચિત્ર રીસેટ કરો
+	Reset\nGraphic	ગ્રાફિક\nરીસેટ કરો
+	Resize Table by Dragging	ખેંચીને કોષ્ટકનું કદ બદલો
 	Resolve	પૂર્ણ થયેલ ગણો
 	Restart Each Page	દરેક પાને ફરી શરૂ કરો
 	Restart Each Section	દરેક વિભાગમાં ફરી શરૂ કરો
@@ -353,26 +547,49 @@
 	Restrict\nEditing	સંપાદન પર\nપ્રતિબંધ
 	Reviewing Pane	સમીક્ષા ફલક
 	Right Border	જમણી બોર્ડર
+	Right Only	માત્ર જમણે
 	Right-to-Left Section	જમણેથી ડાબે વિભાગ
+	Right-to-Left Table	જમણેથી ડાબે કોષ્ટક
 	Right-to-Left Text Direction	જમણેથી ડાબે લખાણની દિશા
+	Rotate Left 90°	ડાબે 90° ફેરવો
+	Rotate Right 90°	જમણે 90° ફેરવો
 	Rotate all text 270°	બધું લખાણ 270° ફેરવો
 	Rotate all text 90°	બધું લખાણ 90° ફેરવો
+	Rounded	ગોળ ખૂણાવાળું
+	Rows & Columns	હરોળો અને કૉલમ
+	Rules	નિયમો
 	SAMPLE	નમૂનો
+	Saturation and recolor	સંતૃપ્તિ અને ફરી રંગવું
+	Scale Drawing	ડ્રૉઇંગ પ્રમાણસર બદલો
 	Scale Font Sizes	ફૉન્ટનાં કદ પ્રમાણસર બદલો
 	Section 1.01	વિભાગ 1.01
 	Section Breaks	વિભાગ-વિરામ
 	Section Properties	વિભાગના ગુણધર્મો
+	Select Cell	કોષ પસંદ કરો
+	Select Column	કૉલમ પસંદ કરો
+	Select Recipients	પ્રાપ્તકર્તાઓ પસંદ કરો
+	Select Row	હરોળ પસંદ કરો
+	Select Table	કોષ્ટક પસંદ કરો
+	Select Table Cells by Clicking	ક્લિક કરીને કોષ્ટકના કોષો પસંદ કરો
 	Select Text with Similar Formatting	મળતું ફૉર્મેટિંગ ધરાવતું લખાણ પસંદ કરો
+	Select\nRecipients	પ્રાપ્તકર્તાઓ\nપસંદ કરો
 	Selected Fields	પસંદ કરેલાં ફીલ્ડ
 	Selection Pane	પસંદગી ફલક
 	Sentence case.	વાક્ય પ્રમાણે કેસ.
+	Sepia	સેપિયા
 	Set As Default (Font)	ડિફૉલ્ટ તરીકે સેટ કરો (ફૉન્ટ)
 	Set As Default (Page Setup)	ડિફૉલ્ટ તરીકે સેટ કરો (પાનાની ગોઠવણ)
 	Set As Default (Paragraph)	ડિફૉલ્ટ તરીકે સેટ કરો (ફકરો)
 	Set Character Formatting	અક્ષરનું ફૉર્મેટિંગ સેટ કરો
+	Set Equation	સમીકરણ સેટ કરો
 	Set Numbering Value	ક્રમાંકનનું મૂલ્ય સેટ કરો
 	Set Paragraph Formatting	ફકરાનું ફૉર્મેટિંગ સેટ કરો
+	Shading	છાયા
+	Shadow, glow and soft edges	પડછાયો, ચમક અને નરમ કિનારી
+	Shape Fill	આકારનું ભરણ
 	Shape Format	આકાર ફૉર્મેટ
+	Shape Outline	આકારની બાહ્ય રેખા
+	Shape Styles	આકાર શૈલીઓ
 	Show Comments	ટિપ્પણીઓ બતાવો
 	Show Markup	માર્કઅપ બતાવો
 	Show Notes	નોંધો બતાવો
@@ -383,17 +600,27 @@
 	Side to Side	બાજુ-બાજુમાં
 	Side\nto Side	બાજુ-\nબાજુમાં
 	Signature Line	સહીની લીટી
+	Simple Frame	સાદી ફ્રેમ
 	Single	એકવડી
 	Single Spacing	એકવડું લીટી-અંતર
 	Skip Citations and Bibliography	ઉદ્ધરણો અને ગ્રંથસૂચિ છોડી દો
+	Skip Record If…	આ શરતે રેકોર્ડ છોડો…
+	Soft Edge	નરમ કિનારી
+	Soft Edges	નરમ કિનારી
+	Sort Recipients	પ્રાપ્તકર્તાઓને ક્રમમાં ગોઠવો
 	Speech	વાણી
 	Spelling & Grammar	જોડણી અને વ્યાકરણ
 	Spelling &\nGrammar	જોડણી અને\nવ્યાકરણ
 	Spelling Suggestions	જોડણીનાં સૂચનો
+	Split Cells	કોષો વિભાજિત કરો
+	Split Table	કોષ્ટક વિભાજિત કરો
 	Spreadsheet Table	સ્પ્રેડશીટ કોષ્ટક
+	Start Mail Merge	મેઇલ મર્જ શરૂ કરો
+	Start Mail\nMerge	મેઇલ મર્જ\nશરૂ કરો
 	Stop Reading	વાંચન બંધ કરો
 	Straight Arrow Connector	સીધું તીર કનેક્ટર
 	Straight Connector	સીધું કનેક્ટર
+	Structure Actions	માળખાની ક્રિયાઓ
 	Studio cover	સ્ટુડિયો મુખપૃષ્ઠ
 	Style Inspector	શૈલી નિરીક્ષક
 	Style Set	શૈલી સમૂહ
@@ -405,17 +632,25 @@
 	Switch\nModes	મોડ\nબદલો
 	Switch\nWindows	વિન્ડો\nબદલો
 	Synchronous Scrolling	એકસાથે સ્ક્રોલિંગ
+	Table Column Width	કોષ્ટકની કૉલમની પહોળાઈ
 	Table Design	કોષ્ટક ડિઝાઇન
 	Table Layout	કોષ્ટક લેઆઉટ
+	Table Row Height	કોષ્ટકની હરોળની ઊંચાઈ
+	Table Style Options	કોષ્ટક શૈલીના વિકલ્પો
+	Table Styles	કોષ્ટક શૈલીઓ
 	Table of Authorities	સંદર્ભ-સ્રોતોનું કોષ્ટક
 	Table of Contents	અનુક્રમણિકા
 	Table of\nContents	અનુક્રમ-\nણિકા
 	Tabular List	કોષ્ટકરૂપ યાદી
 	Templates and Add-ins	ટેમ્પ્લેટ અને ઍડ-ઇન
 	Text Box	ટેક્સ્ટ બૉક્સ
+	Text Direction	લખાણની દિશા
 	Text Effects	લખાણની અસરો
 	Text Effects and Typography	લખાણની અસરો અને ટાઇપોગ્રાફી
+	Text Fill	લખાણનું ભરણ
 	Text Highlight Color	લખાણ હાઇલાઇટનો રંગ
+	Text Outline	લખાણની બાહ્ય રેખા
+	Text Pane	લખાણ ફલક
 	Text Wrapping	લખાણ વીંટાળવું
 	Text from File	ફાઇલમાંથી લખાણ
 	Text size	લખાણનું કદ
@@ -426,17 +661,26 @@
 	Theme List	થીમની યાદી
 	Themes	થીમ
 	Thesaurus	સમાનાર્થી શબ્દકોશ
+	Thick	જાડી
+	Thick Frame	જાડી ફ્રેમ
+	Thin	પાતળી
 	Three	ત્રણ
+	Through	આરપાર
+	Tight	ચુસ્ત
 preview	Title	શીર્ષક
 	Toggle Field Codes	ફીલ્ડ કોડ બતાવો/છુપાવો
 	Top Border	ઉપરની બોર્ડર
+	Top and Bottom	ઉપર અને નીચે
 	Top of Page	પાનાની ઉપર
+	Total Row	સરવાળાની હરોળ
 	Track Changes	ફેરફારો ટ્રૅક કરો
 	Track Changes Options	ફેરફાર ટ્રૅકિંગના વિકલ્પો
 	Track\nChanges	ફેરફારો\nટ્રૅક કરો
 	Trademark Sign	ટ્રેડમાર્ક ચિહ્ન
 	Two	બે
+	Type a New List…	નવી યાદી લખો…
 	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	કોઈ પણ એકમમાં કદ લખો, જેમ કે 5 cm અથવા 300 px. બીજી બાજુ આપમેળે બદલાય છે, જેથી ચિત્રનું પ્રમાણ જળવાઈ રહે.
+	Type in Equation	સમીકરણમાં લખો
 	URGENT	તાત્કાલિક
 	Underline Color	અન્ડરલાઇનનો રંગ
 	Underline Words Only	માત્ર શબ્દોને અન્ડરલાઇન
@@ -447,9 +691,13 @@ preview	Title	શીર્ષક
 	Update Index	સૂચિ અપડેટ કરો
 	Update Style to Match Selection	શૈલીને પસંદગી મુજબ અપડેટ કરો
 	Update Table	કોષ્ટક અપડેટ કરો
+	Use an Existing List…	હાલની યાદી વાપરો…
+	View Gridlines	ગ્રિડલાઇન જુઓ
 	View Side by Side	બાજુ-બાજુમાં જુઓ
 	View State	દૃશ્યની સ્થિતિ
 	Views	દૃશ્યો
+	Vivid 200%	ચટકદાર 200%
+	Washout	આછું
 	Web Layout	વેબ લેઆઉટ
 	Web\nLayout	વેબ\nલેઆઉટ
 	Wide	પહોળું
@@ -458,4 +706,7 @@ preview	Title	શીર્ષક
 	Words only	માત્ર શબ્દો
 	Wrap Text	લખાણ વીંટાળો
 	Wrap Text Sides	લખાણ વીંટાળવાની બાજુઓ
+	Wrap\nText	લખાણ\nવીંટાળો
+	Write & Insert Fields	ફીલ્ડ લખો અને દાખલ કરો
 	tOGGLE cASE	કેસ ઉલટાવો
+	{name} options	{name}ના વિકલ્પો
