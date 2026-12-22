@@ -667,3 +667,12 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Simplified Chinese PhotoCraft selection menu
+
+Five Simplified Chinese (`zh-hans`) rows in `locales/zh-hans/photocraft.tsv` for the right-click menus of the
+selection tools (`Add To Selection`, `Subtract From Selection`, `Intersect Selection`, `Select Inverse` and
+`Make Work Path…`), contributed by @Bolinberg and drafted with Claude Code (AI-assisted). They were written from the
+English source in `storytold/photocraft` (`crates/ui-egui/src/canvas/canvas_tool_menu.rs`) with the words the catalog
+already uses for selections, inverting and work paths. No native-speaker review is recorded; the rows are listed in
+`drafts/zh-hans/photocraft.tsv`.
