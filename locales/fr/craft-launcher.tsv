@@ -86,7 +86,7 @@ month	Apr	avr.
 	ArtCraft Launcher	ArtCraft Launcher
 	ArtCraft Launcher can't install version {version} over this copy.	ArtCraft Launcher ne peut pas installer la version {version} par-dessus cette copie.
 @msg	ArtCraft Launcher couldn't start its window on {backend}: {e}	Impossible de démarrer la fenêtre d'ArtCraft Launcher avec {backend} : {e}
-	ArtCraft Launcher is still running	ArtCraft Launcher est toujours en cours
+	ArtCraft Launcher is still running	ArtCraft Launcher est toujours en cours d'exécution
 	ArtCraft Launcher {version}	ArtCraft Launcher {version}
 	ArtCraft Launcher {version} is available.	ArtCraft Launcher {version} est disponible.
 @plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · {n} mise à jour disponible|ArtCraft Launcher · {n} mises à jour disponibles
@@ -296,7 +296,7 @@ craft-anything	Find out how any software works, then craft your own	Découvrez c
 	Fonts for every Craft app	Polices pour toutes les applications Craft
 	Fonts you haven't installed show a preview from the font server.	Fonts you haven't installed show a preview from the font server.
 	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.	Les polices non installées affichent leur aperçu depuis ce serveur, et les installations l'essaient en premier. Vide : le serveur par défaut.
-	Frequently used	Les plus utilisées
+	Frequently used	Fréquemment utilisé
 	Full changelog	Journal des modifications complet
 	Full release notes	Full release notes
 	Gallery	Gallery
@@ -355,7 +355,7 @@ filter	Installed	Installées
 	Installing…	Installation…
 figcraft	Interface design and prototyping	Design d'interfaces et prototypage
 	It may have bugs, performance and stability issues, and unfinished work.	It may have bugs, performance and stability issues, and unfinished work.
-	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.	Il est dans la zone de notification : ouvrez-le ou quittez-le depuis son icône, ou désactivez ceci dans les réglages.
+	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.	Il se trouve dans la zone de notification : ouvrez-le ou quittez-le via l'icône de la zone de notification, ou désactivez cette option dans les paramètres.
 month	Jan	janv.
 	Join the ArtCraft community on Discord	Rejoindre la communauté ArtCraft sur Discord
 	Join the Discord	Rejoindre le Discord
@@ -417,7 +417,7 @@ texturecraft	Mesh maps	Cartes de maillage
 	Migrate Flatpak bundles to ArtCraft OCI (experimental)	Migrer les paquets Flatpak vers ArtCraft OCI (expérimental)
 	Mode, Density, Text size and Icon size change this preview as you choose them. Text size scales text only; Icon size scales app icons.	Mode, Density, Text size and Icon size change this preview as you choose them. Text size scales text only; Icon size scales app icons.
 	Model files the Craft apps share. Change the folder in an app's AI settings.	Model files the Craft apps share. Change the folder in an app's AI settings.
-	More actions for {name}	Autres actions pour {name}
+	More actions for {name}	Plus d'actions pour {name}
 effectcraft	Motion graphics and visual effects	Motion design et effets visuels
 	Move	Move
 	Move down	Descendre
@@ -484,7 +484,7 @@ month	Oct	oct.
 	Official	Official
 	Older launcher versions require a manual reinstall.	Les anciennes versions du lanceur nécessitent une réinstallation manuelle.
 	On	On
-	On Linux, custom folders use AppImage format.	Les dossiers personnalisés utilisent AppImage sous Linux.
+	On Linux, custom folders use AppImage format.	Sous Linux, les dossiers personnalisés utilisent le format AppImage.
 	On this computer	On this computer
 	On update, switch first party apps when the matching package is available. Otherwise, keep using bundles.	Lors des mises à jour, migrer les applications ArtCraft si le paquet correspondant est disponible. Sinon, continuer à utiliser les paquets autonomes.
 	One prompt covers every app when you update them all.	One prompt covers every app when you update them all.
@@ -545,7 +545,7 @@ materialcraft	Procedural material design	Conception de matériaux procéduraux
 	Quick install	Installation rapide
 	Quit ArtCraft Launcher	Quitter ArtCraft Launcher
 pdfcraft	Reading, organizing and protecting PDFs	Lecture, organisation et protection de PDF
-	Recently updated	Récemment mises à jour
+	Recently updated	Récemment mis à jour
 	Reconnecting…	Reconnexion…
 soundcraft	Recording, editing and mixing audio	Enregistrement, édition et mixage audio
 	Reinstall	Réinstaller
@@ -617,7 +617,7 @@ month	Sep	sept.
 	Show installed copy	Show installed copy
 	Show less	Show less
 	Show the window on the current desktop	Afficher la fenêtre sur le bureau actuel
-	Show {n} more changes	Afficher {n} modifications de plus
+	Show {n} more changes	Afficher {n} modifications supplémentaires
 	Shows a notification when an installed app has an update.	Shows a notification when an installed app has an update.
 	Shows the window on the desktop you are using.	Shows the window on the desktop you are using.
 	Simultaneous downloads	Téléchargements simultanés
@@ -826,18 +826,3 @@ wordcraft	Writing and document design	Rédaction et mise en forme de documents
 	☰  Table	☰  Tableau
 	🔍  Search apps	🔍  Rechercher des applications
 	Website (coming soon)	Site Web (bientôt disponible)
-	A new version is available. Download it to replace this version?	Une nouvelle version est disponible. La télécharger pour remplacer cette version ?
-	ArtCraft Launcher is still running	ArtCraft Launcher est toujours en cours d'exécution
-	Frequently used	Fréquemment utilisé
-	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.	Il se trouve dans la zone de notification : ouvrez-le ou quittez-le via l'icône de la zone de notification, ou désactivez cette option dans les paramètres.
-	Last updated: {date}	Dernière mise à jour : {date}
-	More actions for {name}	Plus d'actions pour {name}
-	Name (Z–A)	Nom (Z–A)
-	Next app	Application suivante
-	On Linux, custom folders use AppImage format.	Sous Linux, les dossiers personnalisés utilisent le format AppImage.
-	Previous app	Application précédente
-	Recently updated	Récemment mis à jour
-	Show {n} more changes	Afficher {n} modifications supplémentaires
-@msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}	{name} a été installé depuis l'AUR ({pkg}). Mettez-le à jour avec {cmd}
-@msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})	{name} a été installé depuis l'AUR ({pkg}). Mettez-le à jour avec votre assistant AUR (par exemple : yay -S {pkg})
-column	Version	Version
