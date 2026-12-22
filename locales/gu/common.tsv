@@ -102,7 +102,7 @@ theme	Appearance	દેખાવ
 	Auto ({percent}%)	સ્વચાલિત ({percent}%)
 	Auto Color	સ્વચાલિત રંગ
 	Automate	સ્વચાલન
-	Automatic	આપમેળે
+	Automatic	સ્વચાલિત
 	Automatically	આપમેળે
 	AutoSave	આપમેળે સાચવો
 	Available	ઉપલબ્ધ
@@ -919,10 +919,10 @@ theme	Appearance	દેખાવ
 	Pyramid	પિરામિડ
 	Quality	ગુણવત્તા
 	Quick Actions	ઝડપી ક્રિયાઓ
-	Radial	કેન્દ્રગામી
-	Radial Blur	કેન્દ્રગામી ઝાંખપ
-	Radial Blur…	કેન્દ્રગામી ઝાંખપ…
-	Radial Gradient	કેન્દ્રગામી ગ્રેડિયન્ટ
+	Radial	રેડિયલ
+	Radial Blur	રેડિયલ ઝાંખપ
+	Radial Blur…	રેડિયલ ઝાંખપ…
+	Radial Gradient	રેડિયલ ગ્રેડિયન્ટ
 	Radius	ત્રિજ્યા
 	Radius:	ત્રિજ્યા:
 	Random	યાદૃચ્છિક
