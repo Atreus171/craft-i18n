@@ -79,7 +79,7 @@
 	Banded Rows	縞模様の行
 	Blank Presentation	空白のプレゼンテーション
 	Body:	本文:
-	Bring\nForward	最前面へ\n移動
+	Bring\nForward	前面へ\n移動
 	Browse for Themes…	テーマの参照…
 	Bullets	箇条書き
 	Bullets and Numbering	箇条書きと番号付け
@@ -125,12 +125,12 @@
 	Columns…	段組み…
 	Command Palette	コマンドパレット
 	Community Links	コミュニティリンク
-	Compare this presentation with a revised copy from Review › Compare.	このプレゼンテーションを、[校閲] › [比較] で修正済みのコピーと比較します。
+	Compare this presentation with a revised copy from Review › Compare.	このプレゼンテーションを、[レビュー] › [比較] で修正済みのコピーと比較します。
 	Compare…	比較…
 	Compress	圧縮
 	Compress Pictures	画像を圧縮
 	Compression options	圧縮オプション
-	Connect Shapes	図形を結合
+	Connect Shapes	図形をつなぐ
 	Convert to Shapes	図形に変換
 	Convert to SmartArt	SmartArtに変換
 	Convert to Text	テキストに変換
@@ -183,14 +183,14 @@
 	Design\nIdeas	デザイン\nアイデア
 	Display drawing guides on screen	描画ガイドを画面に表示
 	Display grid on screen	グリッドを画面に表示
-	Distribute Columns	列を整列
-	Distribute Horizontally	水平方向に整列
-	Distribute Rows	行を整列
-	Distribute Vertically	垂直方向に整列
+	Distribute Columns	列の幅を揃える
+	Distribute Horizontally	水平方向に均等配置
+	Distribute Rows	行の高さを揃える
+	Distribute Vertically	垂直方向に均等配置
 	Distributed	均等割り付け
 	Do not check spelling or grammar	スペルチェックと文法チェックを行わない
 	Don't show on title slide	タイトルスライドには表示しない
-	Double	2倍
+	Double	ダブル
 	Draw Table	表を描画
 	Duplicate Selected Slides	選択したスライドを複製
 	Duplicate Slide	スライドを複製
@@ -213,8 +213,8 @@
 	Equation	数式
 	Exit Edit Points	ポイント編集を終了
 	Export the presentation as:	プレゼンテーションを次形式でエクスポート:
-	Fade in (s):	フェードイン（秒）:
-	Fade out (s):	フェードアウト（秒）:
+	Fade in (s):	フェードイン (秒):
+	Fade out (s):	フェードアウト (秒):
 	Find what:	検索:
 	Find whole words only	完全一致する単語のみを検索
 	First Column	最初の列
@@ -548,7 +548,7 @@
 	Show without narration	ナレーションなしで表示
 	Show/Hide	表示/非表示
 	Show\nComments	コメントを\n表示
-	Single	単一
+	Single	シングル
 	Size (% of text):	サイズ (テキストの %):
 	Size and Position	サイズと位置
 	Size and Position…	サイズと位置…
@@ -589,7 +589,7 @@
 	Start time (s):	開始時間 (秒):
 	System language	システム言語
 	Tab stop position (in):	タブ位置 (インチ):
-	Tab stops:	タブ停止
+	Tab stops:	タブ位置:
 	Table Design	テーブルデザイン
 	Table Eraser	表の消しゴム
 	Table Style Options	テーブルスタイルオプション
