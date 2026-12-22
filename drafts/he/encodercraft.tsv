@@ -635,7 +635,6 @@
 	{app} updated to {version}.
 	{app} {running} follows the version chosen in the launcher, so it does not update itself.
 	{app} {running} is the newest version.
-	{app} {version} is available. You have {running}.
 	{done} of {total} items processed
 	{items} ({selected} selected)
 	{label} set to {shortcut}.

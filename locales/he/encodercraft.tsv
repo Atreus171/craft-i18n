@@ -678,7 +678,6 @@
 	{app} updated to {version}.	{app} עודכן לגרסה {version}.
 	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} עוקב אחר הגרסה שנבחרה ב-Launcher, ולכן אינו מעדכן את עצמו.
 	{app} {running} is the newest version.	{app} {running} היא הגרסה העדכנית ביותר.
-	{app} {version} is available. You have {running}.	גרסה {version} של {app} זמינה. הגרסה המותקנת היא {running}.
 	{done} of {total} items processed	{done} מתוך {total} פריטים עובדו
 	{items} ({selected} selected)	{items} ({selected} נבחרו)
 	{label} set to {shortcut}.	הקיצור של {label} הוגדר ל-{shortcut}.
