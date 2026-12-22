@@ -68,7 +68,7 @@
 	Audio from File…	ファイルからオーディオ…
 	AutoCorrect	オートコレクト
 	AutoCorrect as you type	入力中にオートコレクト
-	AutoCorrect Options…	オート修正オプション…
+	AutoCorrect Options…	オートコレクトのオプション…
 	Autofit	オートフィット
 	Automatic bulleted and numbered lists	箇条書きと番号付きリストの自動作成
 	Available formats:	利用可能な形式:
@@ -527,7 +527,7 @@
 	Select a word on the slide, or type one above.	スライド上の単語を選択するか、上に単語を入力してください。
 	Select an object on the slide and add an animation from the Animations tab.	スライド上のオブジェクトを選択し、アニメーションタブからアニメーションを追加します。
 	Select None	選択解除
-	Selection\nPane	選択\nウィンドウ
+	Selection\nPane	選択\nパネル
 	Send\nBackward	後ろへ\n移動
 	Set as Default Shape	既定の図形に設定
 	Set Text	テキストを設定
@@ -596,7 +596,7 @@
 	Table Styles	テーブルスタイル
 	Table…	テーブル…
 	Tabs…	タブ…
-	Task Pane	タスクペイン
+	Task Pane	タスクパネル
 	Text Box	テキストボックス
 	Text Box Margins	テキストボックスの余白
 	Text box:	テキストボックス:
@@ -610,7 +610,7 @@
 	Text Transform	テキストの変形
 	Text Transparency	テキストの透明度
 	Text\nBox	テキスト\nボックス
-	Text\nPane	テキスト\nペイン
+	Text\nPane	テキスト\nパネル
 	The presentation keeps its own file	プレゼンテーションは独自のファイルとして保持されます
 	The spelling check is complete. No issues found.	スペルチェックが完了しました。問題は見つかりませんでした。
 	Theme Colors	テーマカラー
