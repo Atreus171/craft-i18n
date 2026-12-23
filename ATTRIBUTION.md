@@ -737,3 +737,108 @@ Fabio D'Alessandro (@fabiodalez-dev) wrote 253 new Italian (`it`) rows in `local
 ## WordCraft: Italian rows for strings added since storytold/craft-i18n#267
 
 Fabio D'Alessandro (@fabiodalez-dev) wrote 114 new Italian (`it`) rows in `locales/it/wordcraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at WordCraft `8a047c33` and are not already proposed in storytold/craft-i18n#267. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Revisioni, Stampa unione, Tabella Design, Record); no other product's localisation was consulted or copied.
+## DesignCraft: Hebrew Adjust Layout (designcraft#2811)
+
+Adds seven Hebrew rows in `locales/he/designcraft.tsv` for the Adjust Layout
+feature in [DesignCraft #2811](https://github.com/storytold/designcraft/pull/2811),
+source head `d25de4fbaadbdd3a49861f23634a942129d94d40`, alongside the other
+locales in [craft-i18n #489](https://github.com/storytold/craft-i18n/pull/489).
+Drafted by @nocturney with ChatGPT assistance from the English source text;
+no other product localization was consulted or copied. Independent native-speaker
+review and live RTL verification have not been recorded.
+
+## DesignCraft: Hebrew document, page, table and style controls (existing catalog migration)
+
+Migrates 155 previously authored Hebrew rows from [DesignCraft #2670](https://github.com/storytold/designcraft/pull/2670) (head `8176a860ac0dd0fd5dfca40c6242fbccc8f0489f`, @nocturney, AI-assisted), retaining only exact key/value agreements with [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (head `b35df080d747d0f33fa76547063555478d36ae7c`, @hrb9). English keys corroborated in current German and Arabic source tables at `37fac22e965b72896f4c29f47a102c6c20dd2d45`. Shared catalog and pending shared proposals excluded. This is a migration, not new translations; independent native-speaker and live RTL review remain pending.
+
+## DesignCraft: Hebrew typography and paragraph controls (existing catalog migration)
+
+Migrates 41 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 29 verbatim, 12 terminology or clarity refinements with ChatGPT assistance. English keys corroborated in current German and Arabic source tables at 48f8430dcdd0738dc1355e66dfa9a7a8f7380830. Existing app and shared/pending shared rows excluded. New rows listed as Drafts; no independent native-speaker or live RTL review recorded. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew Links panel controls (existing catalog migration)
+
+Migrates 12 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); seven verbatim and five AI-assisted wording refinements for linked text flows, relinking and placed graphics. Exact English keys verified in the current official source at b216db5047b0161b4a3ab6830048fd4532af1727 (crates/ui-egui/src/panels/properties/links.rs) and prior German inventory. Existing app and shared/pending shared rows excluded. Rows are Drafts; independent native-speaker and live RTL review remain pending. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew Package dialog controls (existing catalog migration)
+
+Migrates 17 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 14 verbatim, 3 AI-assisted wording refinements. Exact English keys checked in official DesignCraft b216db5047b0161b4a3ab6830048fd4532af1727, crates/ui-egui/src/package_dialog.rs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew PDF and batch export controls (existing catalog migration)
+
+Migrates 19 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 13 verbatim, six AI-assisted wording refinements. English keys verified against official DesignCraft f64cd7e36966ea668aee5a0a1288653989b303db, crates/ui-egui/src/dialogs/export_forms.rs and export_batch_dialog.rs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew swatches and ink controls (existing catalog migration)
+
+Migrates 28 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); 21 verbatim, 7 AI-assisted wording refinements. Exact English keys verified in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/swatches.rs and dialogs/color_forms.rs. Tint: wording corrected with ChatGPT assistance from the source 0–100 percent slider, rather than a hue label. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew separations preview controls
+
+Migrates two unchanged Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2) and adds six AI-assisted Hebrew translations from the English source in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/separations.rs. Existing app, shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew glyph panel controls (existing catalog migration)
+
+Migrates four Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); two verbatim and two AI-assisted refinements for Unicode search and the glyph count/insertion hint. The count wording works for zero, one and multiple glyphs without changing the placeholder. Exact source callsites verified in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/glyphs.rs. Shared Insert and pending shared Glyphs excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew Layers panel controls
+
+Adds 11 source-backed Hebrew labels for the layer selection, context menu and footer controls, checked in official DesignCraft be6a20731e3a3dc825e795c1652bbc02f099c2e2, crates/ui-egui/src/panels/layers.rs. From @hrb9 DesignCraft #3006 (6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): 6 verbatim and 4 AI-assisted refinements; 1 new AI-assisted translations from English. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew conditional text, notes and optical margin controls
+
+Adds 16 source-backed Hebrew labels: 11 verbatim from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four AI-assisted refinements and one AI-assisted English-source translation (Note, consistent with the existing Hebrew PdfCraft catalog). Exact English source callsites checked in official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/conditions.rs, notes.rs and story.rs. Optical Margin Size denotes the type size used for hanging punctuation, not the margin width. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew tab stop panel controls
+
+Migrates 11 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); ten verbatim and one AI-assisted refinement for the leader (repeated fill character), based on official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/tabs.rs. Shared and pending shared keys excluded; unchanged X: left to the English fallback. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew data merge controls (existing catalog migration)
+
+Migrates 19 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); 11 verbatim and eight AI-assisted wording refinements. Exact English keys checked against official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/datamerge.rs. Image fitting refers to preserving aspect ratio; spacing follows existing Hebrew catalogs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew object library and content conveyor controls
+
+Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted wording refinements. Exact callsites checked in official DesignCraft b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/library.rs. The empty-library hint uses the same label as the Add Selection button. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew hyperlink, bookmark and article panels
+
+Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted refinements. The official DesignCraft source b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/interactive.rs, establishes that PDF outline refers to the bookmark tree and articles are created from selected objects. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: clarify Hebrew tab-stop controls
+
+Six AI-assisted corrections to existing draft rows, consistent with the Hebrew WordCraft catalog terminology for tab stops. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/tabs.rs, distinguishes tab-stop alignment and removal from editing tab characters; the Repeat Tab regression test shows additional stops at equal intervals. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending.
+
+## DesignCraft: Hebrew paragraph keep options
+
+Eight source-backed draft rows for paragraph pagination controls, from official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs. Four labels reused verbatim from @hrb9 DesignCraft #3006 (6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); three AI-assisted refinements and one new translation (Keep with Previous). Keep with Next sets how many lines are kept with the next paragraph, not the next lines; Keep with Previous keeps the paragraph with the preceding paragraph. Shared and pending shared rows excluded. Independent native-speaker and live RTL review pending.
+
+## DesignCraft: clarify object placement terminology
+
+Two AI-assisted refinements of existing draft rows. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/library.rs, shows that Place inserts the chosen library object into the active document through library.place; the regression test checks the added item and undo. Hebrew distinguishes the placement action from a location and uses consistent wording for the Content Placer hint. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending.
+
+## DesignCraft: Hebrew paragraph column span and split options
+
+Nine source-backed draft rows migrated from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): eight existing translations and one AI-assisted refinement (Outside Gutter, distinct from the spacing between the split columns). Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs, uses the paragraphLayout context for the three layout choices and context-free spacing labels. Shared and pending shared keys excluded. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew paragraph border and shading controls
+
+Eight source-backed draft rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): one verbatim translation and seven AI-assisted refinements. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs, verifies the gap between stroke marks, gap tint and overprint, em-box edges, adjacent paragraph merging, shading clipping and nonprinting/export exclusion. Shared and pending shared keys excluded. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
+
+## DesignCraft: clarify total ink coverage in separations preview
+
+Two AI-assisted refinements of existing Hebrew draft rows. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/separations.rs (Separations::ink_limit) and crates/ui-egui/src/panels/separations.rs, define the limit as a percentage threshold for total ink coverage, not a limit on the amount of ink in a printer. All Inks selects the composite of every process and spot ink, consistent with the existing Hebrew ink terminology. No new keys or draft status changes. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
+
+## DesignCraft: clarify Unicode glyph search syntax
+
+One AI-assisted refinement of an existing Hebrew draft row. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/glyphs.rs (grid_model and glyph query fixture), explicitly accepts a character or a hexadecimal code prefixed with U+ or u+. The Hebrew label now gives the actual accepted example U+0041 instead of leaving the incomplete prefix at the end of the phrase. The same key is used in the paragraph bullet glyph picker in crates/ui-egui/src/dialogs/paragraph_forms.rs. No new keys, directional controls or draft status changes. Independent native-speaker and live RTL review remain pending.
+
+## DesignCraft: consolidated Hebrew draft wording proposals
+
+Five AI-assisted draft refinements from official DesignCraft commit 4a5e9218db501dd73e190808c2d6a20947680612: crates/compose/src/hyphen.rs (initial-uppercase predicate), crates/ui-egui/src/panels/properties/links.rs (folder searched for missing graphics), crates/ui-egui/src/package_dialog.rs (count and directory substitutions), and crates/ui-egui/src/panels/swatches.rs (empty spot-ink list). Paragraph Return was checked against crates/ui-egui/src/menus/tables.rs and retained. No new keys or draft status changes; independent native-speaker and live RTL review pending. No other product localization consulted or copied.
+
+## DesignCraft: clarify split-column inset and border gap overprint
+
+Two AI-assisted refinements of existing Hebrew drafts, retaining the original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/doc/src/attrs/para_attrs.rs:85–87 and 178–182, explicitly defines the outside gutter as the inset from the column edges and the overprint option as overprinting the gap colour, not the empty gap. The controls are in crates/ui-egui/src/dialogs/paragraph_forms.rs:169–172 and 840–848. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending. No other product localization consulted or copied.
+
+## DesignCraft: distinguish page transitions from page breaks
+
+Two AI-assisted refinements of migrated Hebrew values, retaining their original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/engine/src/cmd/transitions.rs (page.transition and page.transitions) and crates/doc/src/page.rs (PageTransition and TransitionKind), define timed visual effects for interactive PDF, not page breaks. The two existing keys are now marked as drafts pending independent Hebrew review; no new catalog keys or other changes. No third-party product localization consulted or copied. Installed RTL review remains pending.
