@@ -1288,7 +1288,7 @@ smartSvg	Edit SVG Smart Object	SVG સ્માર્ટ ઑબ્જેક્�
 	Edit Type	લખાણ સંપાદિત કરો
 @id	edit.clear	સાફ કરો
 @id	edit.purge.undo	પૂર્વવત્ ઇતિહાસ
-@id	edit.stroke	સ્ટ્રોક
+@id	edit.stroke	સ્ટ્રોક…
 @id	edit.transform.scale	પ્રમાણમાપ બદલો
 	Edits	સંપાદનો
 	Edits that change the whole document, such as a layer's blend mode, opacity or visibility, redraw all of it.	આખા દસ્તાવેજને બદલતાં સંપાદનો, જેમ કે લેયરનો મિશ્રણ મોડ, અપારદર્શકતા કે દૃશ્યતા, આખો દસ્તાવેજ ફરી દોરે છે.
