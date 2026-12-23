@@ -197,6 +197,11 @@ general knowledge of each language's unit symbols. No native-speaker review is r
 locales have no rows and show the English symbols. The `{n} byte|{n} bytes` row moved from 20
 locales' `pdfcraft.tsv` to their `common.tsv` unchanged; its credit stays with PdfCraft's above.
 
+## PdfCraft: Polish scanner status and error messages
+
+@wojko6 contributed Polish wording for three scanner messages previously shown in English,
+with OpenAI ChatGPT assistance. Independent native-speaker review is pending.
+
 ## PdfCraft: rows from open pull requests (moved after the cutover)
 
 After PdfCraft read its catalogs from here (storytold/pdfcraft#6055, `pdfcraft@9ce6d89`), the
