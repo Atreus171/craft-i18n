@@ -4430,3 +4430,8 @@ navigator	Zoom	תקריב
 	Proof Color	צבע הדמיית הדפסה
 	HSL Color	צבע HSL
 	Info Panel Options	אפשרויות פאנל המידע
+# Hebrew: import, export, layer cleanup and constraints
+	Import Photoshop brushes (.abr)	ייבוא מברשות Photoshop (.abr)
+	Exported {n} files	יוצאו {n} קבצים
+	Delete Hidden Layers	מחיקת שכבות מוסתרות
+	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click to delete.	גררו על התמונה כדי להוסיף אילוץ; החזיקו Shift כדי להגביל לכיוון אופקי או אנכי; לחצו לחיצה ימנית למחיקה.

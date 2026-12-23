@@ -727,3 +727,7 @@ were checked against the existing Hebrew WordCraft and common catalogs.
 Independent native-speaker review, hosted Rust CI and live WordCraft RTL UI
 verification have not been completed. This is a translation source proposal only.
 Contributor: @nocturney.
+## PhotoCraft: Hebrew import, export, layer cleanup and constraints (2026-11-21)
+
+4 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
+Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
