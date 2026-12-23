@@ -707,3 +707,10 @@ product's localisation consulted. **No native speaker has reviewed these rows.**
 
 5 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
 Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
+## WordCraft Hebrew paragraph spacing preset: Open (2026-11-22)
+
+One original Hebrew `spacing / Open` catalog row distinguishes the Paragraph Spacing
+preset from File > Open. Its meaning is taken from WordCraft's current
+`crates/ui-egui/src/ribbon/design.rs` contextual lookup, not another product's
+translation. Drafted with AI assistance from the English meaning; independent
+native-speaker review and a live WordCraft screenshot have not been performed.
