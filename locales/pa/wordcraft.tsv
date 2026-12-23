@@ -17,11 +17,9 @@
 	(Custom)	(ਪਸੰਦੀਦਾ)
 	(no style)	(ਕੋਈ ਸ਼ੈਲੀ ਨਹੀਂ)
 	(no suggestions)	(ਕੋਈ ਸੁਝਾਅ ਨਹੀਂ)
-	(normal text)	(ਆਮ ਲਿਖਤ)
 	(not matched)	(ਮੇਲ ਨਹੀਂ ਮਿਲਿਆ)
 	(picture or object)	(ਚਿੱਤਰ ਜਾਂ ਆਬਜੈਕਟ)
 	*Bold* and _italic_ as real formatting	*ਮੋਟਾ* ਅਤੇ _ਤਿਰਛਾ_ ਅਸਲੀ ਫਾਰਮੈਟਿੰਗ ਵਜੋਂ
-	0 or More Characters	0 ਜਾਂ ਵੱਧ ਅੱਖਰ
 	1. Formatting restrictions	1. ਫਾਰਮੈਟਿੰਗ ਪਾਬੰਦੀਆਂ
 	1.5 Line Spacing	1.5 ਲਾਈਨ ਫ਼ਾਸਲਾ
 	1/4 Em Space	1/4 Em ਖਾਲੀ ਥਾਂ
@@ -77,8 +75,6 @@
 	Account	ਖਾਤਾ
 	Acute	ਤੀਖਾ ਉਚਾਰਨ ਚਿੰਨ੍ਹ
 	Add >>	ਜੋੜੋ >>
-	Add Chart Element	ਚਾਰਟ ਦਾ ਅੰਗ ਜੋੜੋ
-	Add Condition	ਸ਼ਰਤ ਜੋੜੋ
 	Add Field	ਖੇਤਰ ਜੋੜੋ
 	Add Font…	ਫ਼ੌਂਟ ਜੋੜੋ…
 	Add New Source…	ਨਵਾਂ ਸਰੋਤ ਜੋੜੋ…
@@ -94,7 +90,6 @@
 	Add a language…	ਭਾਸ਼ਾ ਜੋੜੋ…
 	Add a period with double-space	ਦੋ ਖਾਲੀ ਥਾਵਾਂ ਨਾਲ ਬਿੰਦੀ ਜੋੜੋ
 	Add at least one field.	ਘੱਟੋ-ਘੱਟ ਇੱਕ ਖੇਤਰ ਜੋੜੋ.
-	Add gradient stop	ਗ੍ਰੇਡੀਐਂਟ ਸਟਾਪ ਜੋੜੋ
 	Add line numbering	ਲਾਈਨ ਨੰਬਰ ਜੋੜੋ
 	Add space between Asian and Latin text	ਏਸ਼ੀਆਈ ਅਤੇ ਲਾਤੀਨੀ ਲਿਖਤ ਵਿਚਕਾਰ ਖਾਲੀ ਥਾਂ ਜੋੜੋ
 	Add space between Asian text and numbers	ਏਸ਼ੀਆਈ ਲਿਖਤ ਅਤੇ ਅੰਕਾਂ ਵਿਚਕਾਰ ਖਾਲੀ ਥਾਂ ਜੋੜੋ
@@ -126,9 +121,6 @@
 	Afrikaans	ਅਫ਼ਰੀਕਾਨਸ
 	After:	ਬਾਅਦ:
 	Agents	ਏਜੰਟ
-	Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not.	WordCraft ਨਾਲ ਜੁੜੇ ਏਜੰਟ ਸਹਾਇਕ ਰਾਹੀਂ ਤੁਹਾਨੂੰ ਸੁਨੇਹੇ ਦਿਖਾ ਸਕਦੇ ਹਨ. ਮਿਊਟ ਹੋਣ ਉੱਤੇ, ਉਨ੍ਹਾਂ ਨੂੰ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਇਹ ਨਹੀਂ ਚਾਹੁੰਦੇ.
-	Ah, Latin. The language of deadlines.	ਆਹ, ਲਾਤੀਨੀ. ਕੰਮ ਮੁਕਾਉਣ ਦੀਆਂ ਮਿਆਦਾਂ ਦੀ ਭਾਸ਼ਾ.
-	Ah, the editing phase. My favourite. Very decisive.	ਆਹ, ਸੋਧ ਦਾ ਪੜਾਅ. ਮੇਰਾ ਮਨਪਸੰਦ. ਬਹੁਤ ਫ਼ੈਸਲਾਕੁੰਨ.
 	Albanian	ਅਲਬਾਨੀ
 	Align Bottom Center	ਹੇਠਾਂ ਵਿਚਕਾਰ ਇਕਸਾਰ ਕਰੋ
 	Align Bottom Left	ਹੇਠਾਂ ਖੱਬੇ ਇਕਸਾਰ ਕਰੋ
@@ -168,7 +160,6 @@
 	Alt text	ਵਿਕਲਪੀ ਲਿਖਤ
 	Alt:	ਵਿਕਲਪੀ:
 	Alt\nText	ਵਿਕਲਪੀ\nਲਿਖਤ
-	An installed Language pack is used after this folder.	ਇਸ ਫੋਲਡਰ ਤੋਂ ਬਾਅਦ ਇੰਸਟਾਲ ਕੀਤਾ ਭਾਸ਼ਾ ਪੈਕ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ.
 	And	ਅਤੇ
 	Angle Brackets	ਕੋਣੀ ਬਰੈਕਟਾਂ
 	Angle Brackets with Separator	ਵਿਭਾਜਕ ਨਾਲ ਕੋਣੀ ਬਰੈਕਟਾਂ
@@ -180,14 +171,11 @@
 	Annotation Reference	ਟਿੱਪਣੀ ਦਾ ਹਵਾਲਾ
 	Annotation Subject	ਟਿੱਪਣੀ ਦਾ ਵਿਸ਼ਾ
 	Annotation Text	ਟਿੱਪਣੀ ਦੀ ਲਿਖਤ
-	Annoying	ਪਰੇਸ਼ਾਨ ਕਰਨ ਵਾਲਾ
 	Another file	ਹੋਰ ਫ਼ਾਈਲ
 	Any Character	ਕੋਈ ਵੀ ਅੱਖਰ
 	Any Digit	ਕੋਈ ਵੀ ਅੰਕ
 	Any Letter	ਕੋਈ ਵੀ ਵਰਣ
-	Any field	ਕੋਈ ਵੀ ਖੇਤਰ
 	Anyone can open this document. Encrypt it with a password to keep it private.	ਕੋਈ ਵੀ ਇਹ ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹ ਸਕਦਾ ਹੈ. ਇਸਨੂੰ ਨਿੱਜੀ ਰੱਖਣ ਲਈ ਪਾਸਵਰਡ ਨਾਲ ਇਨਕ੍ਰਿਪਟ ਕਰੋ.
-	Anyone who opens the document will need this password.	ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹਣ ਵਾਲੇ ਹਰੇਕ ਵਿਅਕਤੀ ਨੂੰ ਇਹ ਪਾਸਵਰਡ ਚਾਹੀਦਾ ਹੋਵੇਗਾ.
 	Apply Asian line-breaking rules (kinsoku)	ਏਸ਼ੀਆਈ ਲਾਈਨ-ਵੰਡ ਨਿਯਮ ਲਾਗੂ ਕਰੋ (kinsoku)
 	Apply Character Style	ਅੱਖਰ ਸ਼ੈਲੀ ਲਾਗੂ ਕਰੋ
 	Apply Style	ਸ਼ੈਲੀ ਲਾਗੂ ਕਰੋ
@@ -211,7 +199,6 @@
 	Asian text font:	ਏਸ਼ੀਆਈ ਲਿਖਤ ਦਾ ਫ਼ੌਂਟ:
 	Assign	ਨਿਰਧਾਰਤ ਕਰੋ
 	Assistant	ਸਹਾਇਕ
-	Assistant Suggestions	ਸਹਾਇਕ ਦੇ ਸੁਝਾਅ
 	At least	ਘੱਟੋ-ਘੱਟ
 	At least {n}	ਘੱਟੋ-ਘੱਟ {n}
 	Atelier	Atelier
@@ -252,8 +239,6 @@
 	Automatically add words to list (INitial CAps)	ਸੂਚੀ ਵਿੱਚ ਸ਼ਬਦ ਆਪਣੇ ਆਪ ਜੋੜੋ (ਸ਼ੁਰੂਆਤੀ ਵੱਡੇ ਅੱਖਰ)
 	Automatically hyphenate document	ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਆਪਣੇ ਆਪ ਸ਼ਬਦ-ਵੰਡ ਕਰੋ
 	Automatically update document styles	ਦਸਤਾਵੇਜ਼ ਦੀਆਂ ਸ਼ੈਲੀਆਂ ਆਪਣੇ ਆਪ ਅੱਪਡੇਟ ਕਰੋ
-	B4 (JIS)   10.12" × 14.33"	B4 (JIS)   10.12" × 14.33"
-	B5 (JIS)   7.17" × 10.12"	B5 (JIS)   7.17" × 10.12"
 	Backspace	Backspace
 	Balloons	ਗੁਬਾਰੇ
 	Banded Columns	ਵਾਰੀ-ਵਾਰੀ ਰੰਗ ਵਾਲੇ ਕਾਲਮ
@@ -294,7 +279,6 @@
 	Blue:	ਨੀਲਾ:
 	Body Text	ਮੁੱਖ ਲਿਖਤ
 	Body text in a short paragraph to show spacing.	ਫ਼ਾਸਲਾ ਦਿਖਾਉਣ ਲਈ ਛੋਟੇ ਪੈਰੇ ਵਿੱਚ ਮੁੱਖ ਲਿਖਤ.
-	Bold choice. Ctrl+Z is right there if you need it.	ਦਲੇਰ ਚੋਣ. ਲੋੜ ਪਏ ਤਾਂ Ctrl+Z ਇੱਥੇ ਹੀ ਹੈ.
 	Bolivia	ਬੋਲੀਵੀਆ
 	Book	ਕਿਤਾਬ
 	Book Title	ਕਿਤਾਬ ਦਾ ਸਿਰਲੇਖ
@@ -352,8 +336,6 @@
 	Cabo Verde	ਕੇਪ ਵਰਦੇ
 	Calendar	ਕੈਲੰਡਰ
 	Can't be deleted	ਮਿਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ
-	Can't find a command? Press Alt+Q and type what you want to do.	ਕਮਾਂਡ ਨਹੀਂ ਲੱਭ ਰਹੀ? Alt+Q ਦਬਾਓ ਅਤੇ ਟਾਈਪ ਕਰੋ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ.
-	Can't find a command? Press {key} and type what you want to do.	ਕਮਾਂਡ ਨਹੀਂ ਲੱਭ ਰਹੀ? {key} ਦਬਾਓ ਅਤੇ ਟਾਈਪ ਕਰੋ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ.
 	Canada	ਕੈਨੇਡਾ
 	Cancel printing	ਛਪਾਈ ਰੱਦ ਕਰੋ
 	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	ਇੱਥੇ ਰੱਦ ਕਰਨ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋ ਸਕੀ. ਪ੍ਰਿੰਟਰ ਡਰਾਈਵਰ ਸ਼ਾਇਦ ਹਾਲੇ ਕੰਮ ਕਰ ਰਿਹਾ ਹੋਵੇ. ਜੇ ਕੰਮ ਸਿਸਟਮ ਦੀ ਛਪਾਈ ਕਤਾਰ ਵਿੱਚ ਦਿਖੇ ਤਾਂ ਉੱਥੇ ਰੱਦ ਕਰੋ.
@@ -369,7 +351,6 @@
 	Caption text	ਸਿਰਲੇਖੀ ਟਿੱਪਣੀ ਦੀ ਲਿਖਤ
 	Caption:	ਸਿਰਲੇਖੀ ਟਿੱਪਣੀ:
 	Captions	ਸਿਰਲੇਖੀ ਟਿੱਪਣੀਆਂ
-	Careful, any further back and we'll undo the invention of paper.	ਧਿਆਨ ਨਾਲ, ਹੋਰ ਪਿੱਛੇ ਗਏ ਤਾਂ ਕਾਗਜ਼ ਦੀ ਕਾਢ ਵੀ ਵਾਪਸ ਕਰ ਬੈਠਾਂਗੇ.
 	Caret Character	ਕੈਰਟ ਚਿੰਨ੍ਹ
 	Case changes	ਵੱਡੇ-ਛੋਟੇ ਅੱਖਰਾਂ ਦੀਆਂ ਤਬਦੀਲੀਆਂ
 	Cases (Three Conditions)	ਹਾਲਤਾਂ (ਤਿੰਨ ਸ਼ਰਤਾਂ)
@@ -461,7 +442,6 @@
 	Chinese (Traditional)	ਚੀਨੀ (ਰਵਾਇਤੀ)
 	Choose List Item	ਸੂਚੀ ਦੀ ਚੀਜ਼ ਚੁਣੋ
 	Choose a command	ਕਮਾਂਡ ਚੁਣੋ
-	Choose a shortcut	ਸ਼ਾਰਟਕੱਟ ਚੁਣੋ
 	Choose the sheet that holds the recipients.	ਉਹ ਸ਼ੀਟ ਚੁਣੋ ਜਿਸ ਵਿੱਚ ਪ੍ਰਾਪਤਕਰਤਾ ਹਨ.
 	Circle area from its radius	ਅਰਧ-ਵਿਆਸ ਤੋਂ ਚੱਕਰ ਦਾ ਖੇਤਰਫਲ
 	Circled Dot	ਚੱਕਰ ਅੰਦਰ ਬਿੰਦੀ
@@ -492,7 +472,6 @@
 	Clustered Bar	ਸਮੂਹਬੱਧ ਪੱਟੀ ਚਾਰਟ
 	Clustered Column	ਸਮੂਹਬੱਧ ਕਾਲਮ ਚਾਰਟ
 	Cmd	Cmd
-	Col #:	ਕਾਲਮ #:
 	Collapse Selection	ਚੋਣ ਸਮੇਟੋ
 	Collate copies	ਕਾਪੀਆਂ ਦੇ ਸਫ਼ੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ
 	Collect entries from:	ਐਂਟਰੀਆਂ ਇੱਥੋਂ ਇਕੱਠੀਆਂ ਕਰੋ:
@@ -531,7 +510,6 @@
 	Community\nDiscord	ਭਾਈਚਾਰਾ\nDiscord
 	Compact	ਸੰਖੇਪ
 	Compare Documents	ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ
-	Compare to	ਇਸ ਨਾਲ ਤੁਲਨਾ ਕਰੋ
 	Compared: {changes} changes	ਤੁਲਨਾ ਕੀਤੀ: {changes} ਤਬਦੀਲੀਆਂ
 	Comparing with another file needs the desktop app.	ਹੋਰ ਫ਼ਾਈਲ ਨਾਲ ਤੁਲਨਾ ਕਰਨ ਲਈ ਡੈਸਕਟਾਪ ਐਪ ਲੋੜੀਂਦਾ ਹੈ.
 	Comparison	ਤੁਲਨਾ
@@ -561,7 +539,6 @@
 	Convert Notes	ਨੋਟ ਬਦਲੋ
 	Convert Text to Table	ਲਿਖਤ ਨੂੰ ਸਾਰਣੀ ਵਿੱਚ ਬਦਲੋ
 	Convert Text to Table…	ਲਿਖਤ ਨੂੰ ਸਾਰਣੀ ਵਿੱਚ ਬਦਲੋ…
-	Convert between built-up and linear form	ਸਜਾਏ ਅਤੇ ਲੀਨੀਅਰ ਰੂਪ ਵਿਚਕਾਰ ਬਦਲੋ
 	Convert to Shapes	ਆਕਾਰਾਂ ਵਿੱਚ ਬਦਲੋ
 	Convert to Text	ਲਿਖਤ ਵਿੱਚ ਬਦਲੋ
 	Copies	ਕਾਪੀਆਂ
@@ -584,7 +561,6 @@
 	Cosine Function	ਕੋਸਾਈਨ ਫਲਨ
 	Costa Rica	ਕੋਸਟਾ ਰੀਕਾ
 	Cotangent Function	ਕੋਟੈਂਜੈਂਟ ਫਲਨ
-	Could not check for updates:\n{error}	ਅੱਪਡੇਟਾਂ ਦੀ ਜਾਂਚ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ:\n{error}
 	Couldn't download {name}: {error}	{name} ਡਾਊਨਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ: {error}
 	Couldn't get the list of languages: {error}	ਭਾਸ਼ਾਵਾਂ ਦੀ ਸੂਚੀ ਨਹੀਂ ਲਈ ਜਾ ਸਕੀ: {error}
 	Couldn't install: {error}	ਇੰਸਟਾਲ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ: {error}
@@ -610,10 +586,6 @@
 	Cross-reference	ਪਰਸਪਰ ਹਵਾਲਾ
 	Cross-reference:	ਪਰਸਪਰ ਹਵਾਲਾ:
 	Ctrl	Ctrl
-	Ctrl+Enter starts a new page. Much tidier than pressing Enter until it happens.	Ctrl+Enter ਨਵਾਂ ਸਫ਼ਾ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ. ਸਫ਼ਾ ਬਦਲਣ ਤੱਕ Enter ਦਬਾਉਂਦੇ ਰਹਿਣ ਨਾਲੋਂ ਕਾਫ਼ੀ ਸੁਚੱਜਾ.
-	Ctrl+H finds and replaces text, formatting and special characters.	Ctrl+H ਲਿਖਤ, ਫਾਰਮੈਟਿੰਗ ਅਤੇ ਖ਼ਾਸ ਅੱਖਰ ਲੱਭਦਾ ਅਤੇ ਬਦਲਦਾ ਹੈ.
-	Ctrl+K turns the selected text into a link.	Ctrl+K ਚੁਣੀ ਲਿਖਤ ਨੂੰ ਲਿੰਕ ਵਿੱਚ ਬਦਲਦਾ ਹੈ.
-	Ctrl+Shift+G counts your words, characters and paragraphs.	Ctrl+Shift+G ਤੁਹਾਡੇ ਸ਼ਬਦ, ਅੱਖਰ ਅਤੇ ਪੈਰੇ ਗਿਣਦਾ ਹੈ.
 	Cuba	ਕਿਊਬਾ
 	Cube Root	ਘਣ ਮੂਲ
 	Current	ਮੌਜੂਦਾ
@@ -625,7 +597,6 @@
 	Current style: {style}	ਮੌਜੂਦਾ ਸ਼ੈਲੀ: {style}
 	Curved Arrow Connector	ਵਕਰ ਤੀਰ ਕਨੈਕਟਰ
 	Curved Connector	ਵਕਰ ਕਨੈਕਟਰ
-	Custom Document Properties	ਪਸੰਦੀਦਾ ਦਸਤਾਵੇਜ਼ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ
 	Custom Margins…	ਪਸੰਦੀਦਾ ਹਾਸ਼ੀਏ…
 	Custom Table of Contents…	ਪਸੰਦੀਦਾ ਵਿਸ਼ਾ-ਸੂਚੀ…
 	Custom Watermark	ਪਸੰਦੀਦਾ ਵਾਟਰਮਾਰਕ
@@ -741,9 +712,6 @@
 	Do Not Check Spelling or Grammar	ਸ਼ਬਦ-ਜੋੜ ਜਾਂ ਵਿਆਕਰਨ ਨਾ ਜਾਂਚੋ
 	Do Not Show in TOC	ਵਿਸ਼ਾ-ਸੂਚੀ ਵਿੱਚ ਨਾ ਦਿਖਾਓ
 	Do not check spelling or grammar	ਸ਼ਬਦ-ਜੋੜ ਜਾਂ ਵਿਆਕਰਨ ਨਾ ਜਾਂਚੋ
-	Do you want to save changes to {name}?	ਕੀ ਤੁਸੀਂ {name} ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਸੰਭਾਲਣੀਆਂ ਚਾਹੁੰਦੇ ਹੋ?
-	Dock Left	ਖੱਬੇ ਡੌਕ ਕਰੋ
-	Dock Right	ਸੱਜੇ ਡੌਕ ਕਰੋ
 	Document End	ਦਸਤਾਵੇਜ਼ ਦਾ ਅੰਤ
 	Document Formatting	ਦਸਤਾਵੇਜ਼ ਦੀ ਫਾਰਮੈਟਿੰਗ
 	Document Grid	ਦਸਤਾਵੇਜ਼ ਗ੍ਰਿਡ
@@ -763,7 +731,6 @@
 	Don't capitalize after:	ਇਨ੍ਹਾਂ ਤੋਂ ਬਾਅਦ ਪਹਿਲਾ ਅੱਖਰ ਵੱਡਾ ਨਾ ਕਰੋ:
 	Don't hyphenate	ਸ਼ਬਦ-ਵੰਡ ਨਾ ਕਰੋ
 	Don't read Zotero, Mendeley or EndNote citations and bibliographies	Zotero, Mendeley ਜਾਂ EndNote ਦੇ ਹਵਾਲੇ ਅਤੇ ਹਵਾਲਾ-ਸੂਚੀਆਂ ਨਾ ਪੜ੍ਹੋ
-	Don't show me this tip again	ਮੈਨੂੰ ਇਹ ਸੁਝਾਅ ਦੁਬਾਰਾ ਨਾ ਦਿਖਾਓ
 	Dot dash	ਬਿੰਦੀ-ਡੈਸ਼
 	Dot-dash	ਬਿੰਦੀ-ਡੈਸ਼
 	Dot-dot-dash	ਬਿੰਦੀ-ਬਿੰਦੀ-ਡੈਸ਼
@@ -792,7 +759,6 @@
 	Double summation	ਦੋਹਰਾ ਜੋੜ
 	Doughnut	ਡੋਨਟ ਚਾਰਟ
 	Down	ਹੇਠਾਂ
-	Download fetches the dictionary from LibreOffice's dictionary collection into the dictionaries folder. Each keeps its own licence (GPL, LGPL or MPL) and stays a separate file that WordCraft only reads.	ਡਾਊਨਲੋਡ ਕਰਨ ਨਾਲ LibreOffice ਦੇ ਸ਼ਬਦਕੋਸ਼ ਸੰਗ੍ਰਹਿ ਵਿੱਚੋਂ ਸ਼ਬਦਕੋਸ਼ ਇਸ ਫੋਲਡਰ ਵਿੱਚ ਆਉਂਦਾ ਹੈ. ਹਰੇਕ ਦਾ ਆਪਣਾ ਲਾਇਸੈਂਸ (GPL, LGPL ਜਾਂ MPL) ਕਾਇਮ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਇਹ ਵੱਖਰੀ ਫ਼ਾਈਲ ਰਹਿੰਦੀ ਹੈ ਜਿਸਨੂੰ WordCraft ਸਿਰਫ਼ ਪੜ੍ਹਦਾ ਹੈ.
 	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	ਡਾਊਨਲੋਡ ਕਰਨਾ ਬੰਦ ਹੈ. ਭਾਸ਼ਾ ਜੋੜੋ… ਜਾਂ ਇੰਸਟਾਲ ਕਰੋ ਉੱਤੇ ਕਲਿੱਕ ਕਰਨ ਨਾਲ ਇਹ ਚਾਲੂ ਹੁੰਦਾ ਹੈ: ਫਿਰ WordCraft ਭਾਸ਼ਾ ਪੈਕ ਅਤੇ ਫ਼ੌਂਟ GitHub ਤੋਂ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ.
 	Downloading the {language} dictionary…	{language} ਦਾ ਸ਼ਬਦਕੋਸ਼ ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…
 	Downloading…	ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…
@@ -810,7 +776,6 @@
 	Dropped	ਲਿਖਤ ਵਿੱਚ ਉਤਾਰਿਆ
 	Drops all formatting and pastes plain text.	ਸਾਰੀ ਫਾਰਮੈਟਿੰਗ ਹਟਾ ਕੇ ਸਧਾਰਨ ਲਿਖਤ ਚਿਪਕਾਉਂਦਾ ਹੈ.
 	Dutch	ਡੱਚ
-	Dutch, Nederlands or nl	ਡੱਚ, Nederlands ਜਾਂ nl
 	E-mail Messages	ਈਮੇਲ ਸੁਨੇਹੇ
 	East	ਪੂਰਬ
 	Ecuador	ਇਕਵਾਡੋਰ
@@ -833,7 +798,6 @@
 	Editing footnote	ਪੈਰ-ਟਿੱਪਣੀ ਸੋਧਣਾ
 	Editing header/footer	ਹੈਡਰ/ਫੁੱਟਰ ਸੋਧਣਾ
 	Editing in this document is restricted.	ਇਸ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਸੋਧ ਉੱਤੇ ਪਾਬੰਦੀ ਹੈ.
-	Editing is blocked in Viewing mode.	ਵੇਖਣ ਦੇ ਮੋਡ ਵਿੱਚ ਸੋਧ ਰੋਕੀ ਹੋਈ ਹੈ.
 	Editing — edit the document directly	ਸੋਧਣਾ — ਦਸਤਾਵੇਜ਼ ਨੂੰ ਸਿੱਧਾ ਸੋਧੋ
 	Edition	ਐਡੀਸ਼ਨ
 	Editor	ਸੰਪਾਦਕ
@@ -874,17 +838,13 @@
 	Enlarge symbol	ਚਿੰਨ੍ਹ ਵੱਡਾ ਕਰੋ
 	Enter	Enter
 	Enter a number.	ਅੰਕ ਦਰਜ ਕਰੋ.
-	Enter bookmark name:	ਬੁੱਕਮਾਰਕ ਦਾ ਨਾਮ ਦਰਜ ਕਰੋ:
 	Enter formatting for number:	ਨੰਬਰ ਦੀ ਫਾਰਮੈਟਿੰਗ ਦਰਜ ਕਰੋ:
 	Enter in Equation	ਸਮੀਕਰਨ ਵਿੱਚ Enter
-	Enter page number:	ਸਫ਼ਾ ਨੰਬਰ ਦਰਜ ਕਰੋ:
 	Entire caption	ਪੂਰੀ ਸਿਰਲੇਖੀ ਟਿੱਪਣੀ
 	Entry marked.	ਐਂਟਰੀ ਨਿਸ਼ਾਨਬੱਧ ਕੀਤੀ ਗਈ.
 	Envelope #10	ਲਿਫ਼ਾਫ਼ਾ #10
-	Envelope #10   4.12" × 9.50"	ਲਿਫ਼ਾਫ਼ਾ #10   4.12" × 9.50"
 	Envelope Address	ਲਿਫ਼ਾਫ਼ੇ ਦਾ ਪਤਾ
 	Envelope DL	ਲਿਫ਼ਾਫ਼ਾ DL
-	Envelope DL   4.33" × 8.66"	ਲਿਫ਼ਾਫ਼ਾ DL   4.33" × 8.66"
 	Envelope Return	ਲਿਫ਼ਾਫ਼ੇ ਦਾ ਵਾਪਸੀ ਪਤਾ
 	Envelope size:	ਲਿਫ਼ਾਫ਼ੇ ਦਾ ਆਕਾਰ:
 	Envelopes	ਲਿਫ਼ਾਫ਼ੇ
@@ -900,7 +860,6 @@
 	Equation Options	ਸਮੀਕਰਨ ਦੀਆਂ ਚੋਣਾਂ
 	Equatorial Guinea	ਭੂ-ਮੱਧ ਗਿਨੀ
 	Erase Ink	ਸਿਆਹੀ ਮਿਟਾਓ
-	Errors ({n})	ਗਲਤੀਆਂ ({n})
 	Esperanto	ਐਸਪੇਰਾਂਤੋ
 	Estonian	ਇਸਟੋਨੀ
 	Euler's identity	ਔਇਲਰ ਦੀ ਸਰਵਸਮਤਾ
@@ -913,24 +872,18 @@
 	Everyone	ਹਰੇਕ
 	Exactly	ਬਿਲਕੁਲ
 	Exactly {n}	ਬਿਲਕੁਲ {n}
-	Exceptions (optional)	ਅਪਵਾਦ (ਵਿਕਲਪੀ)
 	Exceptions…	ਅਪਵਾਦ…
-	Executive   7.25" × 10.50"	Executive   7.25" × 10.50"
 	Existing File or Web Page	ਮੌਜੂਦਾ ਫ਼ਾਈਲ ਜਾਂ ਵੈੱਬ ਸਫ਼ਾ
 	Expand or Collapse Heading	ਸਿਰਲੇਖ ਫੈਲਾਓ ਜਾਂ ਸਮੇਟੋ
 	Exponential	ਘਾਤੀ
 	Exponential series	ਘਾਤੀ ਲੜੀ
 	Export PDF	PDF ਨਿਰਯਾਤ ਕਰੋ
 	Export Page as PNG	ਸਫ਼ਾ PNG ਵਜੋਂ ਨਿਰਯਾਤ ਕਰੋ
-	Export a copy to share (PDF, Word document)	ਸਾਂਝਾ ਕਰਨ ਲਈ ਕਾਪੀ ਨਿਰਯਾਤ ਕਰੋ (PDF, Word ਦਸਤਾਵੇਜ਼)
 	Exported {path}	{path} ਨਿਰਯਾਤ ਕੀਤਾ ਗਿਆ
 	Expression	ਵਿਅੰਜਕ
 	Extend Selection	ਚੋਣ ਵਧਾਓ
 	Extend Selection by Units	ਇਕਾਈਆਂ ਅਨੁਸਾਰ ਚੋਣ ਵਧਾਓ
 	Extra space	ਵਾਧੂ ਫ਼ਾਸਲਾ
-	F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps.	F4 ਤੁਹਾਡੀ ਆਖ਼ਰੀ ਕਾਰਵਾਈ ਦੁਹਰਾਉਂਦਾ ਹੈ. ਦਸ ਸਿਰਲੇਖਾਂ ਦੀ ਫਾਰਮੈਟਿੰਗ ਅਚਾਨਕ ਇੱਕ ਕਲਿੱਕ ਅਤੇ ਨੌਂ ਵਾਰ ਕੁੰਜੀ ਦਬਾਉਣ ਦਾ ਕੰਮ ਬਣ ਜਾਂਦੀ ਹੈ.
-	F7 checks the spelling and grammar of the whole document.	F7 ਪੂਰੇ ਦਸਤਾਵੇਜ਼ ਦੇ ਸ਼ਬਦ-ਜੋੜ ਅਤੇ ਵਿਆਕਰਨ ਜਾਂਚਦਾ ਹੈ.
-	Faster: {command} is {key} on the keyboard.	ਛੇਤੀ ਕਰਨ ਲਈ: ਕੀਬੋਰਡ ਉੱਤੇ {command} ਦਾ ਸ਼ਾਰਟਕੱਟ {key} ਹੈ.
 	Field Codes	ਖੇਤਰ ਕੋਡ
 	Field code:	ਖੇਤਰ ਕੋਡ:
 	Field codes:	ਖੇਤਰ ਕੋਡ:
@@ -1030,7 +983,6 @@
 	Full Screen View	ਪੂਰੀ ਸਕ੍ਰੀਨ ਦ੍ਰਿਸ਼
 	Full page of the same label	ਇੱਕੋ ਲੇਬਲ ਦਾ ਪੂਰਾ ਸਫ਼ਾ
 	Full\nScreen	ਪੂਰੀ\nਸਕ੍ਰੀਨ
-	Fun fact: a blank page is just a draft that hasn't been told yet.	ਦਿਲਚਸਪ ਗੱਲ: ਖਾਲੀ ਸਫ਼ਾ ਸਿਰਫ਼ ਉਹ ਖਰੜਾ ਹੈ ਜੋ ਹਾਲੇ ਦੱਸਿਆ ਨਹੀਂ ਗਿਆ.
 	Function	ਫਲਨ
 	Functions	ਫਲਨ
 	GB/T 7714	GB/T 7714
@@ -1043,19 +995,15 @@
 	Georgian	ਜਾਰਜੀਆਈ
 	German (Germany)	ਜਰਮਨ (ਜਰਮਨੀ)
 	Germany	ਜਰਮਨੀ
-	Get the list of languages again	ਭਾਸ਼ਾਵਾਂ ਦੀ ਸੂਚੀ ਮੁੜ ਲਵੋ
-	Gets the list of Language packs, then this language's pack if there is one.	ਭਾਸ਼ਾ ਪੈਕਾਂ ਦੀ ਸੂਚੀ ਲੈਂਦਾ ਹੈ, ਫਿਰ ਜੇ ਉਪਲਬਧ ਹੋਵੇ ਤਾਂ ਇਸ ਭਾਸ਼ਾ ਦਾ ਪੈਕ ਲੈਂਦਾ ਹੈ.
 	Getting the list of languages…	ਭਾਸ਼ਾਵਾਂ ਦੀ ਸੂਚੀ ਲਈ ਜਾ ਰਹੀ ਹੈ…
 	Glow	ਚਮਕ
 	Glow Colors	ਚਮਕ ਦੇ ਰੰਗ
 	Go Back	ਪਿੱਛੇ ਜਾਓ
 	Go To	ਇੱਥੇ ਜਾਓ
-	Go To (⌘⌥G)	ਇੱਥੇ ਜਾਓ (⌘⌥G)
 	Go To…	ਇੱਥੇ ਜਾਓ…
 	Go to	ਇੱਥੇ ਜਾਓ
 	Go to Record	ਰਿਕਾਰਡ ਉੱਤੇ ਜਾਓ
 	Go to what:	ਕਿੱਥੇ ਜਾਣਾ ਹੈ:
-	Gone! Like it was never written. Mostly because it now wasn't.	ਗਾਇਬ! ਜਿਵੇਂ ਕਦੇ ਲਿਖਿਆ ਹੀ ਨਾ ਹੋਵੇ. ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਇਸ ਲਈ ਕਿ ਹੁਣ ਸੱਚਮੁੱਚ ਨਹੀਂ ਲਿਖਿਆ ਸੀ.
 	Good afternoon	ਸ਼ੁਭ ਦੁਪਹਿਰ
 	Good evening	ਸ਼ੁਭ ਸ਼ਾਮ
 	Good morning	ਸ਼ੁਭ ਸਵੇਰ
@@ -1108,7 +1056,6 @@
 	Hebrew	ਹਿਬਰੂ
 	Hex:	Hex:
 	Hexagon	ਛੇਭੁਜ
-	Hi! I'm Nib, your writing assistant. I offer tips, shortcuts and the occasional unsolicited opinion. Shall I stick around?	ਸਤ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਂ Nib ਹਾਂ, ਤੁਹਾਡਾ ਲਿਖਣ ਦਾ ਸਹਾਇਕ. ਮੈਂ ਸੁਝਾਅ, ਸ਼ਾਰਟਕੱਟ ਅਤੇ ਕਦੇ-ਕਦੇ ਬਿਨਾਂ ਪੁੱਛੇ ਰਾਏ ਦਿੰਦਾ ਹਾਂ. ਕੀ ਮੈਂ ਨਾਲ ਰਹਾਂ?
 	Hidden	ਲੁਕਿਆ ਹੋਇਆ
 	Hidden bookmarks	ਲੁਕੇ ਬੁੱਕਮਾਰਕ
 	Hidden text is not shown unless you display it.	ਲੁਕੀ ਲਿਖਤ ਉਦੋਂ ਤੱਕ ਨਹੀਂ ਦਿਖਦੀ ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਇਸਨੂੰ ਦਿਖਾਉਂਦੇ ਨਹੀਂ.
@@ -1126,7 +1073,6 @@
 	Highlighter	ਉਭਾਰਨ ਵਾਲਾ ਪੈਨ
 	Hindi	ਹਿੰਦੀ
 	Hollow	ਖੋਖਲਾ
-	Home folder	ਮੁੱਖ ਫੋਲਡਰ
 	Honduras	ਹੋਂਡੁਰਾਸ
 	Hong Kong SAR	ਹਾਂਗ ਕਾਂਗ SAR
 	Horizontal Line	ਲੇਟਵੀਂ ਰੇਖਾ
@@ -1135,7 +1081,6 @@
 	How many words the document holds	ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਕਿੰਨੇ ਸ਼ਬਦ ਹਨ
 	Hue:	ਰੰਗਤ:
 	Hungarian	ਹੰਗਰੀਆਈ
-	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	ਇੱਥੇ ਮੌਜੂਦ Hunspell .aff ਅਤੇ .dic ਫ਼ਾਈਲਾਂ (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) ਸਿਸਟਮ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਤੋਂ ਪਹਿਲਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ.
 	Hyperbolic Cosecant Function	ਹਾਈਪਰਬੋਲਿਕ ਕੋਸੀਕੈਂਟ ਫਲਨ
 	Hyperbolic Cosine Function	ਹਾਈਪਰਬੋਲਿਕ ਕੋਸਾਈਨ ਫਲਨ
 	Hyperbolic Cotangent Function	ਹਾਈਪਰਬੋਲਿਕ ਕੋਟੈਂਜੈਂਟ ਫਲਨ
@@ -1151,8 +1096,6 @@
 	Hyphenation zone:	ਸ਼ਬਦ-ਵੰਡ ਖੇਤਰ:
 	Hyphens (--) as dashes (—)	ਹਾਈਫਨ (--) ਨੂੰ ਡੈਸ਼ਾਂ (—) ਵਜੋਂ
 	Hypotenuse	ਕਰਣ
-	I promise it's saved. I checked. Twice.	ਮੇਰਾ ਵਾਅਦਾ ਹੈ, ਇਹ ਸੰਭਾਲਿਆ ਗਿਆ ਹੈ. ਮੈਂ ਜਾਂਚਿਆ ਸੀ. ਦੋ ਵਾਰ.
-	I'd write something myself, but I'm all nib and no ink.	ਮੈਂ ਖੁਦ ਕੁਝ ਲਿਖਦਾ, ਪਰ ਮੈਂ ਸਿਰਫ਼ ਨਿੱਬ ਹਾਂ, ਸਿਆਹੀ ਨਹੀਂ.
 	I, II, III, …	I, II, III, …
 	IEEE	IEEE
 	ISO 690 (author-date)	ISO 690 (ਲੇਖਕ-ਮਿਤੀ)
@@ -1232,8 +1175,6 @@
 	Insert Row or Column by Clicking	ਕਲਿੱਕ ਕਰਕੇ ਕਤਾਰ ਜਾਂ ਕਾਲਮ ਪਾਓ
 	Insert Rows Above	ਉੱਪਰ ਕਤਾਰਾਂ ਪਾਓ
 	Insert Rows Below	ਹੇਠਾਂ ਕਤਾਰਾਂ ਪਾਓ
-	Insert Shapes	ਆਕਾਰ ਪਾਓ
-	Insert SmartArt	SmartArt ਪਾਓ
 	Insert Spike	Spike ਪਾਓ
 	Insert Structure	ਬਣਤਰ ਪਾਓ
 	Insert Symbol	ਚਿੰਨ੍ਹ ਪਾਓ
@@ -1242,7 +1183,6 @@
 	Insert Table of Figures	ਚਿੱਤਰਾਂ ਦੀ ਸਾਰਣੀ ਪਾਓ
 	Insert Table…	ਸਾਰਣੀ ਪਾਓ…
 	Insert Time Field	ਸਮਾਂ ਖੇਤਰ ਪਾਓ
-	Insert a new equation (Alt+=)	ਨਵਾਂ ਸਮੀਕਰਨ ਪਾਓ (Alt+=)
 	Insert one text or another, depending on a field's value.	ਕਿਸੇ ਖੇਤਰ ਦੇ ਮੁੱਲ ਮੁਤਾਬਕ, ਇੱਕ ਜਾਂ ਦੂਜੀ ਲਿਖਤ ਪਾਓ.
 	Insert reference to:	ਇਸ ਦਾ ਹਵਾਲਾ ਪਾਓ:
 	Insert\nAbove	ਉੱਪਰ\nਪਾਓ
@@ -1306,7 +1246,6 @@
 	Is blank	ਖਾਲੀ ਹੈ
 	Is not blank	ਖਾਲੀ ਨਹੀਂ ਹੈ
 	Issue	ਅੰਕ
-	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	ਲੱਗਦਾ ਹੈ ਤੁਸੀਂ ਚਿੱਠੀ ਲਿਖ ਰਹੇ ਹੋ. ਇਸ ਲਈ ਲਿਫ਼ਾਫ਼ਾ ਚਾਹੀਦਾ ਹੈ, ਜਾਂ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਚਿੱਠੀ ਦਾ ਨਮੂਨਾ?
 	Italian	ਇਤਾਲਵੀ
 	Italy	ਇਟਲੀ
 	Its dictionary couldn't be read: {reason}	ਇਸ ਦਾ ਸ਼ਬਦਕੋਸ਼ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {reason}
@@ -1318,20 +1257,16 @@
 	Journal	ਜਰਨਲ
 	Journal article	ਜਰਨਲ ਦਾ ਲੇਖ
 	Justification	ਇਕਸਾਰਤਾ
-	Justification of a display equation	ਵੱਖਰੀ ਲਾਈਨ ਵਾਲੇ ਸਮੀਕਰਨ ਦੀ ਇਕਸਾਰਤਾ
 	Justified	ਦੋਵੇਂ ਹਾਸ਼ੀਆਂ ਨਾਲ ਇਕਸਾਰ
 	Kazakhstan	ਕਜ਼ਾਖ਼ਸਤਾਨ
 	Keep Lines Together	ਲਾਈਨਾਂ ਇਕੱਠੀਆਂ ਰੱਖੋ
 	Keep Text Only	ਸਿਰਫ਼ ਲਿਖਤ ਰੱਖੋ
 	Keep lines together	ਲਾਈਨਾਂ ਇਕੱਠੀਆਂ ਰੱਖੋ
-	Keep me around	ਮੈਨੂੰ ਨਾਲ ਰੱਖੋ
-	Keep the password somewhere safe: without it nobody, WordCraft included, can open the document. Leave both boxes empty to remove the password.	ਪਾਸਵਰਡ ਸੁਰੱਖਿਅਤ ਥਾਂ ਰੱਖੋ: ਇਸ ਤੋਂ ਬਿਨਾਂ WordCraft ਸਮੇਤ ਕੋਈ ਵੀ ਦਸਤਾਵੇਜ਼ ਨਹੀਂ ਖੋਲ੍ਹ ਸਕਦਾ. ਪਾਸਵਰਡ ਹਟਾਉਣ ਲਈ ਦੋਵੇਂ ਡੱਬੇ ਖਾਲੀ ਛੱਡੋ.
 	Keep with Next	ਅਗਲੇ ਨਾਲ ਰੱਖੋ
 	Keep with next	ਅਗਲੇ ਨਾਲ ਰੱਖੋ
 	Keeps the fonts and formatting of the copied text.	ਕਾਪੀ ਕੀਤੀ ਲਿਖਤ ਦੇ ਫ਼ੌਂਟ ਅਤੇ ਫਾਰਮੈਟਿੰਗ ਰੱਖਦਾ ਹੈ.
 	Kerning for fonts:	ਫ਼ੌਂਟਾਂ ਲਈ ਕਰਨਿੰਗ:
 	Keyboard shortcuts:	ਕੀਬੋਰਡ ਸ਼ਾਰਟਕੱਟ:
-	Keys for this command:	ਇਸ ਕਮਾਂਡ ਦੀਆਂ ਕੁੰਜੀਆਂ:
 	Korean	ਕੋਰੀਆਈ
 	Kuwait	ਕੁਵੈਤ
 	Label changes with:	ਤਬਦੀਲੀਆਂ ਨੂੰ ਇਹ ਲੇਬਲ ਦਿਓ:
@@ -1378,15 +1313,12 @@
 	Left-to-right	ਖੱਬਿਓਂ ਸੱਜੇ
 	Leftwards Arrow Above	ਉੱਪਰ ਖੱਬੇ ਵੱਲ ਤੀਰ
 	Leftwards Harpoon Above	ਉੱਪਰ ਖੱਬੇ ਵੱਲ ਹਾਰਪੂਨ
-	Legal   8.50" × 14.00"	Legal   8.50" × 14.00"
 	Legal style numbering	ਕਾਨੂੰਨੀ ਸ਼ੈਲੀ ਦੇ ਨੰਬਰ
 	Legend	ਸੰਕੇਤ-ਸੂਚੀ
 	Less Contrast −20%	ਘੱਟ ਵਿਰੋਧਤਾ −20%
 	Less than	ਤੋਂ ਛੋਟਾ
 	Less than or equal	ਤੋਂ ਛੋਟਾ ਜਾਂ ਬਰਾਬਰ
-	Letter   8.50" × 11.00"	Letter   8.50" × 11.00"
 	Letter headings	ਚਿੱਠੀ ਦੇ ਸਿਰਲੇਖ
-	Letter template	ਚਿੱਠੀ ਦਾ ਨਮੂਨਾ
 	Letter-Like Symbols	ਅੱਖਰਾਂ ਵਰਗੇ ਚਿੰਨ੍ਹ
 	Letters	ਅੱਖਰ
 	Level 1	ਪੱਧਰ 1
@@ -1406,7 +1338,6 @@
 	Light with Outline	ਆਉਟਲਾਈਨ ਨਾਲ ਹਲਕਾ
 	Limit	ਸੀਮਾ
 	Limit Example	ਸੀਮਾ ਦੀ ਮਿਸਾਲ
-	Limit and	ਸੀਮਾ ਅਤੇ
 	Limit and\nLog	ਸੀਮਾ ਅਤੇ\nਲਾਗ
 	Limit consecutive hyphens to:	ਲਗਾਤਾਰ ਸ਼ਬਦ-ਵੰਡ ਦੀ ਹੱਦ:
 	Limit formatting to a selection of styles	ਫਾਰਮੈਟਿੰਗ ਨੂੰ ਚੁਣੀਆਂ ਸ਼ੈਲੀਆਂ ਤੱਕ ਸੀਮਿਤ ਕਰੋ
@@ -1470,7 +1401,6 @@
 	Logical AND with Limits	ਸੀਮਾਵਾਂ ਨਾਲ ਤਾਰਕਿਕ AND
 	Logical OR	ਤਾਰਕਿਕ OR
 	Logical OR with Limits	ਸੀਮਾਵਾਂ ਨਾਲ ਤਾਰਕਿਕ OR
-	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: ਕਿਉਂਕਿ ਅਸਲੀ ਸ਼ਬਦ ਹਾਲੇ ਕੈਫੇ ਵਿੱਚ ਹਨ.
 	Lum:	ਚਮਕ:
 	Luxembourg	ਲਕਸਮਬਰਗ
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. ਕਾਪੀਰਾਈਟ (c) 2026 ArtCraft Team ਅਤੇ WordCraft ਯੋਗਦਾਨਕਰਤਾ.
@@ -1556,7 +1486,6 @@
 	More templates →	ਹੋਰ ਨਮੂਨੇ →
 	Morocco	ਮੋਰੱਕੋ
 	Move Down	ਹੇਠਾਂ ਲਿਜਾਓ
-	Move Pane: {title}	ਪੈਨ ਲਿਜਾਓ: {title}
 	Move Paragraph Down	ਪੈਰਾ ਹੇਠਾਂ ਲਿਜਾਓ
 	Move Paragraph Up	ਪੈਰਾ ਉੱਪਰ ਲਿਜਾਓ
 	Move Past Citation	ਹਵਾਲੇ ਤੋਂ ਅੱਗੇ ਜਾਓ
@@ -1577,7 +1506,6 @@
 	Multilevel List	ਕਈ ਪੱਧਰੀ ਸੂਚੀ
 	Multilevel List Library	ਕਈ ਪੱਧਰੀ ਸੂਚੀਆਂ ਦਾ ਸੰਗ੍ਰਹਿ
 	Multiple Pages	ਕਈ ਸਫ਼ੇ
-	Mute agent messages	ਏਜੰਟ ਸੁਨੇਹੇ ਮਿਊਟ ਕਰੋ
 	Muted 50%	ਫਿੱਕਾ 50%
 	My list has	ਮੇਰੀ ਸੂਚੀ ਵਿੱਚ ਹਨ
 	Name of the file this document is saved as	ਉਹ ਫ਼ਾਈਲ ਨਾਮ ਜਿਸ ਨਾਲ ਇਹ ਦਸਤਾਵੇਜ਼ ਸੰਭਾਲਿਆ ਗਿਆ ਹੈ
@@ -1604,7 +1532,6 @@
 	New Table Style…	ਨਵੀਂ ਸਾਰਣੀ ਸ਼ੈਲੀ…
 	New Window	ਨਵੀਂ ਵਿੰਡੋ
 	New Zealand	ਨਿਊਜ਼ੀਲੈਂਡ
-	New blank documents are written in this language	ਨਵੇਂ ਖਾਲੀ ਦਸਤਾਵੇਜ਼ ਇਸ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੇ ਜਾਂਦੇ ਹਨ
 	New comments and tracked changes are recorded under this name and these initials.	ਨਵੀਆਂ ਟਿੱਪਣੀਆਂ ਅਤੇ ਨਿਗਰਾਨੀ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ ਇਸ ਨਾਮ ਅਤੇ ਇਨ੍ਹਾਂ ਮੁੱਢਲੇ ਅੱਖਰਾਂ ਹੇਠ ਦਰਜ ਹੁੰਦੀਆਂ ਹਨ.
 	New document	ਨਵਾਂ ਦਸਤਾਵੇਜ਼
 	New documents based on this template	ਇਸ ਨਮੂਨੇ ਉੱਤੇ ਆਧਾਰਿਤ ਨਵੇਂ ਦਸਤਾਵੇਜ਼
@@ -1630,8 +1557,6 @@
 	Next Sentence	ਅਗਲਾ ਵਾਕ
 	Next sentence	ਅਗਲਾ ਵਾਕ
 	Next sheet	ਅਗਲੀ ਸ਼ੀਟ
-	Nib floats over the window with tips and the occasional remark.	Nib ਵਿੰਡੋ ਉੱਤੇ ਸੁਝਾਵਾਂ ਅਤੇ ਕਦੇ-ਕਦੇ ਟਿੱਪਣੀ ਨਾਲ ਤੈਰਦਾ ਰਹਿੰਦਾ ਹੈ.
-	Nib, your assistant. Drag to move; right-click for options.	Nib, ਤੁਹਾਡਾ ਸਹਾਇਕ. ਲਿਜਾਣ ਲਈ ਖਿੱਚੋ; ਚੋਣਾਂ ਲਈ ਸੱਜਾ ਕਲਿੱਕ ਕਰੋ.
 	Nicaragua	ਨਿਕਾਰਾਗੁਆ
 	No Border	ਕੋਈ ਕਿਨਾਰਾ ਨਹੀਂ
 	No Color	ਕੋਈ ਰੰਗ ਨਹੀਂ
@@ -1667,7 +1592,6 @@
 	No sources yet.	ਹਾਲੇ ਕੋਈ ਸਰੋਤ ਨਹੀਂ.
 	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} ਲਈ ਕੋਈ ਸ਼ਬਦ-ਜੋੜ ਸ਼ਬਦਕੋਸ਼ ਇੰਸਟਾਲ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇਸ ਦੀ ਜਾਂਚ ਨਹੀਂ ਹੁੰਦੀ. WordCraft Hunspell ਸ਼ਬਦਕੋਸ਼ {name} ਨੂੰ WORDCRAFT_DICTIONARIES ਫੋਲਡਰ ਅਤੇ ਸਿਸਟਮ ਦੀਆਂ ਆਮ ਥਾਵਾਂ ਉੱਤੇ ਲੱਭਦਾ ਹੈ.
 	No templates match your search.	ਤੁਹਾਡੀ ਖੋਜ ਨਾਲ ਕੋਈ ਨਮੂਨਾ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ.
-	No watermark	ਕੋਈ ਵਾਟਰਮਾਰਕ ਨਹੀਂ
 	No words yet. Add to Dictionary on a misspelled word puts it here.	ਹਾਲੇ ਕੋਈ ਸ਼ਬਦ ਨਹੀਂ. ਗਲਤ ਸ਼ਬਦ ਉੱਤੇ ਸ਼ਬਦਕੋਸ਼ ਵਿੱਚ ਜੋੜੋ ਚੁਣਨ ਨਾਲ ਉਹ ਇੱਥੇ ਆ ਜਾਂਦਾ ਹੈ.
 	No-Width Non Break	ਬਿਨਾਂ ਚੌੜਾਈ ਵਾਲਾ ਨਾ-ਟੁੱਟਣ ਵਾਲਾ ਅੱਖਰ
 	No-Width Optional Break	ਬਿਨਾਂ ਚੌੜਾਈ ਵਾਲਾ ਵਿਕਲਪੀ ਵਿਰਾਮ
@@ -1748,7 +1672,6 @@
 	Only comments can be added, except in regions marked editable.	ਸੋਧਯੋਗ ਨਿਸ਼ਾਨਬੱਧ ਖੇਤਰਾਂ ਤੋਂ ਇਲਾਵਾ, ਸਿਰਫ਼ ਟਿੱਪਣੀਆਂ ਜੋੜੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ.
 	Only for the selected text	ਸਿਰਫ਼ ਚੁਣੀ ਲਿਖਤ ਲਈ
 	Only form fields can be filled in.	ਸਿਰਫ਼ ਫ਼ਾਰਮ ਖੇਤਰ ਭਰੇ ਜਾ ਸਕਦੇ ਹਨ.
-	Only in this document	ਸਿਰਫ਼ ਇਸ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ
 	Only label and number	ਸਿਰਫ਼ ਲੇਬਲ ਅਤੇ ਨੰਬਰ
 	Only text properties can be changed.	ਸਿਰਫ਼ ਲਿਖਤ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਬਦਲੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ.
 	Only the allowed styles can be applied.	ਸਿਰਫ਼ ਇਜਾਜ਼ਤ ਵਾਲੀਆਂ ਸ਼ੈਲੀਆਂ ਲਾਗੂ ਕੀਤੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ.
@@ -1757,7 +1680,6 @@
 	Open a document first	ਪਹਿਲਾਂ ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹੋ
 	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	ਸਿਸਟਮ ਫ਼ਾਈਲ ਡਾਇਲਾਗ ਨਾ ਦਿਖੇ ਤਾਂ WordCraft ਦੇ ਆਪਣੇ ਬ੍ਰਾਊਜ਼ਰ ਨਾਲ ਫ਼ਾਈਲ ਖੋਲ੍ਹੋ.
 	OpenDocument Text (*.odt)	OpenDocument ਲਿਖਤ (*.odt)
-	Opening print dialog…	ਛਪਾਈ ਡਾਇਲਾਗ ਖੁੱਲ੍ਹ ਰਿਹਾ ਹੈ…
 	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	ਹੁਣ ਤੋਂ .docx, .doc, .rtf ਅਤੇ .odt ਫ਼ਾਈਲਾਂ ਅਤੇ Word ਨਮੂਨੇ WordCraft ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ.
 	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	ਸੈਟਿੰਗਾਂ › ਮੂਲ ਐਪਾਂ ਖੋਲ੍ਹਦਾ ਹੈ, ਜਿੱਥੇ ਤੁਸੀਂ .docx ਅਤੇ ਹੋਰ ਦਸਤਾਵੇਜ਼ ਕਿਸਮਾਂ ਲਈ WordCraft ਚੁਣਦੇ ਹੋ.
 	Operator	ਸੰਕਾਰਕ
@@ -1848,7 +1770,6 @@
 	Parentheses with Separator	ਵਿਭਾਜਕ ਨਾਲ ਗੋਲ ਬਰੈਕਟਾਂ
 	Partial Differential	ਅੰਸ਼ਿਕ ਅਵਕਲ
 	Password:	ਪਾਸਵਰਡ:
-	Paste (⌘V)	ਚਿਪਕਾਓ (⌘V)
 	Paste All	ਸਭ ਚਿਪਕਾਓ
 	Paste Clipboard Item	ਕਲਿੱਪਬੋਰਡ ਦੀ ਚੀਜ਼ ਚਿਪਕਾਓ
 	Paste Formatting	ਫਾਰਮੈਟਿੰਗ ਚਿਪਕਾਓ
@@ -1875,7 +1796,6 @@
 	Phonetic Guide	ਧੁਨੀ ਸੇਧ
 	Pi Over 2	ਪਾਈ ਬਟਾ 2
 	Picas	ਪਾਈਕਾ
-	Pick a custom group (New Group makes one)	ਪਸੰਦੀਦਾ ਸਮੂਹ ਚੁਣੋ (ਨਵਾਂ ਸਮੂਹ ਇਸਨੂੰ ਬਣਾਉਂਦਾ ਹੈ)
 	Pick a field from the list	ਸੂਚੀ ਵਿੱਚੋਂ ਖੇਤਰ ਚੁਣੋ
 	Picture	ਚਿੱਤਰ
 	Picture Border	ਚਿੱਤਰ ਦਾ ਕਿਨਾਰਾ
@@ -1909,7 +1829,6 @@
 	Preserve formatting during updates	ਅੱਪਡੇਟ ਦੌਰਾਨ ਫਾਰਮੈਟਿੰਗ ਕਾਇਮ ਰੱਖੋ
 	Preset gradients	ਪਹਿਲਾਂ ਤਿਆਰ ਗ੍ਰੇਡੀਐਂਟ
 	Presets	ਪ੍ਰੀਸੈੱਟ
-	Press a key combination	ਕੁੰਜੀਆਂ ਦਾ ਜੋੜ ਦਬਾਓ
 	Preview Results	ਨਤੀਜਿਆਂ ਦੀ ਝਲਕ
 	Preview\nResults	ਨਤੀਜਿਆਂ ਦੀ\nਝਲਕ
 	Previous 1 or More	ਪਿਛਲੇ 1 ਜਾਂ ਵੱਧ
@@ -1982,7 +1901,6 @@
 	Read\nMode	ਪੜ੍ਹਨ ਦਾ\nਮੋਡ
 	Reading	ਪੜ੍ਹਨਾ
 	Reading Column Width	ਪੜ੍ਹਨ ਵਾਲੇ ਕਾਲਮ ਦੀ ਚੌੜਾਈ
-	Reading Highlight	ਪੜ੍ਹਨ ਵੇਲੇ ਉਭਾਰ
 	Reading Line Spacing	ਪੜ੍ਹਨ ਵੇਲੇ ਲਾਈਨ ਫ਼ਾਸਲਾ
 	Reading Mode	ਪੜ੍ਹਨ ਦਾ ਮੋਡ
 	Reading Page Color	ਪੜ੍ਹਨ ਵੇਲੇ ਸਫ਼ੇ ਦਾ ਰੰਗ
@@ -2003,7 +1921,6 @@
 	Record…	ਰਿਕਾਰਡ ਕਰੋ…
 	Recover Unsaved Documents	ਨਾ ਸੰਭਾਲੇ ਦਸਤਾਵੇਜ਼ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰੋ
 	Recover documents	ਦਸਤਾਵੇਜ਼ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰੋ
-	Recovery copy	ਮੁੜ ਪ੍ਰਾਪਤੀ ਕਾਪੀ
 	Recovery is disabled while this document has a password.	ਜਦੋਂ ਇਸ ਦਸਤਾਵੇਜ਼ ਦਾ ਪਾਸਵਰਡ ਹੋਵੇ ਤਾਂ ਮੁੜ ਪ੍ਰਾਪਤੀ ਬੰਦ ਰਹਿੰਦੀ ਹੈ.
 	Rectangular	ਆਇਤਾਕਾਰ
 	Red:	ਲਾਲ:
@@ -2011,7 +1928,6 @@
 	Reference type:	ਹਵਾਲੇ ਦੀ ਕਿਸਮ:
 	References	ਹਵਾਲੇ
 	Reflection	ਪ੍ਰਤੀਬਿੰਬ
-	Refresh printers	ਪ੍ਰਿੰਟਰਾਂ ਦੀ ਸੂਚੀ ਤਾਜ਼ਾ ਕਰੋ
 	Region:	ਖੇਤਰ:
 	Registered	ਰਜਿਸਟਰਡ
 	Registered Sign	ਰਜਿਸਟਰਡ ਚਿੰਨ੍ਹ
@@ -2037,12 +1953,9 @@
 	Remove Space After Paragraph	ਪੈਰੇ ਤੋਂ ਬਾਅਦ ਦਾ ਫ਼ਾਸਲਾ ਹਟਾਓ
 	Remove Table of Contents	ਵਿਸ਼ਾ-ਸੂਚੀ ਹਟਾਓ
 	Remove Watermark	ਵਾਟਰਮਾਰਕ ਹਟਾਓ
-	Remove condition	ਸ਼ਰਤ ਹਟਾਓ
-	Remove every custom shortcut and restore the built-in keys?	ਹਰ ਪਸੰਦੀਦਾ ਸ਼ਾਰਟਕੱਟ ਹਟਾ ਕੇ ਅੰਦਰੂਨੀ ਕੁੰਜੀਆਂ ਮੁੜ ਲਿਆਉਣੀਆਂ ਹਨ?
 	Remove every custom tab and group and show all tabs again?	ਹਰ ਪਸੰਦੀਦਾ ਟੈਬ ਅਤੇ ਸਮੂਹ ਹਟਾ ਕੇ ਸਾਰੀਆਂ ਟੈਬਾਂ ਮੁੜ ਦਿਖਾਉਣੀਆਂ ਹਨ?
 	Remove field	ਖੇਤਰ ਹਟਾਓ
 	Remove from Quick Access Toolbar	ਤੁਰੰਤ ਪਹੁੰਚ ਟੂਲਬਾਰ ਤੋਂ ਹਟਾਓ
-	Remove gradient stop	ਗ੍ਰੇਡੀਐਂਟ ਸਟਾਪ ਹਟਾਓ
 	Remove my name from comments, changes and file properties when saving	ਸੰਭਾਲਣ ਵੇਲੇ ਟਿੱਪਣੀਆਂ, ਤਬਦੀਲੀਆਂ ਅਤੇ ਫ਼ਾਈਲ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵਿੱਚੋਂ ਮੇਰਾ ਨਾਮ ਹਟਾਓ
 	Remove recipient	ਪ੍ਰਾਪਤਕਰਤਾ ਹਟਾਓ
 	Remove row	ਕਤਾਰ ਹਟਾਓ
@@ -2072,11 +1985,9 @@
 	Reset Graphic	ਗ੍ਰਾਫਿਕ ਮੁੜ ਸੈੱਟ ਕਰੋ
 	Reset Paragraph Formatting	ਪੈਰਾ ਫਾਰਮੈਟਿੰਗ ਮੁੜ ਸੈੱਟ ਕਰੋ
 	Reset Picture	ਚਿੱਤਰ ਮੁੜ ਸੈੱਟ ਕਰੋ
-	Reset tips	ਸੁਝਾਅ ਮੁੜ ਸੈੱਟ ਕਰੋ
 	Reset to Normal	ਆਮ ਹਾਲਤ ਵਿੱਚ ਮੁੜ ਸੈੱਟ ਕਰੋ
 	Reset\nGraphic	ਗ੍ਰਾਫਿਕ\nਮੁੜ ਸੈੱਟ ਕਰੋ
 	Reset…	ਮੁੜ ਸੈੱਟ ਕਰੋ…
-	Resize Pane	ਪੈਨ ਦਾ ਆਕਾਰ ਬਦਲੋ
 	Resize Table by Dragging	ਖਿੱਚ ਕੇ ਸਾਰਣੀ ਦਾ ਆਕਾਰ ਬਦਲੋ
 	Resolve	ਹੱਲ ਕਰੋ
 	Resolved	ਹੱਲ ਕੀਤਾ
@@ -2096,7 +2007,6 @@
 	Reviewing — edits become suggestions	ਸਮੀਖਿਆ — ਸੋਧਾਂ ਸੁਝਾਅ ਬਣ ਜਾਂਦੀਆਂ ਹਨ
 	Revised document	ਸੋਧਿਆ ਦਸਤਾਵੇਜ਼
 	Rewind	ਪਿੱਛੇ ਚਲਾਓ
-	Rewinding. Tell me when to stop.	ਪਿੱਛੇ ਜਾ ਰਹੇ ਹਾਂ. ਦੱਸੋ ਕਦੋਂ ਰੁਕਣਾ ਹੈ.
 	Ribbon	ਰਿਬਨ
 	Ribbon and Quick Access Toolbar:	ਰਿਬਨ ਅਤੇ ਤੁਰੰਤ ਪਹੁੰਚ ਟੂਲਬਾਰ:
 	Ribbon tabs	ਰਿਬਨ ਟੈਬਾਂ
@@ -2151,11 +2061,8 @@
 	Save the document to turn on AutoSave	ਆਪਣੇ ਆਪ ਸੰਭਾਲਣਾ ਚਾਲੂ ਕਰਨ ਲਈ ਦਸਤਾਵੇਜ਼ ਸੰਭਾਲੋ
 	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)	ਆਪਣੇ ਆਪ ਸੰਭਾਲਣਾ ਚਾਲੂ ਕਰਨ ਲਈ ਦਸਤਾਵੇਜ਼ ਸੰਭਾਲੋ (ਸਿਰਫ਼ ਖੋਲ੍ਹੀ ਫ਼ਾਈਲ ਉਦੋਂ ਤੱਕ ਮੁੜ ਨਹੀਂ ਲਿਖੀ ਜਾਂਦੀ ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਸੰਭਾਲਦੇ ਨਹੀਂ)
 	Save these pages as PDF…	ਇਹ ਸਫ਼ੇ PDF ਵਜੋਂ ਸੰਭਾਲੋ…
-	Saved. Saved again. Still saved. It's very saved.	ਸੰਭਾਲਿਆ. ਫਿਰ ਸੰਭਾਲਿਆ. ਹਾਲੇ ਵੀ ਸੰਭਾਲਿਆ ਹੈ. ਬਹੁਤ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੰਭਾਲਿਆ ਹੈ.
 	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	ਤੁਹਾਡੇ ਨਮੂਨੇ ਫੋਲਡਰ ਵਿੱਚ .dotx ਨਮੂਨਾ ਸੰਭਾਲਦਾ ਹੈ. ਇਹ ਫ਼ਾਈਲ › ਨਵਾਂ ਵਿੱਚ ਨਿੱਜੀ ਹੇਠ ਦਿਖਦਾ ਹੈ.
 	Saving {name} was cancelled, so it is still open and nothing was lost.	{name} ਸੰਭਾਲਣਾ ਰੱਦ ਕੀਤਾ ਗਿਆ, ਇਸ ਲਈ ਇਹ ਹਾਲੇ ਖੁੱਲ੍ਹਾ ਹੈ ਅਤੇ ਕੁਝ ਵੀ ਨਹੀਂ ਗੁਆਚਿਆ.
-	Sayings	ਅਖਾਣ
-	Sayings:	ਅਖਾਣ:
 	Scale Drawing	ਚਿੱਤਰਕਾਰੀ ਦਾ ਪੈਮਾਨਾ ਬਦਲੋ
 	Scale Font Sizes	ਫ਼ੌਂਟਾਂ ਦੇ ਆਕਾਰ ਦਾ ਪੈਮਾਨਾ ਬਦਲੋ
 	Scale to paper size	ਕਾਗਜ਼ ਦੇ ਆਕਾਰ ਮੁਤਾਬਕ ਪੈਮਾਨਾ ਬਦਲੋ
@@ -2186,7 +2093,6 @@
 	Select Line	ਲਾਈਨ ਚੁਣੋ
 	Select Objects	ਆਬਜੈਕਟ ਚੁਣੋ
 	Select Paragraph	ਪੈਰਾ ਚੁਣੋ
-	Select Picture…	ਚਿੱਤਰ ਚੁਣੋ…
 	Select Range	ਰੇਂਜ ਚੁਣੋ
 	Select Recipients	ਪ੍ਰਾਪਤਕਰਤਾ ਚੁਣੋ
 	Select Row	ਕਤਾਰ ਚੁਣੋ
@@ -2201,7 +2107,6 @@
 	Select a place in this document:	ਇਸ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਥਾਂ ਚੁਣੋ:
 	Select a printer	ਪ੍ਰਿੰਟਰ ਚੁਣੋ
 	Select a property to change.	ਬਦਲਣ ਲਈ ਵਿਸ਼ੇਸ਼ਤਾ ਚੁਣੋ.
-	Select a shape, text box or drawing canvas to format its fill.	ਭਰਨ ਦਾ ਫਾਰਮੈਟ ਬਦਲਣ ਲਈ ਆਕਾਰ, ਲਿਖਤ ਡੱਬਾ ਜਾਂ ਚਿੱਤਰਕਾਰੀ ਕੈਨਵਸ ਚੁਣੋ.
 	Select recipients first to choose from their fields.	ਉਨ੍ਹਾਂ ਦੇ ਖੇਤਰਾਂ ਵਿੱਚੋਂ ਚੁਣਨ ਲਈ ਪਹਿਲਾਂ ਪ੍ਰਾਪਤਕਰਤਾ ਚੁਣੋ.
 	Select recipients first to match their fields.	ਉਨ੍ਹਾਂ ਦੇ ਖੇਤਰਾਂ ਦਾ ਮੇਲ ਕਰਨ ਲਈ ਪਹਿਲਾਂ ਪ੍ਰਾਪਤਕਰਤਾ ਚੁਣੋ.
 	Select text, then tick who can still edit it.	ਲਿਖਤ ਚੁਣੋ, ਫਿਰ ਨਿਸ਼ਾਨ ਲਗਾਓ ਕਿ ਕੌਣ ਹਾਲੇ ਇਸਨੂੰ ਸੋਧ ਸਕਦਾ ਹੈ.
@@ -2209,7 +2114,6 @@
 	Selected Fields	ਚੁਣੇ ਖੇਤਰ
 	Selected text	ਚੁਣੀ ਲਿਖਤ
 	Selection Pane	ਚੋਣ ਪੈਨ
-	Semitransparent	ਅਰਧ-ਪਾਰਦਰਸ਼ੀ
 	Send Backward	ਪਿੱਛੇ ਭੇਜੋ
 	Send the document straight to the system print dialog, or save a copy in another format below.	ਦਸਤਾਵੇਜ਼ ਸਿੱਧਾ ਸਿਸਟਮ ਦੇ ਛਪਾਈ ਡਾਇਲਾਗ ਵਿੱਚ ਭੇਜੋ, ਜਾਂ ਹੇਠਾਂ ਕਿਸੇ ਹੋਰ ਫਾਰਮੈਟ ਵਿੱਚ ਕਾਪੀ ਸੰਭਾਲੋ.
 	Sentence	ਵਾਕ
@@ -2256,7 +2160,6 @@
 	Sharpen	ਤਿੱਖਾ ਕਰੋ
 	Sheet {page} of {pages}	{pages} ਵਿੱਚੋਂ ਸ਼ੀਟ {page}
 	Shift	Shift
-	Shift+Enter starts a new line without starting a new paragraph.	Shift+Enter ਨਵਾਂ ਪੈਰਾ ਸ਼ੁਰੂ ਕੀਤੇ ਬਿਨਾਂ ਨਵੀਂ ਲਾਈਨ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ.
 	Shift+Tab	Shift+Tab
 	Shipping labels	ਭੇਜਣ ਦੇ ਲੇਬਲ
 	Shortcut key:	ਸ਼ਾਰਟਕੱਟ ਕੁੰਜੀ:
@@ -2303,8 +2206,6 @@
 	Show the ribbon	ਰਿਬਨ ਦਿਖਾਓ
 	Show the tips you asked not to see again.	ਉਹ ਸੁਝਾਅ ਦਿਖਾਓ ਜੋ ਤੁਸੀਂ ਦੁਬਾਰਾ ਨਾ ਦਿਖਾਉਣ ਲਈ ਕਿਹਾ ਸੀ.
 	Show/Hide ¶	ਦਿਖਾਓ/ਲੁਕਾਓ ¶
-	Show/Hide ¶ (Ctrl+Shift+8) shows the spaces, tabs and breaks hiding in your text.	ਦਿਖਾਓ/ਲੁਕਾਓ ¶ (Ctrl+Shift+8) ਤੁਹਾਡੀ ਲਿਖਤ ਵਿੱਚ ਲੁਕੀਆਂ ਖਾਲੀ ਥਾਵਾਂ, ਟੈਬਾਂ ਅਤੇ ਵਿਰਾਮ ਦਿਖਾਉਂਦਾ ਹੈ.
-	Show/Hide ¶ ({key}) shows the spaces, tabs and breaks hiding in your text.	ਦਿਖਾਓ/ਲੁਕਾਓ ¶ ({key}) ਤੁਹਾਡੀ ਲਿਖਤ ਵਿੱਚ ਲੁਕੀਆਂ ਖਾਲੀ ਥਾਵਾਂ, ਟੈਬਾਂ ਅਤੇ ਵਿਰਾਮ ਦਿਖਾਉਂਦਾ ਹੈ.
 	Show\nComments	ਟਿੱਪਣੀਆਂ\nਦਿਖਾਓ
 	Showing the first {count} items.	ਪਹਿਲੀਆਂ {count} ਚੀਜ਼ਾਂ ਦਿਖਾਈਆਂ ਜਾ ਰਹੀਆਂ ਹਨ.
 	Shown in substitute fonts. Click for details.	ਬਦਲਵੇਂ ਫ਼ੌਂਟਾਂ ਵਿੱਚ ਦਿਖਾਇਆ ਗਿਆ. ਵੇਰਵਿਆਂ ਲਈ ਕਲਿੱਕ ਕਰੋ.
@@ -2370,7 +2271,6 @@
 	Soften	ਨਰਮ ਕਰੋ
 	Solid Accent	ਇੱਕਸਾਰ ਉਭਾਰ ਰੰਗ
 	Solid fill	ਇੱਕਸਾਰ ਭਰਾਈ
-	Sometimes	ਕਦੇ-ਕਦੇ
 	Sort Recipients	ਪ੍ਰਾਪਤਕਰਤਾ ਕ੍ਰਮਬੱਧ ਕਰੋ
 	Sort by:	ਇਸ ਅਨੁਸਾਰ ਕ੍ਰਮ:
 	Sort order:	ਕ੍ਰਮ ਦੀ ਦਿਸ਼ਾ:
@@ -2384,7 +2284,6 @@
 	Space after	ਬਾਅਦ ਦਾ ਫ਼ਾਸਲਾ
 	Space after: {pt} pt	ਬਾਅਦ ਦਾ ਫ਼ਾਸਲਾ: {pt} pt
 	Space before	ਪਹਿਲਾਂ ਦਾ ਫ਼ਾਸਲਾ
-	Space before/after:	ਪਹਿਲਾਂ/ਬਾਅਦ ਦਾ ਫ਼ਾਸਲਾ:
 	Space before: {pt} pt	ਪਹਿਲਾਂ ਦਾ ਫ਼ਾਸਲਾ: {pt} pt
 	Spaces	ਖਾਲੀ ਥਾਵਾਂ
 	Spacing	ਫ਼ਾਸਲਾ
@@ -2426,11 +2325,9 @@
 	Start at:	ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ:
 	Start-up	ਸ਼ੁਰੂਆਤ
 	State	ਹਾਲਤ
-	Statement   5.50" × 8.50"	Statement   5.50" × 8.50"
 	Statistics	ਅੰਕੜੇ
 	Status Bar	ਹਾਲਤ ਪੱਟੀ
 	Status bar count:	ਹਾਲਤ ਪੱਟੀ ਦੀ ਗਿਣਤੀ:
-	Still there? I can hear you thinking.	ਹਾਲੇ ਉੱਥੇ ਹੋ? ਮੈਂ ਤੁਹਾਨੂੰ ਸੋਚਦੇ ਸੁਣ ਸਕਦਾ ਹਾਂ.
 	Stop Protection	ਸੁਰੱਖਿਆ ਰੋਕੋ
 	Stop Reading	ਪੜ੍ਹਨਾ ਰੋਕੋ
 	Stop Recording	ਰਿਕਾਰਡਿੰਗ ਰੋਕੋ
@@ -2443,7 +2340,6 @@
 	Structures	ਬਣਤਰਾਂ
 	Studio	ਸਟੂਡੀਓ
 	Studio cover	ਸਟੂਡੀਓ ਮੁੱਖ ਸਫ਼ਾ
-	Studio handbook (sample)	ਸਟੂਡੀਓ ਹੱਥ-ਪੁਸਤਕ (ਨਮੂਨਾ)
 	Style Color	ਸ਼ੈਲੀ ਦਾ ਰੰਗ
 	Style Inspector	ਸ਼ੈਲੀ ਜਾਂਚਕਾਰ
 	Style Set	ਸ਼ੈਲੀ ਸਮੂਹ
@@ -2525,14 +2421,12 @@
 	Table size	ਸਾਰਣੀ ਦਾ ਆਕਾਰ
 	Table style	ਸਾਰਣੀ ਦੀ ਸ਼ੈਲੀ
 	Tabloid	Tabloid
-	Tabloid   11.00" × 17.00"	Tabloid   11.00" × 17.00"
 	Tabs	ਟੈਬਾਂ
 	Tabs…	ਟੈਬਾਂ…
 	Tabular List	ਸਾਰਣੀ ਰੂਪ ਸੂਚੀ
 	Tag	ਟੈਗ
 	Taiwan	ਤਾਈਵਾਨ
 	Take the last match on the page	ਸਫ਼ੇ ਉੱਤੇ ਆਖ਼ਰੀ ਮੇਲ ਲਵੋ
-	Take your time. The page isn't going anywhere. Neither am I. Ever.	ਆਰਾਮ ਨਾਲ ਕਰੋ. ਸਫ਼ਾ ਕਿਤੇ ਨਹੀਂ ਜਾ ਰਿਹਾ. ਮੈਂ ਵੀ ਨਹੀਂ. ਕਦੇ ਨਹੀਂ.
 	Tamil	ਤਾਮਿਲ
 	Tangent Function	ਟੈਂਜੈਂਟ ਫਲਨ
 	Tangent formula	ਟੈਂਜੈਂਟ ਫਾਰਮੂਲਾ
@@ -2562,7 +2456,6 @@
 	Text size	ਲਿਖਤ ਦਾ ਆਕਾਰ
 	Text snaps to characters	ਲਿਖਤ ਅੱਖਰਾਂ ਨਾਲ ਸਨੈਪ ਹੁੰਦੀ ਹੈ
 	Text to display:	ਦਿਖਾਉਣ ਵਾਲੀ ਲਿਖਤ:
-	Text watermark	ਲਿਖਤ ਵਾਟਰਮਾਰਕ
 	Text:	ਲਿਖਤ:
 	Text\nBox	ਲਿਖਤ\nਡੱਬਾ
 	Text\nDirection	ਲਿਖਤ ਦੀ\nਦਿਸ਼ਾ
@@ -2578,22 +2471,17 @@
 	The document will be saved with a password. Save it to protect it.	ਦਸਤਾਵੇਜ਼ ਪਾਸਵਰਡ ਨਾਲ ਸੰਭਾਲਿਆ ਜਾਵੇਗਾ. ਸੁਰੱਖਿਅਤ ਕਰਨ ਲਈ ਇਸਨੂੰ ਸੰਭਾਲੋ.
 	The document you are editing keeps the names and dates; only the saved file leaves them out.	ਤੁਹਾਡੇ ਵੱਲੋਂ ਸੋਧਿਆ ਜਾ ਰਿਹਾ ਦਸਤਾਵੇਜ਼ ਨਾਮ ਅਤੇ ਮਿਤੀਆਂ ਰੱਖਦਾ ਹੈ; ਸਿਰਫ਼ ਸੰਭਾਲੀ ਫ਼ਾਈਲ ਵਿੱਚੋਂ ਇਹ ਛੱਡੇ ਜਾਂਦੇ ਹਨ.
 	The margins don't fit on a page this size; make the margins smaller first.	ਇਸ ਆਕਾਰ ਦੇ ਸਫ਼ੇ ਉੱਤੇ ਹਾਸ਼ੀਏ ਨਹੀਂ ਸਮਾਉਂਦੇ; ਪਹਿਲਾਂ ਹਾਸ਼ੀਏ ਛੋਟੇ ਕਰੋ.
-	The measurement must be between {min} and {max}.	ਮਾਪ {min} ਅਤੇ {max} ਵਿਚਕਾਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ.
 	The new style takes the formatting of the current paragraph.	ਨਵੀਂ ਸ਼ੈਲੀ ਮੌਜੂਦਾ ਪੈਰੇ ਦੀ ਫਾਰਮੈਟਿੰਗ ਲੈਂਦੀ ਹੈ.
 	The number must be a divisor of {max}.	ਅੰਕ {max} ਦਾ ਭਾਜਕ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ.
 	The number must be between 1 and {max}.	ਅੰਕ 1 ਅਤੇ {max} ਵਿਚਕਾਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ.
 	The password is optional; without it anyone can stop the protection.	ਪਾਸਵਰਡ ਵਿਕਲਪੀ ਹੈ; ਇਸ ਤੋਂ ਬਿਨਾਂ ਕੋਈ ਵੀ ਸੁਰੱਖਿਆ ਰੋਕ ਸਕਦਾ ਹੈ.
 	The password is removed. Save the document to keep the change.	ਪਾਸਵਰਡ ਹਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ. ਤਬਦੀਲੀ ਰੱਖਣ ਲਈ ਦਸਤਾਵੇਜ਼ ਸੰਭਾਲੋ.
-	The printer, two-sided printing and pages per sheet are chosen in that dialog.	ਪ੍ਰਿੰਟਰ, ਦੋ-ਪਾਸੀਂ ਛਪਾਈ ਅਤੇ ਹਰ ਸ਼ੀਟ ਉੱਤੇ ਸਫ਼ੇ ਉਸ ਡਾਇਲਾਗ ਵਿੱਚ ਚੁਣੇ ਜਾਂਦੇ ਹਨ.
 	The recipient-list field that fills each part of an address block and greeting line.	ਪ੍ਰਾਪਤਕਰਤਾ ਸੂਚੀ ਦਾ ਖੇਤਰ ਜੋ ਪਤੇ ਦੇ ਬਲਾਕ ਅਤੇ ਸਤਿਕਾਰ ਵਾਲੀ ਲਾਈਨ ਦੇ ਹਰੇਕ ਹਿੱਸੇ ਨੂੰ ਭਰਦਾ ਹੈ.
 	The spelling and grammar check is complete.	ਸ਼ਬਦ-ਜੋੜ ਅਤੇ ਵਿਆਕਰਨ ਦੀ ਜਾਂਚ ਮੁਕੰਮਲ ਹੋਈ.
 	The spelling and hyphenation data WordCraft uses, and their licences.	WordCraft ਵੱਲੋਂ ਵਰਤਿਆ ਸ਼ਬਦ-ਜੋੜ ਅਤੇ ਸ਼ਬਦ-ਵੰਡ ਡਾਟਾ, ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਲਾਇਸੈਂਸ.
 	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	{language} ਦਾ ਸ਼ਬਦ-ਜੋੜ ਸ਼ਬਦਕੋਸ਼ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ, ਇਸ ਲਈ ਇਸ ਦੀ ਜਾਂਚ ਨਹੀਂ ਹੁੰਦੀ. ਫ਼ਾਈਲ: {file}. ਕਾਰਨ: {reason}
-	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	ਸਿਸਟਮ ਫ਼ਾਈਲ ਡਾਇਲਾਗ ਉਪਲਬਧ ਨਹੀਂ, ਇਸ ਲਈ WordCraft ਆਪਣਾ ਦਿਖਾਉਂਦਾ ਹੈ. ਸਿਸਟਮ ਡਾਇਲਾਗ ਲਈ ਫ਼ਾਈਲ ਚੋਣ ਪੋਰਟਲ (ਜਿਵੇਂ xdg-desktop-portal-gtk) ਜਾਂ zenity ਇੰਸਟਾਲ ਕਰੋ.
 	The text at the insertion point is marked Do not check spelling or grammar.	ਲਿਖਣ ਵਾਲੀ ਥਾਂ ਦੀ ਲਿਖਤ ਨੂੰ ਸ਼ਬਦ-ਜੋੜ ਜਾਂ ਵਿਆਕਰਨ ਨਾ ਜਾਂਚੋ ਵਜੋਂ ਨਿਸ਼ਾਨਬੱਧ ਕੀਤਾ ਗਿਆ ਹੈ.
 	The time right now	ਇਸ ਵੇਲੇ ਦਾ ਸਮਾਂ
-	The {language} dictionary couldn't be downloaded: {error}	{language} ਦਾ ਸ਼ਬਦਕੋਸ਼ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ: {error}
-	The {language} dictionary is installed.	{language} ਦਾ ਸ਼ਬਦਕੋਸ਼ ਇੰਸਟਾਲ ਹੈ.
 	Theme Colors	ਥੀਮ ਰੰਗ
 	Theme Fonts	ਥੀਮ ਫ਼ੌਂਟ
 	Theme List	ਥੀਮ ਸੂਚੀ
@@ -2624,7 +2512,6 @@
 	Tight	ਤੰਗ ਫ਼ਾਸਲਾ
 	Tilde	ਟਿਲਡ ਚਿੰਨ੍ਹ
 	Tip	ਸੁਝਾਅ
-	Tips ({n})	ਸੁਝਾਅ ({n})
 	Title Bar	ਸਿਰਲੇਖ ਪੱਟੀ
 	Title from the document properties	ਦਸਤਾਵੇਜ਼ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵਿੱਚੋਂ ਸਿਰਲੇਖ
 	Title:	ਸਿਰਲੇਖ:
@@ -2648,7 +2535,6 @@
 	Track Changes: On	ਤਬਦੀਲੀਆਂ ਦੀ ਨਿਗਰਾਨੀ: ਚਾਲੂ
 	Track formatting	ਫਾਰਮੈਟਿੰਗ ਦੀ ਨਿਗਰਾਨੀ ਕਰੋ
 	Track\nChanges	ਤਬਦੀਲੀਆਂ ਦੀ\nਨਿਗਰਾਨੀ ਕਰੋ
-	Track\nChanges ✓	ਤਬਦੀਲੀਆਂ ਦੀ\nਨਿਗਰਾਨੀ ਕਰੋ ✓
 	Tracked changes	ਨਿਗਰਾਨੀ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ
 	Tracking	ਨਿਗਰਾਨੀ
 	Trademark	ਵਪਾਰਕ ਨਿਸ਼ਾਨ
@@ -2665,20 +2551,15 @@
 	Triple Integral	ਤਿੰਨਹਿਰਾ ਇੰਟੀਗਰਲ
 	Triple Integral with Limits	ਸੀਮਾਵਾਂ ਨਾਲ ਤਿੰਨਹਿਰਾ ਇੰਟੀਗਰਲ
 	Triple Integral with Stacked Limits	ਉੱਪਰ-ਹੇਠਾਂ ਸੀਮਾਵਾਂ ਨਾਲ ਤਿੰਨਹਿਰਾ ਇੰਟੀਗਰਲ
-	Trust Center	ਭਰੋਸਾ ਕੇਂਦਰ
 	Tue	ਮੰਗਲ
 	Turabian	Turabian
 	Turkish	ਤੁਰਕੀ
 	Turquoise	ਫਿਰੋਜ਼ੀ
 	Two	ਦੋ
-	Two-sided printing	ਦੋ-ਪਾਸੀਂ ਛਪਾਈ
-	Two-sided: long edge	ਦੋ-ਪਾਸੀਂ: ਲੰਮੇ ਕਿਨਾਰੇ ਉੱਤੇ
-	Two-sided: short edge	ਦੋ-ਪਾਸੀਂ: ਛੋਟੇ ਕਿਨਾਰੇ ਉੱਤੇ
 	Type +2 or -1 to move from the page you are on.	ਮੌਜੂਦਾ ਸਫ਼ੇ ਤੋਂ ਅੱਗੇ-ਪਿੱਛੇ ਜਾਣ ਲਈ +2 ਜਾਂ -1 ਟਾਈਪ ਕਰੋ.
 	Type Character Code	ਅੱਖਰ ਕੋਡ ਟਾਈਪ ਕਰੋ
 	Type Text	ਲਿਖਤ ਟਾਈਪ ਕਰੋ
 	Type a New List…	ਨਵੀਂ ਸੂਚੀ ਟਾਈਪ ਕਰੋ…
-	Type a command, e.g. "insert table"	ਕਮਾਂਡ ਟਾਈਪ ਕਰੋ, ਜਿਵੇਂ "insert table"
 	Type a page number, or +2 / -1.	ਸਫ਼ਾ ਨੰਬਰ, ਜਾਂ +2 / -1 ਟਾਈਪ ਕਰੋ.
 	Type a size in any unit, such as 3 cm or 300 px.	ਕਿਸੇ ਵੀ ਇਕਾਈ ਵਿੱਚ ਆਕਾਰ ਟਾਈਪ ਕਰੋ, ਜਿਵੇਂ 3 cm ਜਾਂ 300 px.
 	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	ਕਿਸੇ ਵੀ ਇਕਾਈ ਵਿੱਚ ਆਕਾਰ ਟਾਈਪ ਕਰੋ, ਜਿਵੇਂ 5 cm ਜਾਂ 300 px. ਦੂਜਾ ਪਾਸਾ ਵੀ ਨਾਲ ਬਦਲਦਾ ਹੈ, ਇਸ ਲਈ ਚਿੱਤਰ ਦਾ ਅਨੁਪਾਤ ਕਾਇਮ ਰਹਿੰਦਾ ਹੈ.
@@ -2706,11 +2587,9 @@
 	Underline Color	ਹੇਠਲੀ ਰੇਖਾ ਦਾ ਰੰਗ
 	Underline Words Only	ਸਿਰਫ਼ ਸ਼ਬਦਾਂ ਹੇਠ ਰੇਖਾ ਲਾਓ
 	Underline color	ਹੇਠਲੀ ਰੇਖਾ ਦਾ ਰੰਗ
-	Undo 1 Action	1 ਕਾਰਵਾਈ ਵਾਪਸ ਕਰੋ
 	Undo Actions	ਕਾਰਵਾਈਆਂ ਵਾਪਸ ਕਰੋ
 	Undo History	ਵਾਪਸ ਕਰਨ ਦਾ ਇਤਿਹਾਸ
 	Undo {n} Actions	{n} ਕਾਰਵਾਈਆਂ ਵਾਪਸ ਕਰੋ
-	Undo, undo, undo… we're time travelling now.	ਵਾਪਸ ਕਰੋ, ਵਾਪਸ ਕਰੋ, ਵਾਪਸ ਕਰੋ… ਹੁਣ ਅਸੀਂ ਸਮੇਂ ਵਿੱਚ ਯਾਤਰਾ ਕਰ ਰਹੇ ਹਾਂ.
 	Unformatted Text	ਬਿਨਾਂ ਫਾਰਮੈਟ ਵਾਲੀ ਲਿਖਤ
 	Union	ਜੋੜ ਸਮੂਹ
 	Union of intersections	ਛੇਦ ਸਮੂਹਾਂ ਦਾ ਜੋੜ ਸਮੂਹ
@@ -2731,7 +2610,6 @@
 	Update Style to Match Selection	ਸ਼ੈਲੀ ਨੂੰ ਚੋਣ ਮੁਤਾਬਕ ਅੱਪਡੇਟ ਕਰੋ
 	Update Styles from Template	ਨਮੂਨੇ ਤੋਂ ਸ਼ੈਲੀਆਂ ਅੱਪਡੇਟ ਕਰੋ
 	Update Table	ਸਾਰਣੀ ਅੱਪਡੇਟ ਕਰੋ
-	Update Table of Figures	ਚਿੱਤਰਾਂ ਦੀ ਸਾਰਣੀ ਅੱਪਡੇਟ ਕਰੋ
 	Update check is not supported in the web browser.	ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਅੱਪਡੇਟ ਜਾਂਚ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ.
 	Update fields before printing	ਛਾਪਣ ਤੋਂ ਪਹਿਲਾਂ ਖੇਤਰ ਅੱਪਡੇਟ ਕਰੋ
 	Update to Match	ਮੇਲ ਲਈ ਅੱਪਡੇਟ ਕਰੋ
@@ -2754,7 +2632,6 @@
 	Vector AB	ਵੈਕਟਰ AB
 	Venezuela	ਵੇਨੇਜ਼ੁਏਲਾ
 	Version History	ਵਰਜਨ ਇਤਿਹਾਸ
-	Version {version} ({build})	ਵਰਜਨ {version} ({build})
 	Vertical Alignment	ਖੜ੍ਹਵੀਂ ਇਕਸਾਰਤਾ
 	Vertical Bars	ਖੜ੍ਹਵੀਆਂ ਪੱਟੀਆਂ
 	Vertical Dots	ਖੜ੍ਹਵੀਆਂ ਬਿੰਦੀਆਂ
@@ -2764,9 +2641,6 @@
 	View Gridlines	ਗ੍ਰਿਡ ਰੇਖਾਵਾਂ ਵੇਖੋ
 	View State	ਦ੍ਰਿਸ਼ ਦੀ ਹਾਲਤ
 	View and edit the document's custom properties.	ਦਸਤਾਵੇਜ਼ ਦੀਆਂ ਪਸੰਦੀਦਾ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵੇਖੋ ਅਤੇ ਸੋਧੋ.
-	View › Focus hides everything but your words. I'll wait outside.	ਵੇਖੋ › ਧਿਆਨ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਸ਼ਬਦ ਛੱਡ ਕੇ ਸਭ ਕੁਝ ਲੁਕਾਉਂਦਾ ਹੈ. ਮੈਂ ਬਾਹਰ ਉਡੀਕ ਕਰਾਂਗਾ.
-	Viewing	ਵੇਖਣਾ
-	Viewing — view the file but make no changes	ਵੇਖਣਾ — ਫ਼ਾਈਲ ਵੇਖੋ ਪਰ ਕੋਈ ਤਬਦੀਲੀ ਨਾ ਕਰੋ
 	Views	ਦ੍ਰਿਸ਼
 	Violet	ਜਾਮਨੀ
 	Visual effects	ਦਿੱਖ ਪ੍ਰਭਾਵ
@@ -2780,7 +2654,6 @@
 	Waiting for Zotero…	Zotero ਦੀ ਉਡੀਕ ਹੋ ਰਹੀ ਹੈ…
 	Waiting for the save to finish…	ਸੰਭਾਲਣਾ ਮੁਕੰਮਲ ਹੋਣ ਦੀ ਉਡੀਕ ਹੋ ਰਹੀ ਹੈ…
 	Warm Gradient with Outline	ਆਉਟਲਾਈਨ ਨਾਲ ਨਿੱਘਾ ਗ੍ਰੇਡੀਐਂਟ
-	Warnings ({n})	ਚੇਤਾਵਨੀਆਂ ({n})
 	Washout	ਫਿੱਕਾ
 	Wave	ਲਹਿਰ
 	Weather	ਮੌਸਮ
@@ -2807,7 +2680,6 @@
 	Widow/Orphan Control	ਵਿਧਵਾ/ਅਨਾਥ ਲਾਈਨ ਕੰਟਰੋਲ
 	Widow/Orphan control	ਵਿਧਵਾ/ਅਨਾਥ ਲਾਈਨ ਕੰਟਰੋਲ
 	Width and spacing	ਚੌੜਾਈ ਅਤੇ ਫ਼ਾਸਲਾ
-	Wildcards (regex)	ਵਾਈਲਡਕਾਰਡ (regex)
 	With:	ਇਸ ਨਾਲ:
 	Word 2003 XML Document (*.xml)	Word 2003 XML ਦਸਤਾਵੇਜ਼ (*.xml)
 	Word Count	ਸ਼ਬਦ ਗਿਣਤੀ
@@ -2829,17 +2701,12 @@
 	Wrap\nText	ਲਿਖਤ\nਲਪੇਟੋ
 	Write & Insert Fields	ਲਿਖੋ ਅਤੇ ਖੇਤਰ ਪਾਓ
 	Write a reply	ਜਵਾਬ ਲਿਖੋ
-	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	ਲਿਖਣ ਲਈ ਕੁਝ ਸੁੱਝ ਨਹੀਂ ਰਿਹਾ? ਮੈਨੂੰ ਕਰਸਰ ਵੱਲ ਤੱਕਣ ਨਾਲ ਮਦਦ ਮਿਲਦੀ ਹੈ. ਇਹ ਸਾਲਾਂ ਤੋਂ ਮੈਨੂੰ ਵੇਖ ਕੇ ਝਪਕ ਰਿਹਾ ਹੈ.
 	X	X
 	Y	Y
 	Year	ਸਾਲ
 	Yields	ਨਤੀਜਾ ਦਿੰਦਾ ਹੈ
-	You haven't saved in a while, and AutoSave is off. Save now?	ਤੁਸੀਂ ਕੁਝ ਸਮੇਂ ਤੋਂ ਸੰਭਾਲਿਆ ਨਹੀਂ, ਅਤੇ ਆਪਣੇ ਆਪ ਸੰਭਾਲਣਾ ਬੰਦ ਹੈ. ਹੁਣ ਸੰਭਾਲਣਾ ਹੈ?
-	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	ਤੁਸੀਂ ਸੂਚੀ ਸ਼ੁਰੂ ਕੀਤੀ ਹੈ. ਖ਼ਤਮ ਕਰਨ ਲਈ Enter ਦੋ ਵਾਰ ਦਬਾਓ, ਜਾਂ ਚੀਜ਼ ਨੂੰ ਮੁੜ ਲਿਖਤ ਬਣਾਉਣ ਲਈ ਇਸ ਦੀ ਸ਼ੁਰੂਆਤ ਉੱਤੇ Backspace ਦਬਾਓ.
-	Your document is now the most saved document in history.	ਤੁਹਾਡਾ ਦਸਤਾਵੇਜ਼ ਹੁਣ ਇਤਿਹਾਸ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਸੰਭਾਲਿਆ ਦਸਤਾਵੇਜ਼ ਹੈ.
 	Your languages	ਤੁਹਾਡੀਆਂ ਭਾਸ਼ਾਵਾਂ
 	Your own dictionary	ਤੁਹਾਡਾ ਆਪਣਾ ਸ਼ਬਦਕੋਸ਼
-	Your system doesn't report an animation setting, so animation effects stay on.	ਤੁਹਾਡਾ ਸਿਸਟਮ ਐਨੀਮੇਸ਼ਨ ਸੈਟਿੰਗ ਨਹੀਂ ਦੱਸਦਾ, ਇਸ ਲਈ ਐਨੀਮੇਸ਼ਨ ਪ੍ਰਭਾਵ ਚਾਲੂ ਰਹਿੰਦੇ ਹਨ.
 	Your system has animation effects turned off.	ਤੁਹਾਡੇ ਸਿਸਟਮ ਵਿੱਚ ਐਨੀਮੇਸ਼ਨ ਪ੍ਰਭਾਵ ਬੰਦ ਹਨ.
 	Your system has animation effects turned on.	ਤੁਹਾਡੇ ਸਿਸਟਮ ਵਿੱਚ ਐਨੀਮੇਸ਼ਨ ਪ੍ਰਭਾਵ ਚਾਲੂ ਹਨ.
 	Zoom In	ਵੱਡਾ ਕਰੋ
@@ -2851,7 +2718,6 @@
 	a drawing canvas can't go inside a text box	ਚਿੱਤਰਕਾਰੀ ਕੈਨਵਸ ਲਿਖਤ ਡੱਬੇ ਦੇ ਅੰਦਰ ਨਹੀਂ ਜਾ ਸਕਦਾ
 	a group holding Word ink can't be ungrouped yet	Word ਦੀ ਸਿਆਹੀ ਰੱਖਦੇ ਸਮੂਹ ਨੂੰ ਹਾਲੇ ਵੱਖ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ
 	a, b, c, …	a, b, c, …
-	an agent	ਇੱਕ ਏਜੰਟ
 	can't split at the first row	ਪਹਿਲੀ ਕਤਾਰ ਉੱਤੇ ਵੰਡਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ
 	charts and diagrams can't be moved or resized yet	ਚਾਰਟ ਅਤੇ ਚਿੱਤਰ ਹਾਲੇ ਲਿਜਾਏ ਜਾਂ ਉਨ੍ਹਾਂ ਦਾ ਆਕਾਰ ਬਦਲੇ ਨਹੀਂ ਜਾ ਸਕਦੇ
 	cm	cm
@@ -2871,7 +2737,6 @@
 	only in Outline view	ਸਿਰਫ਼ ਰੂਪਰੇਖਾ ਦ੍ਰਿਸ਼ ਵਿੱਚ
 	pi	pi
 	pt	pt
-	select a SmartArt graphic first	ਪਹਿਲਾਂ SmartArt ਗ੍ਰਾਫਿਕ ਚੁਣੋ
 	select a chart first	ਪਹਿਲਾਂ ਚਾਰਟ ਚੁਣੋ
 	select a connector first	ਪਹਿਲਾਂ ਕਨੈਕਟਰ ਚੁਣੋ
 	select a drawing canvas first	ਪਹਿਲਾਂ ਚਿੱਤਰਕਾਰੀ ਕੈਨਵਸ ਚੁਣੋ
@@ -2896,7 +2761,6 @@
 	there is no ink to replay	ਮੁੜ ਚਲਾਉਣ ਲਈ ਕੋਈ ਸਿਆਹੀ ਨਹੀਂ
 	there is nothing to undo	ਵਾਪਸ ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ
 	there's no citation after the caret	ਕਰਸਰ ਤੋਂ ਬਾਅਦ ਕੋਈ ਹਵਾਲਾ ਨਹੀਂ ਹੈ
-	this SmartArt was made in another program: WordCraft shows it but can't edit it	ਇਹ SmartArt ਹੋਰ ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਬਣਿਆ ਸੀ: WordCraft ਇਸਨੂੰ ਦਿਖਾਉਂਦਾ ਹੈ ਪਰ ਸੋਧ ਨਹੀਂ ਸਕਦਾ
 	this chart was made in another program: WordCraft shows it but can't edit it	ਇਹ ਚਾਰਟ ਹੋਰ ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਬਣਿਆ ਸੀ: WordCraft ਇਸਨੂੰ ਦਿਖਾਉਂਦਾ ਹੈ ਪਰ ਸੋਧ ਨਹੀਂ ਸਕਦਾ
 	this item is already at the top level	ਇਹ ਚੀਜ਼ ਪਹਿਲਾਂ ਹੀ ਸਭ ਤੋਂ ਉੱਪਰਲੇ ਪੱਧਰ ਉੱਤੇ ਹੈ
 	this session has no Normal template (headless or without preferences)	ਇਸ ਸੈਸ਼ਨ ਵਿੱਚ Normal ਨਮੂਨਾ ਨਹੀਂ ਹੈ (ਬਿਨਾਂ GUI ਜਾਂ ਤਰਜੀਹਾਂ ਦੇ)
@@ -2907,21 +2771,11 @@
 	{added}; {n} skipped (limit {max})	{added}; {n} ਛੱਡੇ ਗਏ (ਹੱਦ {max})
 	{chars} characters	{chars} ਅੱਖਰ
 	{chars} characters (no spaces)	{chars} ਅੱਖਰ (ਖਾਲੀ ਥਾਵਾਂ ਤੋਂ ਬਿਨਾਂ)
-	{cols}×{rows} Table	{cols}×{rows} ਸਾਰਣੀ
-	{contributors} contributors · {commits} commits	{contributors} ਯੋਗਦਾਨਕਰਤਾ · {commits} ਕਮਿਟ
 	{count} items highlighted	{count} ਚੀਜ਼ਾਂ ਉਭਾਰੀਆਂ ਗਈਆਂ
 	{count} of {total} pages will print	{total} ਵਿੱਚੋਂ {count} ਸਫ਼ੇ ਛਪਣਗੇ
 	{count} of {total} recipients will be merged.	{total} ਵਿੱਚੋਂ {count} ਪ੍ਰਾਪਤਕਰਤਾ ਮਿਲਾਏ ਜਾਣਗੇ.
 	{field}, record {n}	{field}, ਰਿਕਾਰਡ {n}
-	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} ਇਸ ਕੰਪਿਊਟਰ ਉੱਤੇ ਇੰਸਟਾਲ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇਸ ਦੀ ਲਿਖਤ {shown} ਵਿੱਚ ਦਿਖਾਈ ਜਾਂਦੀ ਹੈ. ਜਿੱਥੇ ਦਸਤਾਵੇਜ਼ ਬਣਿਆ ਸੀ, ਉਸ ਦੇ ਮੁਕਾਬਲੇ ਲਾਈਨਾਂ ਦੀ ਵੰਡ ਅਤੇ ਸਫ਼ਿਆਂ ਦੀ ਗਿਣਤੀ ਵੱਖਰੀ ਹੋ ਸਕਦੀ ਹੈ. ਜੇ ਤੁਹਾਡੇ ਕੋਲ ਫ਼ੌਂਟ ਫ਼ਾਈਲ ਹੈ ਤਾਂ ਇਸ ਸੂਚੀ ਦੇ ਅੰਤ ਵਿੱਚ ਫ਼ੌਂਟ ਜੋੜੋ… ਨਾਲ ਜੋੜੋ.
 	{group} settings	{group} ਸੈਟਿੰਗਾਂ
-	{key} checks the spelling and grammar of the whole document.	{key} ਪੂਰੇ ਦਸਤਾਵੇਜ਼ ਦੇ ਸ਼ਬਦ-ਜੋੜ ਅਤੇ ਵਿਆਕਰਨ ਜਾਂਚਦਾ ਹੈ.
-	{key} counts your words, characters and paragraphs.	{key} ਤੁਹਾਡੇ ਸ਼ਬਦ, ਅੱਖਰ ਅਤੇ ਪੈਰੇ ਗਿਣਦਾ ਹੈ.
-	{key} finds and replaces text, formatting and special characters.	{key} ਲਿਖਤ, ਫਾਰਮੈਟਿੰਗ ਅਤੇ ਖ਼ਾਸ ਅੱਖਰ ਲੱਭਦਾ ਅਤੇ ਬਦਲਦਾ ਹੈ.
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} ਤੁਹਾਡੀ ਆਖ਼ਰੀ ਕਾਰਵਾਈ ਦੁਹਰਾਉਂਦਾ ਹੈ. ਦਸ ਸਿਰਲੇਖਾਂ ਦੀ ਫਾਰਮੈਟਿੰਗ ਅਚਾਨਕ ਇੱਕ ਕਲਿੱਕ ਅਤੇ ਨੌਂ ਵਾਰ ਕੁੰਜੀ ਦਬਾਉਣ ਦਾ ਕੰਮ ਬਣ ਜਾਂਦੀ ਹੈ.
-	{key} starts a new line without starting a new paragraph.	{key} ਨਵਾਂ ਪੈਰਾ ਸ਼ੁਰੂ ਕੀਤੇ ਬਿਨਾਂ ਨਵੀਂ ਲਾਈਨ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ.
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} ਨਵਾਂ ਸਫ਼ਾ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ. ਸਫ਼ਾ ਬਦਲਣ ਤੱਕ Enter ਦਬਾਉਂਦੇ ਰਹਿਣ ਨਾਲੋਂ ਕਾਫ਼ੀ ਸੁਚੱਜਾ.
-	{key} turns the selected text into a link.	{key} ਚੁਣੀ ਲਿਖਤ ਨੂੰ ਲਿੰਕ ਵਿੱਚ ਬਦਲਦਾ ਹੈ.
 	{key}+Click to follow link	ਲਿੰਕ ਖੋਲ੍ਹਣ ਲਈ {key}+Click
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
 	{language} (default)	{language} (ਮੂਲ)
@@ -2937,8 +2791,6 @@
 	{names} and {n} more	{names} ਅਤੇ ਹੋਰ {n}
 	{name}   {height} × {width} in	{name}   {height} × {width} in
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
-	{name} already exists. Choose Save again to replace it.	{name} ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ. ਇਸ ਦੀ ਥਾਂ ਲਾਉਣ ਲਈ ਮੁੜ ਸੰਭਾਲੋ ਚੁਣੋ.
-	{name} is protected with a password.	{name} ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਹੈ.
 	{name} options	{name} ਦੀਆਂ ਚੋਣਾਂ
 	{name} wasn't found.	{name} ਨਹੀਂ ਮਿਲਿਆ.
 	{n} KB	{n} KB
@@ -2954,13 +2806,7 @@
 	{width} × {height} mm	{width} × {height} mm
 	{width} × {height} pixels	{width} × {height} ਪਿਕਸਲ
 	{words} words	{words} ਸ਼ਬਦ
-	{words} words and counting. Literally. I'm counting.	{words} ਸ਼ਬਦ ਅਤੇ ਗਿਣਤੀ ਜਾਰੀ ਹੈ. ਸੱਚਮੁੱਚ. ਮੈਂ ਗਿਣ ਰਿਹਾ ਹਾਂ.
-	{words} words! I'd throw confetti but I'd have to clean it up.	{words} ਸ਼ਬਦ! ਮੈਂ ਰੰਗੀਨ ਕਾਗਜ਼ ਉਡਾਉਂਦਾ, ਪਰ ਫਿਰ ਸਫ਼ਾਈ ਵੀ ਕਰਨੀ ਪੈਣੀ ਸੀ.
-	{words} words. That's {words} more than I've written today.	{words} ਸ਼ਬਦ. ਅੱਜ ਮੇਰੇ ਲਿਖੇ ਸ਼ਬਦਾਂ ਨਾਲੋਂ {words} ਵੱਧ.
 	“{text}” ({row}, {series}) isn't a number.	“{text}” ({row}, {series}) ਅੰਕ ਨਹੀਂ ਹੈ.
-	✓ None	✓ ਕੋਈ ਨਹੀਂ
-	➕ New comment	➕ ਨਵੀਂ ਟਿੱਪਣੀ
-	📂  Browse…	📂  ਵੇਖੋ…
 @id	file.close	ਬੰਦ ਕਰੋ
 numerals	Arabic	ਅਰਬੀ ਅੰਕ
 numerals	Context	ਸੰਦਰਭ ਅਨੁਸਾਰ

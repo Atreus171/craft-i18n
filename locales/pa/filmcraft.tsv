@@ -21,14 +21,11 @@
 	   Size	   ਆਕਾਰ
 	   Template: {name}	   ਟੈਂਪਲੇਟ: {name}
 	  (none)	  (ਕੋਈ ਨਹੀਂ)
-	 (removed from {list})	 ({list} ਵਿੱਚੋਂ ਹਟਾਇਆ)
 	 (unavailable)	 (ਉਪਲਬਧ ਨਹੀਂ)
 	 ({ch} output channels)	 ({ch} ਆਉਟਪੁੱਟ ਚੈਨਲ)
 	 and 	 ਅਤੇ 
 	 frames	 ਫਰੇਮ
 	 seconds	 ਸਕਿੰਟ
-	 · {time} left	 · {time} ਬਾਕੀ
-	(Custom)	(ਪਸੰਦੀਦਾ)
 	(Default)	(ਮੂਲ)
 	(RGB) Gamma	(RGB) ਗਾਮਾ
 	(RGB) Input Black Level	(RGB) ਇਨਪੁੱਟ ਕਾਲੇ ਦਾ ਪੱਧਰ
@@ -63,13 +60,11 @@
 	4-Color Gradient	4-ਰੰਗ ਗ੍ਰੇਡੀਐਂਟ
 	5.1 Media	5.1 ਮੀਡੀਆ
 	5.1 Mixdown Type	5.1 ਮਿਕਸਡਾਊਨ ਕਿਸਮ
-	5.1 panner (drag the puck; double-click: front centre)	5.1 ਪੈਨਰ (ਗੋਲ ਨਿਸ਼ਾਨ ਖਿੱਚੋ; ਦੋ ਵਾਰ ਕਲਿੱਕ: ਅੱਗੇ ਕੇਂਦਰ)
 	50-300mm Zoom	50-300mm ਜ਼ੂਮ
 	59.94 fps Drop-Frame	59.94 fps ਡਰਾਪ-ਫਰੇਮ
 	59.94 fps Non Drop-Frame	59.94 fps ਨਾਨ ਡਰਾਪ-ਫਰੇਮ
 	A boxed label with a round pointer; move the label and the pointer follows.	ਗੋਲ ਇਸ਼ਾਰੇ ਵਾਲਾ ਡੱਬੇਦਾਰ ਲੇਬਲ; ਲੇਬਲ ਹਿਲਾਉਣ ਨਾਲ ਇਸ਼ਾਰਾ ਵੀ ਨਾਲ ਚੱਲਦਾ ਹੈ.
 	A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.	ਕਲੀਨ-ਰੂਮ ਢੰਗ ਨਾਲ ਬਣਿਆ, ਪੂਰੀ ਤਰ੍ਹਾਂ Rust ਵਿੱਚ ਲਿਖਿਆ ਨਾਨ-ਲੀਨੀਅਰ ਵੀਡੀਓ ਸੰਪਾਦਕ. ArtCraft ਪਰਿਵਾਰ ਦਾ ਹਿੱਸਾ.
-	A cut sequence with transitions, effects and music	ਟ੍ਰਾਂਜ਼ਿਸ਼ਨਾਂ, ਪ੍ਰਭਾਵਾਂ ਅਤੇ ਸੰਗੀਤ ਵਾਲਾ ਸੰਪਾਦਿਤ ਸੀਕਵੈਂਸ
 	A file dialog is already open	ਇੱਕ ਫ਼ਾਈਲ ਡਾਇਲਾਗ ਪਹਿਲਾਂ ਹੀ ਖੁੱਲ੍ਹਾ ਹੈ
 	A news-style line that crawls in from the right and leaves at the left.	ਖ਼ਬਰਾਂ ਵਰਗੀ ਲਾਈਨ ਜੋ ਸੱਜਿਓਂ ਆਉਂਦੀ ਅਤੇ ਖੱਬਿਓਂ ਬਾਹਰ ਜਾਂਦੀ ਹੈ.
 	A range marker needs a positive duration	ਰੇਂਜ ਮਾਰਕਰ ਦੀ ਮਿਆਦ ਸਿਫ਼ਰ ਤੋਂ ਵੱਧ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ
@@ -108,7 +103,6 @@
 	Add Frame Hold	ਫਰੇਮ ਹੋਲਡ ਜੋੜੋ
 	Add Guide	ਗਾਈਡ ਜੋੜੋ
 	Add Guide…	ਗਾਈਡ ਜੋੜੋ…
-	Add Lumetri Color to clip	ਕਲਿੱਪ ਉੱਤੇ Lumetri Color ਜੋੜੋ
 	Add Marker	ਮਾਰਕਰ ਜੋੜੋ
 	Add Marker (M)	ਮਾਰਕਰ ਜੋੜੋ (M)
 	Add New Caption Track…	ਨਵਾਂ ਉਪਸਿਰਲੇਖ ਟ੍ਰੈਕ ਜੋੜੋ…
@@ -120,7 +114,6 @@
 	Add Tracks…	ਟ੍ਰੈਕ ਜੋੜੋ…
 	Add a timecode row	ਟਾਈਮਕੋਡ ਕਤਾਰ ਜੋੜੋ
 	Add and apply	ਜੋੜੋ ਅਤੇ ਲਾਗੂ ਕਰੋ
-	Add another shortcut	ਹੋਰ ਸ਼ਾਰਟਕੱਟ ਜੋੜੋ
 	Add audio submix tracks	ਆਡੀਓ ਸਬਮਿਕਸ ਟ੍ਰੈਕ ਜੋੜੋ
 	Add audio tracks	ਆਡੀਓ ਟ੍ਰੈਕ ਜੋੜੋ
 	Add caption at playhead	ਪਲੇਹੈੱਡ ਉੱਤੇ ਉਪਸਿਰਲੇਖ ਜੋੜੋ
@@ -129,7 +122,6 @@
 	Add custom color	ਪਸੰਦੀਦਾ ਰੰਗ ਜੋੜੋ
 	Add custom color…	ਪਸੰਦੀਦਾ ਰੰਗ ਜੋੜੋ…
 	Add keyframe	ਕੀਫਰੇਮ ਜੋੜੋ
-	Add media to your project. Drop files anywhere in the window, or choose a source below.	ਆਪਣੇ ਪ੍ਰੋਜੈਕਟ ਵਿੱਚ ਮੀਡੀਆ ਜੋੜੋ. ਫ਼ਾਈਲਾਂ ਵਿੰਡੋ ਵਿੱਚ ਕਿਤੇ ਵੀ ਸੁੱਟੋ, ਜਾਂ ਹੇਠਾਂ ਸਰੋਤ ਚੁਣੋ.
 	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	ਆਪਣੇ ਪ੍ਰੋਜੈਕਟ ਵਿੱਚ ਮੀਡੀਆ ਜੋੜੋ. ਫ਼ਾਈਲਾਂ ਜਾਂ ਫੋਲਡਰ ਵਿੰਡੋ ਵਿੱਚ ਕਿਤੇ ਵੀ ਸੁੱਟੋ, ਜਾਂ ਹੇਠਾਂ ਸਰੋਤ ਚੁਣੋ.
 	Add to Favorites	ਮਨਪਸੰਦ ਵਿੱਚ ਜੋੜੋ
 	Add to favorites	ਮਨਪਸੰਦ ਵਿੱਚ ਜੋੜੋ
@@ -166,7 +158,6 @@
 	All Intra	ਸਾਰੇ ਫਰੇਮ ਇੰਟਰਾ
 	All Panels	ਸਾਰੇ ਪੈਨਲ
 	All lines	ਸਾਰੀਆਂ ਲਾਈਨਾਂ
-	All markers are hidden by the colour filter.	ਸਾਰੇ ਮਾਰਕਰ ਰੰਗ ਫਿਲਟਰ ਨਾਲ ਲੁਕੇ ਹੋਏ ਹਨ.
 	All media is online.	ਸਾਰਾ ਮੀਡੀਆ ਆਨਲਾਈਨ ਹੈ.
 	Allow Duplicate Media During Project Import	ਪ੍ਰੋਜੈਕਟ ਆਯਾਤ ਦੌਰਾਨ ਦੁਹਰਾਇਆ ਮੀਡੀਆ ਮਨਜ਼ੂਰ ਕਰੋ
 	Allow Selection tool to choose Roll and Ripple trims without modifier key	ਚੋਣ ਟੂਲ ਨੂੰ ਮੋਡੀਫਾਇਰ ਕੁੰਜੀ ਤੋਂ ਬਿਨਾਂ ਰੋਲ ਅਤੇ ਰਿਪਲ ਟ੍ਰਿਮ ਚੁਣਨ ਦਿਓ
@@ -222,7 +213,6 @@
 	Apple ProRes 4444	Apple ProRes 4444
 	Apple ProRes 4444 XQ	Apple ProRes 4444 XQ
 	Apple ProRes 4444 with Alpha	ਅਲਫ਼ਾ ਨਾਲ Apple ProRes 4444
-	Application shortcuts work whatever panel has focus	ਐਪਲੀਕੇਸ਼ਨ ਸ਼ਾਰਟਕੱਟ ਕਿਸੇ ਵੀ ਪੈਨਲ ਵਿੱਚ ਫੋਕਸ ਹੋਣ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਹਨ
 	Apply Audio Transition	ਆਡੀਓ ਟ੍ਰਾਂਜ਼ਿਸ਼ਨ ਲਾਗੂ ਕਰੋ
 	Apply Default Audio Transition	ਮੂਲ ਆਡੀਓ ਟ੍ਰਾਂਜ਼ਿਸ਼ਨ ਲਾਗੂ ਕਰੋ
 	Apply Default Transitions	ਮੂਲ ਟ੍ਰਾਂਜ਼ਿਸ਼ਨਾਂ ਲਾਗੂ ਕਰੋ
@@ -234,7 +224,6 @@
 	Apply Video Transition	ਵੀਡੀਓ ਟ੍ਰਾਂਜ਼ਿਸ਼ਨ ਲਾਗੂ ਕਰੋ
 	Apply a cut at each detected cut point	ਹਰ ਪਛਾਣੇ ਕੱਟ ਬਿੰਦੂ ਉੱਤੇ ਕੱਟ ਲਾਗੂ ਕਰੋ
 	Apply to Selected Clips	ਚੁਣੀਆਂ ਕਲਿੱਪਾਂ ਉੱਤੇ ਲਾਗੂ ਕਰੋ
-	Are you sure you want to discard your changes to '{file}'?	ਕੀ ਤੁਸੀਂ ਯਕੀਨਨ '{file}' ਵਿੱਚ ਆਪਣੀਆਂ ਤਬਦੀਲੀਆਂ ਰੱਦ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?
 	ArtCraft Website	ArtCraft ਵੈੱਬਸਾਈਟ
 	Aspect	ਪੱਖ-ਅਨੁਪਾਤ
 	Assembly	ਅਸੈਂਬਲੀ
@@ -325,7 +314,6 @@
 	Automatically save projects	ਪ੍ਰੋਜੈਕਟ ਆਪਣੇ ਆਪ ਸੰਭਾਲੋ
 	Automatically transcribe clips	ਕਲਿੱਪਾਂ ਨੂੰ ਆਪਣੇ ਆਪ ਲਿਪੀਬੱਧ ਕਰੋ
 	Automation Keyframe Optimization	ਆਟੋਮੇਸ਼ਨ ਕੀਫਰੇਮ ਅਨੁਕੂਲਨ
-	Average Data Rate	ਔਸਤ ਡਾਟਾ ਦਰ
 	Avid DNxHR	Avid DNxHR
 	Avid DNxHR HQ	Avid DNxHR HQ
 	Avid DNxHR LB	Avid DNxHR LB
@@ -485,7 +473,6 @@
 	Caption	ਉਪਸਿਰਲੇਖ
 	Caption Export Settings	ਉਪਸਿਰਲੇਖ ਨਿਰਯਾਤ ਸੈਟਿੰਗਾਂ
 	Caption Tracks	ਉਪਸਿਰਲੇਖ ਟ੍ਰੈਕ
-	Caption track options	ਉਪਸਿਰਲੇਖ ਟ੍ਰੈਕ ਚੋਣਾਂ
 	Captions	ਉਪਸਿਰਲੇਖ
 	Captions and Graphics	ਉਪਸਿਰਲੇਖ ਅਤੇ ਗ੍ਰਾਫਿਕਸ
 	Captions…	ਉਪਸਿਰਲੇਖ…
@@ -538,7 +525,6 @@
 	Chinese	ਚੀਨੀ
 	Choke	ਸੁੰਗੜਾਅ
 	Choose Color…	ਰੰਗ ਚੁਣੋ…
-	Choose color with system picker	ਸਿਸਟਮ ਚੋਣਕਾਰ ਨਾਲ ਰੰਗ ਚੁਣੋ
 	Chorus	ਕੋਰਸ
 	Chorus/Flanger	ਕੋਰਸ/ਫਲੈਂਜਰ
 	Chroma	ਕ੍ਰੋਮਾ
@@ -569,9 +555,6 @@
 	Clear Recent Directories	ਹਾਲੀਆ ਡਾਇਰੈਕਟਰੀਆਂ ਸਾਫ਼ ਕਰੋ
 	Clear Selected Marker	ਚੁਣਿਆ ਮਾਰਕਰ ਹਟਾਓ
 	Clear Transition	ਟ੍ਰਾਂਜ਼ਿਸ਼ਨ ਹਟਾਓ
-	Cleared {n} shortcut(s) of {command}	{command} ਦੇ {n} ਸ਼ਾਰਟਕੱਟ ਸਾਫ਼ ਕੀਤੇ
-	Click a command's Shortcut cell and press keys to assign it; + adds another shortcut.	ਕਮਾਂਡ ਦੇ ਸ਼ਾਰਟਕੱਟ ਸੈੱਲ ਉੱਤੇ ਕਲਿੱਕ ਕਰਕੇ ਕੁੰਜੀਆਂ ਦਬਾਓ; + ਨਾਲ ਹੋਰ ਸ਼ਾਰਟਕੱਟ ਜੁੜਦਾ ਹੈ.
-	Click a key on the keyboard to see its shortcuts	ਕਿਸੇ ਕੁੰਜੀ ਦੇ ਸ਼ਾਰਟਕੱਟ ਵੇਖਣ ਲਈ ਕੀਬੋਰਡ ਉੱਤੇ ਉਸ ਨੂੰ ਕਲਿੱਕ ਕਰੋ
 	Click in the Program monitor to place mask points (drag for curves); click the first point or press Enter to close	ਮਾਸਕ ਬਿੰਦੂ ਰੱਖਣ ਲਈ ਪ੍ਰੋਗਰਾਮ ਮਾਨੀਟਰ ਵਿੱਚ ਕਲਿੱਕ ਕਰੋ (ਕਰਵਾਂ ਲਈ ਖਿੱਚੋ); ਬੰਦ ਕਰਨ ਲਈ ਪਹਿਲੇ ਬਿੰਦੂ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ ਜਾਂ Enter ਦਬਾਓ
 	Click to select all clips to the left in all tracks. Shift-click for a single track.	ਸਾਰੇ ਟ੍ਰੈਕਾਂ ਵਿੱਚ ਖੱਬੇ ਪਾਸੇ ਦੀਆਂ ਸਭ ਕਲਿੱਪਾਂ ਚੁਣਨ ਲਈ ਕਲਿੱਕ ਕਰੋ. ਇੱਕ ਟ੍ਰੈਕ ਲਈ Shift ਨਾਲ ਕਲਿੱਕ ਕਰੋ.
 	Click to select all clips to the right in all tracks. Shift-click for a single track.	ਸਾਰੇ ਟ੍ਰੈਕਾਂ ਵਿੱਚ ਸੱਜੇ ਪਾਸੇ ਦੀਆਂ ਸਭ ਕਲਿੱਪਾਂ ਚੁਣਨ ਲਈ ਕਲਿੱਕ ਕਰੋ. ਇੱਕ ਟ੍ਰੈਕ ਲਈ Shift ਨਾਲ ਕਲਿੱਕ ਕਰੋ.
@@ -675,7 +658,6 @@
 	Compression Level	ਸੰਕੁਚਨ ਪੱਧਰ
 	Compressor	ਕੰਪ੍ਰੈਸਰ
 	Configure…	ਸੰਰਚਿਤ ਕਰੋ…
-	Conflict: {key} is assigned to {commands} ({ctx})	ਟਕਰਾਅ: {key} ਨੂੰ {commands} ਲਈ ਨਿਰਧਾਰਤ ਕੀਤਾ ਹੈ ({ctx})
 	Consolidate Duplicates	ਦੁਹਰਾਈਆਂ ਨਕਲਾਂ ਇਕੱਠੀਆਂ ਕਰੋ
 	Consolidate and Transcode	ਇਕੱਠਾ ਕਰੋ ਅਤੇ ਟ੍ਰਾਂਸਕੋਡ ਕਰੋ
 	Constant Gain	ਸਥਿਰ ਗੇਨ
@@ -706,7 +688,6 @@
 	Crash Recovery	ਕਰੈਸ਼ ਤੋਂ ਮੁੜ-ਪ੍ਰਾਪਤੀ
 	Crawl Left	ਖੱਬੇ ਸਰਕੋ
 	Crawl Right	ਸੱਜੇ ਸਰਕੋ
-	Create 4-point polygon mask	4-ਬਿੰਦੂ ਬਹੁਭੁਜ ਮਾਸਕ ਬਣਾਓ
 	Create Captions from Transcript…	ਲਿਪੀਬੱਧ ਪਾਠ ਤੋਂ ਉਪਸਿਰਲੇਖ ਬਣਾਓ…
 	Create Folder For Imported Projects	ਆਯਾਤ ਕੀਤੇ ਪ੍ਰੋਜੈਕਟਾਂ ਲਈ ਫੋਲਡਰ ਬਣਾਓ
 	Create Multi-Camera Source Sequence	ਮਲਟੀ-ਕੈਮਰਾ ਸਰੋਤ ਸੀਕਵੈਂਸ ਬਣਾਓ
@@ -843,10 +824,8 @@
 	Delete Video Tracks	ਵੀਡੀਓ ਟ੍ਰੈਕ ਮਿਟਾਓ
 	Delete files older than	ਇਸ ਤੋਂ ਪੁਰਾਣੀਆਂ ਫ਼ਾਈਲਾਂ ਮਿਟਾਓ
 	Delete oldest files when the cache exceeds	ਕੈਸ਼ ਇਸ ਤੋਂ ਵੱਧ ਹੋਣ ਉੱਤੇ ਸਭ ਤੋਂ ਪੁਰਾਣੀਆਂ ਫ਼ਾਈਲਾਂ ਮਿਟਾਓ
-	Delete selected captions	ਚੁਣੇ ਉਪਸਿਰਲੇਖ ਮਿਟਾਓ
 	Delete selected markers	ਚੁਣੇ ਮਾਰਕਰ ਮਿਟਾਓ
 	Delete the dimmed actions after the current state? They cannot be redone.	ਮੌਜੂਦਾ ਹਾਲਤ ਤੋਂ ਅੱਗੇ ਦੀਆਂ ਫਿੱਕੀਆਂ ਕਾਰਵਾਈਆਂ ਮਿਟਾਉਣੀਆਂ ਹਨ? ਉਹ ਮੁੜ ਨਹੀਂ ਕੀਤੀਆਂ ਜਾ ਸਕਣਗੀਆਂ.
-	Delete this preset	ਇਹ ਪ੍ਰੀਸੈੱਟ ਮਿਟਾਓ
 	Deleted preset “{active}”	“{active}” ਪ੍ਰੀਸੈੱਟ ਮਿਟਾਇਆ
 	Deleted {n} file(s), {size}.	{n} ਫ਼ਾਈਲਾਂ, {size} ਮਿਟਾਈਆਂ.
 	Delete…	ਮਿਟਾਓ…
@@ -927,7 +906,6 @@
 	Drag an edge to change the clip's speed so it fills the new duration.	ਕਲਿੱਪ ਦੀ ਗਤੀ ਬਦਲ ਕੇ ਨਵੀਂ ਮਿਆਦ ਭਰਨ ਲਈ ਕਿਨਾਰਾ ਖਿੱਚੋ.
 	Drag an edit point to ripple trim; later clips move to keep the gap closed.	ਰਿਪਲ ਟ੍ਰਿਮ ਲਈ ਸੰਪਾਦਨ ਬਿੰਦੂ ਖਿੱਚੋ; ਅੱਗੇ ਦੀਆਂ ਕਲਿੱਪਾਂ ਵਿੱਥ ਬੰਦ ਰੱਖਣ ਲਈ ਹਿਲਦੀਆਂ ਹਨ.
 	Drag an edit point to roll it: the out of one clip and the in of the next move together.	ਰੋਲ ਕਰਨ ਲਈ ਸੰਪਾਦਨ ਬਿੰਦੂ ਖਿੱਚੋ: ਇੱਕ ਕਲਿੱਪ ਦਾ ਆਊਟ ਅਤੇ ਅਗਲੀ ਦਾ ਇਨ ਬਿੰਦੂ ਇਕੱਠੇ ਹਿਲਦੇ ਹਨ.
-	Drag inward to round the corners	ਕੋਨੇ ਗੋਲ ਕਰਨ ਲਈ ਅੰਦਰ ਵੱਲ ਖਿੱਚੋ
 	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	ਸੰਗੀਤਕ ਬੀਟਾਂ ਨਾਲ ਮੇਲ ਕਰਕੇ ਨਵੀਂ ਮਿਆਦ ਲਈ ਰੀਮਿਕਸ ਕਰਨ ਵਾਸਤੇ ਸੰਗੀਤ ਕਲਿੱਪ ਦਾ ਕਿਨਾਰਾ ਖਿੱਚੋ.
 	Drag to scroll the timeline.	ਟਾਈਮਲਾਈਨ ਸਕ੍ਰੋਲ ਕਰਨ ਲਈ ਖਿੱਚੋ.
 	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	ਖਿੱਚੋ: ਹਿਲਾਓ · Alt-ਕਲਿੱਕ: ਨਰਮ/ਕੋਨਾ · Cmd-ਕਲਿੱਕ: ਮਿਟਾਓ
@@ -1008,7 +986,6 @@
 	Empty tracks	ਖਾਲੀ ਟ੍ਰੈਕ
 	Enable	ਯੋਗ ਕਰੋ
 	Enable HSL Secondary	HSL ਸੈਕੰਡਰੀ ਯੋਗ ਕਰੋ
-	Enable Mercury Transmit	Mercury Transmit ਯੋਗ ਕਰੋ
 	Enable ProRes hardware accelerated encoding, if available	ਜੇ ਉਪਲਬਧ ਹੋਵੇ, ProRes ਹਾਰਡਵੇਅਰ-ਤੇਜ਼ ਐਨਕੋਡਿੰਗ ਯੋਗ ਕਰੋ
 	Enable Remix	ਰੀਮਿਕਸ ਯੋਗ ਕਰੋ
 	Enable clip and XMP metadata linking	ਕਲਿੱਪ ਅਤੇ XMP ਮੈਟਾਡਾਟਾ ਜੋੜਨਾ ਯੋਗ ਕਰੋ
@@ -1032,7 +1009,6 @@
 	Enhance Speech	ਬੋਲੀ ਸੁਧਾਰੋ
 	Enter	Enter
 	Enter a positive duration within the supported speed range.	ਸਹਾਇਤਾਪ੍ਰਾਪਤ ਗਤੀ ਰੇਂਜ ਅੰਦਰ ਸਿਫ਼ਰ ਤੋਂ ਵੱਧ ਮਿਆਦ ਦਿਓ.
-	Enter a valid HH:MM:SS:FF timecode	ਵੈਧ HH:MM:SS:FF ਟਾਈਮਕੋਡ ਦਿਓ
 	Enter a valid HTTP or HTTPS URL without credentials	ਪ੍ਰਮਾਣ-ਜਾਣਕਾਰੀ ਤੋਂ ਬਿਨਾਂ ਵੈਧ HTTP ਜਾਂ HTTPS URL ਦਿਓ
 	Enter six hex digits, for example FF80C0.	ਛੇ ਹੈਕਸ ਅੰਕ ਦਿਓ, ਜਿਵੇਂ FF80C0.
 	Entire Source	ਪੂਰਾ ਸਰੋਤ
@@ -1069,7 +1045,6 @@
 	Export presets	ਨਿਰਯਾਤ ਪ੍ਰੀਸੈੱਟ
 	Export the labels to a preset file…	ਲੇਬਲ ਪ੍ਰੀਸੈੱਟ ਫ਼ਾਈਲ ਵਿੱਚ ਨਿਰਯਾਤ ਕਰੋ…
 	Export: no file chosen (agents: export.presets.export {path, names})	ਨਿਰਯਾਤ: ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ ਚੁਣੀ (ਏਜੰਟ: export.presets.export {path, names})
-	Export: no file chosen (agents: shortcuts.export {path})	ਨਿਰਯਾਤ: ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ ਚੁਣੀ (ਏਜੰਟ: shortcuts.export {path})
 	Exported graphics template to {path}	ਗ੍ਰਾਫਿਕਸ ਟੈਂਪਲੇਟ {path} ਉੱਤੇ ਨਿਰਯਾਤ ਕੀਤਾ
 	Exported {path}	{path} ਨਿਰਯਾਤ ਕੀਤਾ ਗਿਆ
 	Exporting	ਨਿਰਯਾਤ ਹੋ ਰਿਹਾ ਹੈ
@@ -1176,7 +1151,6 @@
 	Flare Color	ਫਲੇਅਰ ਦਾ ਰੰਗ
 	Flash	ਫਲੈਸ਼
 	Flash Cue Marker	Flash ਕਿਊ ਮਾਰਕਰ
-	Flash Cue Point	Flash ਕਿਊ ਬਿੰਦੂ
 	Flatten	ਮਲਟੀ-ਕੈਮਰਾ ਕਲਿੱਪਾਂ ਨੂੰ ਦਿਖਦੇ ਕੋਣ ਦੀਆਂ ਕਲਿੱਪਾਂ ਵਿੱਚ ਬਦਲੋ
 	Flicker	ਝਿਲਮਿਲਾਹਟ
 	Flicker Removal	ਝਿਲਮਿਲਾਹਟ ਹਟਾਓ
@@ -1195,7 +1169,6 @@
 	Font Style	ਫ਼ੌਂਟ ਸ਼ੈਲੀ
 	Font family	ਫ਼ੌਂਟ ਪਰਿਵਾਰ
 	Fonts used in the project:	ਪ੍ਰੋਜੈਕਟ ਵਿੱਚ ਵਰਤੇ ਫ਼ੌਂਟ:
-	For color management parameters, go to the Settings tab in the Lumetri Color panel.	ਰੰਗ ਪ੍ਰਬੰਧਨ ਪੈਰਾਮੀਟਰਾਂ ਲਈ Lumetri Color ਪੈਨਲ ਦੀ ਸੈਟਿੰਗਾਂ ਟੈਬ ਉੱਤੇ ਜਾਓ.
 	Forest	ਜੰਗਲ
 	Format and size	ਫਾਰਮੈਟ ਅਤੇ ਆਕਾਰ
 	Four Scopes (RGB, 8 bit)	ਚਾਰ ਸਕੋਪ (RGB, 8 ਬਿਟ)
@@ -1220,7 +1193,6 @@
 	Frames	ਫਰੇਮ
 	Frames per Still:	ਪ੍ਰਤੀ ਅਚੱਲ ਚਿੱਤਰ ਫਰੇਮ:
 	Framing	ਫਰੇਮਬੰਦੀ
-	Free draw bezier	ਬੇਜ਼ੀਏ ਖੁੱਲ੍ਹਾ ਬਣਾਓ
 	Freeform	ਖੁੱਲ੍ਹੀ ਸ਼ਕਲ
 	Freeform View	ਖੁੱਲ੍ਹਾ ਦ੍ਰਿਸ਼
 	Freeform View Options	ਖੁੱਲ੍ਹੇ ਦ੍ਰਿਸ਼ ਦੀਆਂ ਚੋਣਾਂ
@@ -1288,14 +1260,12 @@
 	Go to Gap	ਵਿੱਥ ਉੱਤੇ ਜਾਓ
 	Go to In	ਇਨ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ
 	Go to In (Shift+I)	ਇਨ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ (Shift+I)
-	Go to In Point	ਇਨ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ
 	Go to Next Caption Segment	ਅਗਲੇ ਉਪਸਿਰਲੇਖ ਖੰਡ ਉੱਤੇ ਜਾਓ
 	Go to Next Edit Point	ਅਗਲੇ ਸੰਪਾਦਨ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ
 	Go to Next Edit Point on Any Track	ਕਿਸੇ ਵੀ ਟ੍ਰੈਕ ਦੇ ਅਗਲੇ ਸੰਪਾਦਨ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ
 	Go to Next Marker	ਅਗਲੇ ਮਾਰਕਰ ਉੱਤੇ ਜਾਓ
 	Go to Out	ਆਊਟ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ
 	Go to Out (Shift+O)	ਆਊਟ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ (Shift+O)
-	Go to Out Point	ਆਊਟ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ
 	Go to Previous Caption Segment	ਪਿਛਲੇ ਉਪਸਿਰਲੇਖ ਖੰਡ ਉੱਤੇ ਜਾਓ
 	Go to Previous Edit Point	ਪਿਛਲੇ ਸੰਪਾਦਨ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ
 	Go to Previous Edit Point on Any Track	ਕਿਸੇ ਵੀ ਟ੍ਰੈਕ ਦੇ ਪਿਛਲੇ ਸੰਪਾਦਨ ਬਿੰਦੂ ਉੱਤੇ ਜਾਓ
@@ -1325,9 +1295,7 @@
 	Graphic Equalizer (10 Bands)	ਗ੍ਰਾਫਿਕ ਇਕੁਅਲਾਈਜ਼ਰ (10 ਬੈਂਡ)
 	Graphic Equalizer (20 Bands)	ਗ੍ਰਾਫਿਕ ਇਕੁਅਲਾਈਜ਼ਰ (20 ਬੈਂਡ)
 	Graphic Equalizer (30 Bands)	ਗ੍ਰਾਫਿਕ ਇਕੁਅਲਾਈਜ਼ਰ (30 ਬੈਂਡ)
-	Graphics and Titles	ਗ੍ਰਾਫਿਕਸ ਅਤੇ ਸਿਰਲੇਖ
 	Graphics problem: switched to software compositing	ਗ੍ਰਾਫਿਕਸ ਸਮੱਸਿਆ: ਸਾਫ਼ਟਵੇਅਰ ਸੰਯੋਜਨ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ
-	Graphics text search arrives with M10.1–M10.2	ਗ੍ਰਾਫਿਕਸ ਪਾਠ ਖੋਜ M10.1–M10.2 ਨਾਲ ਆਵੇਗੀ
 	Graphics…	ਗ੍ਰਾਫਿਕਸ…
 	Green Blurriness	ਹਰਾ ਧੁੰਦਲਾਪਣ
 	Green Curve	ਹਰੀ ਕਰਵ
@@ -1381,8 +1349,6 @@
 	Hardware (AV1 has no software encoder)	ਹਾਰਡਵੇਅਰ (AV1 ਦਾ ਸਾਫ਼ਟਵੇਅਰ ਐਨਕੋਡਰ ਨਹੀਂ ਹੈ)
 	Hardware (H.265 has no software encoder)	ਹਾਰਡਵੇਅਰ (H.265 ਦਾ ਸਾਫ਼ਟਵੇਅਰ ਐਨਕੋਡਰ ਨਹੀਂ ਹੈ)
 	Hardware decoding	ਹਾਰਡਵੇਅਰ ਡੀਕੋਡਿੰਗ
-	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	ਹਾਰਡਵੇਅਰ ਡੀਕੋਡਿੰਗ: ਆਟੋ ਸਿਸਟਮ ਦਾ ਵੀਡੀਓ ਡੀਕੋਡਰ (macOS ਉੱਤੇ VideoToolbox, Windows ਉੱਤੇ Media Foundation, Linux ਉੱਤੇ H.264 ਅਤੇ HEVC ਲਈ VA-API) ਸਮਰਥਿਤ ਸਟ੍ਰੀਮਾਂ ਲਈ ਵਰਤਦਾ ਹੈ, ਅਤੇ ਬਾਕੀ ਸਭ ਲਈ ਜਾਂ ਹਾਰਡਵੇਅਰ ਅਸਫਲ ਹੋਣ ਉੱਤੇ FilmCraft ਦਾ ਆਪਣਾ ਡੀਕੋਡਰ. ਪਹਿਲਾਂ ਹੀ ਖੁੱਲ੍ਹਾ ਮੀਡੀਆ ਮੁੜ ਖੋਲ੍ਹਣ ਤੱਕ ਆਪਣਾ ਡੀਕੋਡਰ ਰੱਖਦਾ ਹੈ.
-	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	ਹਾਰਡਵੇਅਰ ਡੀਕੋਡਿੰਗ: ਆਟੋ ਸਿਸਟਮ ਦਾ ਵੀਡੀਓ ਡੀਕੋਡਰ (macOS ਉੱਤੇ VideoToolbox, Windows ਉੱਤੇ Media Foundation, Linux ਉੱਤੇ H.264 ਅਤੇ HEVC ਲਈ VA-API ਜਾਂ NVDEC) ਸਮਰਥਿਤ ਸਟ੍ਰੀਮਾਂ ਲਈ ਵਰਤਦਾ ਹੈ, ਅਤੇ ਬਾਕੀ ਸਭ ਲਈ ਜਾਂ ਹਾਰਡਵੇਅਰ ਅਸਫਲ ਹੋਣ ਉੱਤੇ FilmCraft ਦਾ ਆਪਣਾ ਡੀਕੋਡਰ. ਪਹਿਲਾਂ ਹੀ ਖੁੱਲ੍ਹਾ ਮੀਡੀਆ ਮੁੜ ਖੋਲ੍ਹਣ ਤੱਕ ਆਪਣਾ ਡੀਕੋਡਰ ਰੱਖਦਾ ਹੈ.
 	Head	ਸ਼ੁਰੂਆਤੀ ਹਿੱਸਾ
 	Head Size	ਸਿਰ ਦਾ ਆਕਾਰ
 	Head and Tail	ਸ਼ੁਰੂ ਅਤੇ ਅੰਤ
@@ -1393,7 +1359,6 @@
 	Hexagon	ਛੇਭੁਜ
 	Hide All Caption Tracks	ਸਾਰੇ ਉਪਸਿਰਲੇਖ ਟ੍ਰੈਕ ਲੁਕਾਓ
 	Hide Back Face	ਪਿਛਲਾ ਪਾਸਾ ਲੁਕਾਓ
-	Hide FilmCraft	FilmCraft ਲੁਕਾਓ
 	High Cutoff	ਉੱਚ ਕੱਟਆਫ਼
 	High Frequency Cut	ਉੱਚ ਫ੍ਰੀਕਵੈਂਸੀ ਕੱਟ
 	High Frequency Damping	ਉੱਚ ਫ੍ਰੀਕਵੈਂਸੀ ਦਮਨ
@@ -1462,7 +1427,6 @@
 	Import from Media Browser	ਮੀਡੀਆ ਬ੍ਰਾਊਜ਼ਰ ਤੋਂ ਆਯਾਤ ਕਰੋ
 	Import numbered stills as image sequences	ਨੰਬਰਵਾਰ ਸਥਿਰ ਚਿੱਤਰਾਂ ਨੂੰ ਚਿੱਤਰ ਸੀਕਵੈਂਸਾਂ ਵਜੋਂ ਆਯਾਤ ਕਰੋ
 	Import: no file chosen (agents: export.presets.import {path})	ਆਯਾਤ: ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ ਚੁਣੀ (ਏਜੰਟ: export.presets.import {path})
-	Import: no file chosen (agents: shortcuts.import {path})	ਆਯਾਤ: ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ ਚੁਣੀ (ਏਜੰਟ: shortcuts.import {path})
 	Imported “{name}”	“{name}” ਆਯਾਤ ਕੀਤਾ
 	Impulse	ਇੰਪਲਸ
 	In	ਇਨ
@@ -1611,7 +1575,6 @@
 	Lift selected text	ਚੁਣਿਆ ਪਾਠ ਲਿਫਟ ਕਰੋ
 	Lifted blacks, softer contrast, muted colour	ਹਲਕੇ ਕੀਤੇ ਕਾਲੇ, ਨਰਮ ਕਾਂਟ੍ਰਾਸਟ, ਮੱਧਮ ਰੰਗ
 	Ligatures	ਲਿਗੇਚਰ
-	Light	Light
 	Light 1	ਰੌਸ਼ਨੀ 1
 	Light 2	ਰੌਸ਼ਨੀ 2
 	Light 3	ਰੌਸ਼ਨੀ 3
@@ -1653,7 +1616,6 @@
 	Linked {n} clip(s)	{n} ਕਲਿੱਪਾਂ ਲਿੰਕ ਕੀਤੀਆਂ
 	Liquid Distortion	ਤਰਲ ਵਿਗਾੜ
 	List View	ਸੂਚੀ ਦ੍ਰਿਸ਼
-	Loaded “{name}”	“{name}” ਲੋਡ ਕੀਤਾ
 	Local Drives	ਸਥਾਨਕ ਡਰਾਈਵ
 	Local Projects	ਸਥਾਨਕ ਪ੍ਰੋਜੈਕਟ
 	Locate…	ਟਿਕਾਣਾ ਲੱਭੋ…
@@ -1701,7 +1663,6 @@
 	Lumetri	Lumetri
 	Lumetri Color	Lumetri Color
 	Lumetri Presets	Lumetri ਪ੍ਰੀਸੈੱਟ
-	Lumetri Scopes	Lumetri ਸਕੋਪ
 	Luminance	ਪ੍ਰਕਾਸ਼ਮਾਨਤਾ
 	Luminance Threshold	ਪ੍ਰਕਾਸ਼ਮਾਨਤਾ ਹੱਦ
 	Luminosity	ਪ੍ਰਕਾਸ਼ਮਾਨਤਾ
@@ -1831,7 +1792,6 @@
 	Merge Captions	ਉਪਸਿਰਲੇਖ ਮਿਲਾਓ
 	Merge Clips	ਕਲਿੱਪਾਂ ਮਿਲਾਓ
 	Merge Clips…	ਕਲਿੱਪਾਂ ਮਿਲਾਓ…
-	Merge selected captions	ਚੁਣੇ ਉਪਸਿਰਲੇਖ ਮਿਲਾਓ
 	Merged clip created	ਮਿਲੀ ਹੋਈ ਕਲਿੱਪ ਬਣਾਈ ਗਈ
 	Metadata & Timecode Burn-in	ਮੈਟਾਡਾਟਾ ਅਤੇ ਟਾਈਮਕੋਡ ਪੱਕੇ ਜੋੜੋ
 	Metadata Display	ਮੈਟਾਡਾਟਾ ਡਿਸਪਲੇ
@@ -1879,7 +1839,6 @@
 	Monospace only	ਕੇਵਲ ਇਕੋ-ਚੌੜਾਈ ਵਾਲੇ ਫ਼ੌਂਟ
 	More colour in the less saturated areas	ਘੱਟ ਰੰਗੀਨ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੱਧ ਰੰਗ
 	More presets…	ਹੋਰ ਪ੍ਰੀਸੈੱਟ…
-	More transport controls	ਹੋਰ ਪਲੇਬੈਕ ਕੰਟਰੋਲ
 	Morph Cut	ਮਾਰਫ਼ ਕੱਟ
 	Mosaic	ਮੋਜ਼ੇਕ
 	Mosaic (Legacy)	ਮੋਜ਼ੇਕ (ਪੁਰਾਣਾ)
@@ -1911,7 +1870,6 @@
 	Multi-Camera Audio Follows Video	ਮਲਟੀ-ਕੈਮਰਾ ਆਡੀਓ ਵੀਡੀਓ ਅਨੁਸਾਰ ਚੱਲਦੀ ਹੈ
 	Multi-Camera Layout	ਮਲਟੀ-ਕੈਮਰਾ ਖਾਕਾ
 	Multi-Camera Record	ਮਲਟੀ-ਕੈਮਰਾ ਰਿਕਾਰਡ
-	Multi-Camera Record On/Off (0)	ਮਲਟੀ-ਕੈਮਰਾ ਰਿਕਾਰਡ ਚਾਲੂ/ਬੰਦ (0)
 	Multi-Camera Record On/Off Toggle	ਮਲਟੀ-ਕੈਮਰਾ ਰਿਕਾਰਡ ਚਾਲੂ/ਬੰਦ ਬਦਲੋ
 	Multi-Camera Record off	ਮਲਟੀ-ਕੈਮਰਾ ਰਿਕਾਰਡ ਬੰਦ
 	Multi-Camera Record on	ਮਲਟੀ-ਕੈਮਰਾ ਰਿਕਾਰਡ ਚਾਲੂ
@@ -1929,7 +1887,6 @@
 	Mute	ਆਵਾਜ਼ ਬੰਦ ਕਰੋ
 	Mute Send	ਸੈਂਡ ਦੀ ਆਵਾਜ਼ ਬੰਦ ਕਰੋ
 	Mute input during timeline recording	ਟਾਈਮਲਾਈਨ ਰਿਕਾਰਡਿੰਗ ਦੌਰਾਨ ਇਨਪੁੱਟ ਦੀ ਆਵਾਜ਼ ਬੰਦ ਕਰੋ
-	My Shortcuts	ਮੇਰੇ ਸ਼ਾਰਟਕੱਟ
 	My Templates	ਮੇਰੇ ਟੈਂਪਲੇਟ
 	Name Color	ਨਾਮ ਦਾ ਰੰਗ
 	Name Overlay	ਨਾਮ ਓਵਰਲੇਅ
@@ -1959,7 +1916,6 @@
 	New Media Browser Panel	ਨਵਾਂ ਮੀਡੀਆ ਬ੍ਰਾਊਜ਼ਰ ਪੈਨਲ
 	New Offline File	ਨਵੀਂ ਆਫਲਾਈਨ ਫ਼ਾਈਲ
 	New Project Panel	ਨਵਾਂ ਪ੍ਰੋਜੈਕਟ ਪੈਨਲ
-	New Project Shortcut	ਨਵਾਂ ਪ੍ਰੋਜੈਕਟ ਸ਼ਾਰਟਕੱਟ
 	New Rectangle	ਨਵੀਂ ਆਇਤ
 	New Search Bin	ਨਵਾਂ ਖੋਜ ਬਿਨ
 	New Sequence	ਨਵਾਂ ਸੀਕਵੈਂਸ
@@ -1989,7 +1945,6 @@
 	No events.	ਕੋਈ ਘਟਨਾਵਾਂ ਨਹੀਂ.
 	No export preset named `{name}`	`{name}` ਨਾਮ ਦਾ ਕੋਈ ਨਿਰਯਾਤ ਪ੍ਰੀਸੈੱਟ ਨਹੀਂ
 	No markers	ਕੋਈ ਮਾਰਕਰ ਨਹੀਂ
-	No markers. Press M to add one.	ਕੋਈ ਮਾਰਕਰ ਨਹੀਂ. ਜੋੜਨ ਲਈ M ਦਬਾਓ.
 	No matching captions.	ਕੋਈ ਮੇਲ ਖਾਂਦੇ ਉਪਸਿਰਲੇਖ ਨਹੀਂ.
 	No matching commands	ਕੋਈ ਮੇਲ ਖਾਂਦੀਆਂ ਕਮਾਂਡਾਂ ਨਹੀਂ
 	No matching markers	ਕੋਈ ਮੇਲ ਖਾਂਦੇ ਮਾਰਕਰ ਨਹੀਂ
@@ -2031,7 +1986,6 @@
 	Notes	ਨੋਟ
 	Notes for this project: to-dos, instructions, frame numbers… Saved with the project.	ਇਸ ਪ੍ਰੋਜੈਕਟ ਲਈ ਨੋਟ: ਕਰਨ ਵਾਲੇ ਕੰਮ, ਹਦਾਇਤਾਂ, ਫਰੇਮ ਨੰਬਰ… ਪ੍ਰੋਜੈਕਟ ਨਾਲ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ.
 	Nothing found with that name.	ਉਸ ਨਾਮ ਨਾਲ ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ.
-	Nothing is assigned to this key	ਇਸ ਕੁੰਜੀ ਲਈ ਕੁਝ ਨਿਰਧਾਰਤ ਨਹੀਂ ਹੈ
 	Nudge Clip Selection Down	ਕਲਿੱਪ ਚੋਣ ਹੇਠਾਂ ਖਿਸਕਾਓ
 	Nudge Clip Selection Left Five Frames	ਕਲਿੱਪ ਚੋਣ ਖੱਬੇ ਪੰਜ ਫਰੇਮ ਖਿਸਕਾਓ
 	Nudge Clip Selection Left One Frame	ਕਲਿੱਪ ਚੋਣ ਖੱਬੇ ਇੱਕ ਫਰੇਮ ਖਿਸਕਾਓ
@@ -2108,8 +2062,6 @@
 	OpenTimelineIO…	OpenTimelineIO…
 	OpenType	OpenType
 	Opened {url}	{url} ਖੋਲ੍ਹਿਆ
-	Opens in your web browser: {url}	ਤੁਹਾਡੇ ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ: {url}
-	Opens this address in your web browser	ਇਹ ਪਤਾ ਤੁਹਾਡੇ ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੋਲ੍ਹਦਾ ਹੈ
 	Opens up the shadows	ਪਰਛਾਵੇਂ ਹਲਕੇ ਕਰਦਾ ਹੈ
 	Optical Flow	ਆਪਟੀਕਲ ਫਲੋ
 	Order	ਕ੍ਰਮ
@@ -2153,7 +2105,6 @@
 	Pan / balance (drag; double-click: centre)	ਪੈਨ / ਸੰਤੁਲਨ (ਖਿੱਚੋ; ਦੋ ਵਾਰ ਕਲਿੱਕ: ਕੇਂਦਰ)
 	Panel	ਪੈਨਲ
 	Panel Wipe	ਪੈਨਲ ਵਾਈਪ
-	Panel shortcuts override application shortcuts while that panel has focus	ਪੈਨਲ ਵਿੱਚ ਫੋਕਸ ਹੋਣ ਵੇਲੇ ਉਸ ਦੇ ਸ਼ਾਰਟਕੱਟ ਐਪਲੀਕੇਸ਼ਨ ਸ਼ਾਰਟਕੱਟਾਂ ਤੋਂ ਪਹਿਲਾਂ ਲਾਗੂ ਹੁੰਦੇ ਹਨ
 	Panner	ਪੈਨਰ
 	Panner - Ambisonics	ਪੈਨਰ - ਐਂਬੀਸੋਨਿਕਸ
 	Parade	ਪਰੇਡ
@@ -2171,7 +2122,6 @@
 	Path: {path}	ਪਾਥ: {path}
 	Pause Media Encoder queue during playback	ਪਲੇਬੈਕ ਦੌਰਾਨ Media Encoder ਕਤਾਰ ਰੋਕੋ
 	Paused Resolution	ਰੁਕੇ ਹੋਏ ਵੇਲੇ ਰੈਜ਼ੋਲੂਸ਼ਨ
-	Peak Amplitude: {peak}	ਪੀਕ ਐਂਪਲੀਟਿਊਡ: {peak}
 	Peak Frequency	ਪੀਕ ਫ੍ਰੀਕਵੈਂਸੀ
 	Peak Gain	ਪੀਕ ਗੇਨ
 	Pedestal	ਪੈਡੈਸਟਲ
@@ -2207,7 +2157,6 @@
 	Plateaus	ਪਠਾਰ
 	Plates	ਪਲੇਟਾਂ
 	Play Around	ਆਲੇ-ਦੁਆਲੇ ਚਲਾਓ
-	Play Around Edit (Space loops, Shift+K once)	ਸੰਪਾਦਨ ਬਿੰਦੂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਚਲਾਓ (Space ਨਾਲ ਦੁਹਰਾਓ, Shift+K ਇੱਕ ਵਾਰ)
 	Play In to Out	ਇਨ ਤੋਂ ਆਊਟ ਤੱਕ ਚਲਾਓ
 	Play In to Out with Preroll/Postroll	ਪ੍ਰੀਰੋਲ/ਪੋਸਟਰੋਲ ਸਮੇਤ ਇਨ ਤੋਂ ਆਊਟ ਤੱਕ ਚਲਾਓ
 	Play Source	ਸਰੋਤ ਚਲਾਓ
@@ -2351,7 +2300,6 @@
 	Random	ਬੇਤਰਤੀਬ
 	Random Seed	ਬੇਤਰਤੀਬ ਸੀਡ
 	Range	ਰੇਂਜ
-	Range marker	ਰੇਂਜ ਮਾਰਕਰ
 	Rate Stretch Tool	ਰੇਟ ਸਟ੍ਰੈਚ ਟੂਲ
 	Ratio	ਅਨੁਪਾਤ
 	Ray	ਕਿਰਨ
@@ -2373,7 +2321,6 @@
 	Recording voice-over…	ਵੌਇਸ-ਓਵਰ ਰਿਕਾਰਡ ਹੋ ਰਿਹਾ ਹੈ…
 	Recover Unsaved Changes	ਅਣਸੰਭਾਲੀਆਂ ਤਬਦੀਲੀਆਂ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰੋ
 	Recover Unsaved Changes…	ਅਣਸੰਭਾਲੀਆਂ ਤਬਦੀਲੀਆਂ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰੋ…
-	Recover unsaved changes from {when}?	{when} ਦੀਆਂ ਅਣਸੰਭਾਲੀਆਂ ਤਬਦੀਲੀਆਂ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰਨੀਆਂ ਹਨ?
 	Recovery copy: {dir}	ਮੁੜ-ਪ੍ਰਾਪਤੀ ਕਾਪੀ: {dir}
 	Rectangle Tool	ਆਇਤ ਟੂਲ
 	Red Blurriness	ਲਾਲ ਧੁੰਦਲਾਪਣ
@@ -2436,8 +2383,6 @@
 	Remove filler words	ਫ਼ਾਲਤੂ ਭਰਨ ਵਾਲੇ ਸ਼ਬਦ ਹਟਾਓ
 	Remove from Favorites	ਮਨਪਸੰਦ ਵਿੱਚੋਂ ਹਟਾਓ
 	Remove from favorites	ਮਨਪਸੰਦਾਂ ਵਿੱਚੋਂ ਹਟਾਓ
-	Remove keyframe	ਕੀਫਰੇਮ ਹਟਾਓ
-	Remove saved color	ਸੰਭਾਲਿਆ ਰੰਗ ਹਟਾਓ
 	Render Audio	ਆਡੀਓ ਰੈਂਡਰ ਕਰੋ
 	Render Edit in Audition files to:	Audition ਵਿੱਚ ਸੰਪਾਦਨ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਇੱਥੇ ਰੈਂਡਰ ਕਰੋ:
 	Render Effects In to Out	ਇਨ ਤੋਂ ਆਊਟ ਤੱਕ ਪ੍ਰਭਾਵ ਰੈਂਡਰ ਕਰੋ
@@ -2471,10 +2416,8 @@
 	Reset to Grid	ਗ੍ਰਿੱਡ ਉੱਤੇ ਮੁੜ ਸੈੱਟ ਕਰੋ
 	Reset to Saved Layout	ਸੰਭਾਲੇ ਖਾਕੇ ਉੱਤੇ ਮੁੜ ਸੈੱਟ ਕਰੋ
 	Reset…	ਮੁੜ ਸੈੱਟ ਕਰੋ…
-	Resize floating panel	ਤੈਰਦੇ ਪੈਨਲ ਦਾ ਆਕਾਰ ਬਦਲੋ
 	Responsive Design - Position	ਅਨੁਕੂਲੀ ਡਿਜ਼ਾਈਨ - ਸਥਿਤੀ
 	Responsive Design - Time	ਅਨੁਕੂਲੀ ਡਿਜ਼ਾਈਨ - ਸਮਾਂ
-	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time	ਅਨੁਕੂਲੀ ਡਿਜ਼ਾਈਨ – ਸਮਾਂ ਗ੍ਰਾਫਿਕ ਦੀਆਂ ਪਰਤਾਂ ਦੇ ਕੀਫਰੇਮਾਂ ਦਾ ਸਮਾਂ ਬਦਲਦਾ ਹੈ; ਅਪਾਰਦਰਸ਼ਤਾ ਅਤੇ ਗਤੀ ਵਰਗੇ ਕਲਿੱਪ ਪ੍ਰਭਾਵ ਮੀਡੀਆ ਸਮਾਂ ਰੱਖਦੇ ਹਨ
 	Restore Arrangement	ਤਰਤੀਬ ਮੁੜ ਬਹਾਲ ਕਰੋ
 	Restore Captions from Source Clip	ਸਰੋਤ ਕਲਿੱਪ ਤੋਂ ਉਪਸਿਰਲੇਖ ਮੁੜ ਬਹਾਲ ਕਰੋ
 	Restore Frame	ਫਰੇਮ ਮੁੜ ਬਹਾਲ ਕਰੋ
@@ -2601,13 +2544,11 @@
 	Scratch disk location for Captured Audio	ਕੈਪਚਰ ਕੀਤੀ ਆਡੀਓ ਲਈ ਅਸਥਾਈ ਕੰਮ ਦੀ ਡਿਸਕ ਦਾ ਟਿਕਾਣਾ
 	Screen	ਸਕ੍ਰੀਨ
 	Search Bin	ਖੋਜ ਬਿਨ
-	Search commands or keys	ਕਮਾਂਡਾਂ ਜਾਂ ਕੁੰਜੀਆਂ ਖੋਜੋ
 	Search effects	ਪ੍ਰਭਾਵ ਖੋਜੋ
 	Search fields	ਖੇਤਰ ਖੋਜੋ
 	Search in:	ਇਸ ਵਿੱਚ ਖੋਜੋ:
 	Search markers	ਮਾਰਕਰ ਖੋਜੋ
 	Search name, notes, author	ਨਾਮ, ਨੋਟ, ਲੇਖਕ ਖੋਜੋ
-	Search presets	ਪ੍ਰੀਸੈੱਟ ਖੋਜੋ
 	Search templates	ਟੈਂਪਲੇਟ ਖੋਜੋ
 	Search:	ਖੋਜੋ:
 	Seconds	ਸਕਿੰਟ
@@ -2636,7 +2577,6 @@
 	Select Previous Graphic	ਪਿਛਲਾ ਗ੍ਰਾਫਿਕ ਚੁਣੋ
 	Select Previous Layer	ਪਿਛਲੀ ਪਰਤ ਚੁਣੋ
 	Select Previous Panel	ਪਿਛਲਾ ਪੈਨਲ ਚੁਣੋ
-	Select a clip to grade	ਰੰਗ-ਸੁਧਾਰ ਲਈ ਕਲਿੱਪ ਚੁਣੋ
 	Select a clip to see its properties	ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵੇਖਣ ਲਈ ਕਲਿੱਪ ਚੁਣੋ
 	Select a clip to view its metadata.	ਮੈਟਾਡਾਟਾ ਵੇਖਣ ਲਈ ਕਲਿੱਪ ਚੁਣੋ.
 	Select a graphic clip, or use the Type tool (T) on the Program monitor	ਗ੍ਰਾਫਿਕ ਕਲਿੱਪ ਚੁਣੋ, ਜਾਂ ਪ੍ਰੋਗਰਾਮ ਮਾਨੀਟਰ ਉੱਤੇ ਪਾਠ ਟੂਲ (T) ਵਰਤੋ
@@ -2646,7 +2586,6 @@
 	Select an item to preview it	ਝਲਕ ਲਈ ਆਈਟਮ ਚੁਣੋ
 	Select audio clips to edit them here	ਇੱਥੇ ਸੋਧਣ ਲਈ ਆਡੀਓ ਕਲਿੱਪਾਂ ਚੁਣੋ
 	Select audio clips, then click a preset to apply it.	ਆਡੀਓ ਕਲਿੱਪਾਂ ਚੁਣੋ, ਫਿਰ ਪ੍ਰੀਸੈੱਟ ਲਾਗੂ ਕਰਨ ਲਈ ਉਸ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ.
-	Select items to clear	ਸਾਫ਼ ਕਰਨ ਵਾਲੀਆਂ ਆਈਟਮਾਂ ਚੁਣੋ
 	Select one clip (or a linked clip) in the Timeline, or one item in the Project panel, to rename	ਨਾਮ ਬਦਲਣ ਲਈ ਟਾਈਮਲਾਈਨ ਵਿੱਚ ਇੱਕ ਕਲਿੱਪ (ਜਾਂ ਲਿੰਕ ਕੀਤੀ ਕਲਿੱਪ), ਜਾਂ ਪ੍ਰੋਜੈਕਟ ਪੈਨਲ ਵਿੱਚ ਇੱਕ ਆਈਟਮ ਚੁਣੋ
 	Select to Next Line	ਅਗਲੀ ਲਾਈਨ ਤੱਕ ਚੁਣੋ
 	Select to Next Word	ਅਗਲੇ ਸ਼ਬਦ ਤੱਕ ਚੁਣੋ
@@ -2860,7 +2799,6 @@
 	Source Timecode	ਸਰੋਤ ਟਾਈਮਕੋਡ
 	Source channels the selected audio clips play:	ਚੁਣੀਆਂ ਆਡੀਓ ਕਲਿੱਪਾਂ ਵੱਲੋਂ ਚਲਾਏ ਸਰੋਤ ਚੈਨਲ:
 	Source code on GitHub	GitHub 'ਤੇ ਸਰੋਤ ਕੋਡ
-	Source · {name}	ਸਰੋਤ · {name}
 	Source:	ਸਰੋਤ:
 	Spacer	ਫ਼ਾਸਲਾ ਦੇਣ ਵਾਲਾ
 	Spanish	ਸਪੇਨੀ
@@ -2882,7 +2820,6 @@
 	Spin Motion	ਘੁੰਮਣ ਦੀ ਚਾਲ
 	Split (Legacy)	ਵੰਡੋ (ਪੁਰਾਣਾ)
 	Split Caption	ਉਪਸਿਰਲੇਖ ਵੰਡੋ
-	Split caption at playhead	ਪਲੇਹੈੱਡ ਉੱਤੇ ਉਪਸਿਰਲੇਖ ਵੰਡੋ
 	Spotlight	ਸਪਾਟਲਾਈਟ
 	Spread	ਫੈਲਾਅ
 	Spring Motion	ਸਪਰਿੰਗ ਚਾਲ
@@ -2978,7 +2915,6 @@
 	SubRip Subtitle (.srt)	SubRip ਉਪਸਿਰਲੇਖ (.srt)
 	Subclip End	ਸਬਕਲਿੱਪ ਅੰਤ
 	Subclip Start	ਸਬਕਲਿੱਪ ਸ਼ੁਰੂ
-	Subclip: {name}	ਸਬਕਲਿੱਪ: {name}
 	Subspace Warp	ਸਬਸਪੇਸ ਵਾਰਪ
 	Subtitle	ਉਪਸਿਰਲੇਖ
 	Subtract	ਘਟਾਓ
@@ -3032,7 +2968,6 @@
 	Template Name:	ਟੈਂਪਲੇਟ ਦਾ ਨਾਮ:
 	Template Properties	ਟੈਂਪਲੇਟ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ
 	Templates	ਨਮੂਨੇ
-	Temporal Interpolation	ਸਮੇਂ ਦੀ ਇੰਟਰਪੋਲੇਸ਼ਨ
 	Text (graphics and captions)	ਪਾਠ (ਗ੍ਰਾਫਿਕਸ ਅਤੇ ਉਪਸਿਰਲੇਖ)
 	Text Animator	ਪਾਠ ਐਨੀਮੇਟਰ
 	Text Box Height	ਪਾਠ ਡੱਬੇ ਦੀ ਉਚਾਈ
@@ -3053,8 +2988,6 @@
 	This build has no speech-to-text; import a transcript with transcript.set.	ਇਸ ਬਿਲਡ ਵਿੱਚ ਬੋਲੀ-ਤੋਂ-ਪਾਠ ਨਹੀਂ; transcript.set ਨਾਲ ਲਿਪੀਬੱਧ ਪਾਠ ਆਯਾਤ ਕਰੋ.
 	This clip does not match the sequence settings.	ਇਹ ਕਲਿੱਪ ਸੀਕਵੈਂਸ ਸੈਟਿੰਗਾਂ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ.
 	Thr	ਹੱਦ
-	Thumbnail Size Next	ਅਗਲਾ ਥੰਬਨੇਲ ਆਕਾਰ
-	Thumbnail Size Previous	ਪਿਛਲਾ ਥੰਬਨੇਲ ਆਕਾਰ
 	Thumbnail View	ਥੰਬਨੇਲ ਦ੍ਰਿਸ਼
 	Thumbnail controls for all pointing devices	ਸਾਰੇ ਪੌਇੰਟਿੰਗ ਜੰਤਰਾਂ ਲਈ ਥੰਬਨੇਲ ਕੰਟਰੋਲ
 	Thumbnails show effects applied	ਥੰਬਨੇਲ ਲਾਗੂ ਕੀਤੇ ਪ੍ਰਭਾਵ ਦਿਖਾਉਂਦੇ ਹਨ
@@ -3124,7 +3057,6 @@
 	Top Center	ਉੱਪਰ ਕੇਂਦਰ
 	Top Left	ਉੱਪਰ ਖੱਬੇ
 	Top Right	ਉੱਪਰ ਸੱਜੇ
-	Total Duration	ਕੁੱਲ ਮਿਆਦ
 	Touch	ਟਚ
 	Track Color	ਟ੍ਰੈਕ ਦਾ ਰੰਗ
 	Track Fx Editor	ਟ੍ਰੈਕ Fx ਸੰਪਾਦਕ
@@ -3185,7 +3117,6 @@
 	Turbulent Sharp	ਟਰਬੂਲੈਂਟ ਤਿੱਖਾ
 	Turbulent Smooth	ਟਰਬੂਲੈਂਟ ਨਰਮ
 	Turbulent Smoother	ਟਰਬੂਲੈਂਟ ਹੋਰ ਨਰਮ
-	Turn on animation and add keyframe	ਐਨੀਮੇਸ਼ਨ ਚਾਲੂ ਕਰਕੇ ਕੀਫਰੇਮ ਜੋੜੋ
 	Tweed	ਟਵੀਡ
 	Twirl	ਭੰਵਰ ਬਣਾਓ
 	Twirl (Legacy)	ਭੰਵਰ ਬਣਾਓ (ਪੁਰਾਣਾ)
@@ -3194,7 +3125,6 @@
 	Twist	ਮਰੋੜ
 	Twist Smoother	ਮਰੋੜ ਹੋਰ ਨਰਮ
 	Type Tool	ਲਿਖਤ ਟੂਲ
-	Type a shortcut… (Esc cancels)	ਸ਼ਾਰਟਕੱਟ ਦਬਾਓ… (Esc ਨਾਲ ਰੱਦ ਹੁੰਦਾ ਹੈ)
 	Type:	ਕਿਸਮ:
 	UI Scale	UI ਸਕੇਲ
 	UI:	UI:
@@ -3335,13 +3265,11 @@
 	Voice-Over Record Settings	ਵੌਇਸ-ਓਵਰ ਰਿਕਾਰਡ ਸੈਟਿੰਗਾਂ
 	Voice-Over Record Settings…	ਵੌਇਸ-ਓਵਰ ਰਿਕਾਰਡ ਸੈਟਿੰਗਾਂ…
 	Voice-over Record	ਵੌਇਸ-ਓਵਰ ਰਿਕਾਰਡ
-	Voice-over record (right-click: Voice-Over Record Settings…)	ਵੌਇਸ-ਓਵਰ ਰਿਕਾਰਡ (ਸੱਜਾ ਕਲਿੱਕ: ਵੌਇਸ-ਓਵਰ ਰਿਕਾਰਡ ਸੈਟਿੰਗਾਂ…)
 	Voice-over recorded: {p}	ਵੌਇਸ-ਓਵਰ ਰਿਕਾਰਡ ਕੀਤਾ: {p}
 	Voice-over recording stopped (nothing recorded)	ਵੌਇਸ-ਓਵਰ ਰਿਕਾਰਡਿੰਗ ਰੋਕੀ (ਕੁਝ ਰਿਕਾਰਡ ਨਹੀਂ ਹੋਇਆ)
 	Voice-over take discarded	ਵੌਇਸ-ਓਵਰ ਟੇਕ ਰੱਦ ਕੀਤਾ
 	Voiceover	ਵੌਇਸ-ਓਵਰ
 	Volume	ਆਵਾਜ਼ ਦੀ ਮਾਤਰਾ
-	Volume (drag; double-click: 0 dB)	ਆਵਾਜ਼ ਦਾ ਪੱਧਰ (ਖਿੱਚੋ; ਦੋ ਵਾਰ ਕਲਿੱਕ: 0 dB)
 	Volumetric Rays	ਆਇਤਨਾਤਮਕ ਕਿਰਨਾਂ
 	WAV, stereo 48 kHz 16-bit PCM	WAV, ਸਟੀਰੀਓ 48 kHz 16-ਬਿਟ PCM
 	WAV, stereo 48 kHz 24-bit PCM	WAV, ਸਟੀਰੀਓ 48 kHz 24-ਬਿਟ PCM
@@ -3461,13 +3389,10 @@
 	{first} Multicam	{first} ਮਲਟੀਕੈਮ
 	{fps} fps · {n} frames queued	{fps} fps · {n} ਫਰੇਮ ਕਤਾਰ ਵਿੱਚ
 	{f} (missing)	{f} (ਗੁੰਮ)
-	{key} can't be used as a shortcut	{key} ਨੂੰ ਸ਼ਾਰਟਕੱਟ ਵਜੋਂ ਨਹੀਂ ਵਰਤਿਆ ਜਾ ਸਕਦਾ
-	{mode} · no clip	{mode} · ਕੋਈ ਕਲਿੱਪ ਨਹੀਂ
 	{mode} · no sequence	{mode} · ਕੋਈ ਸੀਕਵੈਂਸ ਨਹੀਂ
 	{name} (Modified)	{name} (ਸੋਧਿਆ)
 	{name} (Simplified)	{name} (ਸਰਲ ਕੀਤਾ)
 	{name} (copy)	{name} (ਕਾਪੀ)
-	{name} (user)	{name} (ਵਰਤੋਂਕਾਰ)
 	{name} - Edited	{name} - ਸੋਧਿਆ
 	{name} Selection.fcproj	{name} ਚੋਣ.fcproj
 	{n} Color	{n} ਰੰਗ
@@ -3480,22 +3405,15 @@
 	{n} clip(s): {names}	{n} ਕਲਿੱਪਾਂ: {names}
 	{n} editable properties	{n} ਸੋਧਣਯੋਗ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ
 	{n} items	{n} ਆਈਟਮਾਂ
-	{n} s ago	{n} ਸਕਿੰਟ ਪਹਿਲਾਂ
 	{n} sessions have unsaved changes:	{n} ਸੈਸ਼ਨਾਂ ਵਿੱਚ ਅਣਸੰਭਾਲੀਆਂ ਤਬਦੀਲੀਆਂ ਹਨ:
 	{n}. (empty)	{n}. (ਖਾਲੀ)
 	{panel} Panel	{panel} ਪੈਨਲ
-	{panel} — coming in a later milestone	{panel} — ਬਾਅਦਲੇ ਮੀਲ-ਪੱਥਰ ਵਿੱਚ ਆਵੇਗਾ
 	{rate} fps Drop-Frame Timecode	{rate} fps ਡਰਾਪ-ਫਰੇਮ ਟਾਈਮਕੋਡ
 	{rate} fps Non Drop-Frame Timecode	{rate} fps ਨਾਨ ਡਰਾਪ-ਫਰੇਮ ਟਾਈਮਕੋਡ
 	{rate} fps Timecode	{rate} fps ਟਾਈਮਕੋਡ
 	{rate} frames/second	{rate} ਫਰੇਮ/ਸਕਿੰਟ
 	{sel} of {total} items selected	{total} ਆਈਟਮਾਂ ਵਿੱਚੋਂ {sel} ਚੁਣੀਆਂ
-	{tc}  Chapter	{tc}  ਅਧਿਆਇ
 	{total} items	{total} ਆਈਟਮਾਂ
 	● Recording	● ਰਿਕਾਰਡਿੰਗ
-	✓ Enable	✓ ਯੋਗ ਕਰੋ
-	✔ matches	✔ ਮੇਲ ਖਾਂਦਾ ਹੈ
-	✔ same file	✔ ਉਹੀ ਫ਼ਾਈਲ
-	✖ different file	✖ ਵੱਖਰੀ ਫ਼ਾਈਲ
 @id	file.close	ਬੰਦ ਕਰੋ
 	Caption Track	ਉਪਸਿਰਲੇਖ ਟ੍ਰੈਕ

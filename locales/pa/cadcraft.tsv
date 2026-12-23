@@ -155,7 +155,6 @@
 	Center Mark	ਕੇਂਦਰ ਨਿਸ਼ਾਨ
 	Center X	ਕੇਂਦਰ X
 	Center Y	ਕੇਂਦਰ Y
-	Center Z	ਕੇਂਦਰ Z
 	Center the plot	ਪਲਾਟ ਕੇਂਦਰ ਵਿੱਚ ਕਰੋ
 	Center, Diameter	ਕੇਂਦਰ, ਵਿਆਸ
 	Center, Radius	ਕੇਂਦਰ, ਅਰਧ-ਵਿਆਸ
@@ -307,7 +306,6 @@
 	Dimensions	ਮਾਪ
 	Direction	ਦਿਸ਼ਾ
 	Disassociate Dimensions	ਮਾਪਾਂ ਦੇ ਸੰਬੰਧ ਤੋੜੋ
-	Discard	ਰੱਦ ਕਰੋ
 	Display plot styles	ਪਲਾਟ ਸ਼ੈਲੀਆਂ ਦਿਖਾਓ
 	Divide	ਵੰਡੋ
 	Do not plot (click: plot)	ਪਲਾਟ ਨਾ ਕਰੋ (ਕਲਿੱਕ: ਪਲਾਟ ਕਰੋ)
@@ -355,7 +353,6 @@
 	Enable 3D mouse navigation	3D ਮਾਊਸ ਨੈਵੀਗੇਸ਼ਨ ਯੋਗ ਕਰੋ
 	Enable Dynamic Input (F12)	ਗਤੀਸ਼ੀਲ ਇਨਪੁੱਟ (F12) ਯੋਗ ਕਰੋ
 	End Object Isolation	ਵਸਤੂਆਂ ਨੂੰ ਵੱਖਰਾ ਦਿਖਾਉਣਾ ਬੰਦ ਕਰੋ
-	End Width	ਅੰਤਲੀ ਚੌੜਾਈ
 	End X	ਅੰਤ X
 	End Y	ਅੰਤ Y
 	End angle	ਅੰਤਲਾ ਕੋਣ
@@ -368,7 +365,6 @@
 	Enter an option	ਚੋਣ ਦਿਓ
 	Enter angle of xline	xline ਦਾ ਕੋਣ ਦਿਓ
 	Enter angle of xline (0)	xline ਦਾ ਕੋਣ ਦਿਓ (0)
-	Enter angle of xline (0) or	xline ਦਾ ਕੋਣ ਦਿਓ (0) ਜਾਂ
 	Enter area of rectangle in current units	ਮੌਜੂਦਾ ਇਕਾਈਆਂ ਵਿੱਚ ਆਇਤ ਦਾ ਖੇਤਰਫਲ ਦਿਓ
 	Enter attribute prompt	ਵਿਸ਼ੇਸ਼ਤਾ ਦਾ ਪ੍ਰੌਂਪਟ ਦਿਓ
 	Enter attribute tag name	ਵਿਸ਼ੇਸ਼ਤਾ ਦਾ ਟੈਗ ਨਾਮ ਦਿਓ
@@ -381,8 +377,6 @@
 	Enter degree of spline	ਸਪਲਾਈਨ ਦੀ ਘਾਤ ਦਿਓ
 	Enter delta angle	ਡੈਲਟਾ ਕੋਣ ਦਿਓ
 	Enter delta length	ਡੈਲਟਾ ਲੰਬਾਈ ਦਿਓ
-	Enter delta length or	ਡੈਲਟਾ ਲੰਬਾਈ ਦਿਓ ਜਾਂ
-	Enter dimension text	ਮਾਪ ਪਾਠ ਦਿਓ
 	Enter dimension text (<> = measurement)	ਮਾਪ ਪਾਠ ਦਿਓ (<> = ਮਾਪ)
 	Enter dimension value or [name=expression]	ਮਾਪ ਦਾ ਮੁੱਲ ਜਾਂ [name=expression] ਦਿਓ
 	Enter dimension variable name to override	ਓਵਰਰਾਈਡ ਕਰਨ ਲਈ ਮਾਪ ਵੇਰੀਏਬਲ ਦਾ ਨਾਮ ਦਿਓ
@@ -397,14 +391,12 @@
 	Enter next point	ਅਗਲਾ ਬਿੰਦੂ ਦਿਓ
 	Enter number of columns	ਕਾਲਮਾਂ ਦੀ ਗਿਣਤੀ ਦਿਓ
 	Enter number of data rows	ਡਾਟਾ ਕਤਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦਿਓ
-	Enter number of items	ਆਈਟਮਾਂ ਦੀ ਗਿਣਤੀ ਦਿਓ
 	Enter number of items along path	ਮਾਰਗ ਉੱਤੇ ਆਈਟਮਾਂ ਦੀ ਗਿਣਤੀ ਦਿਓ
 	Enter number of sides	ਭੁਜਾਵਾਂ ਦੀ ਗਿਣਤੀ ਦਿਓ
 	Enter number of turns	ਘੁੰਮਣਾਂ ਦੀ ਗਿਣਤੀ ਦਿਓ
 	Enter percentage length	ਲੰਬਾਈ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਦਿਓ
 	Enter rectangle length	ਆਇਤ ਦੀ ਲੰਬਾਈ ਦਿਓ
 	Enter rectangle width	ਆਇਤ ਦੀ ਚੌੜਾਈ ਦਿਓ
-	Enter scale factor	ਸਕੇਲ ਗੁਣਕ ਦਿਓ
 	Enter text	ਪਾਠ ਦਿਓ
 	Enter text (use \\P for new paragraphs)	ਪਾਠ ਦਿਓ (ਨਵੇਂ ਪੈਰਿਆਂ ਲਈ \\P ਵਰਤੋ)
 	Enter the number of segments	ਖੰਡਾਂ ਦੀ ਗਿਣਤੀ ਦਿਓ
@@ -421,7 +413,6 @@
 	Export Table	ਸਾਰਣੀ ਨਿਰਯਾਤ ਕਰੋ
 	Export to PDF...	PDF ਵਿੱਚ ਨਿਰਯਾਤ ਕਰੋ...
 	Export...	ਨਿਰਯਾਤ ਕਰੋ...
-	Express Tools	ਐਕਸਪ੍ਰੈਸ ਟੂਲ
 	Expression	ਵਿਅੰਜਕ
 	Extend	ਵਧਾਓ
 	Extension	ਵਿਸਤਾਰ
@@ -495,7 +486,6 @@
 	Hatch...	ਹੈਚ...
 	Hatches	ਹੈਚ
 	Hectometers	ਹੈਕਟੋਮੀਟਰ
-	Height: {height}	ਉਚਾਈ: {height}
 	Helix	ਹੈਲਿਕਸ
 	Hemispherical	ਅਰਧ-ਗੋਲਾਕਾਰ
 	Hidden	ਲੁਕਾਇਆ ਹੋਇਆ
@@ -534,11 +524,9 @@
 	Insert Row	ਕਤਾਰ ਪਾਓ
 	Insert Table Formula	ਸਾਰਣੀ ਫਾਰਮੂਲਾ ਪਾਓ
 	Insert tab	ਟੈਬ ਪਾਓ
-	Insert this block	ਇਹ ਬਲਾਕ ਪਾਓ
 	Insertion	ਪਾਉਣਾ
 	Insertion X	ਪਾਉਣ ਦਾ X
 	Insertion Y	ਪਾਉਣ ਦਾ Y
-	Insertion Z	ਪਾਉਣ ਦਾ Z
 	Insertion scale	ਪਾਉਣ ਦਾ ਸਕੇਲ
 	Inspect Constraints	ਬੰਧਨਾਂ ਦੀ ਜਾਂਚ ਕਰੋ
 	Inspect Drawing	ਡਰਾਇੰਗ ਦੀ ਜਾਂਚ ਕਰੋ
@@ -563,7 +551,6 @@
 	Join the ArtCraft Discord…	ArtCraft Discord ਨਾਲ ਜੁੜੋ…
 	Join us on Discord	Discord 'ਤੇ ਸਾਡੇ ਨਾਲ ਜੁੜੋ
 	Justification	ਇਕਸਾਰਤਾ
-	Keep an editable copy of this table in the drawing	ਇਸ ਸਾਰਣੀ ਦੀ ਸੋਧਣਯੋਗ ਕਾਪੀ ਡਰਾਇੰਗ ਵਿੱਚ ਰੱਖੋ
 	Keep my aliases	ਮੇਰੇ ਉਪਨਾਮ ਰੱਖੋ
 	Keep the system cursor visible over the drawing area	ਡਰਾਇੰਗ ਖੇਤਰ ਉੱਤੇ ਸਿਸਟਮ ਕਰਸਰ ਦਿਖਦਾ ਰੱਖੋ
 	Keyboard Shortcuts	ਕੀਬੋਰਡ ਸ਼ਾਰਟਕੱਟ
@@ -591,10 +578,7 @@
 	Layouts	ਖਾਕੇ
 	Leader	ਲੀਡਰ ਰੇਖਾ
 	Leaders Only	ਕੇਵਲ ਲੀਡਰ ਰੇਖਾਵਾਂ
-	Left device button: zoom extents. Right device button: calibrate.	ਖੱਬਾ ਜੰਤਰ ਬਟਨ: ਪੂਰੀ ਵਿਆਪਤੀ ਤੱਕ ਜ਼ੂਮ. ਸੱਜਾ ਜੰਤਰ ਬਟਨ: ਕੈਲੀਬਰੇਟ ਕਰੋ.
 	Length	ਲੰਬਾਈ
-	Length X	ਲੰਬਾਈ X
-	Length Y	ਲੰਬਾਈ Y
 	Lengthen	ਲੰਮਾ ਕਰੋ
 	Levels	ਪੱਧਰ
 	Light Years	ਪ੍ਰਕਾਸ਼ ਵਰ੍ਹੇ
@@ -686,13 +670,10 @@
 	Needs Ctrl, Alt or a function key	Ctrl, Alt ਜਾਂ ਫੰਕਸ਼ਨ ਕੁੰਜੀ ਲੋੜੀਂਦੀ ਹੈ
 	New	ਨਵਾਂ
 	New (metric)	ਨਵਾਂ (ਮੀਟ੍ਰਿਕ)
-	New CTB	ਨਵਾਂ CTB
 	New Drawing	ਨਵੀਂ ਡਰਾਇੰਗ
-	New Drawing (⌘N)	ਨਵੀਂ ਡਰਾਇੰਗ (⌘N)
 	New Drawing...	ਨਵੀਂ ਡਰਾਇੰਗ...
 	New Layer	ਨਵੀਂ ਪਰਤ
 	New Layout	ਨਵਾਂ ਖਾਕਾ
-	New STB	ਨਵਾਂ STB
 	New VP Freeze	ਨਵੇਂ ਵਿਊਪੋਰਟ ਵਿੱਚ ਫ੍ਰੀਜ਼
 	New Viewports...	ਨਵੇਂ ਵਿਊਪੋਰਟ...
 	New and the first drawing at startup use these units unless a default template is set (QNEWTEMPLATE).	ਜੇ ਮੂਲ ਟੈਂਪਲੇਟ ਸੈੱਟ ਨਾ ਹੋਵੇ (QNEWTEMPLATE), ਤਾਂ ਨਵੀਂ ਅਤੇ ਸ਼ੁਰੂਆਤ ਦੀ ਪਹਿਲੀ ਡਰਾਇੰਗ ਇਹ ਇਕਾਈਆਂ ਵਰਤਦੀਆਂ ਹਨ.
@@ -703,7 +684,6 @@
 	New style	ਨਵੀਂ ਸ਼ੈਲੀ
 	Next Change	ਅਗਲੀ ਤਬਦੀਲੀ
 	No alias file loaded. REINIT replaces these aliases with a file's.	ਕੋਈ ਉਪਨਾਮ ਫ਼ਾਈਲ ਲੋਡ ਨਹੀਂ. REINIT ਇਹ ਉਪਨਾਮ ਫ਼ਾਈਲ ਵਾਲਿਆਂ ਨਾਲ ਬਦਲਦਾ ਹੈ.
-	No blocks defined in this drawing.	ਇਸ ਡਰਾਇੰਗ ਵਿੱਚ ਕੋਈ ਬਲਾਕ ਪਰਿਭਾਸ਼ਿਤ ਨਹੀਂ.
 	No contributor data was built into this copy.	ਇਸ ਕਾਪੀ ਵਿੱਚ ਕੋਈ ਯੋਗਦਾਨੀ ਡਾਟਾ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਗਿਆ.
 	No external references are attached.	ਕੋਈ ਬਾਹਰੀ ਹਵਾਲੇ ਨਹੀਂ ਜੋੜੇ ਹੋਏ.
 	No model credits were built into this copy.	ਇਸ ਕਾਪੀ ਵਿੱਚ ਮਾਡਲਾਂ ਦਾ ਕੋਈ ਸਿਹਰਾ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਗਿਆ.
@@ -741,7 +721,6 @@
 	Only in this drawing: {n}	ਕੇਵਲ ਇਸ ਡਰਾਇੰਗ ਵਿੱਚ: {n}
 	Only in {name}: {n}	ਕੇਵਲ {name} ਵਿੱਚ: {n}
 	Oops	ਓਹੋ
-	Open (⌘O)	ਖੋਲ੍ਹੋ (⌘O)
 	Open Sample Drawing	ਨਮੂਨਾ ਡਰਾਇੰਗ ਖੋਲ੍ਹੋ
 	Open Xref	Xref ਖੋਲ੍ਹੋ
 	Open a drawing first.	ਪਹਿਲਾਂ ਡਰਾਇੰਗ ਖੋਲ੍ਹੋ.
@@ -868,7 +847,6 @@
 	Rectangular	ਆਇਤਾਕਾਰ
 	Rectangular Array	ਆਇਤਾਕਾਰ ਐਰੇ
 	Rectangular snap	ਆਇਤਾਕਾਰ ਸਨੈਪ
-	Redo (⇧⌘Z)	ਮੁੜ ਕਰੋ (⇧⌘Z)
 	Redraw	ਮੁੜ ਬਣਾਓ
 	Reference Manager	ਹਵਾਲਾ ਮੈਨੇਜਰ
 	Reference Name	ਹਵਾਲੇ ਦਾ ਨਾਮ
@@ -898,7 +876,6 @@
 	Replace Block...	ਬਲਾਕ ਬਦਲੋ...
 	Replace with:	ਇਸ ਨਾਲ ਬਦਲੋ:
 	Replacement text	ਬਦਲਵੀਂ ਲਿਖਤ
-	Requires a point (x,y, @dx,dy or @d<a).	ਬਿੰਦੂ ਲੋੜੀਂਦਾ ਹੈ (x,y, @dx,dy ਜਾਂ @d<a).
 	Reset Palettes	ਪੈਲਟ ਮੁੜ ਸੈੱਟ ਕਰੋ
 	Reset Panel Layout	ਪੈਨਲ ਖਾਕਾ ਮੁੜ ਸੈੱਟ ਕਰੋ
 	Reset keeps the interface language.	ਮੁੜ ਸੈੱਟ ਕਰਨਾ ਇੰਟਰਫੇਸ ਭਾਸ਼ਾ ਕਾਇਮ ਰੱਖਦਾ ਹੈ.
@@ -916,7 +893,6 @@
 	S	S
 	SVG drawings (SVG, SVGZ)	SVG ਡਰਾਇੰਗਾਂ (SVG, SVGZ)
 	Sample output	ਨਮੂਨਾ ਆਉਟਪੁੱਟ
-	Save (⌘S)	ਸੰਭਾਲੋ (⌘S)
 	Save Anyway	ਫਿਰ ਵੀ ਸੰਭਾਲੋ
 	Save As	ਹੋਰ ਨਾਮ ਨਾਲ ਸੰਭਾਲੋ
 	Save As...	ਹੋਰ ਨਾਮ ਨਾਲ ਸੰਭਾਲੋ...
@@ -955,22 +931,16 @@
 	Select a dimension constraint type	ਮਾਪ ਬੰਧਨ ਦੀ ਕਿਸਮ ਚੁਣੋ
 	Select a line object	ਰੇਖਾ ਵਸਤੂ ਚੁਣੋ
 	Select a line object.	ਰੇਖਾ ਵਸਤੂ ਚੁਣੋ.
-	Select a line or an arc.	ਰੇਖਾ ਜਾਂ ਚਾਪ ਚੁਣੋ.
 	Select a line or polyline segment	ਰੇਖਾ ਜਾਂ ਪੌਲੀਲਾਈਨ ਖੰਡ ਚੁਣੋ
-	Select a line, arc or open polyline.	ਰੇਖਾ, ਚਾਪ ਜਾਂ ਖੁੱਲ੍ਹੀ ਪੌਲੀਲਾਈਨ ਚੁਣੋ.
 	Select a line, arc, circle, polyline, ellipse or spline as the path.	ਮਾਰਗ ਵਜੋਂ ਰੇਖਾ, ਚਾਪ, ਚੱਕਰ, ਪੌਲੀਲਾਈਨ, ਅੰਡਾਕਾਰ ਜਾਂ ਸਪਲਾਈਨ ਚੁਣੋ.
 	Select a line, circle, arc or polyline segment.	ਰੇਖਾ, ਚੱਕਰ, ਚਾਪ ਜਾਂ ਪੌਲੀਲਾਈਨ ਖੰਡ ਚੁਣੋ.
 	Select a line.	ਰੇਖਾ ਚੁਣੋ.
 	Select a polyline.	ਪੌਲੀਲਾਈਨ ਚੁਣੋ.
-	Select a text, mtext, attribute definition or dimension.	ਪਾਠ, mtext, ਵਿਸ਼ੇਸ਼ਤਾ ਪਰਿਭਾਸ਼ਾ ਜਾਂ ਮਾਪ ਚੁਣੋ.
 	Select an annotation object	ਐਨੋਟੇਸ਼ਨ ਵਸਤੂ ਚੁਣੋ
-	Select an arc or circle	ਚਾਪ ਜਾਂ ਚੱਕਰ ਚੁਣੋ
 	Select an arc.	ਚਾਪ ਚੁਣੋ.
 	Select an object	ਵਸਤੂ ਚੁਣੋ
 	Select an object to change	ਬਦਲਣ ਲਈ ਵਸਤੂ ਚੁਣੋ
-	Select an object to change or	ਬਦਲਣ ਲਈ ਵਸਤੂ ਚੁਣੋ ਜਾਂ
 	Select an object to measure	ਮਾਪਣ ਲਈ ਵਸਤੂ ਚੁਣੋ
-	Select an object to measure or	ਮਾਪਣ ਲਈ ਵਸਤੂ ਚੁਣੋ ਜਾਂ
 	Select an object.	ਵਸਤੂ ਚੁਣੋ.
 	Select an open curve.	ਖੁੱਲ੍ਹਾ ਵਕਰ ਚੁਣੋ.
 	Select an open line, arc, polyline, ellipse arc or spline.	ਖੁੱਲ੍ਹੀ ਰੇਖਾ, ਚਾਪ, ਪੌਲੀਲਾਈਨ, ਅੰਡਾਕਾਰ ਚਾਪ ਜਾਂ ਸਪਲਾਈਨ ਚੁਣੋ.
@@ -981,14 +951,11 @@
 	Select at least two objects to join.	ਜੋੜਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਦੋ ਵਸਤੂਆਂ ਚੁਣੋ.
 	Select boundaries to remove	ਹਟਾਉਣ ਲਈ ਹੱਦਾਂ ਚੁਣੋ
 	Select circle or arc to add center mark	ਕੇਂਦਰ ਨਿਸ਼ਾਨ ਜੋੜਨ ਲਈ ਚੱਕਰ ਜਾਂ ਚਾਪ ਚੁਣੋ
-	Select closed objects (regions, closed polylines, circles).	ਬੰਦ ਵਸਤੂਆਂ ਚੁਣੋ (ਬੰਦ ਖੇਤਰ, ਬੰਦ ਪੌਲੀਲਾਈਨਾਂ, ਚੱਕਰ).
 	Select first line	ਪਹਿਲੀ ਰੇਖਾ ਚੁਣੋ
 	Select first line or arc	ਪਹਿਲੀ ਰੇਖਾ ਜਾਂ ਚਾਪ ਚੁਣੋ
 	Select first object	ਪਹਿਲੀ ਵਸਤੂ ਚੁਣੋ
-	Select first object or	ਪਹਿਲੀ ਵਸਤੂ ਚੁਣੋ ਜਾਂ
 	Select first point	ਪਹਿਲਾ ਬਿੰਦੂ ਚੁਣੋ
 	Select nested objects to copy	ਕਾਪੀ ਕਰਨ ਲਈ ਨੇਸਟ ਕੀਤੀਆਂ ਵਸਤੂਆਂ ਚੁਣੋ
-	Select nested objects to copy or	ਕਾਪੀ ਕਰਨ ਲਈ ਨੇਸਟ ਕੀਤੀਆਂ ਵਸਤੂਆਂ ਚੁਣੋ ਜਾਂ
 	Select object	ਵਸਤੂ ਚੁਣੋ
 	Select object to dimension	ਮਾਪ ਲਗਾਉਣ ਲਈ ਵਸਤੂ ਚੁਣੋ
 	Select object to divide	ਵੰਡਣ ਲਈ ਵਸਤੂ ਚੁਣੋ
@@ -997,16 +964,13 @@
 	Select object to offset	ਆਫਸੈੱਟ ਕਰਨ ਲਈ ਵਸਤੂ ਚੁਣੋ
 	Select object to trim or shift-select to extend	ਟ੍ਰਿਮ ਕਰਨ ਲਈ ਵਸਤੂ ਚੁਣੋ ਜਾਂ ਵਧਾਉਣ ਲਈ Shift ਨਾਲ ਚੁਣੋ
 	Select objects	ਵਸਤੂਆਂ ਚੁਣੋ
-	Select objects (crossing window first corner)	ਵਸਤੂਆਂ ਚੁਣੋ (ਪਾਰ-ਕਾਟ ਵਿੰਡੋ ਦਾ ਪਹਿਲਾ ਕੋਨਾ)
 	Select objects first, then choose a command	ਪਹਿਲਾਂ ਵਸਤੂਆਂ ਚੁਣੋ, ਫਿਰ ਕਮਾਂਡ ਚੁਣੋ
 	Select objects to array.	ਐਰੇ ਬਣਾਉਣ ਲਈ ਵਸਤੂਆਂ ਚੁਣੋ.
 	Select objects to stretch by crossing-window or crossing-polygon...	ਪਾਰ-ਕਾਟ ਵਿੰਡੋ ਜਾਂ ਪਾਰ-ਕਾਟ ਬਹੁਭੁਜ ਨਾਲ ਖਿੱਚਣ ਲਈ ਵਸਤੂਆਂ ਚੁਣੋ...
 	Select objects:	ਵਸਤੂਆਂ ਚੁਣੋ:
-	Select one polyline (Multiple is available through the JSON form).	ਇੱਕ ਪੌਲੀਲਾਈਨ ਚੁਣੋ (Multiple, JSON ਰੂਪ ਰਾਹੀਂ ਉਪਲਬਧ ਹੈ).
 	Select path curve	ਮਾਰਗ ਵਕਰ ਚੁਣੋ
 	Select point or object	ਬਿੰਦੂ ਜਾਂ ਵਸਤੂ ਚੁਣੋ
 	Select polyline	ਪੌਲੀਲਾਈਨ ਚੁਣੋ
-	Select polyline or	ਪੌਲੀਲਾਈਨ ਚੁਣੋ ਜਾਂ
 	Select second line	ਦੂਜੀ ਰੇਖਾ ਚੁਣੋ
 	Select second line or shift-select to apply corner	ਦੂਜੀ ਰੇਖਾ ਚੁਣੋ ਜਾਂ ਕੋਨਾ ਲਾਗੂ ਕਰਨ ਲਈ Shift ਨਾਲ ਚੁਣੋ
 	Select second object	ਦੂਜੀ ਵਸਤੂ ਚੁਣੋ
@@ -1211,9 +1175,7 @@
 	Spherical	ਗੋਲਾਕਾਰ
 	Spline	ਸਪਲਾਈਨ
 	Spline Edit	ਸਪਲਾਈਨ ਸੋਧੋ
-	Stack (type 1/2 then select)	ਢੇਰ ਬਣਾਓ (1/2 ਲਿਖ ਕੇ ਚੁਣੋ)
 	Start	ਸ਼ੁਰੂ
-	Start Width	ਸ਼ੁਰੂਆਤੀ ਚੌੜਾਈ
 	Start X	ਸ਼ੁਰੂ X
 	Start Y	ਸ਼ੁਰੂ Y
 	Start angle	ਸ਼ੁਰੂਆਤੀ ਕੋਣ
@@ -1226,7 +1188,6 @@
 	Status Bar	ਹਾਲਤ ਪੱਟੀ
 	Stretch	ਖਿੱਚ ਕੇ ਲੰਬਾ ਕਰੋ
 	Stretch Vertex	ਸਿਖਰ ਬਿੰਦੂ ਖਿੱਚੋ
-	Style: Standard	ਸ਼ੈਲੀ: ਮਿਆਰੀ
 	Styles	ਸ਼ੈਲੀਆਂ
 	Subtract	ਘਟਾਓ
 	Surveyor's Units	ਸਰਵੇਖਕ ਦੀਆਂ ਇਕਾਈਆਂ
@@ -1248,7 +1209,6 @@
 	Tan, Tan, Tan	ਸਪਰਸ਼, ਸਪਰਸ਼, ਸਪਰਸ਼
 	Tangent	ਸਪਰਸ਼ ਰੇਖਾ
 	Temporary track point	ਅਸਥਾਈ ਟ੍ਰੈਕ ਬਿੰਦੂ
-	Text Editor	ਪਾਠ ਸੰਪਾਦਕ
 	Text Height	ਪਾਠ ਦੀ ਉਚਾਈ
 	Text Objects Only	ਕੇਵਲ ਪਾਠ ਵਸਤੂਆਂ
 	Text Style...	ਪਾਠ ਸ਼ੈਲੀ...
@@ -1288,17 +1248,14 @@
 	Turn On Layer	ਪਰਤ ਚਾਲੂ ਕਰੋ
 	Turn Quick Properties off (QPMODE)	ਤੇਜ਼ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਬੰਦ ਕਰੋ (QPMODE)
 	Turn on time-sensitive right-click	ਸਮਾਂ-ਸੰਵੇਦਨਸ਼ੀਲ ਸੱਜਾ ਕਲਿੱਕ ਚਾਲੂ ਕਰੋ
-	Turned off, a right-click while a command runs always opens the shortcut menu.	ਬੰਦ ਹੋਣ ਉੱਤੇ ਕਮਾਂਡ ਚੱਲਦੇ ਸਮੇਂ ਸੱਜਾ ਕਲਿੱਕ ਹਮੇਸ਼ਾ ਸ਼ਾਰਟਕੱਟ ਮੀਨੂ ਖੋਲ੍ਹਦਾ ਹੈ.
 	Turned off, a right-click while a command runs does what Right-Click Customization sets for Command mode.	ਬੰਦ ਹੋਣ ਉੱਤੇ ਕਮਾਂਡ ਚੱਲਦੇ ਸਮੇਂ ਸੱਜਾ ਕਲਿੱਕ ਉਹ ਕਰਦਾ ਹੈ ਜੋ ਸੱਜਾ-ਕਲਿੱਕ ਅਨੁਕੂਲਨ ਕਮਾਂਡ ਮੋਡ ਲਈ ਨਿਰਧਾਰਤ ਕਰਦਾ ਹੈ.
 	Type a command	ਕਮਾਂਡ ਲਿਖੋ
 	Type an alias name.	ਉਪਨਾਮ ਲਿਖੋ.
-	Type text; Enter starts a new paragraph	ਪਾਠ ਲਿਖੋ; Enter ਨਵਾਂ ਪੈਰਾ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ
 	UCS Icon	UCS ਆਈਕਨ
 	US Survey Feet	US ਸਰਵੇਖਣ ਫੁੱਟ
 	US Survey Inch	US ਸਰਵੇਖਣ ਇੰਚ
 	US Survey Mile	US ਸਰਵੇਖਣ ਮੀਲ
 	US Survey Yard	US ਸਰਵੇਖਣ ਗਜ਼
-	Undo (⌘Z)	ਵਾਪਸ ਕਰੋ (⌘Z)
 	Uniform	ਇਕਸਾਰ
 	Union	ਜੋੜੋ
 	Unisolate Layer	ਪਰਤਾਂ ਨੂੰ ਮੁੜ ਇਕੱਠੇ ਦਿਖਾਓ
@@ -1349,7 +1306,6 @@
 	Volume	ਆਇਤਨ
 	W	W
 	WCS	WCS
-	WCS ⌄	WCS ⌄
 	Weight	ਭਾਰ
 	When a command is active	ਕਮਾਂਡ ਸਰਗਰਮ ਹੋਣ ਵੇਲੇ
 	When no command is active	ਕੋਈ ਕਮਾਂਡ ਸਰਗਰਮ ਨਾ ਹੋਣ ਵੇਲੇ

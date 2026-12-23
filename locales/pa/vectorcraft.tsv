@@ -16,70 +16,67 @@
 	  — missing	  — ਗੁੰਮ
 	  — substituted by {style}	  — {style} ਨਾਲ ਬਦਲਿਆ
 	  — {n} characters from another font	  — ਹੋਰ ਫ਼ੌਂਟ ਤੋਂ {n} ਅੱਖਰ
-	 a pin to warp  |  	 ਪਿੰਨ 'ਤੇ ਵਾਰਪ ਕਰਨ ਲਈ  |
-	 a point to edit it  |  	 ਬਿੰਦੂ 'ਤੇ ਇਸ ਨੂੰ ਸੋਧਣ ਲਈ  |
-	 a stroke to add a width point  |  	 ਸਟ੍ਰੋਕ 'ਤੇ ਚੌੜਾਈ ਬਿੰਦੂ ਜੋੜਨ ਲਈ  |
+	 a pin to warp  |  	 ਪਿੰਨ 'ਤੇ ਵਾਰਪ ਕਰਨ ਲਈ  |  
+	 a point to edit it  |  	 ਬਿੰਦੂ 'ਤੇ ਇਸ ਨੂੰ ਸੋਧਣ ਲਈ  |  
+	 a stroke to add a width point  |  	 ਸਟ੍ਰੋਕ 'ਤੇ ਚੌੜਾਈ ਬਿੰਦੂ ਜੋੜਨ ਲਈ  |  
 	 across a selected object to set the gradient direction	 ਚੁਣੀ ਵਸਤੂ ਦੇ ਆਰ-ਪਾਰ ਗ੍ਰੇਡੀਐਂਟ ਦੀ ਦਿਸ਼ਾ ਸੈੱਟ ਕਰਨ ਲਈ
-	 across paths to push them along  |  	 ਪਾਥਾਂ ਦੇ ਆਰ-ਪਾਰ ਉਨ੍ਹਾਂ ਨੂੰ ਅੱਗੇ ਧੱਕਣ ਲਈ  |
-	 an anchor or path segment to select it  |  	 ਐਂਕਰ ਜਾਂ ਪਾਥ ਖੰਡ 'ਤੇ ਉਸ ਨੂੰ ਚੁਣਨ ਲਈ  |
-	 an object to copy its attributes  |  	 ਵਸਤੂ 'ਤੇ ਉਸ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਕਾਪੀ ਕਰਨ ਲਈ  |
-	 an object, then another to blend them  |  	 ਇੱਕ ਵਸਤੂ 'ਤੇ, ਫਿਰ ਦੂਜੀ 'ਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਲਈ  |
+	 across paths to push them along  |  	 ਪਾਥਾਂ ਦੇ ਆਰ-ਪਾਰ ਉਨ੍ਹਾਂ ਨੂੰ ਅੱਗੇ ਧੱਕਣ ਲਈ  |  
+	 an anchor or path segment to select it  |  	 ਐਂਕਰ ਜਾਂ ਪਾਥ ਖੰਡ 'ਤੇ ਉਸ ਨੂੰ ਚੁਣਨ ਲਈ  |  
+	 an object to copy its attributes  |  	 ਵਸਤੂ 'ਤੇ ਉਸ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਕਾਪੀ ਕਰਨ ਲਈ  |  
+	 an object, then another to blend them  |  	 ਇੱਕ ਵਸਤੂ 'ਤੇ, ਫਿਰ ਦੂਜੀ 'ਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਲਈ  |  
 	 cancels  |  Double-click the tool for options	 ਰੱਦ ਕਰਦਾ ਹੈ  |  ਵਿਕਲਪਾਂ ਲਈ ਟੂਲ 'ਤੇ ਦੋ ਵਾਰ ਕਲਿੱਕ ਕਰੋ
 	 for exact size	 ਸਹੀ ਆਕਾਰ ਲਈ
 	 for exact values	 ਸਹੀ ਮੁੱਲਾਂ ਲਈ
-	 from center  |  	 ਕੇਂਦਰ ਤੋਂ  |
+	 from center  |  	 ਕੇਂਦਰ ਤੋਂ  |  
 	 keeps its proportions)	 ਇਸ ਦੇ ਅਨੁਪਾਤ ਬਰਕਰਾਰ ਰੱਖਦਾ ਹੈ)
-	 near a selected pin to rotate  |  	 ਚੁਣੀ ਪਿੰਨ ਨੇੜੇ ਘੁਮਾਉਣ ਲਈ  |
-	 on the canvas to create one	 ਕੈਨਵਸ 'ਤੇ ਇੱਕ ਬਣਾਉਣ ਲਈ
+	 near a selected pin to rotate  |  	 ਚੁਣੀ ਪਿੰਨ ਨੇੜੇ ਘੁਮਾਉਣ ਲਈ  |  
 	 on the canvas to create one (	 ਕੈਨਵਸ 'ਤੇ ਇੱਕ ਬਣਾਉਣ ਲਈ (
-	 out from a highlighted edge to place its dimension  |  	 ਉਭਾਰੇ ਕਿਨਾਰੇ ਤੋਂ ਬਾਹਰ ਇਸ ਦਾ ਮਾਪ ਰੱਖਣ ਲਈ  |
-	 over paths to roughen their outlines  |  	 ਪਾਥਾਂ ਉੱਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਰੂਪਰੇਖਾਵਾਂ ਖੁਰਦਰੀਆਂ ਕਰਨ ਲਈ  |
-	 over paths, and hold still to keep going  |  	 ਪਾਥਾਂ ਉੱਤੇ, ਅਤੇ ਜਾਰੀ ਰੱਖਣ ਲਈ ਟਿਕਾਈ ਰੱਖੋ  |
-	 right or left to zoom in or out  |  	 ਸੱਜੇ ਜਾਂ ਖੱਬੇ ਵੱਡਾ ਜਾਂ ਛੋਟਾ ਕਰਨ ਲਈ  |
+	 out from a highlighted edge to place its dimension  |  	 ਉਭਾਰੇ ਕਿਨਾਰੇ ਤੋਂ ਬਾਹਰ ਇਸ ਦਾ ਮਾਪ ਰੱਖਣ ਲਈ  |  
+	 over paths to roughen their outlines  |  	 ਪਾਥਾਂ ਉੱਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਰੂਪਰੇਖਾਵਾਂ ਖੁਰਦਰੀਆਂ ਕਰਨ ਲਈ  |  
+	 over paths, and hold still to keep going  |  	 ਪਾਥਾਂ ਉੱਤੇ, ਅਤੇ ਜਾਰੀ ਰੱਖਣ ਲਈ ਟਿਕਾਈ ਰੱਖੋ  |  
+	 right or left to zoom in or out  |  	 ਸੱਜੇ ਜਾਂ ਖੱਬੇ ਵੱਡਾ ਜਾਂ ਛੋਟਾ ਕਰਨ ਲਈ  |  
 	 selects several, or draws one inside an artboard)	 ਕਈ ਚੁਣਦਾ ਹੈ ਜਾਂ ਆਰਟਬੋਰਡ ਅੰਦਰ ਇੱਕ ਬਣਾਉਂਦਾ ਹੈ)
-	 the art to add a pin  |  	 ਕਲਾਕ੍ਰਿਤੀ 'ਤੇ ਪਿੰਨ ਜੋੜਨ ਲਈ  |
+	 the art to add a pin  |  	 ਕਲਾਕ੍ਰਿਤੀ 'ਤੇ ਪਿੰਨ ਜੋੜਨ ਲਈ  |  
 	 the object to duplicate	 ਵਸਤੂ ਦੀ ਨਕਲ ਬਣਾਉਣ ਲਈ
-	 the object to select  |  	 ਵਸਤੂ 'ਤੇ ਚੁਣਨ ਲਈ  |
+	 the object to select  |  	 ਵਸਤੂ 'ਤੇ ਚੁਣਨ ਲਈ  |  
 	 to add	 ਜੋੜਨ ਲਈ
-	 to add a corner point  |  	 ਕੋਨੇ ਦਾ ਬਿੰਦੂ ਜੋੜਨ ਲਈ  |
-	 to add a smooth point  |  	 ਨਰਮ ਬਿੰਦੂ ਜੋੜਨ ਲਈ  |
-	 to add smooth points  |  	 ਨਰਮ ਬਿੰਦੂ ਜੋੜਨ ਲਈ  |
-	 to apply the selection's to it  |  	 ਚੋਣ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਇਸ 'ਤੇ ਲਾਗੂ ਕਰਨ ਲਈ  |
-	 to blend from it  |  	 ਇਸ ਤੋਂ ਮਿਲਾਉਣ ਲਈ  |
-	 to change one side  |  	 ਇੱਕ ਪਾਸਾ ਬਦਲਣ ਲਈ  |
-	 to close  |  	 ਬੰਦ ਕਰਨ ਲਈ  |
-	 to constrain proportions  |  	 ਅਨੁਪਾਤ ਬਰਕਰਾਰ ਰੱਖਣ ਲਈ  |
-	 to copy  |  	 ਕਾਪੀ ਕਰਨ ਲਈ  |
-	 to create area type  |  	 ਖੇਤਰੀ ਲਿਖਤ ਬਣਾਉਣ ਲਈ  |
-	 to create point type  |  	 ਬਿੰਦੂ ਲਿਖਤ ਬਣਾਉਣ ਲਈ  |
-	 to draw  |  	 ਬਣਾਉਣ ਲਈ  |
+	 to add a corner point  |  	 ਕੋਨੇ ਦਾ ਬਿੰਦੂ ਜੋੜਨ ਲਈ  |  
+	 to add a smooth point  |  	 ਨਰਮ ਬਿੰਦੂ ਜੋੜਨ ਲਈ  |  
+	 to add smooth points  |  	 ਨਰਮ ਬਿੰਦੂ ਜੋੜਨ ਲਈ  |  
+	 to apply the selection's to it  |  	 ਚੋਣ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਇਸ 'ਤੇ ਲਾਗੂ ਕਰਨ ਲਈ  |  
+	 to blend from it  |  	 ਇਸ ਤੋਂ ਮਿਲਾਉਣ ਲਈ  |  
+	 to close  |  	 ਬੰਦ ਕਰਨ ਲਈ  |  
+	 to constrain proportions  |  	 ਅਨੁਪਾਤ ਬਰਕਰਾਰ ਰੱਖਣ ਲਈ  |  
+	 to copy  |  	 ਕਾਪੀ ਕਰਨ ਲਈ  |  
+	 to create area type  |  	 ਖੇਤਰੀ ਲਿਖਤ ਬਣਾਉਣ ਲਈ  |  
+	 to create point type  |  	 ਬਿੰਦੂ ਲਿਖਤ ਬਣਾਉਣ ਲਈ  |  
+	 to draw  |  	 ਬਣਾਉਣ ਲਈ  |  
 	 to exit editing	 ਸੋਧ ਤੋਂ ਬਾਹਰ ਜਾਣ ਲਈ
 	 to finish	 ਪੂਰਾ ਕਰਨ ਲਈ
 	 to keep zooming	 ਜ਼ੂਮ ਜਾਰੀ ਰੱਖਣ ਲਈ
-	 to move  |  	 ਹਿਲਾਉਣ ਲਈ  |
-	 to move in perspective  |  	 ਪਰਸਪੈਕਟਿਵ ਵਿੱਚ ਹਿਲਾਉਣ ਲਈ  |
+	 to move  |  	 ਹਿਲਾਉਣ ਲਈ  |  
+	 to move in perspective  |  	 ਪਰਸਪੈਕਟਿਵ ਵਿੱਚ ਹਿਲਾਉਣ ਲਈ  |  
 	 to pan the view	 ਦ੍ਰਿਸ਼ ਖਿਸਕਾਉਣ ਲਈ
 	 to remove pins	 ਪਿੰਨ ਹਟਾਉਣ ਲਈ
 	 to remove points	 ਬਿੰਦੂ ਹਟਾਉਣ ਲਈ
 	 to sample a color	 ਰੰਗ ਦਾ ਨਮੂਨਾ ਲੈਣ ਲਈ
 	 to scale in perspective	 ਪਰਸਪੈਕਟਿਵ ਵਿੱਚ ਪੈਮਾਨਾ ਬਦਲਣ ਲਈ
 	 to search every command	 ਹਰ ਕਮਾਂਡ ਖੋਜਣ ਲਈ
-	 to select an artboard  |  	 ਆਰਟਬੋਰਡ ਚੁਣਨ ਲਈ  |
-	 to select more pins  |  	 ਹੋਰ ਪਿੰਨ ਚੁਣਨ ਲਈ  |
-	 to select more points  |  	 ਹੋਰ ਬਿੰਦੂ ਚੁਣਨ ਲਈ  |
-	 to select multiple objects  |  	 ਕਈ ਵਸਤੂਆਂ ਚੁਣਨ ਲਈ  |
+	 to select an artboard  |  	 ਆਰਟਬੋਰਡ ਚੁਣਨ ਲਈ  |  
+	 to select more pins  |  	 ਹੋਰ ਪਿੰਨ ਚੁਣਨ ਲਈ  |  
+	 to select more points  |  	 ਹੋਰ ਬਿੰਦੂ ਚੁਣਨ ਲਈ  |  
+	 to select multiple objects  |  	 ਕਈ ਵਸਤੂਆਂ ਚੁਣਨ ਲਈ  |  
 	 to set spacing and orientation	 ਫ਼ਾਸਲਾ ਅਤੇ ਦਿਸ਼ਾ ਸੈੱਟ ਕਰਨ ਲਈ
-	 to set the reference point  |  	 ਹਵਾਲਾ ਬਿੰਦੂ ਸੈੱਟ ਕਰਨ ਲਈ  |
+	 to set the reference point  |  	 ਹਵਾਲਾ ਬਿੰਦੂ ਸੈੱਟ ਕਰਨ ਲਈ  |  
 	 to size the brush (	 ਬਰਸ਼ ਦਾ ਆਕਾਰ ਬਦਲਣ ਲਈ (
-	 to toggle corner  |  	 ਕੋਨੇ ਦੀ ਕਿਸਮ ਬਦਲਣ ਲਈ  |
-	 to transform  |  	 ਰੂਪਾਂਤਰ ਕਰਨ ਲਈ  |
-	 to zoom in  |  	 ਵੱਡਾ ਕਰਨ ਲਈ  |
+	 to toggle corner  |  	 ਕੋਨੇ ਦੀ ਕਿਸਮ ਬਦਲਣ ਲਈ  |  
+	 to transform  |  	 ਰੂਪਾਂਤਰ ਕਰਨ ਲਈ  |  
+	 to zoom in  |  	 ਵੱਡਾ ਕਰਨ ਲਈ  |  
 	 to zoom into an area	 ਖੇਤਰ ਵਿੱਚ ਜ਼ੂਮ ਕਰਨ ਲਈ
-	 to zoom out  |  	 ਛੋਟਾ ਕਰਨ ਲਈ  |
-	 while dragging to move perpendicular to the plane  |  	 ਖਿੱਚਦੇ ਸਮੇਂ ਸਮਤਲ ਤੋਂ ਲੰਬਵਤ ਹਿਲਾਉਣ ਲਈ  |
+	 to zoom out  |  	 ਛੋਟਾ ਕਰਨ ਲਈ  |  
+	 while dragging to move perpendicular to the plane  |  	 ਖਿੱਚਦੇ ਸਮੇਂ ਸਮਤਲ ਤੋਂ ਲੰਬਵਤ ਹਿਲਾਉਣ ਲਈ  |  
 	"In" Control Points	ਅੰਦਰਲੇ ਕੰਟਰੋਲ ਬਿੰਦੂ
 	"Out" Control Points	ਬਾਹਰਲੇ ਕੰਟਰੋਲ ਬਿੰਦੂ
-	(closest)	(ਸਭ ਤੋਂ ਨੇੜਲਾ)
 	+ Add Scale	+ ਪੈਮਾਨਾ ਜੋੜੋ
 	0.2 (quality) to 100 (speed)	0.2 (ਗੁਣਵੱਤਾ) ਤੋਂ 100 (ਗਤੀ)
 	1 Color Job	1 ਰੰਗ ਦਾ ਕੰਮ
@@ -124,13 +121,11 @@
 	90° & 45° Angles	90° ਅਤੇ 45° ਕੋਣ
 	90° Angles	90° ਕੋਣ
 	:	:
-	< 1 sec	< 1 ਸਕਿੰਟ
 	<Opacity Mask>	<ਅਪਾਰਦਰਸ਼ਤਾ ਮਾਸਕ>
 	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binary_added} / −{binary_deleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} ਲਾਈਨਾਂ (Δ {delta}), +{binary_added} / −{binary_deleted} ਬਾਈਨਰੀ ਸਰੋਤ, {first} – {last}
 	A File per Object	ਹਰ ਵਸਤੂ ਲਈ ਫ਼ਾਈਲ
 	A File…	ਇੱਕ ਫ਼ਾਈਲ…
 	A file dialog is open: choose there first	ਫ਼ਾਈਲ ਡਾਇਲਾਗ ਖੁੱਲ੍ਹਾ ਹੈ: ਪਹਿਲਾਂ ਉੱਥੇ ਚੁਣੋ
-	A later row takes this shortcut	ਬਾਅਦਲੀ ਕਤਾਰ ਇਹ ਸ਼ਾਰਟਕੱਟ ਲੈ ਲੈਂਦੀ ਹੈ
 	A legacy .ai file holds one artboard: each artboard you check is saved as a separate file.	ਪੁਰਾਣੀ .ai ਫ਼ਾਈਲ ਵਿੱਚ ਇੱਕ ਆਰਟਬੋਰਡ ਹੁੰਦਾ ਹੈ: ਤੁਹਾਡਾ ਚੁਣਿਆ ਹਰ ਆਰਟਬੋਰਡ ਵੱਖਰੀ ਫ਼ਾਈਲ ਵਜੋਂ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ.
 	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	ਘੱਟ ਮੁੱਲ ਸਟ੍ਰੋਕ ਦਾ ਨੇੜਿਓਂ ਪਿੱਛਾ ਕਰਦਾ ਹੈ; ਵੱਧ ਮੁੱਲ ਘੱਟ ਬਿੰਦੂ ਅਤੇ ਨਰਮ ਵਕਰ ਦਿੰਦਾ ਹੈ.
 	A new preset starting from the selected one	ਚੁਣੇ ਪ੍ਰੀਸੈੱਟ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਨਵਾਂ ਪ੍ਰੀਸੈੱਟ
@@ -184,16 +179,13 @@
 	Add Swatches	ਸਵਾਚ ਜੋੜੋ
 	Add Used Colors	ਵਰਤੇ ਰੰਗ ਜੋੜੋ
 	Add as Effect	ਪ੍ਰਭਾਵ ਵਜੋਂ ਜੋੜੋ
-	Add filters from the list above	ਉੱਪਰਲੀ ਸੂਚੀ ਵਿੱਚੋਂ ਫਿਲਟਰ ਜੋੜੋ
 	Add space to fit	ਫਿੱਟ ਕਰਨ ਲਈ ਥਾਂ ਜੋੜੋ
 	Add to Graphic Styles	ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀਆਂ ਵਿੱਚ ਜੋੜੋ
 	Add to Library	ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਜੋੜੋ
 	Add to Profiles	ਪ੍ਰੋਫਾਈਲਾਂ ਵਿੱਚ ਜੋੜੋ
 	Add to Profiles…	ਪ੍ਰੋਫਾਈਲਾਂ ਵਿੱਚ ਜੋੜੋ…
 	Add to Selection	ਚੋਣ ਵਿੱਚ ਜੋੜੋ
-	Add to Stack	ਸਟੈਕ ਵਿੱਚ ਜੋੜੋ
 	Add to Swatches	ਰੰਗ ਨਮੂਨਿਆਂ ਵਿੱਚ ਜੋੜੋ
-	Add to the Current Shortcuts	ਮੌਜੂਦਾ ਸ਼ਾਰਟਕੱਟਾਂ ਵਿੱਚ ਜੋੜੋ
 	Additional Fonts Folder	ਵਾਧੂ ਫ਼ੌਂਟ ਫੋਲਡਰ
 	Additional Plug-ins Folder	ਵਾਧੂ ਪਲੱਗਇਨ ਫੋਲਡਰ
 	Adjust Adjoining Width Points	ਨਾਲ ਲੱਗਦੇ ਚੌੜਾਈ ਬਿੰਦੂ ਠੀਕ ਕਰੋ
@@ -208,10 +200,6 @@
 	Align Center	ਵਿਚਕਾਰ ਇਕਸਾਰ ਕਰੋ
 	Align Objects:	ਵਸਤੂਆਂ ਇਕਸਾਰ ਕਰੋ:
 	Align On:	ਇਸ 'ਤੇ ਇਕਸਾਰ ਕਰੋ:
-	Align Stroke to Center	ਸਟ੍ਰੋਕ ਕੇਂਦਰ ਨਾਲ ਇਕਸਾਰ ਕਰੋ
-	Align Stroke to Inside	ਸਟ੍ਰੋਕ ਅੰਦਰ ਇਕਸਾਰ ਕਰੋ
-	Align Stroke to Outside	ਸਟ੍ਰੋਕ ਬਾਹਰ ਇਕਸਾਰ ਕਰੋ
-	Align Stroke:	ਸਟ੍ਰੋਕ ਇਕਸਾਰ ਕਰੋ:
 	Align To:	ਇਸ ਨਾਲ ਇਕਸਾਰ ਕਰੋ:
 	Align Top	ਉੱਪਰ ਇਕਸਾਰ ਕਰੋ
 	Align to Artboard	ਆਰਟਬੋਰਡ ਨਾਲ ਇਕਸਾਰ ਕਰੋ
@@ -233,12 +221,10 @@
 	All Slices	ਸਾਰੇ ਸਲਾਈਸ
 	All Text Objects	ਸਭ ਲਿਖਤ ਵਸਤੂਆਂ
 	All Tools	ਸਭ ਟੂਲ
-	All colours are within the CMYK gamut	ਸਭ ਰੰਗ CMYK ਰੰਗ ਸੀਮਾ ਅੰਦਰ ਹਨ
 	All in One Folder	ਸਭ ਇੱਕ ਫੋਲਡਰ ਵਿੱਚ
 	All on Active Artboard	ਸਰਗਰਮ ਆਰਟਬੋਰਡ 'ਤੇ ਸਭ
 	All on Same Layers	ਇੱਕੋ ਪਰਤਾਂ 'ਤੇ ਸਭ
 	All printer's marks	ਪ੍ਰਿੰਟਰ ਦੇ ਸਾਰੇ ਨਿਸ਼ਾਨ
-	All shortcuts reset to defaults.	ਸਭ ਸ਼ਾਰਟਕੱਟਾਂ ਦੇ ਮੂਲ ਮੁੱਲ ਮੁੜ ਲਾਏ ਗਏ.
 	All the art	ਸਾਰੀ ਕਲਾਕ੍ਰਿਤੀ
 	Alpha	ਅਲਫ਼ਾ
 	Alt	Alt
@@ -247,7 +233,6 @@
 	Alt+Drag	Alt+ਖਿੱਚੋ
 	Alt:	ਵਿਕਲਪੀ:
 	Alter Paths for Appearance	ਦਿੱਖ ਲਈ ਪਾਥ ਬਦਲੋ
-	Alternates for Current Selection	ਮੌਜੂਦਾ ਚੋਣ ਦੇ ਵਿਕਲਪੀ ਅੱਖਰ-ਰੂਪ
 	Amber	ਅੰਬਰ
 	Ambient Light	ਆਲੇ-ਦੁਆਲੇ ਦੀ ਰੌਸ਼ਨੀ
 	Amount	ਮਾਤਰਾ
@@ -280,7 +265,6 @@
 	Appearance Panel	ਦਿੱਖ ਪੈਨਲ
 	Appearance of Black	ਕਾਲੇ ਰੰਗ ਦੀ ਦਿੱਖ
 	Appearance panel	ਦਿੱਖ ਪੈਨਲ
-	Applied Filters	ਲਾਗੂ ਫਿਲਟਰ
 	Applies the next time VectorCraft starts.	ਅਗਲੀ ਵਾਰ VectorCraft ਸ਼ੁਰੂ ਹੋਣ 'ਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ.
 	Applies when the linked file is relinked or updated.	ਲਿੰਕ ਕੀਤੀ ਫ਼ਾਈਲ ਮੁੜ ਲਿੰਕ ਜਾਂ ਅੱਪਡੇਟ ਹੋਣ 'ਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ.
 	Apply Brush	ਬਰਸ਼ ਲਾਗੂ ਕਰੋ
@@ -328,7 +312,6 @@
 	Art Brush	ਕਲਾ ਬਰਸ਼
 	Art Brush Options	ਕਲਾ ਬਰਸ਼ ਦੇ ਵਿਕਲਪ
 	Art Optimized	ਕਲਾਕ੍ਰਿਤੀ ਲਈ ਅਨੁਕੂਲਿਤ
-	Art and Bright Colors	ਕਲਾ ਅਤੇ ਚਮਕੀਲੇ ਰੰਗ
 	Art using a deleted global swatch keeps its colour.	ਮਿਟਾਇਆ ਸਾਂਝਾ ਸਵਾਚ ਵਰਤਣ ਵਾਲੀ ਕਲਾਕ੍ਰਿਤੀ ਆਪਣਾ ਰੰਗ ਰੱਖਦੀ ਹੈ.
 	ArtCraft Website	ArtCraft ਵੈੱਬਸਾਈਟ
 	Artboard	ਆਰਟਬੋਰਡ
@@ -394,7 +377,6 @@
 	Background Color:	ਪਿੱਛੋਕੜ ਦਾ ਰੰਗ:
 	Background Contents	ਪਿੱਛੋਕੜ ਦੀ ਸਮੱਗਰੀ
 	Background Contents:	ਪਿੱਛੋਕੜ ਦੀ ਸਮੱਗਰੀ:
-	Background Level	ਪਿੱਛੋਕੜ ਦਾ ਪੱਧਰ
 	Background:	ਪਿੱਛੋਕੜ:
 	Backspace	Backspace
 	Balance	ਸੰਤੁਲਨ
@@ -421,13 +403,11 @@
 	Between Line and Object	ਰੇਖਾ ਅਤੇ ਵਸਤੂ ਦੇ ਵਿਚਕਾਰ
 	Bevel	ਢਲਵਾਂ ਕਿਨਾਰਾ
 	Bevel Inside	ਅੰਦਰਲਾ ਢਲਵਾਂ ਕਿਨਾਰਾ
-	Bevel Join	ਢਲਵਾਂ ਜੋੜ
 	Bevel Shape	ਢਲਵੇਂ ਕਿਨਾਰੇ ਦੀ ਸ਼ਕਲ
 	Bevel both sides	ਦੋਵੇਂ ਪਾਸੇ ਢਲਵਾਂ ਕਿਨਾਰਾ
 	Bicubic	ਬਾਈਕਿਊਬਿਕ
 	Bind Variable	ਵੇਰੀਏਬਲ ਜੋੜੋ
 	Bitmap	ਬਿਟਮੈਪ
-	Black Intensity	ਕਾਲੇ ਰੰਗ ਦੀ ਤੀਬਰਤਾ
 	Black Outline	ਕਾਲੀ ਰੂਪਰੇਖਾ
 	Black and White	ਕਾਲਾ ਅਤੇ ਚਿੱਟਾ
 	Black and White Logo	ਕਾਲਾ ਅਤੇ ਚਿੱਟਾ ਲੋਗੋ
@@ -453,7 +433,6 @@
 	Blocks	ਬਲਾਕ
 	Blur	ਧੁੰਦਲਾਪਣ
 	Blur Mode	ਧੁੰਦਲਾਪਣ ਮੋਡ
-	Border Thickness	ਕਿਨਾਰੇ ਦੀ ਮੋਟਾਈ
 	Bottom Left	ਹੇਠਾਂ ਖੱਬੇ
 	Bottom Left:	ਹੇਠਾਂ ਖੱਬੇ:
 	Bottom Right	ਹੇਠਾਂ ਸੱਜੇ
@@ -491,18 +470,14 @@
 	Bristle Thickness:	ਰੇਸ਼ਿਆਂ ਦੀ ਮੋਟਾਈ:
 	Brown	ਭੂਰਾ
 	Browser	ਬ੍ਰਾਊਜ਼ਰ
-	Brush Affects:	ਬਰਸ਼ ਇਨ੍ਹਾਂ 'ਤੇ ਅਸਰ ਕਰਦਾ ਹੈ:
 	Brush Art	ਬਰਸ਼ ਕਲਾਕ੍ਰਿਤੀ
 	Brush Definition	ਬਰਸ਼ ਦੀ ਪਰਿਭਾਸ਼ਾ
-	Brush Detail	ਬਰਸ਼ ਦਾ ਵੇਰਵਾ
 	Brush Libraries	ਬਰਸ਼ ਲਾਇਬ੍ਰੇਰੀਆਂ
-	Brush Libraries (on the roadmap)	ਬਰਸ਼ ਲਾਇਬ੍ਰੇਰੀਆਂ (ਯੋਜਨਾ ਵਿੱਚ)
 	Brush Options…	ਬਰਸ਼ ਦੇ ਵਿਕਲਪ…
 	Brush Scale Options	ਬਰਸ਼ ਪੈਮਾਨੇ ਦੇ ਵਿਕਲਪ
 	Brush Size	ਬਰਸ਼ ਦਾ ਆਕਾਰ
 	Brush Strokes	ਬਰਸ਼ ਦੇ ਸਟ੍ਰੋਕ
 	Brushes	ਬਰਸ਼
-	Built-in Libraries	ਬਿਲਟ-ਇਨ ਲਾਇਬ੍ਰੇਰੀਆਂ
 	Built-in presets are read-only: New… starts an editable copy.	ਬਿਲਟ-ਇਨ ਪ੍ਰੀਸੈੱਟ ਸਿਰਫ਼ ਪੜ੍ਹਨ ਲਈ ਹਨ: ਨਵਾਂ… ਨਾਲ ਸੋਧਣਯੋਗ ਕਾਪੀ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ.
 	Built-in presets don't change: New makes a copy you can edit.	ਬਿਲਟ-ਇਨ ਪ੍ਰੀਸੈੱਟ ਨਹੀਂ ਬਦਲਦੇ: ਨਵਾਂ ਅਜਿਹੀ ਕਾਪੀ ਬਣਾਉਂਦਾ ਹੈ ਜੋ ਤੁਸੀਂ ਸੋਧ ਸਕਦੇ ਹੋ.
 	Built-in presets don't change: New… starts an editable copy.	ਬਿਲਟ-ਇਨ ਪ੍ਰੀਸੈੱਟ ਨਹੀਂ ਬਦਲਦੇ: ਨਵਾਂ… ਨਾਲ ਸੋਧਣਯੋਗ ਕਾਪੀ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ.
@@ -514,7 +489,6 @@
 	Burlap	ਟਾਟ
 	Business Card 3.5 × 2 in	ਵਪਾਰ ਕਾਰਡ 3.5 × 2 in
 	Business Card 85 × 55 mm	ਵਪਾਰ ਕਾਰਡ 85 × 55 mm
-	Butt Cap	ਸਿੱਧਾ ਸਿਰਾ
 	By Artboard or Item	ਆਰਟਬੋਰਡ ਜਾਂ ਆਈਟਮ ਅਨੁਸਾਰ
 	By Columns	ਕਾਲਮਾਂ ਅਨੁਸਾਰ
 	By Format	ਫਾਰਮੈਟ ਅਨੁਸਾਰ
@@ -552,7 +526,6 @@
 	Case	ਵੱਡੇ-ਛੋਟੇ ਅੱਖਰਾਂ ਦਾ ਰੂਪ
 	Categories	ਸ਼੍ਰੇਣੀਆਂ
 	Category	ਸ਼੍ਰੇਣੀ
-	Cell Size	ਸੈੱਲ ਦਾ ਆਕਾਰ
 	Center Artwork	ਕਲਾਕ੍ਰਿਤੀ ਕੇਂਦਰ ਵਿੱਚ ਕਰੋ
 	Center on Artboard	ਆਰਟਬੋਰਡ 'ਤੇ ਕੇਂਦਰ ਵਿੱਚ ਕਰੋ
 	Center-Justified Tab	ਕੇਂਦਰ ਵਿੱਚ ਇਕਸਾਰ ਟੈਬ
@@ -603,7 +576,6 @@
 	Checked	ਜਾਂਚਿਆ ਹੋਇਆ
 	Checkerboard	ਸ਼ਤਰੰਜੀ ਪੈਟਰਨ
 	Chevron	ਸ਼ੈਵਰੋਨ
-	Choose a filter	ਫਿਲਟਰ ਚੁਣੋ
 	Choose a folder	ਫੋਲਡਰ ਚੁਣੋ
 	Choose the file to relink each linked file to. Files with the size and contents saved with the link come first.	ਹਰ ਲਿੰਕ ਕੀਤੀ ਫ਼ਾਈਲ ਨੂੰ ਮੁੜ ਲਿੰਕ ਕਰਨ ਲਈ ਫ਼ਾਈਲ ਚੁਣੋ. ਲਿੰਕ ਨਾਲ ਸੰਭਾਲੇ ਆਕਾਰ ਅਤੇ ਸਮੱਗਰੀ ਵਾਲੀਆਂ ਫ਼ਾਈਲਾਂ ਪਹਿਲਾਂ ਆਉਂਦੀਆਂ ਹਨ.
 	Chop Design	ਡਿਜ਼ਾਈਨ ਕੱਟੋ
@@ -615,12 +587,10 @@
 	Classic Defaults	ਕਲਾਸਿਕ ਮੂਲ ਮੁੱਲ
 	Clean Up…	ਬੇਲੋੜੇ ਹਿੱਸੇ ਸਾਫ਼ ਕਰੋ…
 	Clear All Tabs	ਸਭ ਟੈਬ ਰੋਕਾਂ ਸਾਫ਼ ਕਰੋ
-	Clear Amount	ਮਾਤਰਾ ਸਾਫ਼ ਕਰੋ
 	Clear Appearance	ਦਿੱਖ ਸਾਫ਼ ਕਰੋ
 	Clear Events	ਇਵੈਂਟ ਸਾਫ਼ ਕਰੋ
 	Clear Guides	ਗਾਈਡਾਂ ਸਾਫ਼ ਕਰੋ
 	Clear History	ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰੋ
-	Clear Overrides	ਓਵਰਰਾਈਡ ਸਾਫ਼ ਕਰੋ
 	Clear Selection	ਚੋਣ ਸਾਫ਼ ਕਰੋ
 	Click	ਕਲਿੱਕ ਕਰੋ
 	Click an anchor point	ਐਂਕਰ ਬਿੰਦੂ 'ਤੇ ਕਲਿੱਕ ਕਰੋ
@@ -632,13 +602,8 @@
 	Click to apply to the selected type	ਚੁਣੀ ਲਿਖਤ 'ਤੇ ਲਾਗੂ ਕਰਨ ਲਈ ਕਲਿੱਕ ਕਰੋ
 	Click to choose a swatch, Shift-click to mix a colour	ਸਵਾਚ ਚੁਣਨ ਲਈ ਕਲਿੱਕ ਕਰੋ, ਰੰਗ ਮਿਲਾਉਣ ਲਈ Shift-ਕਲਿੱਕ ਕਰੋ
 	Click to edit	ਸੋਧਣ ਲਈ ਕਲਿੱਕ ਕਰੋ
-	Click to edit the mask; Alt-click to view only the mask; Shift-click to disable or enable it	ਮਾਸਕ ਸੋਧਣ ਲਈ ਕਲਿੱਕ ਕਰੋ; ਸਿਰਫ਼ ਮਾਸਕ ਵੇਖਣ ਲਈ Alt-ਕਲਿੱਕ; ਅਯੋਗ ਜਾਂ ਯੋਗ ਕਰਨ ਲਈ Shift-ਕਲਿੱਕ ਕਰੋ
 	Click to place each file at 100%, or drag to size it; arrow keys switch files, Esc skips one.	ਹਰ ਫ਼ਾਈਲ 100% 'ਤੇ ਰੱਖਣ ਲਈ ਕਲਿੱਕ ਕਰੋ ਜਾਂ ਆਕਾਰ ਬਦਲਣ ਲਈ ਖਿੱਚੋ; ਤੀਰ ਕੁੰਜੀਆਂ ਫ਼ਾਈਲਾਂ ਬਦਲਦੀਆਂ ਹਨ, Esc ਇੱਕ ਫ਼ਾਈਲ ਛੱਡਦਾ ਹੈ.
-	Click to select, double-click to edit	ਚੁਣਨ ਲਈ ਕਲਿੱਕ ਕਰੋ, ਸੋਧਣ ਲਈ ਦੋ ਵਾਰ ਕਲਿੱਕ ਕਰੋ
-	Click to toggle visibility	ਦਿੱਖ ਬਦਲਣ ਲਈ ਕਲਿੱਕ ਕਰੋ
 	Click to zoom in, Alt-click to zoom out, drag to pan, double-click to fit	ਵੱਡਾ ਕਰਨ ਲਈ ਕਲਿੱਕ, ਛੋਟਾ ਕਰਨ ਲਈ Alt-ਕਲਿੱਕ, ਦ੍ਰਿਸ਼ ਖਿਸਕਾਉਣ ਲਈ ਖਿੱਚੋ, ਫਿੱਟ ਕਰਨ ਲਈ ਦੋ ਵਾਰ ਕਲਿੱਕ ਕਰੋ
-	Click, then press the key this code stands for (Esc cancels)	ਕਲਿੱਕ ਕਰੋ, ਫਿਰ ਇਸ ਕੋਡ ਨਾਲ ਦਰਸਾਈ ਕੁੰਜੀ ਦਬਾਓ (Esc ਰੱਦ ਕਰਦਾ ਹੈ)
-	Click, then press the new shortcut (Esc cancels)	ਕਲਿੱਕ ਕਰੋ, ਫਿਰ ਨਵਾਂ ਸ਼ਾਰਟਕੱਟ ਦਬਾਓ (Esc ਰੱਦ ਕਰਦਾ ਹੈ)
 	Client-side (.html)	ਕਲਾਇੰਟ-ਪਾਸੇ (.html)
 	Clip	ਕਲਿੱਪ ਕਰੋ
 	Clip Complex Regions	ਗੁੰਝਲਦਾਰ ਖੇਤਰ ਕਲਿੱਪ ਕਰੋ
@@ -662,7 +627,6 @@
 	Close Path	ਪਾਥ ਬੰਦ ਕਰੋ
 	Close or Join	ਬੰਦ ਕਰੋ ਜਾਂ ਜੋੜੋ
 	Close paths when ends are within:	ਪਾਥ ਬੰਦ ਕਰੋ ਜਦੋਂ ਸਿਰਿਆਂ ਦਾ ਫ਼ਾਸਲਾ ਇਸ ਅੰਦਰ ਹੋਵੇ:
-	Close the circular ends of open profiles. Partial sweeps keep their cut sides open.	ਖੁੱਲ੍ਹੇ ਪ੍ਰੋਫਾਈਲਾਂ ਦੇ ਗੋਲ ਸਿਰੇ ਬੰਦ ਕਰੋ. ਅਧੂਰੇ ਘੁੰਮਾਅ ਆਪਣੇ ਕੱਟੇ ਪਾਸੇ ਖੁੱਲ੍ਹੇ ਰੱਖਦੇ ਹਨ.
 	Closed	ਬੰਦ
 	Closing bracket with no opening one	ਖੋਲ੍ਹਣ ਵਾਲੇ ਤੋਂ ਬਿਨਾਂ ਬੰਦ ਕਰਨ ਵਾਲਾ ਬਰੈਕਟ
 	Clumped	ਗੁੱਛੇਦਾਰ
@@ -675,13 +639,11 @@
 	Collect Links in a Separate Folder	ਲਿੰਕ ਵੱਖਰੇ ਫੋਲਡਰ ਵਿੱਚ ਇਕੱਠੇ ਕਰੋ
 	Collect for Export	ਨਿਰਯਾਤ ਲਈ ਇਕੱਠੇ ਕਰੋ
 	Collect in New Layer	ਨਵੀਂ ਪਰਤ ਵਿੱਚ ਇਕੱਠੇ ਕਰੋ
-	Color (,)	ਰੰਗ (,)
 	Color Adjustments	ਰੰਗ ਸਮਾਯੋਜਨ
 	Color Burn	ਕਲਰ ਬਰਨ
 	Color Dodge	ਕਲਰ ਡੌਜ
 	Color Group	ਰੰਗ ਸਮੂਹ
 	Color Group:	ਰੰਗ ਸਮੂਹ:
-	Color Group: {name}	ਰੰਗ ਸਮੂਹ: {name}
 	Color Guide	ਰੰਗ ਗਾਈਡ
 	Color Guide Options	ਰੰਗ ਗਾਈਡ ਦੇ ਵਿਕਲਪ
 	Color Guide Options…	ਰੰਗ ਗਾਈਡ ਦੇ ਵਿਕਲਪ…
@@ -705,9 +667,6 @@
 	Color Space	ਰੰਗ ਸਪੇਸ
 	Color Swatches	ਰੰਗਾਂ ਦੇ ਸਵਾਚ
 	Color Table	ਰੰਗ ਟੇਬਲ
-	Color Table (4 colors)	ਰੰਗ ਟੇਬਲ (4 ਰੰਗ)
-	Color Table ({n} color)	ਰੰਗ ਟੇਬਲ ({n} ਰੰਗ)
-	Color Table ({n} colors)	ਰੰਗ ਟੇਬਲ ({n} ਰੰਗ)
 	Color Theme	ਰੰਗ ਥੀਮ
 	Color Themes	ਰੰਗ ਥੀਮਾਂ
 	Color Type:	ਰੰਗ ਦੀ ਕਿਸਮ:
@@ -733,7 +692,6 @@
 	Column…	ਕਾਲਮ…
 	Combine Slices	ਸਲਾਈਸ ਜੋੜੋ
 	Coming soon — tracked in the parity plan	ਜਲਦੀ ਆ ਰਿਹਾ ਹੈ — ਫੀਚਰ ਸਮਾਨਤਾ ਯੋਜਨਾ ਵਿੱਚ ਦਰਜ
-	Command Click to Select Objects Behind	ਪਿੱਛੇ ਵਾਲੀਆਂ ਵਸਤੂਆਂ ਚੁਣਨ ਲਈ Command-ਕਲਿੱਕ ਕਰੋ
 	Command Dialog	ਕਮਾਂਡ ਡਾਇਲਾਗ
 	Comment not closed	ਟਿੱਪਣੀ ਬੰਦ ਨਹੀਂ ਕੀਤੀ
 	Commenting, filling in form fields and signing	ਟਿੱਪਣੀਆਂ ਕਰਨਾ, ਫਾਰਮ ਖੇਤਰ ਭਰਨਾ ਅਤੇ ਦਸਤਖ਼ਤ ਕਰਨਾ
@@ -754,7 +712,6 @@
 	Compound Path	ਸੰਯੁਕਤ ਪਾਥ
 	Compress (RLE)	ਸੰਕੁਚਿਤ ਕਰੋ (RLE)
 	Compress text and line art	ਲਿਖਤ ਅਤੇ ਰੇਖਾ ਕਲਾ ਸੰਕੁਚਿਤ ਕਰੋ
-	Compression › Color › Above Ppi	ਸੰਕੁਚਨ › ਰੰਗ › Ppi ਤੋਂ ਉੱਪਰ
 	Compression:	ਸੰਕੁਚਨ:
 	Concave	ਅਵਤਲ
 	Concentric Dividers:	ਇੱਕੋ ਕੇਂਦਰ ਵਾਲੇ ਵੰਡਕ:
@@ -792,7 +749,6 @@
 	Convert text to outlines	ਲਿਖਤ ਰੂਪਰੇਖਾਵਾਂ ਵਿੱਚ ਬਦਲੋ
 	Convert to Artboards	ਆਰਟਬੋਰਡਾਂ ਵਿੱਚ ਬਦਲੋ
 	Convert to CMYK	CMYK ਵਿੱਚ ਬਦਲੋ
-	Convert to Global	ਸਾਂਝੇ ਰੰਗ ਵਿੱਚ ਬਦਲੋ
 	Convert to Grayscale	ਸਲੇਟੀ ਰੰਗਾਂ ਵਿੱਚ ਬਦਲੋ
 	Convert to Parametric Shape	ਪੈਰਾਮੀਟਰ ਵਾਲੀ ਸ਼ਕਲ ਵਿੱਚ ਬਦਲੋ
 	Convert to RGB	RGB ਵਿੱਚ ਬਦਲੋ
@@ -804,13 +760,11 @@
 	Convert:	ਬਦਲੋ:
 	Convex	ਉੱਤਲ
 	Cool	ਠੰਢਾ
-	Copied the CSS of {rules} object(s)	{rules} ਵਸਤੂਆਂ ਦਾ CSS ਕਾਪੀ ਕੀਤਾ
 	Copy (make a transformed copy)	ਕਾਪੀ ਕਰੋ (ਰੂਪਾਂਤਰ ਕੀਤੀ ਕਾਪੀ ਬਣਾਓ)
 	Copy All Objects	ਸਭ ਵਸਤੂਆਂ ਕਾਪੀ ਕਰੋ
 	Copy All Styles	ਸਭ ਸ਼ੈਲੀਆਂ ਕਾਪੀ ਕਰੋ
 	Copy Appearance	ਦਿੱਖ ਕਾਪੀ ਕਰੋ
 	Copy Artboard	ਆਰਟਬੋਰਡ ਕਾਪੀ ਕਰੋ
-	Copy Color Value (Hex)	ਰੰਗ ਦਾ ਮੁੱਲ ਕਾਪੀ ਕਰੋ (ਹੈਕਸ)
 	Copy Fonts Used in the Document	ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਵਰਤੇ ਫ਼ੌਂਟ ਕਾਪੀ ਕਰੋ
 	Copy Guide	ਗਾਈਡ ਕਾਪੀ ਕਰੋ
 	Copy Links	ਲਿੰਕ ਕਾਪੀ ਕਰੋ
@@ -839,17 +793,12 @@
 	Couldn't copy to the system clipboard: {e}	ਸਿਸਟਮ ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕਾਪੀ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ: {e}
 	Couldn't paste from the clipboard: {e}	ਕਲਿੱਪਬੋਰਡ ਤੋਂ ਚਿਪਕਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {e}
 	Couldn't save recovery data: {e}	ਮੁੜ ਪ੍ਰਾਪਤੀ ਡਾਟਾ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {e}
-	Couldn't {} {name}: {e}	{} ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ {name}: {e}
 	Cove	ਅੰਦਰਲੀ ਵਕਰਤਾ
-	Crack Brightness	ਦਰਾੜਾਂ ਦੀ ਚਮਕ
-	Crack Depth	ਦਰਾੜਾਂ ਦੀ ਡੂੰਘਾਈ
-	Crack Spacing	ਦਰਾੜਾਂ ਦਾ ਫ਼ਾਸਲਾ
 	Craquelure	ਦਰਾੜਦਾਰ ਸਤਹ
 	Craquelure…	ਦਰਾੜਦਾਰ ਸਤਹ…
 	Create Clipping Mask	ਕਲਿੱਪਿੰਗ ਮਾਸਕ ਬਣਾਓ
 	Create Compound Path From Ellipses	ਅੰਡਾਕਾਰਾਂ ਤੋਂ ਸੰਯੁਕਤ ਪਾਥ ਬਣਾਓ
 	Create Dimension	ਮਾਪ ਬਣਾਓ
-	Create Document	ਦਸਤਾਵੇਜ਼ ਬਣਾਓ
 	Create From:	ਇਸ ਤੋਂ ਬਣਾਓ:
 	Create Gradient Mesh…	ਗ੍ਰੇਡੀਐਂਟ ਜਾਲ ਬਣਾਓ…
 	Create Graph	ਚਾਰਟ ਬਣਾਓ
@@ -859,11 +808,9 @@
 	Create New Library…	ਨਵੀਂ ਲਾਇਬ੍ਰੇਰੀ ਬਣਾਓ…
 	Create New Sublayer	ਨਵੀਂ ਉਪ-ਪਰਤ ਬਣਾਓ
 	Create New Swatch…	ਨਵਾਂ ਸਵਾਚ ਬਣਾਓ…
-	Create New {kind} Style	ਨਵੀਂ {kind} ਸ਼ੈਲੀ ਬਣਾਓ
 	Create Object Mosaic…	ਵਸਤੂ ਮੋਜ਼ੇਕ ਬਣਾਓ…
 	Create Outlines	ਰੂਪਰੇਖਾਵਾਂ ਬਣਾਓ
 	Create PDF layers from layers and sublayers	ਪਰਤਾਂ ਅਤੇ ਉਪ-ਪਰਤਾਂ ਤੋਂ PDF ਪਰਤਾਂ ਬਣਾਓ
-	Create PDF layers from top-level layers	ਉੱਪਰਲੇ ਪੱਧਰ ਦੀਆਂ ਪਰਤਾਂ ਤੋਂ PDF ਪਰਤਾਂ ਬਣਾਓ
 	Create PDF-Compatible File	PDF-ਅਨੁਕੂਲ ਫ਼ਾਈਲ ਬਣਾਓ
 	Create Path	ਪਾਥ ਬਣਾਓ
 	Create Report	ਰਿਪੋਰਟ ਬਣਾਓ
@@ -888,7 +835,6 @@
 	Crystallize Tool	ਕ੍ਰਿਸਟਲ ਬਣਾਉਣ ਵਾਲਾ ਟੂਲ
 	Crystallize…	ਕ੍ਰਿਸਟਲ ਬਣਾਓ…
 	Ctrl	Ctrl
-	Currency & Symbols	ਮੁਦਰਾ ਅਤੇ ਚਿੰਨ੍ਹ
 	Current Brush	ਮੌਜੂਦਾ ਬਰਸ਼
 	Current Colors	ਮੌਜੂਦਾ ਰੰਗ
 	Current Colors (0)	ਮੌਜੂਦਾ ਰੰਗ (0)
@@ -908,13 +854,11 @@
 	Cutout	ਕੱਟ-ਆਉਟ
 	Cutout…	ਕੱਟ-ਆਉਟ…
 	Cyan	ਸਾਇਨ
-	DWG (use DXF)	DWG (DXF ਵਰਤੋ)
 	DXF Import Options	DXF ਆਯਾਤ ਦੇ ਵਿਕਲਪ
 	DXF Info	DXF ਜਾਣਕਾਰੀ
 	DXF Options	DXF ਦੇ ਵਿਕਲਪ
 	DXF Options Dialog	DXF ਵਿਕਲਪਾਂ ਦਾ ਡਾਇਲਾਗ
 	Dark Gray	ਗੂੜ੍ਹਾ ਸਲੇਟੀ
-	Dark Intensity	ਗੂੜ੍ਹੇ ਰੰਗ ਦੀ ਤੀਬਰਤਾ
 	Dark Rough	ਗੂੜ੍ਹਾ ਖੁਰਦਰਾ
 	Dark Strokes	ਗੂੜ੍ਹੇ ਸਟ੍ਰੋਕ
 	Dark Strokes…	ਗੂੜ੍ਹੇ ਸਟ੍ਰੋਕ…
@@ -941,7 +885,6 @@
 	Default Actions	ਮੂਲ ਕਾਰਵਾਈਆਂ
 	Default Figure	ਮੂਲ ਅੰਕ-ਰੂਪ
 	Default Fill and Stroke	ਮੂਲ ਭਰਾਈ ਅਤੇ ਸਟ੍ਰੋਕ
-	Default Fill and Stroke (D)	ਮੂਲ ਭਰਾਈ ਅਤੇ ਸਟ੍ਰੋਕ (D)
 	Default Graphic Style	ਮੂਲ ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ
 	Default Language	ਮੂਲ ਭਾਸ਼ਾ
 	Default Printer	ਮੂਲ ਪ੍ਰਿੰਟਰ
@@ -1048,10 +991,8 @@
 	Dimension Tool	ਮਾਪ ਟੂਲ
 	Dimension Tool Options	ਮਾਪ ਟੂਲ ਦੇ ਵਿਕਲਪ
 	Dimensions	ਮਾਪ
-	Direct Selection	ਸਿੱਧੀ ਚੋਣ
 	Direct Selection Tool	ਸਿੱਧੀ ਚੋਣ ਟੂਲ
 	Direct-select anchor points to edit them.	ਐਂਕਰ ਬਿੰਦੂ ਸੋਧਣ ਲਈ ਸਿੱਧੇ ਚੁਣੋ.
-	Direction Balance	ਦਿਸ਼ਾ ਦਾ ਸੰਤੁਲਨ
 	Direction Handles	ਦਿਸ਼ਾ ਹੈਂਡਲ
 	Directives	ਨਿਰਦੇਸ਼
 	Disable Auto Add/Delete	ਆਪਣੇ ਆਪ ਜੋੜਨਾ/ਮਿਟਾਉਣਾ ਅਯੋਗ ਕਰੋ
@@ -1059,7 +1000,6 @@
 	Discard Empty Type	ਖ਼ਾਲੀ ਲਿਖਤ ਹਟਾਓ
 	Discard Recovered Documents	ਮੁੜ ਪ੍ਰਾਪਤ ਕੀਤੇ ਦਸਤਾਵੇਜ਼ ਹਟਾਓ
 	Discard White Overprint in Output	ਆਉਟਪੁੱਟ ਵਿੱਚ ਚਿੱਟੀ ਓਵਰਪ੍ਰਿੰਟ ਹਟਾਓ
-	Discarded {} recovered document(s)	{} ਮੁੜ ਪ੍ਰਾਪਤ ਕੀਤੇ ਦਸਤਾਵੇਜ਼ ਹਟਾਏ
 	Discord	Discord
 	Discretionary Hyphen	ਵਿਕਲਪਿਕ ਜੋੜਨੀ
 	Discretionary Ligatures	ਵਿਕਲਪਿਕ ਸੰਯੁਕਤ ਅੱਖਰ
@@ -1091,7 +1031,6 @@
 	Divide into Dashes	ਡੈਸ਼ਾਂ ਵਿੱਚ ਵੰਡੋ
 	Do Not Move	ਨਾ ਹਿਲਾਓ
 	Do Not Scale	ਪੈਮਾਨਾ ਨਾ ਬਦਲੋ
-	Do you want to save the changes you made to “{name}”?	ਕੀ ਤੁਸੀਂ “{name}” ਵਿੱਚ ਕੀਤੇ ਬਦਲਾਅ ਸੰਭਾਲਣੇ ਚਾਹੁੰਦੇ ਹੋ?
 	Dock Panel	ਪੈਨਲ ਡੌਕ ਕਰੋ
 	Document Color Mode	ਦਸਤਾਵੇਜ਼ ਦਾ ਰੰਗ ਮੋਡ
 	Document Info	ਦਸਤਾਵੇਜ਼ ਜਾਣਕਾਰੀ
@@ -1109,20 +1048,17 @@
 	Document model	ਦਸਤਾਵੇਜ਼ ਮਾਡਲ
 	Document open password	ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹਣ ਦਾ ਪਾਸਵਰਡ
 	Document profile	ਦਸਤਾਵੇਜ਼ ਪ੍ਰੋਫਾਈਲ
-	Documents you create appear here.	ਤੁਹਾਡੇ ਬਣਾਏ ਦਸਤਾਵੇਜ਼ ਇੱਥੇ ਦਿਸਦੇ ਹਨ.
 	Don't Relink	ਮੁੜ ਲਿੰਕ ਨਾ ਕਰੋ
 	Don't Save	ਨਾ ਸੰਭਾਲੋ
 	Don't Show Center	ਕੇਂਦਰ ਨਾ ਦਿਖਾਓ
 	Don't include profiles	ਪ੍ਰੋਫਾਈਲ ਸ਼ਾਮਲ ਨਾ ਕਰੋ
 	Done Editing Pattern	ਪੈਟਰਨ ਸੋਧਣਾ ਪੂਰਾ ਕਰੋ
 	Dot Color from Art	ਕਲਾਕ੍ਰਿਤੀ ਤੋਂ ਬਿੰਦੀ ਦਾ ਰੰਗ
-	Dot Gain 15%	ਡਾਟ ਗੇਨ 15%
 	Dot on Bar	ਪੱਟੀ 'ਤੇ ਬਿੰਦੀ
 	Dots	ਬਿੰਦੀਆਂ
 	Dotted	ਬਿੰਦੀਆਂ ਵਾਲਾ
 	Double Arrow	ਦੋਹਰਾ ਤੀਰ
 	Double Bar	ਦੋਹਰੀ ਪੱਟੀ
-	Double Click To Isolate	ਵੱਖਰਾ ਸੋਧਣ ਲਈ ਦੋ ਵਾਰ ਕਲਿੱਕ ਕਰੋ
 	Double Column	ਦੋਹਰਾ ਕਾਲਮ
 	Double Left Quotation Marks	ਦੋਹਰੇ ਖੱਬੇ ਹਵਾਲਾ ਚਿੰਨ੍ਹ
 	Double Quotes:	ਦੋਹਰੇ ਹਵਾਲਾ ਚਿੰਨ੍ਹ:
@@ -1143,20 +1079,11 @@
 	Drag an item here, or right-click one, to put it in this group.	ਆਈਟਮ ਇਸ ਸਮੂਹ ਵਿੱਚ ਰੱਖਣ ਲਈ ਇੱਥੇ ਖਿੱਚੋ ਜਾਂ ਇਸ 'ਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰੋ.
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	ਕਲਾਕ੍ਰਿਤੀ ਇੱਥੇ ਖਿੱਚੋ ਜਾਂ ਚੁਣ ਕੇ + 'ਤੇ ਕਲਿੱਕ ਕਰੋ. ਕਈ ਵਸਤੂਆਂ ਦਾ ਇੱਕ ਸਰੋਤ ਬਣਾਉਣ ਲਈ Alt ਦਬਾਈ ਰੱਖੋ.
 	Drag art or swatches here, or use + to add the selection's colors and text styles.	ਕਲਾਕ੍ਰਿਤੀ ਜਾਂ ਸਵਾਚ ਇੱਥੇ ਖਿੱਚੋ ਜਾਂ ਚੋਣ ਦੇ ਰੰਗ ਅਤੇ ਲਿਖਤ ਸ਼ੈਲੀਆਂ ਜੋੜਨ ਲਈ + ਵਰਤੋ.
-	Drag art, colors and text styles here to reuse them across documents. Libraries are stored on this machine — no account required.	ਦਸਤਾਵੇਜ਼ਾਂ ਵਿਚਕਾਰ ਮੁੜ ਵਰਤਣ ਲਈ ਕਲਾਕ੍ਰਿਤੀ, ਰੰਗ ਅਤੇ ਲਿਖਤ ਸ਼ੈਲੀਆਂ ਇੱਥੇ ਖਿੱਚੋ. ਲਾਇਬ੍ਰੇਰੀਆਂ ਇਸ ਮਸ਼ੀਨ 'ਤੇ ਸੰਭਾਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ — ਕਿਸੇ ਖਾਤੇ ਦੀ ਲੋੜ ਨਹੀਂ.
-	Drag onto art to apply this appearance	ਇਹ ਦਿੱਖ ਲਾਗੂ ਕਰਨ ਲਈ ਕਲਾਕ੍ਰਿਤੀ 'ਤੇ ਖਿੱਚੋ
 	Drag out from a circle or arc for its radius, inwards for its diameter.	ਅਰਧ-ਵਿਆਸ ਲਈ ਚੱਕਰ ਜਾਂ ਚਾਪ ਤੋਂ ਬਾਹਰ ਅਤੇ ਵਿਆਸ ਲਈ ਅੰਦਰ ਖਿੱਚੋ.
 	Drag out from a corner, or click two straight lines, then click to place.	ਕੋਨੇ ਤੋਂ ਬਾਹਰ ਖਿੱਚੋ ਜਾਂ ਦੋ ਸਿੱਧੀਆਂ ਰੇਖਾਵਾਂ 'ਤੇ ਕਲਿੱਕ ਕਰੋ, ਫਿਰ ਰੱਖਣ ਲਈ ਕਲਿੱਕ ਕਰੋ.
 	Drag out from a segment, or click two points, then click to place.	ਖੰਡ ਤੋਂ ਬਾਹਰ ਖਿੱਚੋ ਜਾਂ ਦੋ ਬਿੰਦੂਆਂ 'ਤੇ ਕਲਿੱਕ ਕਰੋ, ਫਿਰ ਰੱਖਣ ਲਈ ਕਲਿੱਕ ਕਰੋ.
 	Drag rings to rotate. Shift snaps to 15°.	ਘੁਮਾਉਣ ਲਈ ਰਿੰਗਾਂ ਖਿੱਚੋ. Shift ਨਾਲ 15° 'ਤੇ ਸਨੈਪ ਹੁੰਦਾ ਹੈ.
-	Drag the art to move it on the paper	ਕਲਾਕ੍ਰਿਤੀ ਕਾਗਜ਼ 'ਤੇ ਹਿਲਾਉਣ ਲਈ ਖਿੱਚੋ
 	Drag the light, or its rings. Shift snaps to 15°.	ਰੌਸ਼ਨੀ ਜਾਂ ਇਸ ਦੀਆਂ ਰਿੰਗਾਂ ਖਿੱਚੋ. Shift ਨਾਲ 15° 'ਤੇ ਸਨੈਪ ਹੁੰਦਾ ਹੈ.
-	Drag to float as a toolbar	ਟੂਲਬਾਰ ਵਜੋਂ ਤੈਰਦਾ ਕਰਨ ਲਈ ਖਿੱਚੋ
-	Drag to float the panel group	ਪੈਨਲ ਸਮੂਹ ਤੈਰਦਾ ਕਰਨ ਲਈ ਖਿੱਚੋ
-	Drag to float the toolbar	ਟੂਲਬਾਰ ਤੈਰਦਾ ਕਰਨ ਲਈ ਖਿੱਚੋ
-	Drag to move	ਹਿਲਾਉਣ ਲਈ ਖਿੱਚੋ
-	Drag to move out of the set	ਸੈੱਟ ਤੋਂ ਬਾਹਰ ਲਿਜਾਣ ਲਈ ਖਿੱਚੋ
-	Drag to the window's left edge to dock	ਡੌਕ ਕਰਨ ਲਈ ਵਿੰਡੋ ਦੇ ਖੱਬੇ ਕਿਨਾਰੇ ਵੱਲ ਖਿੱਚੋ
 	Drag values or labels. Double-click a value to type.	ਮੁੱਲ ਜਾਂ ਲੇਬਲ ਖਿੱਚੋ. ਮੁੱਲ ਟਾਈਪ ਕਰਨ ਲਈ ਉਸ 'ਤੇ ਦੋ ਵਾਰ ਕਲਿੱਕ ਕਰੋ.
 	Draw Behind	ਪਿੱਛੇ ਬਣਾਓ
 	Draw Dashed Lines as Solid Lines	ਟੁੱਟਵੀਆਂ ਰੇਖਾਵਾਂ ਠੋਸ ਰੇਖਾਵਾਂ ਵਜੋਂ ਬਣਾਓ
@@ -1200,7 +1127,6 @@
 	EPS Options	EPS ਦੇ ਵਿਕਲਪ
 	EPS Options Dialog	EPS ਵਿਕਲਪਾਂ ਦਾ ਡਾਇਲਾਗ
 	Each Design Represents:	ਹਰ ਡਿਜ਼ਾਈਨ ਦਰਸਾਉਂਦਾ ਹੈ:
-	Each entry of the file is matched to a VectorCraft tool, command or panel. Check the matches and answer what is left.	ਫ਼ਾਈਲ ਦੀ ਹਰ ਐਂਟਰੀ ਦਾ VectorCraft ਟੂਲ, ਕਮਾਂਡ ਜਾਂ ਪੈਨਲ ਨਾਲ ਮੇਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ. ਮੇਲ ਜਾਂਚੋ ਅਤੇ ਬਾਕੀਆਂ ਲਈ ਜਵਾਬ ਦਿਓ.
 	Each page prints as one image, at the document's raster effects resolution.	ਹਰ ਸਫ਼ਾ ਦਸਤਾਵੇਜ਼ ਦੇ ਰਾਸਟਰ ਪ੍ਰਭਾਵ ਰੈਜ਼ੋਲਿਊਸ਼ਨ 'ਤੇ ਇੱਕ ਚਿੱਤਰ ਵਜੋਂ ਛਪਦਾ ਹੈ.
 	Each run may take up to {minutes} minutes and do {times} times the work other plug-ins may. It runs in the background, and you can cancel it.	ਹਰ ਵਾਰ ਚੱਲਣ ਵਿੱਚ {minutes} ਮਿੰਟ ਤੱਕ ਲੱਗ ਸਕਦੇ ਹਨ ਅਤੇ ਹੋਰ ਪਲੱਗਇਨਾਂ ਲਈ ਮਨਜ਼ੂਰ ਕੰਮ ਤੋਂ {times} ਗੁਣਾ ਕੰਮ ਹੋ ਸਕਦਾ ਹੈ. ਇਹ ਪਿੱਛੋਕੜ ਵਿੱਚ ਚੱਲਦਾ ਹੈ ਅਤੇ ਤੁਸੀਂ ਇਸ ਨੂੰ ਰੱਦ ਕਰ ਸਕਦੇ ਹੋ.
 	Earth Tones	ਮਿੱਟੀ ਵਰਗੇ ਟੋਨ
@@ -1210,13 +1136,9 @@
 	Ease Out In	ਪਹਿਲਾਂ ਅੰਤ ਫਿਰ ਸ਼ੁਰੂ ਵਿੱਚ ਹੌਲੀ
 	East Asian Type	ਪੂਰਬੀ ਏਸ਼ੀਆਈ ਲਿਖਤ
 	Edge	ਕਿਨਾਰਾ
-	Edge Brightness	ਕਿਨਾਰੇ ਦੀ ਚਮਕ
 	Edge Fidelity	ਕਿਨਾਰੇ ਦੀ ਸਹੀ ਪਾਲਣਾ
-	Edge Intensity	ਕਿਨਾਰੇ ਦੀ ਤੀਬਰਤਾ
 	Edge Only	ਸਿਰਫ਼ ਕਿਨਾਰਾ
 	Edge Simplicity	ਕਿਨਾਰੇ ਦੀ ਸਾਦਗੀ
-	Edge Thickness	ਕਿਨਾਰੇ ਦੀ ਮੋਟਾਈ
-	Edge Width	ਕਿਨਾਰੇ ਦੀ ਚੌੜਾਈ
 	Edit Artboards	ਆਰਟਬੋਰਡ ਸੋਧੋ
 	Edit Clipping Path	ਕਲਿੱਪਿੰਗ ਪਾਥ ਸੋਧੋ
 	Edit Color Group	ਰੰਗ ਸਮੂਹ ਸੋਧੋ
@@ -1230,11 +1152,9 @@
 	Edit Gradient	ਗ੍ਰੇਡੀਐਂਟ ਸੋਧੋ
 	Edit Opacity Mask	ਅਪਾਰਦਰਸ਼ਤਾ ਮਾਸਕ ਸੋਧੋ
 	Edit Original	ਮੂਲ ਸੋਧੋ
-	Edit PDF Preset	PDF ਪ੍ਰੀਸੈੱਟ ਸੋਧੋ
 	Edit Path	ਪਾਥ ਸੋਧੋ
 	Edit Pattern	ਪੈਟਰਨ ਸੋਧੋ
 	Edit Perspective Grid	ਪਰਸਪੈਕਟਿਵ ਗ੍ਰਿਡ ਸੋਧੋ
-	Edit Print Preset	ਛਪਾਈ ਪ੍ਰੀਸੈੱਟ ਸੋਧੋ
 	Edit Selection	ਚੋਣ ਸੋਧੋ
 	Edit Selection…	ਚੋਣ ਸੋਧੋ…
 	Edit Symbol	ਚਿੰਨ੍ਹ ਸੋਧੋ
@@ -1249,7 +1169,6 @@
 	Edit selected paths within:	ਚੁਣੇ ਪਾਥ ਇੰਨੀ ਦੂਰੀ ਅੰਦਰ ਸੋਧੋ:
 	Edit the applied effect, or add another one?	ਲਾਗੂ ਪ੍ਰਭਾਵ ਸੋਧਣਾ ਹੈ ਜਾਂ ਹੋਰ ਜੋੜਨਾ ਹੈ?
 	Edit the point	ਬਿੰਦੂ ਸੋਧੋ
-	Edit the selected point's colour in the Color panel	ਰੰਗ ਪੈਨਲ ਵਿੱਚ ਚੁਣੇ ਬਿੰਦੂ ਦਾ ਰੰਗ ਸੋਧੋ
 	Edit the stop	ਸਟਾਪ ਸੋਧੋ
 	Edit theme	ਥੀਮ ਸੋਧੋ
 	Editable	ਸੋਧਣਯੋਗ
@@ -1283,8 +1202,6 @@
 	Embed page thumbnails	ਸਫ਼ਿਆਂ ਦੇ ਥੰਬਨੇਲ ਇੰਬੈਡ ਕਰੋ
 	Embedded	ਇੰਬੈਡ ਕੀਤਾ
 	Embedded Image	ਇੰਬੈਡ ਕੀਤਾ ਚਿੱਤਰ
-	Embedded {n} image(s)	{n} ਚਿੱਤਰ ਇੰਬੈਡ ਕੀਤੇ
-	Embedded {n} image(s); {missing} missing: relink them first	{n} ਚਿੱਤਰ ਇੰਬੈਡ ਕੀਤੇ; {missing} ਗੁੰਮ: ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਮੁੜ ਲਿੰਕ ਕਰੋ
 	Emulsion:	ਇਮਲਸ਼ਨ:
 	En Dash	En ਡੈਸ਼
 	En Space	En ਖਾਲੀ ਥਾਂ
@@ -1332,19 +1249,14 @@
 	Even	ਬਰਾਬਰ
 	Even Fields	ਜਿਸਤ ਫੀਲਡ
 	Event:	ਇਵੈਂਟ:
-	Every (minutes)	ਹਰ (ਮਿੰਟ)
 	Every option is at its default.	ਹਰ ਵਿਕਲਪ ਆਪਣੇ ਮੂਲ ਮੁੱਲ 'ਤੇ ਹੈ.
 	Every option matches {base}.	ਹਰ ਵਿਕਲਪ {base} ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ.
-	Every-line Composer	ਹਰ-ਲਾਈਨ ਕੰਪੋਜ਼ਰ
 	Exact	ਸਹੀ-ਸਹੀ
-	Exact dash lengths	ਡੈਸ਼ ਦੀਆਂ ਸਹੀ ਲੰਬਾਈਆਂ
 	Example: {name}	ਉਦਾਹਰਨ: {name}
-	Exceptions (comma separated)	ਛੋਟਾਂ (ਕਾਮੇ ਨਾਲ ਵੱਖਰੀਆਂ)
 	Exclude	ਬਾਹਰ ਰੱਖੋ
 	Exclusion	ਐਕਸਕਲੂਜ਼ਨ
 	Exit Isolation Mode	ਵੱਖਰੇ ਸੋਧ ਮੋਡ ਤੋਂ ਬਾਹਰ ਜਾਓ
 	Exit Symbol Editing Mode	ਚਿੰਨ੍ਹ ਸੋਧ ਮੋਡ ਤੋਂ ਬਾਹਰ ਜਾਓ
-	Expand 1 Selected	ਚੁਣੇ 1 ਨੂੰ ਫੈਲਾਓ
 	Expand Appearance	ਦਿੱਖ ਫੈਲਾਓ
 	Expand Appearance first (Object › Expand Appearance)	ਪਹਿਲਾਂ ਦਿੱਖ ਫੈਲਾਓ (ਵਸਤੂ › ਦਿੱਖ ਫੈਲਾਓ)
 	Expand Blend	ਮਿਲਾਵਟ ਫੈਲਾਓ
@@ -1363,7 +1275,6 @@
 	Expand Repeat	ਦੁਹਰਾਅ ਫੈਲਾਓ
 	Expand Shape	ਸ਼ਕਲ ਫੈਲਾਓ
 	Expand Shaper Group	ਸ਼ੇਪਰ ਸਮੂਹ ਫੈਲਾਓ
-	Expand applies to compound shapes (Alt-click a shape mode) — on the roadmap	ਫੈਲਾਓ ਸੰਯੁਕਤ ਸ਼ਕਲਾਂ 'ਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ (ਸ਼ਕਲ ਮੋਡ 'ਤੇ Alt-ਕਲਿੱਕ ਕਰੋ) — ਯੋਜਨਾ ਵਿੱਚ ਹੈ
 	Expand:	ਫੈਲਾਓ:
 	Expanded Patterns	ਫੈਲਾਏ ਪੈਟਰਨ
 	Expand…	ਫੈਲਾਓ…
@@ -1489,11 +1400,9 @@
 	First-line Left Indent	ਪਹਿਲੀ ਲਾਈਨ ਦਾ ਖੱਬਾ ਹਾਸ਼ੀਆ
 	Fisheye…	ਫਿਸ਼ਆਈ…
 	Fish…	ਮੱਛੀ…
-	Fit All	ਸਭ ਫਿੱਟ ਕਰੋ
 	Fit All in Window	ਸਭ ਵਿੰਡੋ ਵਿੱਚ ਫਿੱਟ ਕਰੋ
 	Fit Artboard in Window	ਆਰਟਬੋਰਡ ਵਿੰਡੋ ਵਿੱਚ ਫਿੱਟ ਕਰੋ
 	Fit Headline	ਸਿਰਲੇਖ ਫਿੱਟ ਕਰੋ
-	Fit dashes to corners and ends	ਡੈਸ਼ ਕੋਨਿਆਂ ਅਤੇ ਸਿਰਿਆਂ ਨਾਲ ਫਿੱਟ ਕਰੋ
 	Fit in View	ਦ੍ਰਿਸ਼ ਵਿੱਚ ਫਿੱਟ ਕਰੋ
 	Fit in Window	ਵਿੰਡੋ ਵਿੱਚ ਫਿੱਟ ਕਰੋ
 	Fit on Screen	ਸਕ੍ਰੀਨ ਵਿੱਚ ਫਿੱਟ ਕਰੋ
@@ -1551,7 +1460,6 @@
 	For Fractions:	ਭਿੰਨਾਂ ਲਈ:
 	Force	ਬਲ
 	Forced Line Break	ਜ਼ਬਰਦਸਤੀ ਲਾਈਨ ਬਦਲਾਅ
-	Foreground Level	ਮੂਹਰਲੇ ਹਿੱਸੇ ਦਾ ਪੱਧਰ
 	Forget Import Matches	ਆਯਾਤ ਮੇਲ ਭੁੱਲੋ
 	Fork	ਫੋਰਕ
 	Format Options	ਫਾਰਮੈਟ ਦੇ ਵਿਕਲਪ
@@ -1597,8 +1505,6 @@
 	Gap:	ਖ਼ਾਲੀ ਫ਼ਾਸਲਾ:
 	Gaussian Blur	ਗਾਊਸੀਅਨ ਧੁੰਦਲਾਪਣ
 	Gaussian Blur…	ਗਾਊਸੀਅਨ ਧੁੰਦਲਾਪਣ…
-	General › Placement › X	ਆਮ › ਸਥਿਤੀ › X
-	General › Thumbnails	ਆਮ › ਥੰਬਨੇਲ
 	Generate CSS	CSS ਤਿਆਰ ਕਰੋ
 	Generate CSS: the whole document's CSS while nothing is selected	CSS ਤਿਆਰ ਕਰੋ: ਕੁਝ ਨਾ ਚੁਣਿਆ ਹੋਣ 'ਤੇ ਪੂਰੇ ਦਸਤਾਵੇਜ਼ ਦਾ CSS
 	Geometric Guides	ਜਿਓਮੈਟ੍ਰਿਕ ਗਾਈਡਾਂ
@@ -1610,9 +1516,6 @@
 	Global Brush Dimensions	ਬਰਸ਼ਾਂ ਦੇ ਸਮੁੱਚੇ ਮਾਪ
 	Global Edit Options	ਸਮੁੱਚੀ ਸੋਧ ਦੇ ਵਿਕਲਪ
 	Global Process Color	ਸਾਂਝਾ ਪ੍ਰੋਸੈੱਸ ਰੰਗ
-	Global Process Color, CMYK	ਸਾਂਝਾ ਪ੍ਰੋਸੈੱਸ ਰੰਗ, CMYK
-	Glow Amount	ਚਮਕ ਦੀ ਮਾਤਰਾ
-	Glow Brightness	ਚਮਕ ਦੀ ਤੀਬਰਤਾ
 	Glow Size	ਚਮਕ ਦਾ ਆਕਾਰ
 	Glowing Edges	ਚਮਕਦੇ ਕਿਨਾਰੇ
 	Glowing Edges…	ਚਮਕਦੇ ਕਿਨਾਰੇ…
@@ -1637,7 +1540,6 @@
 	Gradient within stroke	ਸਟ੍ਰੋਕ ਦੇ ਅੰਦਰ ਗ੍ਰੇਡੀਐਂਟ
 	Gradients	ਗ੍ਰੇਡੀਐਂਟ
 	Grain	ਦਾਣੇ
-	Grain Type	ਦਾਣਿਆਂ ਦੀ ਕਿਸਮ
 	Graininess	ਦਾਣੇਦਾਰਤਾ
 	Grainy Dots	ਦਾਣੇਦਾਰ ਬਿੰਦੂ
 	Grain…	ਦਾਣੇ…
@@ -1656,7 +1558,6 @@
 	Graphic Style Options	ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ ਦੇ ਵਿਕਲਪ
 	Graphic Style Options…	ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ ਦੇ ਵਿਕਲਪ…
 	Graphic Styles	ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀਆਂ
-	Graphic Styles (4)	ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀਆਂ (4)
 	Graphic Styles Options	ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀਆਂ ਦੇ ਵਿਕਲਪ
 	Graphics Processor	ਗ੍ਰਾਫਿਕਸ ਪ੍ਰੋਸੈਸਰ
 	Graphics: {adapter}	ਗ੍ਰਾਫਿਕਸ: {adapter}
@@ -1664,7 +1565,6 @@
 	Grays	ਸਲੇਟੀ ਟੋਨ
 	Grays and Neutrals	ਸਲੇਟੀ ਅਤੇ ਨਿਰਪੱਖ ਟੋਨ
 	Grayscale images	ਸਲੇਟੀ ਪੈਮਾਨੇ ਵਾਲੇ ਚਿੱਤਰ
-	Greek & Cyrillic	ਯੂਨਾਨੀ ਅਤੇ ਸਿਰਿਲਿਕ
 	Greeting Card	ਵਧਾਈ ਕਾਰਡ
 	Grey	ਸਲੇਟੀ
 	Grid	ਗ੍ਰਿਡ
@@ -1679,11 +1579,8 @@
 	Gridline every:	ਗ੍ਰਿਡ ਰੇਖਾ ਦਾ ਅੰਤਰਾਲ:
 	Grids In Back	ਪਿੱਛੇ ਗ੍ਰਿਡ
 	Group	ਸਮੂਹ
-	Group Selection	ਸਮੂਹ ਚੋਣ
 	Group Selection Tool	ਸਮੂਹ ਚੋਣ ਟੂਲ
-	Group with	ਇਸ ਨਾਲ ਸਮੂਹ ਬਣਾਓ
 	Groups	ਸਮੂਹ
-	Grout Width	ਜੋੜਾਂ ਦੀ ਚੌੜਾਈ
 	Growth:	ਵਾਧਾ:
 	Guide	ਗਾਈਡ
 	Guides	ਗਾਈਡਾਂ
@@ -1785,7 +1682,6 @@
 	Horizontal Guide	ਲੇਟਵੀਂ ਗਾਈਡ
 	Horizontal Plane	ਲੇਟਵਾਂ ਸਮਤਲ
 	Horizontal Scale	ਲੇਟਵਾਂ ਪੈਮਾਨਾ
-	Horizontal Scale %	ਲੇਟਵਾਂ ਪੈਮਾਨਾ %
 	Horizontal:	ਲੇਟਵਾਂ:
 	How colours outside the press's gamut are separated.	ਪ੍ਰੈੱਸ ਦੀ ਰੰਗ ਸੀਮਾ ਤੋਂ ਬਾਹਰਲੇ ਰੰਗ ਕਿਵੇਂ ਵੱਖਰੇ ਕੀਤੇ ਜਾਂਦੇ ਹਨ.
 	Hue	ਰੰਗਤ
@@ -1797,7 +1693,6 @@
 	Hyphenation	ਸ਼ਬਦ-ਵੰਡ
 	Hyphenation Zone:	ਸ਼ਬਦ-ਵੰਡ ਖੇਤਰ:
 	Hyphenation…	ਸ਼ਬਦ-ਵੰਡ…
-	ICC Profile	ICC ਪ੍ਰੋਫਾਈਲ
 	ICF Bottom/Left	ICF ਹੇਠਾਂ/ਖੱਬੇ
 	ICF Box	ICF ਡੱਬਾ
 	ICF Top/Right	ICF ਉੱਪਰ/ਸੱਜੇ
@@ -1806,7 +1701,6 @@
 	Ignore	ਅਣਡਿੱਠਾ ਕਰੋ
 	Ignore Artboards (all the art as one page)	ਆਰਟਬੋਰਡ ਅਣਡਿੱਠੇ ਕਰੋ (ਸਾਰੀ ਕਲਾਕ੍ਰਿਤੀ ਇੱਕ ਸਫ਼ੇ ਵਜੋਂ)
 	Ignore Color	ਰੰਗ ਅਣਡਿੱਠਾ ਕਰੋ
-	Ignore White	ਚਿੱਟਾ ਅਣਡਿੱਠਾ ਕਰੋ
 	Image Info	ਚਿੱਤਰ ਜਾਣਕਾਰੀ
 	Image Map:	ਚਿੱਤਰ ਮੈਪ:
 	Image Size	ਚਿੱਤਰ ਦਾ ਆਕਾਰ
@@ -1834,11 +1728,8 @@
 	Import Shortcut Set…	ਸ਼ਾਰਟਕੱਟ ਸੈੱਟ ਆਯਾਤ ਕਰੋ…
 	Import Transparency Flattener Presets	ਪਾਰਦਰਸ਼ਤਾ ਮਿਲਾਉਣ ਦੇ ਪ੍ਰੀਸੈੱਟ ਆਯਾਤ ਕਰੋ
 	Imported {what}: {}	{what} ਆਯਾਤ ਕੀਤਾ: {}
-	Imported. Press OK to keep the imported set.	ਆਯਾਤ ਕੀਤਾ. ਆਯਾਤ ਕੀਤਾ ਸੈੱਟ ਰੱਖਣ ਲਈ ਠੀਕ ਹੈ ਦਬਾਓ.
 	In Merge Mode, Clicking Stroke Splits the Path	ਮਿਲਾਉਣ ਮੋਡ ਵਿੱਚ ਸਟ੍ਰੋਕ 'ਤੇ ਕਲਿੱਕ ਕਰਨ ਨਾਲ ਪਾਥ ਵੰਡਦਾ ਹੈ
 	In Tangent Handles	ਅੰਦਰਲੇ ਸਪਰਸ਼-ਰੇਖਾ ਹੈਂਡਲ
-	In VectorCraft	VectorCraft ਵਿੱਚ
-	In the File	ਫ਼ਾਈਲ ਵਿੱਚ
 	In the selected objects	ਚੁਣੀਆਂ ਵਸਤੂਆਂ ਵਿੱਚ
 	Inches	ਇੰਚ
 	Include All Subdirectories	ਸਭ ਉਪ-ਡਾਇਰੈਕਟਰੀਆਂ ਸ਼ਾਮਲ ਕਰੋ
@@ -1916,7 +1807,6 @@
 	Issues fixed: {count}	ਸਮੱਸਿਆਵਾਂ ਠੀਕ ਕੀਤੀਆਂ: {count}
 	It may take minutes, so it runs in the background, where you can cancel it.	ਇਸ ਨੂੰ ਮਿੰਟ ਲੱਗ ਸਕਦੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਪਿੱਛੋਕੜ ਵਿੱਚ ਚੱਲਦਾ ਹੈ, ਜਿੱਥੇ ਤੁਸੀਂ ਇਸ ਨੂੰ ਰੱਦ ਕਰ ਸਕਦੇ ਹੋ.
 	Italian	ਇਤਾਲਵੀ
-	Its graphics, colors and text styles are deleted from this machine.	ਇਸ ਦੇ ਗ੍ਰਾਫਿਕ, ਰੰਗ ਅਤੇ ਲਿਖਤ ਸ਼ੈਲੀਆਂ ਇਸ ਮਸ਼ੀਨ ਤੋਂ ਮਿਟਾਏ ਜਾਂਦੇ ਹਨ.
 	Japanese	ਜਪਾਨੀ
 	JavaScript Files	JavaScript ਫ਼ਾਈਲਾਂ
 	JavaScript:	JavaScript:
@@ -1943,12 +1833,9 @@
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	ਕਿਸੇ ਵੀ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਵਰਤਣ ਲਈ ਗ੍ਰਾਫਿਕ, ਰੰਗ ਅਤੇ ਲਿਖਤ ਸ਼ੈਲੀਆਂ ਇੱਥੇ ਰੱਖੋ. ਲਾਇਬ੍ਰੇਰੀਆਂ ਇਸ ਮਸ਼ੀਨ 'ਤੇ ਸੰਭਾਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ — ਕਿਸੇ ਖਾਤੇ ਦੀ ਲੋੜ ਨਹੀਂ.
 	Keep selected	ਚੁਣਿਆ ਰੱਖੋ
 	Keep the pasted color as a new swatch with a numbered name.	ਚਿਪਕਾਇਆ ਰੰਗ ਅੰਕ ਵਾਲੇ ਨਾਮ ਨਾਲ ਨਵੇਂ ਸਵਾਚ ਵਜੋਂ ਰੱਖੋ.
-	Keep this row's colors (exclude)	ਇਸ ਕਤਾਰ ਦੇ ਰੰਗ ਰੱਖੋ (ਬਾਹਰ ਰੱਖੋ)
 	Keep visible surfaces only when expanding	ਫੈਲਾਉਣ ਵੇਲੇ ਸਿਰਫ਼ ਦਿਸਦੀਆਂ ਸਤਹਾਂ ਰੱਖੋ
 	Keep:	ਰੱਖੋ:
-	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	ਦਸਤਾਵੇਜ਼ ਸੋਧਣਯੋਗ ਰੱਖਦਾ ਹੈ: VectorCraft ਕੁਝ ਗੁਆਏ ਬਿਨਾਂ PDF ਮੁੜ ਖੋਲ੍ਹਦਾ ਹੈ. ਉਨ੍ਹਾਂ ਫ਼ਾਈਲਾਂ ਲਈ ਜੋ ਤੁਸੀਂ ਮੁੜ ਸੋਧੋਗੇ.
 	Kerning	ਕਰਨਿੰਗ
-	Kerning (0 = Auto)	ਕਰਨਿੰਗ (0 = ਆਪਣੇ ਆਪ)
 	Key Color:	ਮੁੱਖ ਰੰਗ:
 	Keyboard Increment	ਕੀਬੋਰਡ ਨਾਲ ਖਿਸਕਾਉਣ ਦਾ ਕਦਮ
 	Keyboard Shortcut Conflicts	ਕੀਬੋਰਡ ਸ਼ਾਰਟਕੱਟ ਟਕਰਾਅ
@@ -1988,8 +1875,6 @@
 	Last Effect…	ਆਖ਼ਰੀ ਪ੍ਰਭਾਵ…
 	Last Page	ਆਖ਼ਰੀ ਸਫ਼ਾ
 	Latin	ਲਾਤੀਨੀ
-	Latin Extended	ਲਾਤੀਨੀ ਵਿਸਥਾਰ
-	Latin-1 Supplement	ਲਾਤੀਨੀ-1 ਪੂਰਕ
 	Layer	ਪਰਤ
 	Layer Names	ਪਰਤਾਂ ਦੇ ਨਾਮ
 	Layer Options	ਪਰਤ ਦੇ ਵਿਕਲਪ
@@ -2031,14 +1916,11 @@
 	Library:	ਲਾਇਬ੍ਰੇਰੀ:
 	Ligatures are off while the text is tracked.	ਅੱਖਰਾਂ ਦਾ ਫ਼ਾਸਲਾ ਬਦਲਿਆ ਹੋਣ ਵੇਲੇ ਸੰਯੁਕਤ ਅੱਖਰ ਬੰਦ ਹੁੰਦੇ ਹਨ.
 	Light Blue	ਹਲਕਾ ਨੀਲਾ
-	Light Direction	ਰੌਸ਼ਨੀ ਦੀ ਦਿਸ਼ਾ
 	Light Gray	ਹਲਕਾ ਸਲੇਟੀ
-	Light Intensity	ਰੌਸ਼ਨੀ ਦੀ ਤੀਬਰਤਾ
 	Light Rough	ਹਲਕਾ ਖੁਰਦਰਾ
 	Light behind the object	ਵਸਤੂ ਦੇ ਪਿੱਛੇ ਰੌਸ਼ਨੀ
 	Light/Dark Balance	ਹਲਕੇ/ਗੂੜ੍ਹੇ ਦਾ ਸੰਤੁਲਨ
 	Lighten	ਹਲਕਾ ਕਰੋ
-	Lighten Grout	ਜੋੜਾਂ ਦੀ ਭਰਾਈ ਹਲਕੀ ਕਰੋ
 	Lighting	ਰੌਸ਼ਨੀ
 	Lightness	ਹਲਕਾਪਣ
 	Lights	ਰੌਸ਼ਨੀਆਂ
@@ -2060,7 +1942,6 @@
 	Line Segment Tool	ਰੇਖਾ ਖੰਡ ਟੂਲ
 	Line Segment Tool Options	ਰੇਖਾ ਖੰਡ ਟੂਲ ਦੇ ਵਿਕਲਪ
 	Line {line}	ਲਾਈਨ {line}
-	Line {line}: {name}: {status}	ਲਾਈਨ {line}: {name}: {status}
 	Line-end Punctuation Half Width	ਲਾਈਨ ਦੇ ਅੰਤਲੇ ਵਿਸ਼ਰਾਮ ਚਿੰਨ੍ਹ ਦੀ ਅੱਧੀ ਚੌੜਾਈ
 	Linear	ਲੀਨੀਅਰ
 	Linear Gradient	ਲੀਨੀਅਰ ਗ੍ਰੇਡੀਐਂਟ
@@ -2069,7 +1950,6 @@
 	Link JavaScript Files…	JavaScript ਫ਼ਾਈਲਾਂ ਲਿੰਕ ਕਰੋ…
 	Link Opacity Mask	ਅਪਾਰਦਰਸ਼ਤਾ ਮਾਸਕ ਲਿੰਕ ਕਰੋ
 	Link harmony colors	ਰੰਗ-ਮੇਲ ਵਾਲੇ ਰੰਗ ਲਿੰਕ ਕਰੋ
-	Link start and end arrowhead scales	ਸ਼ੁਰੂ ਅਤੇ ਅੰਤ ਦੇ ਤੀਰ ਸਿਰਿਆਂ ਦੇ ਪੈਮਾਨੇ ਲਿੰਕ ਕਰੋ
 	Link the mask	ਮਾਸਕ ਲਿੰਕ ਕਰੋ
 	Linked	ਲਿੰਕ ਕੀਤਾ
 	Linked File	ਲਿੰਕ ਕੀਤੀ ਫ਼ਾਈਲ
@@ -2117,7 +1997,6 @@
 	Locate Selected Objects	ਚੁਣੀਆਂ ਵਸਤੂਆਂ ਲੱਭੋ
 	Location:	ਟਿਕਾਣਾ:
 	Lock	ਲਾਕ ਕਰੋ
-	Lock (⌘2)	ਲਾਕ ਕਰੋ (⌘2)
 	Lock Grid	ਗ੍ਰਿਡ ਲਾਕ ਕਰੋ
 	Lock Guides	ਗਾਈਡਾਂ ਲਾਕ ਕਰੋ
 	Lock Others	ਹੋਰਾਂ ਨੂੰ ਲਾਕ ਕਰੋ
@@ -2129,7 +2008,6 @@
 	Long Lines	ਲੰਬੀਆਂ ਰੇਖਾਵਾਂ
 	Long Strokes	ਲੰਬੇ ਸਟ੍ਰੋਕ
 	Longest:	ਸਭ ਤੋਂ ਲੰਬਾ:
-	Lossless (lossy WebP isn't available yet)	ਨੁਕਸਾਨ ਰਹਿਤ (ਨੁਕਸਾਨ ਵਾਲਾ WebP ਹਾਲੇ ਉਪਲਬਧ ਨਹੀਂ)
 	Lossy:	ਨੁਕਸਾਨ ਦੀ ਮਾਤਰਾ:
 	Low Fidelity Photo	ਘੱਟ ਸਹੀਪਣ ਵਾਲੀ ਫੋਟੋ
 	Low Resolution	ਘੱਟ ਰੈਜ਼ੋਲਿਊਸ਼ਨ
@@ -2167,9 +2045,7 @@
 	Make Visibility Dynamic	ਦਿੱਖ ਗਤੀਸ਼ੀਲ ਬਣਾਓ
 	Make Visible	ਦਿਸਦਾ ਕਰੋ
 	Make a theme on Create and save it.	ਬਣਾਓ ਵਿੱਚ ਥੀਮ ਬਣਾਓ ਅਤੇ ਸੰਭਾਲੋ.
-	Make all bleed settings the same	ਕਟਾਈ ਤੋਂ ਬਾਹਰ ਦੀਆਂ ਸਾਰੀਆਂ ਸੈਟਿੰਗਾਂ ਇੱਕੋ ਕਰੋ
 	Make and Expand	ਬਣਾਓ ਅਤੇ ਫੈਲਾਓ
-	Make the bleed values differ	ਕਟਾਈ ਤੋਂ ਬਾਹਰ ਦੇ ਮੁੱਲ ਵੱਖਰੇ ਕਰੋ
 	Make with Mesh…	ਜਾਲ ਨਾਲ ਬਣਾਓ…
 	Make with Top Object	ਉੱਪਰਲੀ ਵਸਤੂ ਨਾਲ ਬਣਾਓ
 	Make with Warp…	ਵਾਰਪ ਨਾਲ ਬਣਾਓ…
@@ -2193,7 +2069,6 @@
 	Max. Radius	ਵੱਧ ਤੋਂ ਵੱਧ ਅਰਧ-ਵਿਆਸ
 	Maximize Editability	ਸੋਧਣ ਦੀ ਸਮਰੱਥਾ ਵੱਧ ਤੋਂ ਵੱਧ ਕਰੋ
 	Maximum Editability	ਵੱਧ ਤੋਂ ਵੱਧ ਸੋਧਣਯੋਗਤਾ
-	Maximum angle	ਵੱਧ ਤੋਂ ਵੱਧ ਕੋਣ
 	Maximum:	ਵੱਧ ਤੋਂ ਵੱਧ:
 	Measure Tool	ਮਾਪ ਟੂਲ
 	Measurement Labels	ਮਾਪ ਲੇਬਲ
@@ -2235,7 +2110,6 @@
 	Millimeters	ਮਿਲੀਮੀਟਰ
 	Minify	ਛੋਟਾ ਸੰਖੇਪ ਰੂਪ ਬਣਾਓ
 	Minimal	ਘੱਟੋ-ਘੱਟ
-	Minimum angle	ਘੱਟੋ-ਘੱਟ ਕੋਣ
 	Minimum must not exceed Desired, nor Desired Maximum.	ਘੱਟੋ-ਘੱਟ ਚਾਹੀਦੇ ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ, ਨਾ ਹੀ ਚਾਹੀਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਤੋਂ ਵੱਧ ਹੋਵੇ.
 	Minimum:	ਘੱਟੋ-ਘੱਟ:
 	Minus Back	ਪਿਛਲਾ ਹਿੱਸਾ ਘਟਾਓ
@@ -2248,7 +2122,6 @@
 	Missing Fonts Dialog	ਗੁੰਮ ਫ਼ੌਂਟਾਂ ਦਾ ਡਾਇਲਾਗ
 	Missing: {path}	ਗੁੰਮ: {path}
 	Miter	ਨੁਕੀਲਾ ਜੋੜ
-	Miter Join	ਨੁਕੀਲਾ ਜੋੜ
 	Miter Limit	ਨੁਕੀਲੇ ਜੋੜ ਦੀ ਸੀਮਾ
 	Miter Limit:	ਨੁਕੀਲੇ ਜੋੜ ਦੀ ਸੀਮਾ:
 	Mixed	ਮਿਲਿਆ-ਜੁਲਿਆ
@@ -2317,19 +2190,11 @@
 	Multiply	ਗੁਣਾ ਕਰੋ
 	Muted	ਮੱਧਮ ਰੰਗ
 	My Themes	ਮੇਰੀਆਂ ਥੀਮਾਂ
-	N pt per	ਹਰ ਲਈ N pt
-	N slices …, evenly spaced	N ਸਲਾਈਸ …, ਬਰਾਬਰ ਫ਼ਾਸਲੇ ਨਾਲ
 	NTSC Colors	NTSC ਰੰਗ
-	Name 40%	ਨਾਮ 40%
-	Name* @ 66.67 % (RGB/Preview)	ਨਾਮ* @ 66.67 % (RGB/ਝਲਕ)
-	Name* @ 66.67% (RGB/Preview)	ਨਾਮ* @ 66.67% (RGB/ਝਲਕ)
 	Names the script builds as it runs: {count}	ਸਕ੍ਰਿਪਟ ਚੱਲਦਿਆਂ ਬਣਾਏ ਨਾਮ: {count}
 	Navigate	ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼ਨ
 	Navigator	ਨੇਵੀਗੇਟਰ
 	Navigator Panel Options	ਨੇਵੀਗੇਟਰ ਪੈਨਲ ਦੇ ਵਿਕਲਪ
-	Needs Attention Only	ਸਿਰਫ਼ ਧਿਆਨ ਲੋੜੀਂਦੇ
-	Needs a choice	ਚੋਣ ਦੀ ਲੋੜ ਹੈ
-	Needs a key	ਕੁੰਜੀ ਦੀ ਲੋੜ ਹੈ
 	Needs dialogs	ਡਾਇਲਾਗਾਂ ਦੀ ਲੋੜ ਹੈ
 	Needs features only the reference app has	ਸਿਰਫ਼ ਹਵਾਲਾ ਐਪ ਵਿੱਚ ਮੌਜੂਦ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦੀ ਲੋੜ ਹੈ
 	Needs files	ਫ਼ਾਈਲਾਂ ਦੀ ਲੋੜ ਹੈ
@@ -2417,11 +2282,9 @@
 	No Selection	ਕੋਈ ਚੋਣ ਨਹੀਂ
 	No Slices	ਕੋਈ ਸਲਾਈਸ ਨਹੀਂ
 	No Thumbnails	ਕੋਈ ਥੰਬਨੇਲ ਨਹੀਂ
-	No actions. Press ● to record.	ਕੋਈ ਕਾਰਵਾਈ ਨਹੀਂ. ਰਿਕਾਰਡ ਕਰਨ ਲਈ ● ਦਬਾਓ.
 	No alternates for the selected character.	ਚੁਣੇ ਅੱਖਰ ਦੇ ਕੋਈ ਬਦਲਵੇਂ ਰੂਪ ਨਹੀਂ.
 	No artboards match.	ਕੋਈ ਆਰਟਬੋਰਡ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ.
 	No assets	ਕੋਈ ਸਰੋਤ ਨਹੀਂ
-	No assets yet. Collect art with Object › Collect for Export, or drag it into the Asset Export panel.	ਹਾਲੇ ਕੋਈ ਸਰੋਤ ਨਹੀਂ. ਵਸਤੂ › ਨਿਰਯਾਤ ਲਈ ਇਕੱਠੇ ਕਰੋ ਨਾਲ ਕਲਾਕ੍ਰਿਤੀ ਇਕੱਠੀ ਕਰੋ ਜਾਂ ਇਸ ਨੂੰ ਸਰੋਤ ਨਿਰਯਾਤ ਪੈਨਲ ਵਿੱਚ ਖਿੱਚੋ.
 	No brushes	ਕੋਈ ਬਰਸ਼ ਨਹੀਂ
 	No colors to recolor (preserved colors are left out).	ਮੁੜ ਰੰਗਣ ਲਈ ਕੋਈ ਰੰਗ ਨਹੀਂ (ਬਰਕਰਾਰ ਰੱਖੇ ਰੰਗ ਬਾਹਰ ਰੱਖੇ ਜਾਂਦੇ ਹਨ).
 	No contributor data was built into this copy.	ਇਸ ਕਾਪੀ ਵਿੱਚ ਕੋਈ ਯੋਗਦਾਨੀ ਡਾਟਾ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਗਿਆ.
@@ -2434,19 +2297,15 @@
 	No filter plug-ins installed	ਕੋਈ ਫਿਲਟਰ ਪਲੱਗਇਨ ਇੰਸਟਾਲ ਨਹੀਂ
 	No fonts are available.	ਕੋਈ ਫ਼ੌਂਟ ਉਪਲਬਧ ਨਹੀਂ.
 	No gradient swatches	ਕੋਈ ਗ੍ਰੇਡੀਐਂਟ ਸਵਾਚ ਨਹੀਂ
-	No graphic styles	ਕੋਈ ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ ਨਹੀਂ
 	No images	ਕੋਈ ਚਿੱਤਰ ਨਹੀਂ
 	No images match.	ਕੋਈ ਚਿੱਤਰ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ.
 	No issues found.	ਕੋਈ ਸਮੱਸਿਆ ਨਹੀਂ ਮਿਲੀ.
 	No items in this library match “{query}”.	ਇਸ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਕੋਈ ਆਈਟਮ “{query}” ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ.
-	No matching fonts	ਕੋਈ ਮੇਲ ਖਾਂਦਾ ਫ਼ੌਂਟ ਨਹੀਂ
 	No model credits were built into this copy.	ਇਸ ਕਾਪੀ ਵਿੱਚ ਮਾਡਲਾਂ ਦਾ ਕੋਈ ਸਿਹਰਾ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਗਿਆ.
 	No options	ਕੋਈ ਵਿਕਲਪ ਨਹੀਂ
-	No printer settings to open here	ਇੱਥੇ ਖੋਲ੍ਹਣ ਲਈ ਕੋਈ ਪ੍ਰਿੰਟਰ ਸੈਟਿੰਗ ਨਹੀਂ
 	No saved themes	ਕੋਈ ਸੰਭਾਲੀ ਥੀਮ ਨਹੀਂ
 	No saved views (View → New View…)	ਕੋਈ ਸੰਭਾਲਿਆ ਦ੍ਰਿਸ਼ ਨਹੀਂ (ਵੇਖੋ → ਨਵਾਂ ਦ੍ਰਿਸ਼…)
 	No selection	ਕੋਈ ਚੋਣ ਨਹੀਂ
-	No symbols in this document	ਇਸ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਕੋਈ ਚਿੰਨ੍ਹ ਨਹੀਂ
 	No text selected	ਕੋਈ ਲਿਖਤ ਚੁਣੀ ਨਹੀਂ
 	Noise	ਨੋਇਜ਼
 	Nonbreaking Hyphen	ਨਾ-ਟੁੱਟਣ ਵਾਲਾ ਹਾਈਫਨ
@@ -2465,13 +2324,11 @@
 	Note Paper	ਨੋਟ ਕਾਗਜ਼
 	Note Paper…	ਨੋਟ ਕਾਗਜ਼…
 	Note:	ਨੋਟ:
-	Nothing is selected. Select the art to export, then open this tab again.	ਕੁਝ ਚੁਣਿਆ ਨਹੀਂ ਹੈ. ਨਿਰਯਾਤ ਲਈ ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ, ਫਿਰ ਇਹ ਟੈਬ ਮੁੜ ਖੋਲ੍ਹੋ.
 	Nothing matches the Show filter.	ਦਿਖਾਓ ਫਿਲਟਰ ਨਾਲ ਕੁਝ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ.
 	Nothing to print	ਛਾਪਣ ਲਈ ਕੁਝ ਨਹੀਂ
 	Nudge	ਥੋੜ੍ਹਾ ਹਿਲਾਓ
 	Nudge in Perspective	ਪਰਸਪੈਕਟਿਵ ਵਿੱਚ ਥੋੜ੍ਹਾ ਖਿਸਕਾਓ
 	Number (####)	ਅੰਕ (####)
-	Number of Artboards:	ਆਰਟਬੋਰਡਾਂ ਦੀ ਗਿਣਤੀ:
 	Number of Colors:	ਰੰਗਾਂ ਦੀ ਗਿਣਤੀ:
 	Number of Decimals:	ਦਸ਼ਮਲਵ ਅੰਕਾਂ ਦੀ ਗਿਣਤੀ:
 	Number of Recent Files to Display	ਦਿਖਾਉਣ ਲਈ ਹਾਲੀਆ ਫ਼ਾਈਲਾਂ ਦੀ ਗਿਣਤੀ
@@ -2516,7 +2373,6 @@
 	On Right Side	ਸੱਜੇ ਪਾਸੇ
 	On Screen	ਸਕ੍ਰੀਨ 'ਤੇ
 	On: one locked object showing the document, updated when it changes.	ਚਾਲੂ: ਦਸਤਾਵੇਜ਼ ਦਿਖਾਉਂਦੀ ਇੱਕ ਲਾਕ ਵਸਤੂ, ਜੋ ਦਸਤਾਵੇਜ਼ ਬਦਲਣ 'ਤੇ ਅੱਪਡੇਟ ਹੁੰਦੀ ਹੈ.
-	One File of the Selection	ਚੋਣ ਦੀ ਇੱਕ ਫ਼ਾਈਲ
 	One Point	ਇੱਕ ਬਿੰਦੂ
 	One Point Perspective	ਇੱਕ ਬਿੰਦੂ ਪਰਸਪੈਕਟਿਵ
 	One Point Perspective Preset 1	ਇੱਕ ਬਿੰਦੂ ਪਰਸਪੈਕਟਿਵ ਪ੍ਰੀਸੈੱਟ 1
@@ -2588,7 +2444,6 @@
 	Open password:	ਖੋਲ੍ਹਣ ਦਾ ਪਾਸਵਰਡ:
 	Open the URL in the web browser	ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ URL ਖੋਲ੍ਹੋ
 	Open this dialog with these settings next time	ਅਗਲੀ ਵਾਰ ਇਹ ਡਾਇਲਾਗ ਇਨ੍ਹਾਂ ਸੈਟਿੰਗਾਂ ਨਾਲ ਖੋਲ੍ਹੋ
-	Open this setting's help page	ਇਸ ਸੈਟਿੰਗ ਦਾ ਮਦਦ ਸਫ਼ਾ ਖੋਲ੍ਹੋ
 	OpenType	OpenType
 	OpenType Features	OpenType ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ
 	Opened with {} note(s): {}	{} ਨੋਟਾਂ ਨਾਲ ਖੋਲ੍ਹਿਆ: {}
@@ -2603,7 +2458,6 @@
 	Options:	ਵਿਕਲਪ:
 	Order:	ਕ੍ਰਮ:
 	Ordinals	ਕ੍ਰਮਵਾਚਕ ਅੰਕ
-	Original: click to restore	ਮੂਲ: ਮੁੜ ਲਾਉਣ ਲਈ ਕਲਿੱਕ ਕਰੋ
 	Other	ਹੋਰ
 	Other Layers	ਹੋਰ ਪਰਤਾਂ
 	Other Libraries	ਹੋਰ ਲਾਇਬ੍ਰੇਰੀਆਂ
@@ -2675,12 +2529,6 @@
 	Package	ਪੈਕੇਜ
 	Package collects a saved document with its linked files and fonts.	ਪੈਕੇਜ ਇੱਕ ਸੰਭਾਲੇ ਦਸਤਾਵੇਜ਼ ਨੂੰ ਇਸ ਦੀਆਂ ਲਿੰਕ ਕੀਤੀਆਂ ਫ਼ਾਈਲਾਂ ਅਤੇ ਫ਼ੌਂਟਾਂ ਨਾਲ ਇਕੱਠਾ ਕਰਦਾ ਹੈ.
 	Package created	ਪੈਕੇਜ ਬਣਾਇਆ ਗਿਆ
-	Packaged {n} file(s)	{n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ
-	Packaged {n} file(s) in {folder}	{folder} ਵਿੱਚ {n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ
-	Packaged {n} file(s) in {folder} {note}	{folder} ਵਿੱਚ {n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ {note}
-	Packaged {n} file(s) in {folder}{note}	{folder} ਵਿੱਚ {n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ{note}
-	Packaged {n} file(s) {note}	{n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ {note}
-	Packaged {n} file(s){note}	{n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ{note}
 	Package…	ਪੈਕੇਜ…
 	Page Cover 1640×624	ਸਫ਼ਾ ਕਵਰ 1640×624
 	Page Isolated Blending	ਸਫ਼ੇ ਦੀ ਵੱਖਰੀ ਮਿਲਾਵਟ
@@ -2709,7 +2557,6 @@
 	Paragraph options	ਪੈਰੇ ਦੇ ਵਿਕਲਪ
 	Paragraph:	ਪੈਰਾ:
 	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	ArtCraft ਦਾ ਹਿੱਸਾ. MIT OR Apache-2.0. ਫ਼ੌਂਟ: Source Sans 3, Inter, JetBrains Mono (OFL). ਆਈਕਨ: Lucide (ISC) + VectorCraft.
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	ArtCraft ਦਾ ਹਿੱਸਾ. MIT OR Apache-2.0. ਫ਼ੌਂਟ: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). ਆਈਕਨ: Lucide (ISC) + VectorCraft.
 	Paste Design	ਡਿਜ਼ਾਈਨ ਚਿਪਕਾਓ
 	Paste Offset	ਆਫਸੈੱਟ ਚਿਪਕਾਓ
 	Paste Remembers Layers	ਚਿਪਕਾਉਣਾ ਪਰਤਾਂ ਯਾਦ ਰੱਖਦਾ ਹੈ
@@ -2749,7 +2596,6 @@
 	Perceptual	ਦ੍ਰਿਸ਼ਟੀ ਅਨੁਸਾਰ
 	Perceptual Scales	ਦ੍ਰਿਸ਼ਟੀ ਅਨੁਸਾਰ ਪੈਮਾਨੇ
 	Performance	ਕਾਰਗੁਜ਼ਾਰੀ
-	Performance & Storage	ਕਾਰਗੁਜ਼ਾਰੀ ਅਤੇ ਸਟੋਰੇਜ
 	Permissions	ਇਜਾਜ਼ਤਾਂ
 	Permissions password:	ਇਜਾਜ਼ਤਾਂ ਦਾ ਪਾਸਵਰਡ:
 	Persistent	ਸਥਾਈ
@@ -2767,12 +2613,10 @@
 	Perspective grid presets	ਪਰਸਪੈਕਟਿਵ ਗ੍ਰਿਡ ਪ੍ਰੀਸੈੱਟ
 	Phone 360×800	ਫ਼ੋਨ 360×800
 	Phone 375×667	ਫ਼ੋਨ 375×667
-	Phone 375×812	ਫ਼ੋਨ 375×812
 	Phone 390×844	ਫ਼ੋਨ 390×844
 	Phone 393×852	ਫ਼ੋਨ 393×852
 	Phone 412×915	ਫ਼ੋਨ 412×915
 	Phone 430×932	ਫ਼ੋਨ 430×932
-	Photo Low Fidelity	ਘੱਟ ਸਹੀਪਣ ਵਾਲੀ ਫੋਟੋ
 	Photocopy	ਫੋਟੋਕਾਪੀ
 	Photocopy…	ਫੋਟੋਕਾਪੀ…
 	Picas	ਪਾਈਕਾ
@@ -2791,7 +2635,6 @@
 	Place Symbol Instance	ਚਿੰਨ੍ਹ ਦਾ ਰੂਪ ਰੱਖੋ
 	Place from Library	ਲਾਇਬ੍ਰੇਰੀ ਤੋਂ ਰੱਖੋ
 	Place onto a new locked, dimmed template layer below the current layer	ਮੌਜੂਦਾ ਪਰਤ ਹੇਠਾਂ ਨਵੀਂ ਲਾਕ, ਮੱਧਮ ਟੈਂਪਲੇਟ ਪਰਤ 'ਤੇ ਰੱਖੋ
-	Place the pages with the placement again	ਸਫ਼ੇ ਉਸੇ ਰੱਖਣ ਦੀ ਸੈਟਿੰਗ ਨਾਲ ਮੁੜ ਰੱਖੋ
 	Placed Document	ਰੱਖਿਆ ਦਸਤਾਵੇਜ਼
 	Placed File Info	ਰੱਖੀ ਫ਼ਾਈਲ ਦੀ ਜਾਣਕਾਰੀ
 	Placement Options	ਰੱਖਣ ਦੇ ਵਿਕਲਪ
@@ -2839,7 +2682,6 @@
 	Poster Edges…	ਪੋਸਟਰ ਕਿਨਾਰੇ…
 	Posterization	ਪੋਸਟਰਾਈਜ਼ੇਸ਼ਨ
 	Power Saving (integrated)	ਊਰਜਾ ਬਚਤ (ਇੰਟੀਗ੍ਰੇਟਿਡ)
-	Precise Cursors	ਸਟੀਕ ਕਰਸਰ
 	Precision	ਸ਼ੁੱਧਤਾ
 	Precision:	ਸਟੀਕਤਾ:
 	Prefix:	ਅਗੇਤਰ:
@@ -2868,11 +2710,9 @@
 	Preset {}	ਪ੍ਰੀਸੈੱਟ {}
 	Preset:	ਪ੍ਰੀਸੈੱਟ:
 	Presets	ਪ੍ਰੀਸੈੱਟ
-	Presets you save with the Save Preset button appear here.	ਪ੍ਰੀਸੈੱਟ ਸੰਭਾਲੋ ਬਟਨ ਨਾਲ ਸੰਭਾਲੇ ਪ੍ਰੀਸੈੱਟ ਇੱਥੇ ਦਿਸਦੇ ਹਨ.
 	Presets:	ਪ੍ਰੀਸੈੱਟ:
-	Press 	ਦਬਾਓ
+	Press 	ਦਬਾਓ 
 	Press Quality	ਪ੍ਰੈੱਸ ਗੁਣਵੱਤਾ
-	Press a key…	ਕੁੰਜੀ ਦਬਾਓ…
 	Press keys…	ਕੁੰਜੀਆਂ ਦਬਾਓ…
 	Pressure	ਦਬਾਅ
 	Preview (1 inch on the page)	ਝਲਕ (ਸਫ਼ੇ 'ਤੇ 1 ਇੰਚ)
@@ -2886,7 +2726,6 @@
 	Previous Library	ਪਿਛਲੀ ਲਾਇਬ੍ਰੇਰੀ
 	Previous Page	ਪਿਛਲਾ ਸਫ਼ਾ
 	Primary	ਮੁੱਖ
-	Print & Proof	ਛਪਾਈ ਅਤੇ ਪਰੂਫ਼
 	Print Layers:	ਛਾਪਣ ਲਈ ਪਰਤਾਂ:
 	Print Preset	ਛਪਾਈ ਪ੍ਰੀਸੈੱਟ
 	Print Preset:	ਛਪਾਈ ਪ੍ਰੀਸੈੱਟ:
@@ -2914,7 +2753,6 @@
 	Profile inclusion:	ਪ੍ਰੋਫਾਈਲ ਸ਼ਾਮਲ ਕਰਨਾ:
 	Profile:	ਪ੍ਰੋਫਾਈਲ:
 	Progressive	ਕ੍ਰਮਵਾਰ
-	Projecting Cap	ਬਾਹਰ ਨਿਕਲਦਾ ਸਿਰਾ
 	Proof Colors	ਪਰੂਫ਼ ਰੰਗ
 	Proof Setup	ਪਰੂਫ਼ ਸੈੱਟਅੱਪ
 	Properties	ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ
@@ -2929,16 +2767,12 @@
 	Puppet Warp	ਪਪੇਟ ਵਾਰਪ
 	Puppet Warp Pins	ਪਪੇਟ ਵਾਰਪ ਪਿੰਨ
 	Puppet Warp Tool	ਪਪੇਟ ਵਾਰਪ ਟੂਲ
-	Put back in the dock	ਡੌਕ ਵਿੱਚ ਵਾਪਸ ਰੱਖੋ
-	Put back in the toolbar	ਟੂਲਬਾਰ ਵਿੱਚ ਵਾਪਸ ਰੱਖੋ
-	Quality {quality}	ਗੁਣਵੱਤਾ {quality}
 	Quality:	ਗੁਣਵੱਤਾ:
 	Quarter Space	ਚੌਥਾਈ ਖ਼ਾਲੀ ਥਾਂ
 	Quick Actions	ਤੁਰੰਤ ਕਾਰਵਾਈਆਂ
 	Quickly start a new file	ਨਵੀਂ ਫ਼ਾਈਲ ਛੇਤੀ ਸ਼ੁਰੂ ਕਰੋ
 	Quit VectorCraft	VectorCraft ਤੋਂ ਬਾਹਰ ਜਾਓ
 	RECENT	ਹਾਲੀਆ
-	RECENT (1)	ਹਾਲੀਆ (1)
 	RGB Color	RGB ਰੰਗ
 	RGB:	RGB:
 	Radar Graph Tool	ਰੇਡਾਰ ਚਾਰਟ ਟੂਲ
@@ -3005,19 +2839,16 @@
 	Recent Font 8	ਹਾਲੀਆ ਫ਼ੌਂਟ 8
 	Recent Font 9	ਹਾਲੀਆ ਫ਼ੌਂਟ 9
 	Recent Fonts	ਹਾਲੀਆ ਫ਼ੌਂਟ
-	Recent URLs	ਹਾਲੀਆ URL
 	Recolor	ਮੁੜ ਰੰਗੋ
 	Recolor Artwork	ਕਲਾਕ੍ਰਿਤੀ ਮੁੜ ਰੰਗੋ
 	Recolor Artwork…	ਕਲਾਕ੍ਰਿਤੀ ਮੁੜ ਰੰਗੋ…
 	Recolor this row	ਇਹ ਕਤਾਰ ਮੁੜ ਰੰਗੋ
 	Recolor with Preset	ਪ੍ਰੀਸੈੱਟ ਨਾਲ ਮੁੜ ਰੰਗੋ
-	Recover Documents	ਦਸਤਾਵੇਜ਼ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰੋ
 	Recovery Data	ਮੁੜ ਪ੍ਰਾਪਤੀ ਡਾਟਾ
 	Rectangle Cut	ਆਇਤ ਨਾਲ ਕੱਟੋ
 	Rectangle Cut Tool	ਆਇਤ ਨਾਲ ਕੱਟਣ ਵਾਲਾ ਟੂਲ
 	Rectangle Properties:	ਆਇਤ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ:
 	Rectangle Tool	ਆਇਤ ਟੂਲ
-	Rectangle: Sunshine	ਆਇਤ: ਧੁੱਪ
 	Rectangle…	ਆਇਤ…
 	Rectangular Grid	ਆਇਤਾਕਾਰ ਗ੍ਰਿਡ
 	Rectangular Grid Tool	ਆਇਤਾਕਾਰ ਗ੍ਰਿਡ ਟੂਲ
@@ -3074,13 +2905,9 @@
 	Relink	ਮੁੜ ਲਿੰਕ ਕਰੋ
 	Relink Linked Files to the Document	ਲਿੰਕ ਕੀਤੀਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਦਸਤਾਵੇਜ਼ ਨਾਲ ਮੁੜ ਲਿੰਕ ਕਰੋ
 	Relink to Folder…	ਫੋਲਡਰ ਨਾਲ ਮੁੜ ਲਿੰਕ ਕਰੋ…
-	Relinked {n} image(s)	{n} ਚਿੱਤਰ ਮੁੜ ਲਿੰਕ ਕੀਤੇ
-	Relinked {n} image(s); not in that folder: {}	{n} ਚਿੱਤਰ ਮੁੜ ਲਿੰਕ ਕੀਤੇ; ਉਸ ਫੋਲਡਰ ਵਿੱਚ ਨਹੀਂ: {}
-	Relinked {} image(s)	{} ਚਿੱਤਰ ਮੁੜ ਲਿੰਕ ਕੀਤੇ
 	Relink…	ਮੁੜ ਲਿੰਕ ਕਰੋ…
 	Reload Plug-ins	ਪਲੱਗਇਨ ਮੁੜ ਲੋਡ ਕਰੋ
 	Remember Import Matches	ਆਯਾਤ ਮੇਲ ਯਾਦ ਰੱਖੋ
-	Remember My Choices	ਮੇਰੀਆਂ ਚੋਣਾਂ ਯਾਦ ਰੱਖੋ
 	Remove Anchor Points	ਐਂਕਰ ਬਿੰਦੂ ਹਟਾਓ
 	Remove Asset	ਸਰੋਤ ਹਟਾਓ
 	Remove Brush Stroke	ਬਰਸ਼ ਸਟ੍ਰੋਕ ਹਟਾਓ
@@ -3098,7 +2925,6 @@
 	Remove Strokes	ਸਟ੍ਰੋਕ ਹਟਾਓ
 	Remove Threading	ਲਿਖਤ ਦੇ ਜੋੜ ਹਟਾਓ
 	Remove blank lines between paragraphs	ਪੈਰਿਆਂ ਵਿਚਕਾਰ ਖ਼ਾਲੀ ਲਾਈਨਾਂ ਹਟਾਓ
-	Remove the shortcut	ਸ਼ਾਰਟਕੱਟ ਹਟਾਓ
 	Remove “{keyword}”	“{keyword}” ਹਟਾਓ
 	Rename Asset	ਸਰੋਤ ਦਾ ਨਾਮ ਬਦਲੋ
 	Rename Character Style	ਅੱਖਰ ਸ਼ੈਲੀ ਦਾ ਨਾਮ ਬਦਲੋ
@@ -3116,7 +2942,6 @@
 	Rename Variable	ਵੇਰੀਏਬਲ ਦਾ ਨਾਮ ਬਦਲੋ
 	Rename View	ਦ੍ਰਿਸ਼ ਦਾ ਨਾਮ ਬਦਲੋ
 	Rename Workspace	ਕਾਰਜ-ਖੇਤਰ ਦਾ ਨਾਮ ਬਦਲੋ
-	Render Threads (-1 = Automatic)	ਰੈਂਡਰ ਥ੍ਰੈੱਡ (-1 = ਆਪਣੇ ਆਪ)
 	Rendering intent:	ਰੈਂਡਰਿੰਗ ਇੰਟੈਂਟ:
 	Reorder	ਕ੍ਰਮ ਬਦਲੋ
 	Reorder Appearance	ਦਿੱਖ ਦਾ ਕ੍ਰਮ ਬਦਲੋ
@@ -3135,9 +2960,7 @@
 	Replace With Font From	ਇੱਥੋਂ ਫ਼ੌਂਟ ਲੈ ਕੇ ਬਦਲੋ
 	Replace it with another file, or ignore it: its images keep showing the preview saved with the document.	ਇਸ ਨੂੰ ਹੋਰ ਫ਼ਾਈਲ ਨਾਲ ਬਦਲੋ ਜਾਂ ਅਣਡਿੱਠਾ ਕਰੋ: ਇਸ ਦੇ ਚਿੱਤਰ ਦਸਤਾਵੇਜ਼ ਨਾਲ ਸੰਭਾਲੀ ਝਲਕ ਦਿਖਾਉਂਦੇ ਰਹਿੰਦੇ ਹਨ.
 	Replace “{name}”, the file this document was opened from?	“{name}” ਨੂੰ ਬਦਲਣਾ ਹੈ, ਜਿਸ ਫ਼ਾਈਲ ਤੋਂ ਇਹ ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹਿਆ ਸੀ?
-	Replaces the saved preset of that name.	ਉਸ ਨਾਮ ਵਾਲੇ ਸੰਭਾਲੇ ਪ੍ਰੀਸੈੱਟ ਨੂੰ ਬਦਲਦਾ ਹੈ.
 	Replace…	ਬਦਲੋ…
-	Report copied	ਰਿਪੋਰਟ ਕਾਪੀ ਕੀਤੀ
 	Require a password to open the document	ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹਣ ਲਈ ਪਾਸਵਰਡ ਲਾਜ਼ਮੀ ਕਰੋ
 	Reselect	ਮੁੜ ਚੁਣੋ
 	Reset Automation	ਸਵੈਚਾਲਨ ਮੁੜ ਸੈੱਟ ਕਰੋ
@@ -3190,11 +3013,7 @@
 	Resize Type Area	ਲਿਖਤ ਖੇਤਰ ਦਾ ਆਕਾਰ ਬਦਲੋ
 	Responsive	ਆਕਾਰ ਅਨੁਸਾਰ ਢਲਣ ਵਾਲਾ
 	Restore Recovered Documents	ਮੁੜ ਪ੍ਰਾਪਤ ਦਸਤਾਵੇਜ਼ ਬਹਾਲ ਕਰੋ
-	Restore every preference to its default (applied on OK)	ਹਰ ਤਰਜੀਹ ਦਾ ਮੂਲ ਮੁੱਲ ਮੁੜ ਲਾਓ (ਠੀਕ ਹੈ ਦਬਾਉਣ 'ਤੇ ਲਾਗੂ)
-	Restored documents open unsaved: save them to keep them.	ਬਹਾਲ ਦਸਤਾਵੇਜ਼ ਨਾ ਸੰਭਾਲੇ ਖੁੱਲ੍ਹਦੇ ਹਨ: ਰੱਖਣ ਲਈ ਸੰਭਾਲੋ.
-	Restored {} recovered document(s): save them to keep them	{} ਮੁੜ ਪ੍ਰਾਪਤ ਦਸਤਾਵੇਜ਼ ਬਹਾਲ ਕੀਤੇ: ਰੱਖਣ ਲਈ ਸੰਭਾਲੋ
 	Restrict printing, editing and other tasks	ਛਪਾਈ, ਸੋਧ ਅਤੇ ਹੋਰ ਕੰਮ ਸੀਮਿਤ ਕਰੋ
-	Restricted Colors	ਸੀਮਿਤ ਰੰਗ
 	Reticulation	ਜਾਲੀਦਾਰ ਦਰਾੜਾਂ
 	Reticulation…	ਜਾਲੀਦਾਰ ਦਰਾੜਾਂ…
 	Retract Handles	ਹੈਂਡਲ ਅੰਦਰ ਖਿੱਚੋ
@@ -3218,12 +3037,9 @@
 	Right in Front	ਸੱਜਾ ਅੱਗੇ
 	Right to Left	ਸੱਜੇ ਤੋਂ ਖੱਬੇ
 	Right-Justified Tab	ਸੱਜੇ ਇਕਸਾਰ ਟੈਬ
-	Right-click an item to move it into this group.	ਆਈਟਮ ਇਸ ਸਮੂਹ ਵਿੱਚ ਲਿਜਾਣ ਲਈ ਉਸ 'ਤੇ ਸੱਜਾ-ਕਲਿੱਕ ਕਰੋ.
 	Right-to-Left Paragraph Direction	ਪੈਰੇ ਦੀ ਦਿਸ਼ਾ ਸੱਜੇ ਤੋਂ ਖੱਬੇ
 	Right:	ਸੱਜੇ:
 	Rings	ਰਿੰਗਾਂ
-	Ripple Magnitude	ਲਹਿਰ ਦੀ ਮਾਤਰਾ
-	Ripple Size	ਲਹਿਰ ਦਾ ਆਕਾਰ
 	Rise…	ਉੱਪਰ ਉੱਠਣਾ…
 	Roman	ਰੋਮਨ
 	Roman Baseline	ਰੋਮਨ ਆਧਾਰ ਰੇਖਾ
@@ -3276,12 +3092,10 @@
 	Same	ਇੱਕੋ ਜਿਹਾ
 	Same As Source	ਸਰੋਤ ਵਰਗਾ
 	Same file	ਉਹੀ ਫ਼ਾਈਲ
-	Same item as a later row	ਬਾਅਦਲੀ ਕਤਾਰ ਵਾਲੀ ਉਹੀ ਆਈਟਮ
 	Same size	ਇੱਕੋ ਆਕਾਰ
 	Sample Color	ਰੰਗ ਦਾ ਨਮੂਨਾ ਲਵੋ
 	Sample Color from Screen	ਸਕ੍ਰੀਨ ਤੋਂ ਰੰਗ ਦਾ ਨਮੂਨਾ ਲਵੋ
 	Sandstone	ਰੇਤਲਾ ਪੱਥਰ
-	Sans Serif / Gothic	ਬਿਨਾਂ ਸੈਰਿਫ਼ / ਗੌਥਿਕ
 	Saturate	ਰੰਗੀਨਤਾ ਵਧਾਓ
 	Saturate…	ਰੰਗੀਨਤਾ ਵਧਾਓ…
 	Saturation	ਰੰਗੀਨਤਾ
@@ -3336,13 +3150,10 @@
 	Save for Web Preview	ਵੈੱਬ ਲਈ ਸੰਭਾਲੋ ਦੀ ਝਲਕ
 	Save for Web Settings	ਵੈੱਬ ਲਈ ਸੰਭਾਲੋ ਦੀਆਂ ਸੈਟਿੰਗਾਂ
 	Save selected colors as swatches	ਚੁਣੇ ਰੰਗ ਸਵਾਚ ਵਜੋਂ ਸੰਭਾਲੋ
-	Save the current layout under this name	ਮੌਜੂਦਾ ਖਾਕਾ ਇਸ ਨਾਮ ਹੇਠ ਸੰਭਾਲੋ
 	Save the document first?	ਪਹਿਲਾਂ ਦਸਤਾਵੇਜ਼ ਸੰਭਾਲਣਾ ਹੈ?
 	Save the selected preset to a file	ਚੁਣਿਆ ਪ੍ਰੀਸੈੱਟ ਫ਼ਾਈਲ ਵਿੱਚ ਸੰਭਾਲੋ
-	Save the settings as a preset	ਸੈਟਿੰਗਾਂ ਪ੍ਰੀਸੈੱਟ ਵਜੋਂ ਸੰਭਾਲੋ
 	Save theme to My Themes	ਥੀਮ ਮੇਰੀਆਂ ਥੀਮਾਂ ਵਿੱਚ ਸੰਭਾਲੋ
 	Save these settings as a preset	ਇਹ ਸੈਟਿੰਗਾਂ ਪ੍ਰੀਸੈੱਟ ਵਜੋਂ ਸੰਭਾਲੋ
-	Save these settings as a print preset	ਇਹ ਸੈਟਿੰਗਾਂ ਛਪਾਈ ਪ੍ਰੀਸੈੱਟ ਵਜੋਂ ਸੰਭਾਲੋ
 	Save to Swatches	ਸਵਾਚਾਂ ਵਿੱਚ ਸੰਭਾਲੋ
 	Saved Selection 1	ਸੰਭਾਲੀ ਚੋਣ 1
 	Saved Selection 10	ਸੰਭਾਲੀ ਚੋਣ 10
@@ -3386,7 +3197,6 @@
 	Saved {n} files beside {path}	{path} ਦੇ ਨਾਲ {n} ਫ਼ਾਈਲਾਂ ਸੰਭਾਲੀਆਂ
 	Saved {path}	{path} ਸੰਭਾਲਿਆ
 	Saved {path} with {} note(s): {first}	{path} ਸੰਭਾਲਿਆ, {} ਨੋਟਾਂ ਨਾਲ: {first}
-	Saves the current bars, toolbar and panel layout.	ਮੌਜੂਦਾ ਪੱਟੀਆਂ, ਟੂਲਬਾਰ ਅਤੇ ਪੈਨਲ ਖਾਕਾ ਸੰਭਾਲਦਾ ਹੈ.
 	Save…	ਸੰਭਾਲੋ…
 	Saving	ਸੰਭਾਲਿਆ ਜਾ ਰਿਹਾ ਹੈ
 	Saving Poster.vectorcraft	Poster.vectorcraft ਸੰਭਾਲਿਆ ਜਾ ਰਿਹਾ ਹੈ
@@ -3435,8 +3245,6 @@
 	Search All	ਸਭ ਖੋਜੋ
 	Search Commands…	ਕਮਾਂਡਾਂ ਖੋਜੋ…
 	Search Fonts Folder	ਫ਼ੌਂਟ ਫੋਲਡਰ ਖੋਜੋ
-	Search commands and tools	ਕਮਾਂਡਾਂ ਅਤੇ ਟੂਲ ਖੋਜੋ
-	Search commands and tools…	ਕਮਾਂਡਾਂ ਅਤੇ ਟੂਲ ਖੋਜੋ…
 	Search images	ਚਿੱਤਰ ਖੋਜੋ
 	Searching…	ਖੋਜ ਜਾਰੀ ਹੈ…
 	Secondary	ਦੂਜਾ
@@ -3477,7 +3285,6 @@
 	Select an image to see its Link Info.	ਲਿੰਕ ਜਾਣਕਾਰੀ ਵੇਖਣ ਲਈ ਚਿੱਤਰ ਚੁਣੋ.
 	Select an image to trace	ਟ੍ਰੇਸ ਕਰਨ ਲਈ ਚਿੱਤਰ ਚੁਣੋ
 	Select art and choose Object › Pattern › Make.	ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ ਅਤੇ ਵਸਤੂ › ਪੈਟਰਨ › ਬਣਾਓ ਚੁਣੋ.
-	Select art and click New Symbol to make one.	ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ ਅਤੇ ਚਿੰਨ੍ਹ ਬਣਾਉਣ ਲਈ ਨਵਾਂ ਚਿੰਨ੍ਹ 'ਤੇ ਕਲਿੱਕ ਕਰੋ.
 	Select art and use New Brush to make one.	ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ ਅਤੇ ਬਰਸ਼ ਬਣਾਉਣ ਲਈ ਨਵਾਂ ਬਰਸ਼ ਵਰਤੋ.
 	Select art to make a scatter, art or pattern brush.	ਖਿੰਡਾਅ, ਕਲਾ ਜਾਂ ਪੈਟਰਨ ਬਰਸ਼ ਬਣਾਉਣ ਲਈ ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ.
 	Select artwork to apply effects	ਪ੍ਰਭਾਵ ਲਾਗੂ ਕਰਨ ਲਈ ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ
@@ -3488,7 +3295,6 @@
 	Select objects to find the swatches nearest their colors.	ਵਸਤੂਆਂ ਦੇ ਰੰਗਾਂ ਦੇ ਸਭ ਤੋਂ ਨੇੜਲੇ ਸਵਾਚ ਲੱਭਣ ਲਈ ਵਸਤੂਆਂ ਚੁਣੋ.
 	Select objects to see their CSS, or Generate CSS for the whole document.	ਆਪਣਾ CSS ਵੇਖਣ ਲਈ ਵਸਤੂਆਂ ਚੁਣੋ ਜਾਂ ਪੂਰੇ ਦਸਤਾਵੇਜ਼ ਲਈ CSS ਤਿਆਰ ਕਰੋ.
 	Select styled art and click New Graphic Style.	ਸ਼ੈਲੀ ਵਾਲੀ ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ ਅਤੇ ਨਵੀਂ ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ 'ਤੇ ਕਲਿੱਕ ਕਰੋ.
-	Select text	ਲਿਖਤ ਚੁਣੋ
 	Select text or click into text with the Type tool to insert glyphs	ਗਲਿਫ਼ ਪਾਉਣ ਲਈ ਲਿਖਤ ਚੁਣੋ ਜਾਂ ਲਿਖਤ ਟੂਲ ਨਾਲ ਲਿਖਤ ਵਿੱਚ ਕਲਿੱਕ ਕਰੋ
 	Select text to set its OpenType features.	OpenType ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਸੈੱਟ ਕਰਨ ਲਈ ਲਿਖਤ ਚੁਣੋ.
 	Select the art (and, on top of it, the mask object)	ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ (ਅਤੇ ਇਸ ਦੇ ਉੱਪਰ ਮਾਸਕ ਵਸਤੂ)
@@ -3498,10 +3304,8 @@
 	Selected Brushes Only	ਸਿਰਫ਼ ਚੁਣੇ ਬਰਸ਼
 	Selected Slices	ਚੁਣੇ ਸਲਾਈਸ
 	Selected Styles Only	ਸਿਰਫ਼ ਚੁਣੀਆਂ ਸ਼ੈਲੀਆਂ
-	Selected Styles Only (0)	ਸਿਰਫ਼ ਚੁਣੀਆਂ ਸ਼ੈਲੀਆਂ (0)
 	Selected Swatches	ਚੁਣੇ ਸਵਾਚ
 	Selected Swatches Only	ਸਿਰਫ਼ ਚੁਣੇ ਸਵਾਚ
-	Selected Swatches Only (0)	ਸਿਰਫ਼ ਚੁਣੇ ਸਵਾਚ (0)
 	Selected Symbols Only	ਸਿਰਫ਼ ਚੁਣੇ ਚਿੰਨ੍ਹ
 	Selected: {n}, Total number of files to export: {m}	ਚੁਣੇ: {n}, ਨਿਰਯਾਤ ਲਈ ਕੁੱਲ ਫ਼ਾਈਲਾਂ: {m}
 	Selection & Anchor Display	ਚੋਣ ਅਤੇ ਐਂਕਰ ਦੀ ਦਿੱਖ
@@ -3515,12 +3319,10 @@
 	Sends messages to other apps	ਹੋਰ ਐਪਾਂ ਨੂੰ ਸੁਨੇਹੇ ਭੇਜਦਾ ਹੈ
 	Sentence case	ਵਾਕ ਵਾਲਾ ਅੱਖਰ ਰੂਪ
 	Separate colors into rows	ਰੰਗ ਕਤਾਰਾਂ ਵਿੱਚ ਵੱਖਰੇ ਕਰੋ
-	Separate several keywords with commas.	ਕਈ ਮੁੱਖ ਸ਼ਬਦ ਕਾਮਿਆਂ ਨਾਲ ਵੱਖਰੇ ਕਰੋ.
 	Separations	ਵੱਖਰੀਆਂ ਸਿਆਹੀਆਂ
 	Separations Preview	ਵੱਖਰੀਆਂ ਸਿਆਹੀਆਂ ਦੀ ਝਲਕ
 	Separations list the document's inks here: one page per ink that prints.	ਇੱਥੇ ਵੱਖਰੀਆਂ ਸਿਆਹੀਆਂ ਦਸਤਾਵੇਜ਼ ਦੀਆਂ ਸਿਆਹੀਆਂ ਦੀ ਸੂਚੀ ਦਿੰਦੀਆਂ ਹਨ: ਛਪਣ ਵਾਲੀ ਹਰ ਸਿਆਹੀ ਲਈ ਇੱਕ ਸਫ਼ਾ.
 	Serialize Document	ਦਸਤਾਵੇਜ਼ ਸੀਰੀਅਲਾਈਜ਼ ਕਰੋ
-	Serif / Mincho	ਸੈਰਿਫ਼ / ਮਿੰਚੋ
 	Server-side (.map)	ਸਰਵਰ-ਪਾਸੇ (.map)
 	Set 1	ਸੈੱਟ 1
 	Set Anchors	ਐਂਕਰ ਸੈੱਟ ਕਰੋ
@@ -3539,7 +3341,6 @@
 	Set Text	ਲਿਖਤ ਸੈੱਟ ਕਰੋ
 	Set Zoom	ਜ਼ੂਮ ਸੈੱਟ ਕਰੋ
 	Set as Default	ਮੂਲ ਵਜੋਂ ਸੈੱਟ ਕਰੋ
-	Set base color	ਮੁੱਢਲਾ ਰੰਗ ਸੈੱਟ ਕਰੋ
 	Set base color to the current color	ਮੁੱਢਲੇ ਰੰਗ ਨੂੰ ਮੌਜੂਦਾ ਰੰਗ ਵਜੋਂ ਸੈੱਟ ਕਰੋ
 	Set the selected color to the current color	ਚੁਣੇ ਰੰਗ ਨੂੰ ਮੌਜੂਦਾ ਰੰਗ ਵਜੋਂ ਸੈੱਟ ਕਰੋ
 	Set {n}	ਸੈੱਟ {n}
@@ -3549,7 +3350,6 @@
 	Shades	ਗੂੜ੍ਹੀਆਂ ਰੰਗ ਛਾਵਾਂ
 	Shades of Gray	ਸਲੇਟੀ ਰੰਗ ਦੀਆਂ ਛਾਵਾਂ
 	Shading	ਰੰਗਤ
-	Shadow Intensity	ਛਾਵਾਂ ਦੀ ਤੀਬਰਤਾ
 	Shadows and Glows	ਛਾਵਾਂ ਅਤੇ ਚਮਕਾਂ
 	Shape	ਸ਼ਕਲ
 	Shape Builder	ਸ਼ਕਲ ਬਣਾਉਣ ਵਾਲਾ
@@ -3606,7 +3406,6 @@
 	Show Gradient Annotator	ਗ੍ਰੇਡੀਐਂਟ ਸੰਕੇਤਕ ਦਿਖਾਓ
 	Show Gradient Swatches	ਗ੍ਰੇਡੀਐਂਟ ਸਵਾਚ ਦਿਖਾਓ
 	Show Grid	ਗ੍ਰਿਡ ਦਿਖਾਓ
-	Show Grid (⌘')	ਗ੍ਰਿਡ ਦਿਖਾਓ (⌘')
 	Show Guides	ਗਾਈਡਾਂ ਦਿਖਾਓ
 	Show Hidden Characters	ਗ਼ੈਰ-ਛਪਣ ਵਾਲੇ ਅੱਖਰ ਦਿਖਾਓ
 	Show Images in Outline Mode	ਰੂਪਰੇਖਾ ਮੋਡ ਵਿੱਚ ਚਿੱਤਰ ਦਿਖਾਓ
@@ -3626,12 +3425,9 @@
 	Show Panel	ਪੈਨਲ ਦਿਖਾਓ
 	Show Pattern Swatches	ਪੈਟਰਨ ਸਵਾਚ ਦਿਖਾਓ
 	Show Perspective Grid	ਪਰਸਪੈਕਟਿਵ ਗ੍ਰਿਡ ਦਿਖਾਓ
-	Show Pixel Grid (Above 600% Zoom)	ਪਿਕਸਲ ਗ੍ਰਿਡ ਦਿਖਾਓ (600% ਤੋਂ ਵੱਧ ਜ਼ੂਮ 'ਤੇ)
 	Show Presets	ਪ੍ਰੀਸੈੱਟ ਦਿਖਾਓ
 	Show Print Tiling	ਛਪਾਈ ਦੀ ਟਾਈਲ ਵੰਡ ਦਿਖਾਓ
-	Show Properties Panel	ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਪੈਨਲ ਦਿਖਾਓ
 	Show Rulers	ਰੂਲਰ ਦਿਖਾਓ
-	Show Rulers (⌘R)	ਰੂਲਰ ਦਿਖਾਓ (⌘R)
 	Show Slice Numbers	ਸਲਾਈਸ ਨੰਬਰ ਦਿਖਾਓ
 	Show Slices	ਸਲਾਈਸ ਦਿਖਾਓ
 	Show Snap to Glyph Options	ਗਲਿਫ਼ ਨਾਲ ਸਨੈਪ ਕਰਨ ਦੇ ਵਿਕਲਪ ਦਿਖਾਓ
@@ -3652,7 +3448,6 @@
 	Show Video Safe Areas	ਵੀਡੀਓ ਦੇ ਸੁਰੱਖਿਅਤ ਖੇਤਰ ਦਿਖਾਓ
 	Show Vivid/Muted	ਚਮਕੀਲੇ/ਮੱਧਮ ਰੰਗ ਦਿਖਾਓ
 	Show Warm/Cool	ਨਿੱਘੇ/ਠੰਢੇ ਰੰਗ ਦਿਖਾਓ
-	Show all open documents	ਸਭ ਖੁੱਲ੍ਹੇ ਦਸਤਾਵੇਜ਼ ਦਿਖਾਓ
 	Show all plates	ਸਭ ਪਲੇਟਾਂ ਦਿਖਾਓ
 	Show and print from the Lab definition; PDF files carry it as the ink's alternate color.	Lab ਪਰਿਭਾਸ਼ਾ ਤੋਂ ਦਿਖਾਓ ਅਤੇ ਛਾਪੋ; PDF ਫ਼ਾਈਲਾਂ ਇਸ ਨੂੰ ਸਿਆਹੀ ਦੇ ਬਦਲਵੇਂ ਰੰਗ ਵਜੋਂ ਰੱਖਦੀਆਂ ਹਨ.
 	Show and separate through the working CMYK space, as in older documents.	ਪੁਰਾਣੇ ਦਸਤਾਵੇਜ਼ਾਂ ਵਾਂਗ ਕਾਰਜਕਾਰੀ CMYK ਸਪੇਸ ਰਾਹੀਂ ਦਿਖਾਓ ਅਤੇ ਸਿਆਹੀਆਂ ਵੱਖਰੀਆਂ ਕਰੋ.
@@ -3663,8 +3458,6 @@
 	Show segmented color wheel	ਖੰਡਾਂ ਵਿੱਚ ਵੰਡਿਆ ਰੰਗ ਚੱਕਰ ਦਿਖਾਓ
 	Show smooth color wheel	ਨਰਮ ਰੰਗ ਚੱਕਰ ਦਿਖਾਓ
 	Show {kind} Brushes	{kind} ਬਰਸ਼ ਦਿਖਾਓ
-	Show/hide plate (Alt-click: only this plate)	ਪਲੇਟ ਦਿਖਾਓ/ਲੁਕਾਓ (Alt-ਕਲਿੱਕ: ਸਿਰਫ਼ ਇਹ ਪਲੇਟ)
-	Shown with the optimised preview.	ਅਨੁਕੂਲਿਤ ਝਲਕ ਨਾਲ ਦਿਖਾਇਆ.
 	Shrink Text to Fit	ਫਿੱਟ ਕਰਨ ਲਈ ਲਿਖਤ ਸੁੰਗੜਾਓ
 	Side 1:	ਪਾਸਾ 1:
 	Side 2:	ਪਾਸਾ 2:
@@ -3673,7 +3466,6 @@
 	Sides:	ਭੁਜਾਵਾਂ:
 	Silhouettes	ਬਾਹਰੀ ਪਰਛਾਵੇਂ
 	Simple	ਸਧਾਰਨ
-	Simplified Chinese	ਸਰਲ ਚੀਨੀ
 	Simplify	ਸਧਾਰਨ ਬਣਾਓ
 	Simplify:	ਸਧਾਰਨ ਬਣਾਓ:
 	Simplify…	ਸਧਾਰਨ ਬਣਾਓ…
@@ -3687,7 +3479,6 @@
 	Single Quotes:	ਇੱਕਹਿਰੇ ਹਵਾਲਾ ਚਿੰਨ੍ਹ:
 	Single Right Quotation Mark	ਇੱਕਹਿਰਾ ਸੱਜਾ ਹਵਾਲਾ ਚਿੰਨ੍ਹ
 	Single Word Justification:	ਇੱਕ ਸ਼ਬਦ ਦੀ ਹਾਸ਼ੀਆ ਇਕਸਾਰਤਾ:
-	Single-line Composer	ਇੱਕ-ਲਾਈਨ ਕੰਪੋਜ਼ਰ
 	Sixth Space	ਛੇਵਾਂ ਹਿੱਸਾ ਖ਼ਾਲੀ ਥਾਂ
 	Size Tile to Art	ਟਾਈਲ ਦਾ ਆਕਾਰ ਕਲਾਕ੍ਰਿਤੀ ਅਨੁਸਾਰ ਕਰੋ
 	Size/Leading	ਆਕਾਰ/ਲਾਈਨਾਂ ਦਾ ਫ਼ਾਸਲਾ
@@ -3715,19 +3506,16 @@
 	Slope:	ਢਲਾਨ:
 	Small	ਛੋਟਾ
 	Small Caps	ਛੋਟੇ ਵੱਡੇ ਅੱਖਰ
-	Small Caps (on the roadmap)	ਛੋਟੇ ਵੱਡੇ ਅੱਖਰ (ਯੋਜਨਾ ਵਿੱਚ)
 	Small Caps:	ਛੋਟੇ ਵੱਡੇ ਅੱਖਰ:
 	Small Gaps	ਛੋਟੇ ਖ਼ਾਲੀ ਫ਼ਾਸਲੇ
 	Small List View	ਛੋਟੀ ਸੂਚੀ ਵਾਲਾ ਦ੍ਰਿਸ਼
 	Small Thumbnail View	ਛੋਟੇ ਥੰਬਨੇਲਾਂ ਵਾਲਾ ਦ੍ਰਿਸ਼
 	Small Thumbnails	ਛੋਟੇ ਥੰਬਨੇਲ
-	Smaller ↔ Larger	ਛੋਟਾ ↔ ਵੱਡਾ
 	Smallest File Size	ਸਭ ਤੋਂ ਛੋਟਾ ਫ਼ਾਈਲ ਆਕਾਰ
 	Smart Blur	ਸਮਾਰਟ ਧੁੰਦਲਾਪਣ
 	Smart Blur…	ਸਮਾਰਟ ਧੁੰਦਲਾਪਣ…
 	Smart Guides	ਸਮਾਰਟ ਗਾਈਡਾਂ
 	Smart Guides (View → Smart Guides)	ਸਮਾਰਟ ਗਾਈਡਾਂ (ਵੇਖੋ → ਸਮਾਰਟ ਗਾਈਡਾਂ)
-	Smart Guides (⌘U)	ਸਮਾਰਟ ਗਾਈਡਾਂ (⌘U)
 	Smart Punctuation…	ਸਮਾਰਟ ਵਿਸ਼ਰਾਮ ਚਿੰਨ੍ਹ…
 	Smooth	ਨਰਮ
 	Smooth Color	ਨਰਮ ਰੰਗ
@@ -3743,7 +3531,6 @@
 	Snap to Pixel	ਪਿਕਸਲ ਨਾਲ ਸਨੈਪ ਕਰੋ
 	Snap to Point	ਬਿੰਦੂ ਨਾਲ ਸਨੈਪ ਕਰੋ
 	Snap to Tangent	ਸਪਰਸ਼-ਰੇਖਾ ਨਾਲ ਸਨੈਪ ਕਰੋ
-	Snap to Unit	ਇਕਾਈ ਨਾਲ ਸਨੈਪ ਕਰੋ
 	Snapping	ਸਨੈਪ ਕਰਨਾ
 	Snapping Tolerance	ਸਨੈਪ ਕਰਨ ਦੀ ਸਹਿਣਸ਼ੀਲਤਾ
 	Social	ਸਮਾਜਿਕ
@@ -3799,16 +3586,13 @@
 	Sponge…	ਸਪੰਜ…
 	Spot Color	ਸਪਾਟ ਰੰਗ
 	Spot Colors	ਸਪਾਟ ਰੰਗ
-	Spot Colors (0)	ਸਪਾਟ ਰੰਗ (0)
 	Spot Colors…	ਸਪਾਟ ਰੰਗ…
-	Spray Radius	ਛਿੜਕਾਅ ਦਾ ਅਰਧ-ਵਿਆਸ
 	Sprayed Strokes	ਛਿੜਕੇ ਸਟ੍ਰੋਕ
 	Sprayed Strokes…	ਛਿੜਕੇ ਸਟ੍ਰੋਕ…
 	Spread:	ਫੈਲਾਅ:
 	Sprinkles	ਬਾਰੀਕ ਛਿੜਕਾਅ
 	Square (open)	ਵਰਗ (ਖੁੱਲ੍ਹਾ)
 	Square 8 × 8 in	ਵਰਗ 8 × 8 in
-	Square Size	ਵਰਗ ਦਾ ਆਕਾਰ
 	Squeeze…	ਦਬਾ ਕੇ ਸੁੰਗੜਾਓ…
 	Stacked	ਉੱਪਰ-ਹੇਠਾਂ ਰੱਖਿਆ
 	Stacked Bar Graph Tool	ਸਟੈਕਡ ਲੇਟਵੀਂ ਪੱਟੀ ਚਾਰਟ ਟੂਲ
@@ -3826,7 +3610,6 @@
 	Start Tile	ਸ਼ੁਰੂਆਤੀ ਟਾਈਲ
 	Start arrowhead	ਸ਼ੁਰੂਆਤੀ ਤੀਰ ਸਿਰਾ
 	Start at:	ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ:
-	Start from VectorCraft Defaults	VectorCraft ਦੇ ਮੂਲ ਮੁੱਲਾਂ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ
 	Start:	ਸ਼ੁਰੂ:
 	Static Symbol	ਸਥਿਰ ਚਿੰਨ੍ਹ
 	Step	ਕਦਮ
@@ -3834,14 +3617,12 @@
 	Step Forward	ਇੱਕ ਕਦਮ ਅੱਗੇ
 	Step Type	ਕਦਮ ਦੀ ਕਿਸਮ
 	Step by Step	ਕਦਮ-ਦਰ-ਕਦਮ
-	Step up or down	ਕਦਮ ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਕਰੋ
 	Steps:	ਕਦਮ:
 	Stiffness:	ਅਕੜਾਅ:
 	Stippled	ਬਿੰਦੀਆਂ ਵਾਲਾ
 	Stop Editing Opacity Mask	ਅਪਾਰਦਰਸ਼ਤਾ ਮਾਸਕ ਸੋਧਣਾ ਰੋਕੋ
 	Stop Global Edit	ਸਮੁੱਚੀ ਸੋਧ ਰੋਕੋ
 	Stop Playing/Recording	ਚਲਾਉਣਾ/ਰਿਕਾਰਡ ਕਰਨਾ ਰੋਕੋ
-	Stop editing the opacity mask	ਅਪਾਰਦਰਸ਼ਤਾ ਮਾਸਕ ਸੋਧਣਾ ਰੋਕੋ
 	Stop on Errors	ਗਲਤੀਆਂ ਆਉਣ 'ਤੇ ਰੋਕੋ
 	Straight	ਸਿੱਧਾ
 	Straight Line	ਸਿੱਧੀ ਰੇਖਾ
@@ -3854,10 +3635,8 @@
 	Stroke	ਸਟ੍ਰੋਕ
 	Stroke (X), double-click for the Color Picker	ਸਟ੍ਰੋਕ (X), ਰੰਗ ਚੋਣਕਾਰ ਲਈ ਦੋ ਵਾਰ ਕਲਿੱਕ ਕਰੋ
 	Stroke Color	ਸਟ੍ਰੋਕ ਦਾ ਰੰਗ
-	Stroke Direction	ਸਟ੍ਰੋਕ ਦੀ ਦਿਸ਼ਾ
 	Stroke Length	ਸਟ੍ਰੋਕ ਦੀ ਲੰਬਾਈ
 	Stroke Options	ਸਟ੍ਰੋਕ ਦੇ ਵਿਕਲਪ
-	Stroke Pressure	ਸਟ੍ਰੋਕ ਦਾ ਦਬਾਅ
 	Stroke Weight	ਸਟ੍ਰੋਕ ਦੀ ਮੋਟਾਈ
 	Stroke When Editable	ਸੋਧਣਯੋਗ ਹੋਣ 'ਤੇ ਸਟ੍ਰੋਕ ਲਗਾਓ
 	Stroke Width	ਸਟ੍ਰੋਕ ਦੀ ਚੌੜਾਈ
@@ -3878,7 +3657,6 @@
 	Stylize	ਸ਼ੈਲੀ ਦਿਓ
 	Subdivisions	ਉਪ-ਵੰਡਾਂ
 	Subsample	ਉਪ-ਨਮੂਨੇ ਲਵੋ
-	Subscript (on the roadmap)	ਹੇਠਾਂ ਛੋਟਾ ਅੱਖਰ (ਯੋਜਨਾ ਵਿੱਚ)
 	Subscript:	ਹੇਠਾਂ ਛੋਟਾ ਅੱਖਰ:
 	Subset fonts below:	ਇਸ ਤੋਂ ਘੱਟ 'ਤੇ ਫ਼ੌਂਟਾਂ ਦਾ ਉਪ-ਸੈੱਟ:
 	Subtract	ਘਟਾਓ
@@ -3886,11 +3664,9 @@
 	Sumi-e	ਸੂਮੀ-ਏ
 	Sumi-e…	ਸੂਮੀ-ਏ…
 	Sunshine	ਧੁੱਪ
-	Superscript (on the roadmap)	ਉੱਪਰ ਛੋਟਾ ਅੱਖਰ (ਯੋਜਨਾ ਵਿੱਚ)
 	Superscript:	ਉੱਪਰ ਛੋਟਾ ਅੱਖਰ:
 	Swallowtail	ਦੋ-ਨੁੱਕਰੀ ਪੂਛ
 	Swap Fill and Stroke	ਭਰਾਈ ਅਤੇ ਸਟ੍ਰੋਕ ਆਪਸ ਵਿੱਚ ਬਦਲੋ
-	Swap Fill and Stroke (Shift+X)	ਭਰਾਈ ਅਤੇ ਸਟ੍ਰੋਕ ਆਪਸ ਵਿੱਚ ਬਦਲੋ (Shift+X)
 	Swap start and end arrowheads	ਸ਼ੁਰੂ ਅਤੇ ਅੰਤ ਦੇ ਤੀਰ ਸਿਰੇ ਆਪਸ ਵਿੱਚ ਬਦਲੋ
 	Swap the selected object for the file, keeping its place and transform	ਸਥਿਤੀ ਅਤੇ ਰੂਪਾਂਤਰ ਰੱਖਦੇ ਹੋਏ ਚੁਣੀ ਵਸਤੂ ਨੂੰ ਫ਼ਾਈਲ ਨਾਲ ਬਦਲੋ
 	Swash	ਸਜਾਵਟੀ ਲੰਮਾ ਅੱਖਰ
@@ -3902,15 +3678,12 @@
 	Swatch Name:	ਸਵਾਚ ਦਾ ਨਾਮ:
 	Swatch Options	ਸਵਾਚ ਦੇ ਵਿਕਲਪ
 	Swatch Options…	ਸਵਾਚ ਦੇ ਵਿਕਲਪ…
-	Swatch Tiles	ਸਵਾਚ ਟਾਈਲਾਂ
 	Swatch exchange files keep solid colors only.	ਸਵਾਚ ਅਦਲਾ-ਬਦਲੀ ਫ਼ਾਈਲਾਂ ਸਿਰਫ਼ ਇਕਸਾਰ ਰੰਗ ਰੱਖਦੀਆਂ ਹਨ.
 	Swatches	ਸਵਾਚ
-	Switch workspace	ਕਾਰਜ-ਖੇਤਰ ਬਦਲੋ
 	Switch x/y	x/y ਆਪਸ ਵਿੱਚ ਬਦਲੋ
 	Symbol	ਚਿੰਨ੍ਹ
 	Symbol Instance	ਚਿੰਨ੍ਹ ਦਾ ਰੂਪ
 	Symbol Libraries	ਚਿੰਨ੍ਹ ਲਾਇਬ੍ਰੇਰੀਆਂ
-	Symbol Libraries (on the roadmap)	ਚਿੰਨ੍ਹ ਲਾਇਬ੍ਰੇਰੀਆਂ (ਯੋਜਨਾ ਵਿੱਚ)
 	Symbol Options	ਚਿੰਨ੍ਹ ਦੇ ਵਿਕਲਪ
 	Symbol Options…	ਚਿੰਨ੍ਹ ਦੇ ਵਿਕਲਪ…
 	Symbol Screener	ਚਿੰਨ੍ਹਾਂ ਦੀ ਅਪਾਰਦਰਸ਼ਤਾ ਬਦਲਣ ਵਾਲਾ
@@ -3942,7 +3715,6 @@
 	Tab	ਟੈਬ
 	Tab Stops	ਟੈਬ ਰੋਕਾਂ
 	Tablet 1024×1366	ਟੈਬਲੈੱਟ 1024×1366
-	Tablet 1024×768	ਟੈਬਲੈੱਟ 1024×768
 	Tablet 768×1024	ਟੈਬਲੈੱਟ 768×1024
 	Tablet 800×1280	ਟੈਬਲੈੱਟ 800×1280
 	Tablet 820×1180	ਟੈਬਲੈੱਟ 820×1180
@@ -3971,8 +3743,6 @@
 	Tetrad	ਚਾਰ-ਰੰਗੀ ਯੋਜਨਾ
 	Tetrad 2	ਚਾਰ-ਰੰਗੀ ਯੋਜਨਾ 2
 	Tetrad 3	ਚਾਰ-ਰੰਗੀ ਯੋਜਨਾ 3
-	Text Displayed in Cell	ਸੈੱਲ ਵਿੱਚ ਦਿਖਾਈ ਲਿਖਤ
-	Text Displayed in Cell:	ਸੈੱਲ ਵਿੱਚ ਦਿਖਾਈ ਲਿਖਤ:
 	Text Export Options	ਲਿਖਤ ਨਿਰਯਾਤ ਦੇ ਵਿਕਲਪ
 	Text Fill Color	ਲਿਖਤ ਦੀ ਭਰਾਈ ਦਾ ਰੰਗ
 	Text Flow	ਲਿਖਤ ਦਾ ਵਹਾਅ
@@ -3985,32 +3755,22 @@
 	Text Wrap Options…	ਲਿਖਤ ਲਪੇਟ ਦੇ ਵਿਕਲਪ…
 	Text:	ਲਿਖਤ:
 	Texture	ਟੈਕਸਚਰ
-	Texture Coverage	ਟੈਕਸਚਰ ਦੀ ਕਵਰੇਜ
-	Texture Image	ਟੈਕਸਚਰ ਚਿੱਤਰ
 	Texturizer	ਟੈਕਸਚਰ ਦੇਣ ਵਾਲਾ
 	Texturizer…	ਟੈਕਸਚਰ ਦੇਣ ਵਾਲਾ…
 	Thai	ਥਾਈ
-	The Print Tiling tool placed the pages.	ਛਪਾਈ ਦੀ ਟਾਈਲ ਵੰਡ ਟੂਲ ਨੇ ਸਫ਼ੇ ਰੱਖ ਦਿੱਤੇ.
 	The active document changed while the screen color sampler was open	ਸਕ੍ਰੀਨ ਤੋਂ ਰੰਗ ਦਾ ਨਮੂਨਾ ਲੈਣ ਵਾਲਾ ਖੁੱਲ੍ਹਾ ਹੋਣ ਦੌਰਾਨ ਸਰਗਰਮ ਦਸਤਾਵੇਜ਼ ਬਦਲ ਗਿਆ
 	The art keeps its own colors.	ਕਲਾਕ੍ਰਿਤੀ ਆਪਣੇ ਰੰਗ ਰੱਖਦੀ ਹੈ.
 	The bounds of the visible art.	ਦਿਸਦੀ ਕਲਾਕ੍ਰਿਤੀ ਦੀਆਂ ਹੱਦਾਂ.
-	The cell shows the type object's text as HTML.	ਸੈੱਲ ਲਿਖਤ ਵਸਤੂ ਦੀ ਲਿਖਤ HTML ਵਜੋਂ ਦਿਖਾਉਂਦਾ ਹੈ.
-	The dialog was closed before its file dialog answered	ਫ਼ਾਈਲ ਡਾਇਲਾਗ ਦਾ ਜਵਾਬ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਡਾਇਲਾਗ ਬੰਦ ਹੋ ਗਿਆ ਸੀ
 	The document has no colour swatches.	ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਰੰਗ ਸਵਾਚ ਨਹੀਂ ਹਨ.
 	The document was closed while its file dialog was open	ਫ਼ਾਈਲ ਡਾਇਲਾਗ ਖੁੱਲ੍ਹਾ ਹੋਣ ਦੌਰਾਨ ਦਸਤਾਵੇਜ਼ ਬੰਦ ਹੋ ਗਿਆ ਸੀ
 	The edge of the paper the printer can't reach: the art goes inside it, and the preview shows it dashed.	ਕਾਗਜ਼ ਦਾ ਉਹ ਕਿਨਾਰਾ ਜਿੱਥੇ ਪ੍ਰਿੰਟਰ ਨਹੀਂ ਪਹੁੰਚ ਸਕਦਾ: ਕਲਾਕ੍ਰਿਤੀ ਇਸ ਦੇ ਅੰਦਰ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਝਲਕ ਇਸ ਨੂੰ ਟੁੱਟਵੀਂ ਰੇਖਾ ਨਾਲ ਦਿਖਾਉਂਦੀ ਹੈ.
-	The file is too large to read in full, so only its first part is listed.	ਫ਼ਾਈਲ ਪੂਰੀ ਪੜ੍ਹਨ ਲਈ ਬਹੁਤ ਵੱਡੀ ਹੈ, ਇਸ ਲਈ ਸਿਰਫ਼ ਪਹਿਲਾ ਹਿੱਸਾ ਸੂਚੀਬੱਧ ਹੈ.
-	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	ਫ਼ਾਈਲ ਕੁੰਜੀਆਂ ਅਤੇ ਸਹਾਇਕ ਕੁੰਜੀਆਂ ਨੂੰ ਕੋਡਾਂ ਵਜੋਂ ਲਿਖਦੀ ਹੈ. ਸੁਝਾਏ ਅਰਥ ਜਾਂਚੋ ਅਤੇ ਹਾਲੇ ਅਣਜਾਣ ਕੋਡਾਂ ਲਈ ਜਵਾਬ ਦਿਓ.
 	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	ਮੁੱਖ ਰੰਗ ਸਟ੍ਰੋਕ ਦਾ ਰੰਗ ਬਣਦਾ ਹੈ. ਹੋਰ ਰੰਗ ਆਪਣੀ ਰੰਗਤ ਉਤਨੀ ਹੀ ਬਦਲਦੇ ਹਨ ਅਤੇ ਆਪਣੀ ਰੰਗੀਨਤਾ ਅਤੇ ਚਮਕ ਰੱਖਦੇ ਹਨ.
-	The name in the save panel was “{typed}”; VectorCraft added the file type's extension. Replacing the file overwrites its contents.	ਸੰਭਾਲਣ ਪੈਨਲ ਵਿੱਚ ਨਾਮ “{typed}” ਸੀ; VectorCraft ਨੇ ਫ਼ਾਈਲ ਕਿਸਮ ਦੀ ਐਕਸਟੈਂਸ਼ਨ ਜੋੜੀ. ਫ਼ਾਈਲ ਨੂੰ ਬਦਲਣ ਨਾਲ ਇਸ ਦੀ ਸਮੱਗਰੀ ਉੱਤੇ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ.
-	The page as it prints	ਸਫ਼ਾ ਜਿਵੇਂ ਛਪਦਾ ਹੈ
 	The plug-in is computing…	ਪਲੱਗਇਨ ਗਣਨਾ ਕਰ ਰਿਹਾ ਹੈ…
 	The plug-in writes the whole document.	ਪਲੱਗਇਨ ਪੂਰਾ ਦਸਤਾਵੇਜ਼ ਲਿਖਦਾ ਹੈ.
 	The samples show this brush on a blue stroke.	ਨਮੂਨੇ ਇਹ ਬਰਸ਼ ਨੀਲੇ ਸਟ੍ਰੋਕ 'ਤੇ ਦਿਖਾਉਂਦੇ ਹਨ.
 	The search stopped at its limit: search a smaller folder.	ਖੋਜ ਆਪਣੀ ਸੀਮਾ 'ਤੇ ਰੁਕ ਗਈ: ਛੋਟਾ ਫੋਲਡਰ ਖੋਜੋ.
 	The selected character's font is not available.	ਚੁਣੇ ਅੱਖਰ ਦਾ ਫ਼ੌਂਟ ਉਪਲਬਧ ਨਹੀਂ ਹੈ.
 	The selected objects have no CSS of their own (see below).	ਚੁਣੀਆਂ ਵਸਤੂਆਂ ਦਾ ਆਪਣਾ CSS ਨਹੀਂ ਹੈ (ਹੇਠਾਂ ਵੇਖੋ).
-	The system's settings of this printer	ਇਸ ਪ੍ਰਿੰਟਰ ਦੀਆਂ ਸਿਸਟਮ ਸੈਟਿੰਗਾਂ
 	These fonts aren't available. Their text shows in another font.	ਇਹ ਫ਼ੌਂਟ ਉਪਲਬਧ ਨਹੀਂ ਹਨ. ਇਨ੍ਹਾਂ ਦੀ ਲਿਖਤ ਹੋਰ ਫ਼ੌਂਟ ਵਿੱਚ ਦਿਸਦੀ ਹੈ.
 	Thin Space	ਪਤਲੀ ਖ਼ਾਲੀ ਥਾਂ
 	Third Space	ਤੀਜਾ ਹਿੱਸਾ ਖ਼ਾਲੀ ਥਾਂ
@@ -4073,7 +3833,6 @@
 	Toolbar: Show Controls	ਟੂਲਬਾਰ: ਕੰਟਰੋਲ ਦਿਖਾਓ
 	Toolbar: Single/Double Column	ਟੂਲਬਾਰ: ਇੱਕਹਿਰਾ/ਦੋਹਰਾ ਕਾਲਮ
 	Toolbars	ਟੂਲਬਾਰਾਂ
-	Tools take a single key (optionally with Shift)	ਟੂਲ ਇੱਕ ਕੁੰਜੀ ਲੈਂਦੇ ਹਨ (ਚੋਣਵੇਂ ਤੌਰ 'ਤੇ Shift ਨਾਲ)
 	Top Left	ਉੱਪਰ ਖੱਬੇ
 	Top Left:	ਉੱਪਰ ਖੱਬੇ:
 	Top Right	ਉੱਪਰ ਸੱਜੇ
@@ -4221,8 +3980,7 @@
 	Update Links	ਲਿੰਕ ਅੱਪਡੇਟ ਕਰੋ
 	Update Modified Links	ਸੋਧੇ ਲਿੰਕ ਅੱਪਡੇਟ ਕਰੋ
 	Update Selection	ਚੋਣ ਅੱਪਡੇਟ ਕਰੋ
-	Updated {} image(s)	{} ਚਿੱਤਰ ਅੱਪਡੇਟ ਕੀਤੇ
-	Use 	ਵਰਤੋ
+	Use 	ਵਰਤੋ 
 	Use Artboards	ਆਰਟਬੋਰਡ ਵਰਤੋ
 	Use Black Point Compensation	ਕਾਲੇ ਬਿੰਦੂ ਦੀ ਭਰਪਾਈ ਵਰਤੋ
 	Use Compression	ਸੰਕੁਚਨ ਵਰਤੋ
@@ -4293,7 +4051,6 @@
 	VectorCraft Swatches (.vcswatches)	VectorCraft ਸਵਾਚ (.vcswatches)
 	VectorCraft Updates	VectorCraft ਅੱਪਡੇਟ
 	VectorCraft copies the fonts to {folder}.	VectorCraft ਫ਼ੌਂਟ {folder} ਵਿੱਚ ਕਾਪੀ ਕਰਦਾ ਹੈ.
-	VectorCraft didn't quit normally last time. These documents had unsaved changes:	ਪਿਛਲੀ ਵਾਰ VectorCraft ਆਮ ਤਰੀਕੇ ਨਾਲ ਬੰਦ ਨਹੀਂ ਹੋਇਆ ਸੀ. ਇਨ੍ਹਾਂ ਦਸਤਾਵੇਜ਼ਾਂ ਵਿੱਚ ਨਾ ਸੰਭਾਲੇ ਬਦਲਾਅ ਸਨ:
 	VectorCraft documents: one locked object, updated when the file changes.	VectorCraft ਦਸਤਾਵੇਜ਼: ਇੱਕ ਲਾਕ ਵਸਤੂ, ਜੋ ਫ਼ਾਈਲ ਬਦਲਣ 'ਤੇ ਅੱਪਡੇਟ ਹੁੰਦੀ ਹੈ.
 	VectorCraft on GitHub	GitHub 'ਤੇ VectorCraft
 	VectorCraft on getartcraft.com	getartcraft.com 'ਤੇ VectorCraft
@@ -4303,11 +4060,9 @@
 	Version {version} — open-source vector illustration in pure Rust.	ਵਰਜਨ {version} — ਪੂਰੀ ਤਰ੍ਹਾਂ Rust ਵਿੱਚ ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਵਾਲੀ ਵੈਕਟਰ ਚਿੱਤਰਕਾਰੀ.
 	Version:	ਵਰਜਨ:
 	Vertical %	ਖੜ੍ਹਵਾਂ %
-	Vertical Align	ਖੜ੍ਹਵੀਂ ਇਕਸਾਰਤਾ
 	Vertical Align Bottom	ਖੜ੍ਹਵੇਂ ਹੇਠਾਂ ਇਕਸਾਰ ਕਰੋ
 	Vertical Align Center	ਖੜ੍ਹਵੇਂ ਕੇਂਦਰ ਵਿੱਚ ਇਕਸਾਰ ਕਰੋ
 	Vertical Align Top	ਖੜ੍ਹਵੇਂ ਉੱਪਰ ਇਕਸਾਰ ਕਰੋ
-	Vertical Area Type	ਖੜ੍ਹਵੀਂ ਖੇਤਰੀ ਲਿਖਤ
 	Vertical Area Type Tool	ਖੜ੍ਹਵੀਂ ਖੇਤਰੀ ਲਿਖਤ ਟੂਲ
 	Vertical Distribute Bottom	ਖੜ੍ਹਵੇਂ ਹੇਠਾਂ ਵੰਡੋ
 	Vertical Distribute Center	ਖੜ੍ਹਵੇਂ ਕੇਂਦਰ ਵੰਡੋ
@@ -4316,17 +4071,13 @@
 	Vertical Dividers:	ਖੜ੍ਹਵੇਂ ਵੰਡਕ:
 	Vertical Guide	ਖੜ੍ਹਵੀਂ ਗਾਈਡ
 	Vertical Scale	ਖੜ੍ਹਵਾਂ ਪੈਮਾਨਾ
-	Vertical Scale %	ਖੜ੍ਹਵਾਂ ਪੈਮਾਨਾ %
 	Vertical Type	ਖੜ੍ਹਵੀਂ ਲਿਖਤ
 	Vertical Type Tool	ਖੜ੍ਹਵੀਂ ਲਿਖਤ ਟੂਲ
-	Vertical Type on a Path	ਪਾਥ 'ਤੇ ਖੜ੍ਹਵੀਂ ਲਿਖਤ
 	Vertical Type on a Path Tool	ਪਾਥ 'ਤੇ ਖੜ੍ਹਵੀਂ ਲਿਖਤ ਟੂਲ
 	Vertical:	ਖੜ੍ਹਵਾਂ:
 	Vertically Scaled	ਖੜ੍ਹਵਾਂ ਪੈਮਾਨਾ ਬਦਲਿਆ
 	Very High	ਬਹੁਤ ਉੱਚਾ
 	Video	ਵੀਡੀਓ
-	Video 1920×1080	ਵੀਡੀਓ 1920×1080
-	Video 3840×2160	ਵੀਡੀਓ 3840×2160
 	Video Banner 2560×1440	ਵੀਡੀਓ ਬੈਨਰ 2560×1440
 	Video Ruler Pixel Aspect Ratio:	ਵੀਡੀਓ ਰੂਲਰ ਦਾ ਪਿਕਸਲ ਆਕਾਰ ਅਨੁਪਾਤ:
 	Video Thumbnail 1280×720	ਵੀਡੀਓ ਥੰਬਨੇਲ 1280×720
@@ -4358,7 +4109,6 @@
 	Wave…	ਲਹਿਰ…
 	Web	ਵੈੱਬ
 	Web 1024×768	ਵੈੱਬ 1024×768
-	Web 1280×720	ਵੈੱਬ 1280×720
 	Web 1280×800	ਵੈੱਬ 1280×800
 	Web 1366×768	ਵੈੱਬ 1366×768
 	Web 1440×900	ਵੈੱਬ 1440×900
@@ -4366,7 +4116,6 @@
 	Web 1920×1080	ਵੈੱਬ 1920×1080
 	Web Safe 216	ਵੈੱਬ ਸੁਰੱਖਿਅਤ 216
 	Web Safe RGB	ਵੈੱਬ ਸੁਰੱਖਿਅਤ RGB
-	Web Shift	ਵੈੱਬ ਰੰਗ ਵੱਲ ਬਦਲਾਅ
 	Web Snap:	ਵੈੱਬ ਰੰਗ ਨਾਲ ਸਨੈਪ:
 	WebP	WebP
 	Weight	ਭਾਰ
@@ -4374,7 +4123,6 @@
 	Welcome to VectorCraft	VectorCraft ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ
 	When pasting text	ਲਿਖਤ ਚਿਪਕਾਉਣ ਵੇਲੇ
 	White	ਚਿੱਟਾ
-	White Intensity	ਚਿੱਟੇ ਰੰਗ ਦੀ ਤੀਬਰਤਾ
 	Wide Blurry	ਚੌੜਾ ਧੁੰਦਲਾ
 	Wide Sharp	ਚੌੜਾ ਤਿੱਖਾ
 	Widget Position:	ਵਿਜੈੱਟ ਦੀ ਸਥਿਤੀ:
@@ -4390,7 +4138,6 @@
 	Words Longer Than:	ਇਸ ਤੋਂ ਲੰਬੇ ਸ਼ਬਦ:
 	Working CMYK	ਕਾਰਜਕਾਰੀ CMYK
 	Working CMYK (don't tag)	ਕਾਰਜਕਾਰੀ CMYK (ਟੈਗ ਨਾ ਕਰੋ)
-	Working RGB	ਕਾਰਜਕਾਰੀ RGB
 	Workspace	ਕਾਰਜ-ਖੇਤਰ
 	Workspace {i}	ਕਾਰਜ-ਖੇਤਰ {i}
 	Wrinkle	ਸਲਵਟਾਂ
@@ -4407,7 +4154,6 @@
 	Y:	Y:
 	Yards	ਗਜ਼
 	Your browser downloads the files (several as one .zip).	ਤੁਹਾਡਾ ਬ੍ਰਾਊਜ਼ਰ ਫ਼ਾਈਲਾਂ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ (ਕਈ ਫ਼ਾਈਲਾਂ ਇੱਕ .zip ਵਜੋਂ).
-	Your changes will be lost if you don't save them.	ਜੇ ਤੁਸੀਂ ਨਹੀਂ ਸੰਭਾਲਦੇ ਤਾਂ ਤੁਹਾਡੇ ਬਦਲਾਅ ਗੁੰਮ ਹੋ ਜਾਣਗੇ.
 	Zig Zag…	ਜ਼ਿਗਜ਼ੈਗ…
 	Zoom In	ਵੱਡਾ ਕਰੋ
 	Zoom Out	ਛੋਟਾ ਕਰੋ
@@ -4425,25 +4171,12 @@
 	[Custom]	[ਪਸੰਦੀਦਾ]
 	[Default]	[ਮੂਲ]
 	[Default] is protected: New… starts an editable copy.	[Default] ਸੁਰੱਖਿਅਤ ਹੈ: ਨਵਾਂ… ਨਾਲ ਸੋਧਣਯੋਗ ਕਾਪੀ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ.
-	[High Quality Print]	[ਉੱਚ ਗੁਣਵੱਤਾ ਦੀ ਛਪਾਈ]
-	[High Resolution]	[ਉੱਚ ਰੈਜ਼ੋਲਿਊਸ਼ਨ]
-	[Low Resolution]	[ਘੱਟ ਰੈਜ਼ੋਲਿਊਸ਼ਨ]
-	[Medium Resolution]	[ਦਰਮਿਆਨਾ ਰੈਜ਼ੋਲਿਊਸ਼ਨ]
 	[Normal Character Style]	[ਆਮ ਅੱਖਰ ਸ਼ੈਲੀ]
 	[Normal Paragraph Style]	[ਆਮ ਪੈਰਾ ਸ਼ੈਲੀ]
-	[PDF/X-1a:2001]	[PDF/X-1a:2001]
-	[PDF/X-3:2002]	[PDF/X-3:2002]
-	[PDF/X-4:2010]	[PDF/X-4:2010]
-	[Press Quality]	[ਪ੍ਰੈੱਸ ਗੁਣਵੱਤਾ]
-	[Smallest File Size]	[ਸਭ ਤੋਂ ਛੋਟਾ ਫ਼ਾਈਲ ਆਕਾਰ]
 	[Unnamed]	[ਬਿਨਾਂ ਨਾਮ]
-	[VectorCraft Default]	[VectorCraft ਮੂਲ]
 	above	ਉੱਪਰ
 	dash	ਡੈਸ਼
-	e.g. 1-3, 5	ਉਦਾਹਰਨ 1-3, 5
 	fonts not copied: {fonts}	ਫ਼ੌਂਟ ਕਾਪੀ ਨਹੀਂ ਕੀਤੇ: {fonts}
-	from the format's public description	ਫਾਰਮੈਟ ਦੇ ਜਨਤਕ ਵੇਰਵੇ ਤੋਂ
-	from your earlier imports	ਤੁਹਾਡੇ ਪਿਛਲੇ ਆਯਾਤਾਂ ਤੋਂ
 	gap	ਖ਼ਾਲੀ ਫ਼ਾਸਲਾ
 	glyph {id}	ਗਲਿਫ਼ {id}
 	hyphens	ਜੋੜਨੀਆਂ
@@ -4455,29 +4188,17 @@
 	no data set to rename	ਨਾਮ ਬਦਲਣ ਲਈ ਕੋਈ ਡਾਟਾ ਸੈੱਟ ਨਹੀਂ
 	no document	ਕੋਈ ਦਸਤਾਵੇਜ਼ ਨਹੀਂ
 	no variable to rename	ਨਾਮ ਬਦਲਣ ਲਈ ਕੋਈ ਵੇਰੀਏਬਲ ਨਹੀਂ
-	not known yet	ਹਾਲੇ ਅਣਜਾਣ
 	of	ਦਾ
 	of characters used	ਵਰਤੇ ਅੱਖਰਾਂ ਦਾ
 	of {count}	{count} ਵਿੱਚੋਂ
 	or more spaces with a tab	ਜਾਂ ਵੱਧ ਖ਼ਾਲੀ ਥਾਵਾਂ ਨੂੰ ਟੈਬ ਨਾਲ
 	per slice	ਹਰ ਸਲਾਈਸ ਲਈ
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
-	slices across, evenly spaced	ਆਰ-ਪਾਰ ਸਲਾਈਸ, ਬਰਾਬਰ ਫ਼ਾਸਲੇ ਨਾਲ
-	slices down, evenly spaced	ਹੇਠਾਂ ਸਲਾਈਸ, ਬਰਾਬਰ ਫ਼ਾਸਲੇ ਨਾਲ
 	spot	ਸਪਾਟ
-	the preset	ਪ੍ਰੀਸੈੱਟ
 	tile {number}	ਟਾਈਲ {number}
 	to	ਤੱਕ
 	x Height	x ਉਚਾਈ
 	x-Height	x-ਉਚਾਈ
-	{count} file(s) in {folder} {note}. Show the package folder?	{folder} ਵਿੱਚ {count} ਫ਼ਾਈਲਾਂ {note}. ਪੈਕੇਜ ਫੋਲਡਰ ਦਿਖਾਉਣਾ ਹੈ?
-	{count} file(s) in {folder}. Show the package folder?	{folder} ਵਿੱਚ {count} ਫ਼ਾਈਲਾਂ. ਪੈਕੇਜ ਫੋਲਡਰ ਦਿਖਾਉਣਾ ਹੈ?
-	{count} file(s) in {folder}{note}. Show the package folder?	{folder} ਵਿੱਚ {count} ਫ਼ਾਈਲਾਂ{note}. ਪੈਕੇਜ ਫੋਲਡਰ ਦਿਖਾਉਣਾ ਹੈ?
-	{count} folder(s) or file(s) couldn't be read	{count} ਫੋਲਡਰ ਜਾਂ ਫ਼ਾਈਲਾਂ ਪੜ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ
-	{count} folder(s) skipped, such as other apps' and the system's folders and hidden ones	{count} ਫੋਲਡਰ ਛੱਡੇ, ਜਿਵੇਂ ਹੋਰ ਐਪਾਂ ਦੇ, ਸਿਸਟਮ ਦੇ ਅਤੇ ਲੁਕੇ ਫੋਲਡਰ
-	{count} linked file(s) not found	{count} ਲਿੰਕ ਕੀਤੀਆਂ ਫ਼ਾਈਲਾਂ ਨਹੀਂ ਮਿਲੀਆਂ
-	{count} linked image(s) changed on disk. Show the new versions?	{count} ਲਿੰਕ ਕੀਤੇ ਚਿੱਤਰ ਡਿਸਕ 'ਤੇ ਬਦਲ ਗਏ ਹਨ. ਨਵੇਂ ਰੂਪ ਦਿਖਾਉਣੇ ਹਨ?
-	{count} linked image(s) changed since this document was saved. Show the new versions?	ਇਹ ਦਸਤਾਵੇਜ਼ ਸੰਭਾਲਣ ਤੋਂ ਬਾਅਦ {count} ਲਿੰਕ ਕੀਤੇ ਚਿੱਤਰ ਬਦਲ ਗਏ ਹਨ. ਨਵੇਂ ਰੂਪ ਦਿਖਾਉਣੇ ਹਨ?
 	{count} more rules: Export writes every one.	{count} ਹੋਰ ਨਿਯਮ: ਨਿਰਯਾਤ ਹਰ ਇੱਕ ਨੂੰ ਲਿਖਦਾ ਹੈ.
 	{count} of {total} artboards	{total} ਵਿੱਚੋਂ {count} ਆਰਟਬੋਰਡ
 	{count} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	{count} ਬਿਨਾਂ ਨਾਮ ਵਾਲੀਆਂ ਵਸਤੂਆਂ ਬਾਹਰ ਰੱਖੀਆਂ: ਨਾਮ ਦਿਓ ਜਾਂ ਪੈਨਲ ਮੇਨੂ ਵਿੱਚ ਬਿਨਾਂ ਨਾਮ ਵਾਲੀਆਂ ਵਸਤੂਆਂ ਚਾਲੂ ਕਰੋ.
@@ -4487,26 +4208,18 @@
 	{folders} folder(s) and {files} file(s) searched	{folders} ਫੋਲਡਰ ਅਤੇ {files} ਫ਼ਾਈਲਾਂ ਖੋਜੀਆਂ
 	{format} Options	{format} ਦੇ ਵਿਕਲਪ
 	{kind} Gradient	{kind} ਗ੍ਰੇਡੀਐਂਟ
-	{kind} Style Options…	{kind} ਸ਼ੈਲੀ ਦੇ ਵਿਕਲਪ…
 	{kind}, {model}	{kind}, {model}
 	{name} (spot)	{name} (ਸਪਾਟ)
 	{n} objects selected	{n} ਵਸਤੂਆਂ ਚੁਣੀਆਂ
 	{pages} in all, {count} per copy	ਕੁੱਲ {pages}, ਹਰ ਕਾਪੀ ਵਿੱਚ {count}
 	{page} of {count}	{count} ਵਿੱਚੋਂ {page}
-	{people} contributors · {commits} commits	{people} ਯੋਗਦਾਨੀ · {commits} ਕਮਿਟ
 	{percent}% opacity	{percent}% ਅਪਾਰਦਰਸ਼ਤਾ
-	{ready} of {total} ready	{total} ਵਿੱਚੋਂ {ready} ਤਿਆਰ
-	{secs} sec	{secs} ਸਕਿੰਟ
 	{shortcut} with the tool sizes the brush	ਟੂਲ ਨਾਲ {shortcut} ਬਰਸ਼ ਦਾ ਆਕਾਰ ਬਦਲਦਾ ਹੈ
 	{title} (selection)	{title} (ਚੋਣ)
 	{tool} Options	{tool} ਦੇ ਵਿਕਲਪ
 	{tool} Tool Options	{tool} ਟੂਲ ਦੇ ਵਿਕਲਪ
-	{warning}: click to correct to the closest color ({hex})	{warning}: ਸਭ ਤੋਂ ਨੇੜਲੇ ਰੰਗ ({hex}) ਵਿੱਚ ਸੁਧਾਰਨ ਲਈ ਕਲਿੱਕ ਕਰੋ
-	“{file}” is protected by a password.	“{file}” ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਹੈ.
 	“{name}” already exists. Replace it?	“{name}” ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ. ਬਦਲਣਾ ਹੈ?
-	▾ Default Actions	▾ ਮੂਲ ਕਾਰਵਾਈਆਂ
 	● Recording	● ਰਿਕਾਰਡਿੰਗ
-	⚠ {chord} was already used by {names} — it has been removed there.	⚠ {chord} ਪਹਿਲਾਂ ਹੀ {names} ਵਰਤ ਰਿਹਾ ਸੀ — ਉੱਥੋਂ ਹਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ.
 3d	Bevel	ਢਲਵਾਂ ਕਿਨਾਰਾ
 3d	Cap	ਸਿਰੇ ਬੰਦ ਕਰੋ
 3d	Hollow	ਖੋਖਲਾ
@@ -4520,7 +4233,6 @@
 @msg	A browser with WebGPU or WebGL2 is required.	WebGPU ਜਾਂ WebGL2 ਵਾਲਾ ਬ੍ਰਾਊਜ਼ਰ ਲੋੜੀਂਦਾ ਹੈ.
 @msg	An object takes one 3D effect. Edit the existing effect's options, or remove it first.	ਇੱਕ ਵਸਤੂ 'ਤੇ ਇੱਕ 3D ਪ੍ਰਭਾਵ ਲੱਗਦਾ ਹੈ. ਮੌਜੂਦਾ ਪ੍ਰਭਾਵ ਦੇ ਵਿਕਲਪ ਸੋਧੋ ਜਾਂ ਪਹਿਲਾਂ ਇਸ ਨੂੰ ਹਟਾਓ.
 @msg	Angles require two straight segments	ਕੋਣਾਂ ਲਈ ਦੋ ਸਿੱਧੇ ਖੰਡ ਲੋੜੀਂਦੇ ਹਨ
-@msg	BMP files are RGB or grayscale: colorModel rgb or gray	BMP ਫ਼ਾਈਲਾਂ RGB ਜਾਂ ਸਲੇਟੀ ਪੈਮਾਨੇ ਵਿੱਚ ਹੁੰਦੀਆਂ ਹਨ: colorModel rgb ਜਾਂ gray
 @msg	Batch: {count} processed	ਬੈਚ: {count} ਪ੍ਰਕਿਰਿਆ ਕੀਤੇ
 @msg	Batch: {count} processed, {failed} failed	ਬੈਚ: {count} ਪ੍ਰਕਿਰਿਆ ਕੀਤੇ, {failed} ਅਸਫਲ
 @msg	Blend colors: select at least three objects with filled colours	ਰੰਗ ਮਿਲਾਓ: ਭਰੇ ਰੰਗਾਂ ਵਾਲੀਆਂ ਘੱਟੋ-ਘੱਟ ਤਿੰਨ ਵਸਤੂਆਂ ਚੁਣੋ
@@ -4532,7 +4244,6 @@
 @msg	Combine Slices: the slices have no bounds	ਸਲਾਈਸ ਜੋੜੋ: ਸਲਾਈਸਾਂ ਦੀਆਂ ਹੱਦਾਂ ਨਹੀਂ ਹਨ
 @msg	Convert to Artboards: selection has no area	ਆਰਟਬੋਰਡਾਂ ਵਿੱਚ ਬਦਲੋ: ਚੋਣ ਦਾ ਖੇਤਰਫਲ ਨਹੀਂ ਹੈ
 @msg	Convert to Shape: no rectangles or ellipses selected	ਸ਼ਕਲ ਵਿੱਚ ਬਦਲੋ: ਕੋਈ ਆਇਤ ਜਾਂ ਅੰਡਾਕਾਰ ਚੁਣਿਆ ਨਹੀਂ
-@msg	Copied the CSS of {rules} object(s)	{rules} ਵਸਤੂਆਂ ਦਾ CSS ਕਾਪੀ ਕੀਤਾ
 @msg	Copied the script report	ਸਕ੍ਰਿਪਟ ਰਿਪੋਰਟ ਕਾਪੀ ਕੀਤੀ
 @msg	Corners edits the corners of a path	ਕੋਨੇ ਪਾਥ ਦੇ ਕੋਨਿਆਂ ਨੂੰ ਸੋਧਦਾ ਹੈ
 @msg	Couldn't copy to the system clipboard: {e}	ਸਿਸਟਮ ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕਾਪੀ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ: {e}
@@ -4549,14 +4260,11 @@
 @msg	Data Recovery has nowhere to keep copies: set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	ਡਾਟਾ ਮੁੜ ਪ੍ਰਾਪਤੀ ਕੋਲ ਕਾਪੀਆਂ ਰੱਖਣ ਲਈ ਥਾਂ ਨਹੀਂ: ਤਰਜੀਹਾਂ → ਫ਼ਾਈਲ ਸੰਭਾਲ ਪ੍ਰਬੰਧ → ਡਾਟਾ ਮੁੜ ਪ੍ਰਾਪਤੀ → ਫੋਲਡਰ (recoveryFolder) ਸੈੱਟ ਕਰੋ
 @msg	Dimension point is outside the canvas	ਮਾਪ ਬਿੰਦੂ ਕੈਨਵਸ ਤੋਂ ਬਾਹਰ ਹੈ
 @msg	Dimension size is outside its supported range	ਮਾਪ ਦਾ ਆਕਾਰ ਸਮਰਥਿਤ ਰੇਂਜ ਤੋਂ ਬਾਹਰ ਹੈ
-@msg	Discarded {_1} recovered document(s)	{_1} ਮੁੜ ਪ੍ਰਾਪਤ ਦਸਤਾਵੇਜ਼ ਹਟਾਏ
 @msg	Divide Objects Below: select a path	ਹੇਠਲੀਆਂ ਵਸਤੂਆਂ ਵੰਡੋ: ਪਾਥ ਚੁਣੋ
 @msg	Divide Objects Below: select exactly one path	ਹੇਠਲੀਆਂ ਵਸਤੂਆਂ ਵੰਡੋ: ਸਿਰਫ਼ ਇੱਕ ਪਾਥ ਚੁਣੋ
 @msg	Downloaded {_1} file(s)	{_1} ਫ਼ਾਈਲਾਂ ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ
 @msg	Downloaded {what}	{what} ਡਾਊਨਲੋਡ ਕੀਤਾ
 @msg	Edit Original opens image and document files only; “{name}” is not one	ਮੂਲ ਸੋਧੋ ਸਿਰਫ਼ ਚਿੱਤਰ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਫ਼ਾਈਲਾਂ ਖੋਲ੍ਹਦਾ ਹੈ; “{name}” ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਨਹੀਂ ਹੈ
-@msg	Embedded {n} image(s)	{n} ਚਿੱਤਰ ਇੰਬੈਡ ਕੀਤੇ
-@msg	Embedded {n} image(s); {missing} missing: relink them first	{n} ਚਿੱਤਰ ਇੰਬੈਡ ਕੀਤੇ; {missing} ਗੁੰਮ: ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਮੁੜ ਲਿੰਕ ਕਰੋ
 @msg	Expand Appearance: the selection has a basic appearance	ਦਿੱਖ ਫੈਲਾਓ: ਚੋਣ ਦੀ ਮੁੱਢਲੀ ਦਿੱਖ ਹੈ
 @msg	Expand: no brush strokes selected	ਫੈਲਾਓ: ਕੋਈ ਬਰਸ਼ ਸਟ੍ਰੋਕ ਚੁਣਿਆ ਨਹੀਂ
 @msg	Expand: no gradient fills	ਫੈਲਾਓ: ਕੋਈ ਗ੍ਰੇਡੀਐਂਟ ਭਰਾਈ ਨਹੀਂ
@@ -4571,7 +4279,6 @@
 @msg	Flatten Transparency: select objects to flatten	ਪਾਰਦਰਸ਼ਤਾ ਪੱਕੀ ਮਿਲਾਓ: ਮਿਲਾਉਣ ਲਈ ਵਸਤੂਆਂ ਚੁਣੋ
 @msg	Flatten Transparency: {e}	ਪਾਰਦਰਸ਼ਤਾ ਪੱਕੀ ਮਿਲਾਓ: {e}
 @msg	Image Trace: the traced image is missing	ਚਿੱਤਰ ਟ੍ਰੇਸ: ਟ੍ਰੇਸ ਕੀਤਾ ਚਿੱਤਰ ਗੁੰਮ ਹੈ
-@msg	Imported library {name}	{name} ਲਾਇਬ੍ਰੇਰੀ ਆਯਾਤ ਕੀਤੀ
 @msg	Imported {what}: {_1}	{what} ਆਯਾਤ ਕੀਤਾ: {_1}
 @msg	Installed plug-in {_1}	ਪਲੱਗਇਨ {_1} ਇੰਸਟਾਲ ਕੀਤਾ
 @msg	Internal error: {msg} (please report this bug)	ਅੰਦਰੂਨੀ ਗਲਤੀ: {msg} (ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਬੱਗ ਦੀ ਰਿਪੋਰਟ ਕਰੋ)
@@ -4598,26 +4305,15 @@
 @msg	Opened with {_1} note(s): {_2}	{_1} ਨੋਟਾਂ ਨਾਲ ਖੋਲ੍ਹਿਆ: {_2}
 @msg	Opened {url}	{url} ਖੋਲ੍ਹਿਆ
 @msg	Outline Stroke: no stroked paths selected	ਸਟ੍ਰੋਕ ਦੀ ਰੂਪਰੇਖਾ ਬਣਾਓ: ਕੋਈ ਸਟ੍ਰੋਕ ਵਾਲਾ ਪਾਥ ਚੁਣਿਆ ਨਹੀਂ
-@msg	PDF settings are not an object	PDF ਸੈਟਿੰਗਾਂ ਆਬਜੈਕਟ ਨਹੀਂ ਹਨ
 @msg	PDF writer error: {0}	PDF ਲੇਖਕ ਗਲਤੀ: {0}
-@msg	Packaged {n} file(s)	{n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ
-@msg	Packaged {n} file(s) in {folder}	{folder} ਵਿੱਚ {n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ
-@msg	Packaged {n} file(s) in {folder} {note}	{folder} ਵਿੱਚ {n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ {note}
-@msg	Packaged {n} file(s) {note}	{n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ {note}
-@msg	Packaged {n} file(s){note}	{n} ਫ਼ਾਈਲਾਂ ਪੈਕੇਜ ਕੀਤੀਆਂ{note}
 @msg	Packaging {_1}	{_1} ਪੈਕੇਜ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
 @msg	Persistent libraries not found: {files}	ਸਥਾਈ ਲਾਇਬ੍ਰੇਰੀਆਂ ਨਹੀਂ ਮਿਲੀਆਂ: {files}
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਝਲਕ ਲਈ ਡੈਸਕਟਾਪ ਐਪ ਲੋੜੀਂਦੀ ਹੈ (ਵੈੱਬ ਇਸ ਦੀ ਬਜਾਏ ਫ਼ਾਈਲਾਂ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ)
 @msg	Release Guides: no guides	ਗਾਈਡਾਂ ਵੱਖਰੀਆਂ ਕਰੋ: ਕੋਈ ਗਾਈਡ ਨਹੀਂ
 @msg	Release: no layer to put the rectangle in	ਵੱਖਰਾ ਕਰੋ: ਆਇਤ ਰੱਖਣ ਲਈ ਕੋਈ ਪਰਤ ਨਹੀਂ
-@msg	Relinked {_1} image(s)	{_1} ਚਿੱਤਰ ਮੁੜ ਲਿੰਕ ਕੀਤੇ
-@msg	Relinked {n} image(s)	{n} ਚਿੱਤਰ ਮੁੜ ਲਿੰਕ ਕੀਤੇ
-@msg	Relinked {n} image(s); not in that folder: {_1}	{n} ਚਿੱਤਰ ਮੁੜ ਲਿੰਕ ਕੀਤੇ; ਉਸ ਫੋਲਡਰ ਵਿੱਚ ਨਹੀਂ: {_1}
-@msg	Relinked {n} image(s); {name} couldn't be relinked: {reason}	{n} ਚਿੱਤਰ ਮੁੜ ਲਿੰਕ ਕੀਤੇ; {name} ਮੁੜ ਲਿੰਕ ਨਹੀਂ ਹੋ ਸਕਿਆ: {reason}
 @msg	Reload the page to go on (changes not saved yet may be lost).	ਜਾਰੀ ਰੱਖਣ ਲਈ ਸਫ਼ਾ ਮੁੜ ਲੋਡ ਕਰੋ (ਹਾਲੇ ਨਾ ਸੰਭਾਲੇ ਬਦਲਾਅ ਗੁੰਮ ਹੋ ਸਕਦੇ ਹਨ).
 @msg	Replace Spine: select a blend and a path	ਰੀੜ੍ਹ ਬਦਲੋ: ਮਿਲਾਵਟ ਅਤੇ ਪਾਥ ਚੁਣੋ
 @msg	Reset {_1}	{_1} ਮੁੜ ਸੈੱਟ ਕਰੋ
-@msg	Restored {_1} recovered document(s): save them to keep them	{_1} ਮੁੜ ਪ੍ਰਾਪਤ ਦਸਤਾਵੇਜ਼ ਬਹਾਲ ਕੀਤੇ: ਰੱਖਣ ਲਈ ਸੰਭਾਲੋ
 @msg	SVG parse error: {0}	SVG ਪਾਰਸ ਕਰਨ ਦੀ ਗਲਤੀ: {0}
 @msg	Save for Web: the image is empty	ਵੈੱਬ ਲਈ ਸੰਭਾਲੋ: ਚਿੱਤਰ ਖ਼ਾਲੀ ਹੈ
 @msg	Save writes {_1}, not {_2}: use document.export for other formats	ਸੰਭਾਲੋ {_1} ਲਿਖਦਾ ਹੈ, {_2} ਨਹੀਂ: ਹੋਰ ਫਾਰਮੈਟਾਂ ਲਈ document.export ਵਰਤੋ
@@ -4635,12 +4331,10 @@
 @msg	Scale ratio must be between 1:1000000 and 1000000:1	ਪੈਮਾਨਾ ਅਨੁਪਾਤ 1:1000000 ਅਤੇ 1000000:1 ਦੇ ਵਿਚਕਾਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	Second measured segment no longer exists	ਦੂਜਾ ਮਾਪਿਆ ਖੰਡ ਹੁਣ ਮੌਜੂਦ ਨਹੀਂ
 @msg	Select text or click into text with the Type tool to insert glyphs	ਗਲਿਫ਼ ਪਾਉਣ ਲਈ ਲਿਖਤ ਚੁਣੋ ਜਾਂ ਲਿਖਤ ਟੂਲ ਨਾਲ ਲਿਖਤ ਵਿੱਚ ਕਲਿੱਕ ਕਰੋ
-@msg	Sent to {_1}	{_1} ਨੂੰ ਭੇਜਿਆ
 @msg	Shape Builder: no region under the pointer	ਸ਼ਕਲ ਬਣਾਉਣ ਵਾਲਾ: ਪੁਆਇੰਟਰ ਹੇਠਾਂ ਕੋਈ ਖੇਤਰ ਨਹੀਂ
 @msg	Shape Builder: select paths or compound paths	ਸ਼ਕਲ ਬਣਾਉਣ ਵਾਲਾ: ਪਾਥ ਜਾਂ ਸੰਯੁਕਤ ਪਾਥ ਚੁਣੋ
 @msg	Show All Hidden Attributes: nothing is hidden	ਸਭ ਲੁਕੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦਿਖਾਓ: ਕੁਝ ਵੀ ਲੁਕਿਆ ਨਹੀਂ
 @msg	Split Into Grid: select paths large enough for the grid	ਗ੍ਰਿਡ ਵਿੱਚ ਵੰਡੋ: ਗ੍ਰਿਡ ਲਈ ਕਾਫ਼ੀ ਵੱਡੇ ਪਾਥ ਚੁਣੋ
-@msg	Targa files are RGB: colorModel rgb	Targa ਫ਼ਾਈਲਾਂ RGB ਹੁੰਦੀਆਂ ਹਨ: colorModel rgb
 @msg	Text Wrap: select a wrap object	ਲਿਖਤ ਲਪੇਟ: ਲਪੇਟ ਵਸਤੂ ਚੁਣੋ
 @msg	The 3D surface is too complex; simplify the shape	3D ਸਤਹ ਬਹੁਤ ਗੁੰਝਲਦਾਰ ਹੈ; ਸ਼ਕਲ ਸਧਾਰਨ ਬਣਾਓ
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	ਪਹਿਲਾਂ ਅਜ਼ਮਾਇਆ ਗ੍ਰਾਫਿਕਸ ਪ੍ਰੋਸੈਸਰ ਵਿੰਡੋ ਨਹੀਂ ਦਿਖਾ ਸਕਿਆ, ਇਸ ਲਈ VectorCraft {summary} 'ਤੇ ਮੁੜ ਸ਼ੁਰੂ ਹੋਇਆ
@@ -4655,10 +4349,6 @@
 @msg	Unembedded to {_1}	{_1} ਵਿੱਚ ਵੱਖਰਾ ਕੱਢਿਆ
 @msg	Unknown dimension mode	ਅਣਜਾਣ ਮਾਪ ਮੋਡ
 @msg	Unknown dimension option {k}	ਅਣਜਾਣ ਮਾਪ ਵਿਕਲਪ {k}
-@msg	Unknown dimension style	ਅਣਜਾਣ ਮਾਪ ਸ਼ੈਲੀ
-@msg	Unknown unit	ਅਣਜਾਣ ਇਕਾਈ
-@msg	Updated {_1} image(s)	{_1} ਚਿੱਤਰ ਅੱਪਡੇਟ ਕੀਤੇ
-@msg	Updated {_1} linked file(s) changed on disk	ਡਿਸਕ 'ਤੇ ਬਦਲੀਆਂ {_1} ਲਿੰਕ ਕੀਤੀਆਂ ਫ਼ਾਈਲਾਂ ਅੱਪਡੇਟ ਕੀਤੀਆਂ
 @msg	VectorCraft doesn't search other apps' or the system's folders: {path}	VectorCraft ਹੋਰ ਐਪਾਂ ਜਾਂ ਸਿਸਟਮ ਦੇ ਫੋਲਡਰ ਨਹੀਂ ਖੋਜਦਾ: {path}
 @msg	VectorCraft doesn't search the Shared or Public folder in Users: {path}	VectorCraft Users ਵਿੱਚ Shared ਜਾਂ Public ਫੋਲਡਰ ਨਹੀਂ ਖੋਜਦਾ: {path}
 @msg	VectorCraft failed to start: {e}	VectorCraft ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਿਆ: {e}
@@ -4720,17 +4410,11 @@
 @msg	`{what}` closes nothing	`{what}` ਕੁਝ ਬੰਦ ਨਹੀਂ ਕਰਦਾ
 @msg	`{what}` closes something it didn't open	`{what}` ਉਹ ਚੀਜ਼ ਬੰਦ ਕਰਦਾ ਹੈ ਜੋ ਇਸ ਨੇ ਖੋਲ੍ਹੀ ਨਹੀਂ ਸੀ
 @msg	a PostScript error ({name} in `{op}`)	PostScript ਗਲਤੀ (`{op}` ਵਿੱਚ {name})
-@msg	a PostScript error ({name} in `{op}`), in {procs}	PostScript ਗਲਤੀ (`{op}` ਵਿੱਚ {name}), {procs} ਵਿੱਚ
 @msg	a PostScript error ({name} in `{op}`: {at})	PostScript ਗਲਤੀ (`{op}` ਵਿੱਚ {name}: {at})
-@msg	a PostScript error ({name} in `{op}`: {at}), in {procs}	PostScript ਗਲਤੀ (`{op}` ਵਿੱਚ {name}: {at}), {procs} ਵਿੱਚ
 @msg	a PostScript error ({name} in `{op}`: {at}; {meaning})	PostScript ਗਲਤੀ (`{op}` ਵਿੱਚ {name}: {at}; {meaning})
-@msg	a PostScript error ({name} in `{op}`: {at}; {meaning}), in {procs}	PostScript ਗਲਤੀ (`{op}` ਵਿੱਚ {name}: {at}; {meaning}), {procs} ਵਿੱਚ
 @msg	a PostScript error ({name} in `{op}`; {meaning})	PostScript ਗਲਤੀ (`{op}` ਵਿੱਚ {name}; {meaning})
-@msg	a PostScript error ({name} in `{op}`; {meaning}), in {procs}	PostScript ਗਲਤੀ (`{op}` ਵਿੱਚ {name}; {meaning}), {procs} ਵਿੱਚ
 @msg	a PostScript error ({name})	PostScript ਗਲਤੀ ({name})
 @msg	a PostScript error ({name}; {meaning})	PostScript ਗਲਤੀ ({name}; {meaning})
-@msg	a bitmap is empty	ਬਿਟਮੈਪ ਖ਼ਾਲੀ ਹੈ
-@msg	a bitmap is too large to read	ਬਿਟਮੈਪ ਪੜ੍ਹਨ ਲਈ ਬਹੁਤ ਵੱਡਾ ਹੈ
 @msg	a bristle brush name can have at most {max} characters: `{name}` has {count}	ਰੇਸ਼ੇਦਾਰ ਬਰਸ਼ ਦਾ ਨਾਮ ਵੱਧ ਤੋਂ ਵੱਧ {max} ਅੱਖਰਾਂ ਦਾ ਹੋ ਸਕਦਾ ਹੈ: `{name}` ਵਿੱਚ {count} ਹਨ
 @msg	a calculation has no result, as in a division by zero	ਗਣਨਾ ਦਾ ਕੋਈ ਨਤੀਜਾ ਨਹੀਂ, ਜਿਵੇਂ ਸਿਫ਼ਰ ਨਾਲ ਭਾਗ ਵਿੱਚ
 @msg	a clipping path can't be attached to a path	ਕਲਿੱਪਿੰਗ ਪਾਥ ਨੂੰ ਪਾਥ ਨਾਲ ਨਹੀਂ ਜੋੜਿਆ ਜਾ ਸਕਦਾ
@@ -4743,7 +4427,6 @@
 @msg	a gradient needs at least two stops	ਗ੍ਰੇਡੀਐਂਟ ਲਈ ਘੱਟੋ-ਘੱਟ ਦੋ ਸਟਾਪ ਲੋੜੀਂਦੇ ਹਨ
 @msg	a graphic style named `{to}` already exists	`{to}` ਨਾਮ ਦੀ ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ ਪਹਿਲਾਂ ਹੀ ਹੈ
 @msg	a key object sits on that point	ਮੁੱਖ ਵਸਤੂ ਉਸ ਬਿੰਦੂ 'ਤੇ ਹੈ
-@msg	a layer couldn't be read	ਪਰਤ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ
 @msg	a linked image can't become a gradient mesh: embed it first	ਲਿੰਕ ਕੀਤਾ ਚਿੱਤਰ ਗ੍ਰੇਡੀਐਂਟ ਜਾਲ ਨਹੀਂ ਬਣ ਸਕਦਾ: ਪਹਿਲਾਂ ਇੰਬੈਡ ਕਰੋ
 @msg	a mask has more than one art block	ਮਾਸਕ ਵਿੱਚ ਇੱਕ ਤੋਂ ਵੱਧ ਕਲਾਕ੍ਰਿਤੀ ਬਲਾਕ ਹਨ
 @msg	a page is missing	ਸਫ਼ਾ ਗੁੰਮ ਹੈ
@@ -4764,7 +4447,6 @@
 @msg	a value is outside the range the operator takes	ਮੁੱਲ ਓਪਰੇਟਰ ਦੀ ਰੇਂਜ ਤੋਂ ਬਾਹਰ ਹੈ
 @msg	action is required	ਕਾਰਵਾਈ ਲੋੜੀਂਦੀ ਹੈ
 @msg	add a format to export	ਨਿਰਯਾਤ ਕਰਨ ਲਈ ਫਾਰਮੈਟ ਜੋੜੋ
-@msg	aiVersion 7 writes legacy .ai files; a .ait template is always PDF-compatible	aiVersion 7 ਪੁਰਾਣੀਆਂ .ai ਫ਼ਾਈਲਾਂ ਲਿਖਦਾ ਹੈ; .ait ਟੈਂਪਲੇਟ ਹਮੇਸ਼ਾ PDF-ਅਨੁਕੂਲ ਹੁੰਦਾ ਹੈ
 @msg	already editing a pattern	ਪੈਟਰਨ ਪਹਿਲਾਂ ਹੀ ਸੋਧਿਆ ਜਾ ਰਿਹਾ ਹੈ
 @msg	an image VectorCraft can't read was left out	ਉਹ ਚਿੱਤਰ ਛੱਡਿਆ ਜੋ VectorCraft ਨਹੀਂ ਪੜ੍ਹ ਸਕਦਾ
 @msg	an image has no pixels and was left out	ਬਿਨਾਂ ਪਿਕਸਲਾਂ ਵਾਲਾ ਚਿੱਤਰ ਛੱਡਿਆ
@@ -4773,7 +4455,6 @@
 @msg	an object can't be read	ਵਸਤੂ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕਦੀ
 @msg	an object in perspective would leave the edited grid	ਪਰਸਪੈਕਟਿਵ ਵਿੱਚ ਵਸਤੂ ਸੋਧੇ ਗ੍ਰਿਡ ਤੋਂ ਬਾਹਰ ਜਾਵੇਗੀ
 @msg	anchor must name a registered panel	anchor ਰਜਿਸਟਰ ਕੀਤੇ ਪੈਨਲ ਦਾ ਨਾਮ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
-@msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art ਜਾਂ type
 @msg	area type in frames too short for a line of the font it shows in got taller frames ({_1}): their type wouldn't show otherwise	ਦਿਖਾਏ ਫ਼ੌਂਟ ਦੀ ਇੱਕ ਲਾਈਨ ਲਈ ਬਹੁਤ ਛੋਟੇ ਲਿਖਤ ਫਰੇਮਾਂ ਨੂੰ ਉੱਚੇ ਫਰੇਮ ਦਿੱਤੇ ਗਏ ({_1}): ਨਹੀਂ ਤਾਂ ਉਨ੍ਹਾਂ ਦੀ ਲਿਖਤ ਨਹੀਂ ਦਿਸਣੀ ਸੀ
 @msg	artboard {0} does not exist	ਆਰਟਬੋਰਡ {0} ਮੌਜੂਦ ਨਹੀਂ ਹੈ
 @msg	at this scale the drawing is {w} × {h} pt, more than the canvas holds: choose a smaller scale or fit it to the artboard	ਇਸ ਪੈਮਾਨੇ 'ਤੇ ਡਰਾਇੰਗ {w} × {h} pt ਹੈ, ਕੈਨਵਸ ਦੀ ਸਮਰੱਥਾ ਤੋਂ ਵੱਧ: ਛੋਟਾ ਪੈਮਾਨਾ ਚੁਣੋ ਜਾਂ ਆਰਟਬੋਰਡ ਵਿੱਚ ਫਿੱਟ ਕਰੋ
@@ -4789,11 +4470,9 @@
 @msg	automation path rejected: path is empty	ਸਵੈਚਾਲਨ ਪਾਥ ਰੱਦ ਕੀਤਾ: ਪਾਥ ਖ਼ਾਲੀ ਹੈ
 @msg	automation path rejected: reserved device names are not allowed: {path}	ਸਵੈਚਾਲਨ ਪਾਥ ਰੱਦ ਕੀਤਾ: ਰਾਖਵੇਂ ਡਿਵਾਈਸ ਨਾਮ ਮਨਜ਼ੂਰ ਨਹੀਂ ਹਨ: {path}
 @msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{v}`	axis "vertical", "horizontal" ਜਾਂ ਡਿਗਰੀਆਂ ਵਿੱਚ ਕੋਣ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, `{v}` ਨਹੀਂ
-@msg	background {other}: transparent, white, black or a colour such as "#ff8800"	background {other}: transparent, white, black ਜਾਂ "#ff8800" ਵਰਗਾ ਰੰਗ
 @msg	bad color {v}	ਖ਼ਰਾਬ ਰੰਗ {v}
 @msg	bad colour `{hex}` (#rrggbb)	ਖ਼ਰਾਬ ਰੰਗ `{hex}` (#rrggbb)
 @msg	bad page tree	ਖ਼ਰਾਬ ਸਫ਼ਾ ਟ੍ਰੀ
-@msg	bad shortcut	ਖ਼ਰਾਬ ਸ਼ਾਰਟਕੱਟ
 @msg	bad stream length	ਖ਼ਰਾਬ ਸਟ੍ਰੀਮ ਲੰਬਾਈ
 @msg	bad trailer	ਖ਼ਰਾਬ ਟ੍ਰੇਲਰ
 @msg	balance must be between 0 and 100	balance 0 ਅਤੇ 100 ਦੇ ਵਿਚਕਾਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
@@ -4806,16 +4485,11 @@
 @msg	can't parse shortcut `{c}`	ਸ਼ਾਰਟਕੱਟ `{c}` ਪਾਰਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ
 @msg	can't parse shortcut `{s}` for `{k}`	`{k}` ਲਈ ਸ਼ਾਰਟਕੱਟ `{s}` ਪਾਰਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	ਵਰਜਨ {0} ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ: VectorCraft {MIN_VERSION} ਤੋਂ {VERSION} ਤੱਕ ਵਰਜਨ ਲਿਖਦਾ ਹੈ
-@msg	can't write .{ext} images	.{ext} ਚਿੱਤਰ ਲਿਖੇ ਨਹੀਂ ਜਾ ਸਕਦੇ
 @msg	cancelled; nothing was changed	ਰੱਦ ਕੀਤਾ; ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ
-@msg	cannot distort a zero-size bounding box	ਸਿਫ਼ਰ ਆਕਾਰ ਦੇ ਹੱਦਾਂ ਵਾਲੇ ਡੱਬੇ ਨੂੰ ਵਿਗਾੜਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ
 @msg	cannot read PDF: {0}	PDF ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ: {0}
 @msg	cannot split an open path at its end point	ਖੁੱਲ੍ਹੇ ਪਾਥ ਨੂੰ ਇਸ ਦੇ ਅੰਤ ਬਿੰਦੂ 'ਤੇ ਨਹੀਂ ਵੰਡਿਆ ਜਾ ਸਕਦਾ
-@msg	check a layer to export	ਨਿਰਯਾਤ ਲਈ ਪਰਤ ਚੁਣੋ
 @msg	check an asset to export	ਨਿਰਯਾਤ ਲਈ ਸਰੋਤ ਚੁਣੋ
-@msg	choice must be "merge" or "add", not `{choice}`	choice "merge" ਜਾਂ "add" ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, `{choice}` ਨਹੀਂ
 @msg	choose a destination folder	ਮੰਜ਼ਿਲ ਫੋਲਡਰ ਚੁਣੋ
-@msg	choose a direction to divide in	ਵੰਡਣ ਦੀ ਦਿਸ਼ਾ ਚੁਣੋ
 @msg	choose a folder to export to	ਨਿਰਯਾਤ ਲਈ ਫੋਲਡਰ ਚੁਣੋ
 @msg	choose a location for the package	ਪੈਕੇਜ ਦਾ ਟਿਕਾਣਾ ਚੁਣੋ
 @msg	choose a source folder	ਸਰੋਤ ਫੋਲਡਰ ਚੁਣੋ
@@ -4824,11 +4498,9 @@
 @msg	closing needs three anchors	ਬੰਦ ਕਰਨ ਲਈ ਤਿੰਨ ਐਂਕਰ ਲੋੜੀਂਦੇ ਹਨ
 @msg	colorTable.{what}: `{h}` is not a colour such as "#ff8800"	colorTable.{what}: `{h}` "#ff8800" ਵਰਗਾ ਰੰਗ ਨਹੀਂ ਹੈ
 @msg	colorTable.{what}: at most {MAX_TABLE} colours	colorTable.{what}: ਵੱਧ ਤੋਂ ਵੱਧ {MAX_TABLE} ਰੰਗ
-@msg	column docks a set as a dock column, with no anchor or icon	column ਸੈੱਟ ਨੂੰ ਬਿਨਾਂ ਐਂਕਰ ਜਾਂ ਆਈਕਨ ਦੇ ਡੌਕ ਕਾਲਮ ਵਜੋਂ ਡੌਕ ਕਰਦਾ ਹੈ
 @msg	column must be true or a number from 1	column true ਜਾਂ 1 ਤੋਂ ਸ਼ੁਰੂ ਅੰਕ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	command `{0}` is not available right now: {1}	ਕਮਾਂਡ `{0}` ਇਸ ਵੇਲੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ: {1}
 @msg	compound paths can only contain paths	ਸੰਯੁਕਤ ਪਾਥਾਂ ਵਿੱਚ ਸਿਰਫ਼ ਪਾਥ ਹੋ ਸਕਦੇ ਹਨ
-@msg	compressed (RLE) bitmaps can't be read yet	ਸੰਕੁਚਿਤ (RLE) ਬਿਟਮੈਪ ਹਾਲੇ ਪੜ੍ਹੇ ਨਹੀਂ ਜਾ ਸਕਦੇ
 @msg	control must be fillStroke, coloring, drawMode or screenMode	control fillStroke, coloring, drawMode ਜਾਂ screenMode ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	could not decode image: {0}	ਚਿੱਤਰ ਡੀਕੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ: {0}
 @msg	damaged	ਖ਼ਰਾਬ
@@ -4836,7 +4508,6 @@
 @msg	decimals must be {_1}–{_2} (got {_3})	decimals {_1}–{_2} ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ ({_3} ਮਿਲਿਆ)
 @msg	direct-select anchor points to cut at (not the end points of open paths)	ਕੱਟਣ ਲਈ ਐਂਕਰ ਬਿੰਦੂ ਸਿੱਧੇ ਚੁਣੋ (ਖੁੱਲ੍ਹੇ ਪਾਥਾਂ ਦੇ ਅੰਤ ਬਿੰਦੂ ਨਹੀਂ)
 @msg	divide into 1 to {MAX_PIECES} slices	1 ਤੋਂ {MAX_PIECES} ਸਲਾਈਸਾਂ ਵਿੱਚ ਵੰਡੋ
-@msg	docking action contains an unknown panel or an excessive split path	ਡੌਕਿੰਗ ਕਾਰਵਾਈ ਵਿੱਚ ਅਣਜਾਣ ਪੈਨਲ ਜਾਂ ਬਹੁਤ ਲੰਮਾ ਵੰਡ ਪਾਥ ਹੈ
 @msg	effect {k} is `{_1}`, not `{id}`	ਪ੍ਰਭਾਵ {k} `{_1}` ਹੈ, `{id}` ਨਹੀਂ
 @msg	empty brush stroke	ਖ਼ਾਲੀ ਬਰਸ਼ ਸਟ੍ਰੋਕ
 @msg	empty cutter	ਖ਼ਾਲੀ ਕੱਟਣ ਵਾਲਾ
@@ -4849,18 +4520,14 @@
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	ਖੁੱਲ੍ਹੀ ਸ਼ਕਲ ਦੇ ਬਿੰਦੂ {i} ਲਈ `at` [x, y] ਅਤੇ ਵੈਧ `color` ਲੋੜੀਂਦੇ ਹਨ
 @msg	give a fraction `t` from 0 to 1	0 ਤੋਂ 1 ਤੱਕ ਭਿੰਨ `t` ਦਿਓ
 @msg	give both `start` and `end` [x, y] (or neither)	ਦੋਵੇਂ `start` ਅਤੇ `end` [x, y] ਦਿਓ (ਜਾਂ ਦੋਵੇਂ ਨਾ ਦਿਓ)
-@msg	give corners of the path: anchors between two straight sides	ਪਾਥ ਦੇ ਕੋਨੇ ਦਿਓ: ਦੋ ਸਿੱਧੇ ਪਾਸਿਆਂ ਵਿਚਕਾਰਲੇ ਐਂਕਰ
 @msg	give corners of the path: anchors where its sides meet at an angle	ਪਾਥ ਦੇ ਕੋਨੇ ਦਿਓ: ਉਹ ਐਂਕਰ ਜਿੱਥੇ ਪਾਸੇ ਕੋਣ ਬਣਾਉਂਦੇ ਮਿਲਦੇ ਹਨ
 @msg	give horizontal or vertical	horizontal ਜਾਂ vertical ਦਿਓ
-@msg	give only one of onto, below and above	onto, below ਅਤੇ above ਵਿੱਚੋਂ ਸਿਰਫ਼ ਇੱਕ ਦਿਓ
 @msg	give the path `id`	ਪਾਥ ਦਾ `id` ਦਿਓ
-@msg	give the path `id` and the width point `index`	ਪਾਥ ਦਾ `id` ਅਤੇ ਚੌੜਾਈ ਬਿੰਦੂ ਦਾ `index` ਦਿਓ
 @msg	gradient “{name}” isn't defined in the file: a plain colour stands in for it	ਗ੍ਰੇਡੀਐਂਟ “{name}” ਫ਼ਾਈਲ ਵਿੱਚ ਪਰਿਭਾਸ਼ਿਤ ਨਹੀਂ ਹੈ: ਇਸ ਦੀ ਥਾਂ ਇਕਸਾਰ ਰੰਗ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ
 @msg	group must be true or false	group true ਜਾਂ false ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	guides are locked	ਗਾਈਡਾਂ ਲਾਕ ਹਨ
 @msg	handle must be in or out	handle in ਜਾਂ out ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	icon must be true or false	icon true ਜਾਂ false ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
-@msg	icon only docks a panel in the icon column, with no anchor	icon ਪੈਨਲ ਨੂੰ ਬਿਨਾਂ ਐਂਕਰ ਸਿਰਫ਼ ਆਈਕਨ ਕਾਲਮ ਵਿੱਚ ਡੌਕ ਕਰਦਾ ਹੈ
 @msg	ids must contain 1–10000 object ids	ids ਵਿੱਚ 1–10000 ਵਸਤੂ ਪਛਾਣਕਰਤਾ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ
 @msg	image '{key}' has no pixels and was left out	ਚਿੱਤਰ '{key}' ਵਿੱਚ ਪਿਕਸਲ ਨਹੀਂ ਹਨ ਅਤੇ ਇਸ ਨੂੰ ਛੱਡਿਆ ਗਿਆ
 @msg	image data `{_1}` is missing	ਚਿੱਤਰ ਡਾਟਾ `{_1}` ਗੁੰਮ ਹੈ
@@ -4874,16 +4541,13 @@
 @msg	internal error: {msg} (please report this bug)	ਅੰਦਰੂਨੀ ਗਲਤੀ: {msg} (ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਬੱਗ ਦੀ ਰਿਪੋਰਟ ਕਰੋ)
 @msg	invalid PDF setting: {0}	ਅਵੈਧ PDF ਸੈਟਿੰਗ: {0}
 @msg	invalid image data for `{0}`	`{0}` ਲਈ ਅਵੈਧ ਚਿੱਤਰ ਡਾਟਾ
-@msg	invalid native panel set	ਅਵੈਧ ਮੂਲ ਪੈਨਲ ਸੈੱਟ
 @msg	invalid object id {value}: expected a non-negative integer	ਅਵੈਧ ਵਸਤੂ ਪਛਾਣਕਰਤਾ {value}: ਗ਼ੈਰ-ਰਿਣਾਤਮਕ ਪੂਰਨ ਅੰਕ ਚਾਹੀਦਾ ਸੀ
 @msg	invalid parameters for `{cmd}`: {msg}	`{cmd}` ਲਈ ਅਵੈਧ ਪੈਰਾਮੀਟਰ: {msg}
-@msg	invalid restored panel group	ਅਵੈਧ ਬਹਾਲ ਪੈਨਲ ਸਮੂਹ
 @msg	invalid stroke widths	ਅਵੈਧ ਸਟ੍ਰੋਕ ਚੌੜਾਈਆਂ
 @msg	is not an image VectorCraft reads	ਅਜਿਹਾ ਚਿੱਤਰ ਨਹੀਂ ਜੋ VectorCraft ਪੜ੍ਹਦਾ ਹੈ
 @msg	it decompresses to more than {_1} MB	ਖੋਲ੍ਹਣ 'ਤੇ ਇਹ {_1} MB ਤੋਂ ਵੱਧ ਹੋ ਜਾਂਦਾ ਹੈ
 @msg	it ends inside a layer	ਇਹ ਪਰਤ ਦੇ ਅੰਦਰ ਖ਼ਤਮ ਹੁੰਦਾ ਹੈ
 @msg	it has art outside its layers	ਇਸ ਦੀਆਂ ਪਰਤਾਂ ਤੋਂ ਬਾਹਰ ਕਲਾਕ੍ਰਿਤੀ ਹੈ
-@msg	it has more than one artboard	ਇਸ ਵਿੱਚ ਇੱਕ ਤੋਂ ਵੱਧ ਆਰਟਬੋਰਡ ਹਨ
 @msg	it has more than {MAX_NODES} objects	ਇਸ ਵਿੱਚ {MAX_NODES} ਤੋਂ ਵੱਧ ਵਸਤੂਆਂ ਹਨ
 @msg	it has no layers	ਇਸ ਵਿੱਚ ਪਰਤਾਂ ਨਹੀਂ ਹਨ
 @msg	it has no page	ਇਸ ਵਿੱਚ ਸਫ਼ਾ ਨਹੀਂ ਹੈ
@@ -4892,17 +4556,13 @@
 @msg	it has too much text	ਇਸ ਵਿੱਚ ਬਹੁਤ ਜ਼ਿਆਦਾ ਲਿਖਤ ਹੈ
 @msg	it has {_1}, which VectorCraft doesn't read from it yet	ਇਸ ਵਿੱਚ {_1} ਹੈ, ਜੋ VectorCraft ਹਾਲੇ ਇਸ ਤੋਂ ਨਹੀਂ ਪੜ੍ਹਦਾ
 @msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know	ਇਹ `{at}` ਵਰਤਦਾ ਹੈ, ਜਿਸ ਨੂੰ VectorCraft ਦਾ PostScript ਰੀਡਰ ਨਹੀਂ ਜਾਣਦਾ
-@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know, in {procs}	ਇਹ `{at}` ਵਰਤਦਾ ਹੈ, ਜਿਸ ਨੂੰ VectorCraft ਦਾ PostScript ਰੀਡਰ ਨਹੀਂ ਜਾਣਦਾ, {procs} ਵਿੱਚ
 @msg	its Windows metafile preview was opened instead, which may simplify the art	ਇਸ ਦੀ ਬਜਾਏ ਇਸ ਦੀ Windows ਮੈਟਾਫ਼ਾਈਲ ਝਲਕ ਖੋਲ੍ਹੀ ਗਈ, ਜਿਸ ਨਾਲ ਕਲਾਕ੍ਰਿਤੀ ਸਧਾਰਨ ਹੋ ਸਕਦੀ ਹੈ
 @msg	its Zstandard compression is damaged	ਇਸ ਦਾ Zstandard ਸੰਕੁਚਨ ਖ਼ਰਾਬ ਹੈ
 @msg	its editing data doesn't say where its art is	ਇਸ ਦਾ ਸੋਧ ਡਾਟਾ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਕਲਾਕ੍ਰਿਤੀ ਕਿੱਥੇ ਹੈ
 @msg	its editing data doesn't say where its artboard is	ਇਸ ਦਾ ਸੋਧ ਡਾਟਾ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਆਰਟਬੋਰਡ ਕਿੱਥੇ ਹੈ
-@msg	its editing data has no layers	ਇਸ ਦੇ ਸੋਧ ਡਾਟੇ ਵਿੱਚ ਪਰਤਾਂ ਨਹੀਂ ਹਨ
 @msg	its editing data is damaged	ਇਸ ਦਾ ਸੋਧ ਡਾਟਾ ਖ਼ਰਾਬ ਹੈ
-@msg	its editing data is for a different page	ਇਸ ਦਾ ਸੋਧ ਡਾਟਾ ਕਿਸੇ ਹੋਰ ਸਫ਼ੇ ਲਈ ਹੈ
 @msg	its editing data is for a {w} × {h} pt page, not the file's {pw} × {ph} pt page	ਇਸ ਦਾ ਸੋਧ ਡਾਟਾ {w} × {h} pt ਸਫ਼ੇ ਲਈ ਹੈ, ਫ਼ਾਈਲ ਦੇ {pw} × {ph} pt ਸਫ਼ੇ ਲਈ ਨਹੀਂ
 @msg	its editing data is for a {w} × {h} pt page, the file's {pw} × {ph} pt page at {scale}	ਇਸ ਦਾ ਸੋਧ ਡਾਟਾ {w} × {h} pt ਸਫ਼ੇ ਲਈ ਹੈ, ਫ਼ਾਈਲ ਦੇ {pw} × {ph} pt ਸਫ਼ੇ ਦਾ {scale} ਪੈਮਾਨਾ
-@msg	its layers use {_1}, which aren't read yet	ਇਸ ਦੀਆਂ ਪਰਤਾਂ {_1} ਵਰਤਦੀਆਂ ਹਨ, ਜੋ ਹਾਲੇ ਪੜ੍ਹੀਆਂ ਨਹੀਂ ਜਾਂਦੀਆਂ
 @msg	its objects are nested too deeply	ਇਸ ਦੀਆਂ ਵਸਤੂਆਂ ਬਹੁਤ ਡੂੰਘੀਆਂ ਨੇਸਟ ਹਨ
 @msg	its page has text, and its layers have no text objects to put it in	ਇਸ ਦੇ ਸਫ਼ੇ 'ਤੇ ਲਿਖਤ ਹੈ ਅਤੇ ਇਸ ਦੀਆਂ ਪਰਤਾਂ ਵਿੱਚ ਇਸ ਨੂੰ ਰੱਖਣ ਲਈ ਲਿਖਤ ਵਸਤੂਆਂ ਨਹੀਂ ਹਨ
 @msg	its preview was placed instead, at screen resolution	ਇਸ ਦੀ ਬਜਾਏ ਇਸ ਦੀ ਝਲਕ ਸਕ੍ਰੀਨ ਰੈਜ਼ੋਲਿਊਸ਼ਨ 'ਤੇ ਰੱਖੀ ਗਈ
@@ -4925,9 +4585,6 @@
 @msg	missing integer `{key}`	ਪੂਰਨ ਅੰਕ `{key}` ਗੁੰਮ ਹੈ
 @msg	missing number `{key}`	ਅੰਕ `{key}` ਗੁੰਮ ਹੈ
 @msg	missing panel layout	ਪੈਨਲ ਖਾਕਾ ਗੁੰਮ ਹੈ
-@msg	move requires a destination panel	ਹਿਲਾਉਣ ਲਈ ਮੰਜ਼ਿਲ ਪੈਨਲ ਲੋੜੀਂਦਾ ਹੈ
-@msg	move requires an existing destination panel	ਹਿਲਾਉਣ ਲਈ ਮੌਜੂਦਾ ਮੰਜ਼ਿਲ ਪੈਨਲ ਲੋੜੀਂਦਾ ਹੈ
-@msg	multiple windows land with M11.5	ਕਈ ਵਿੰਡੋਆਂ M11.5 ਨਾਲ ਆਉਣਗੀਆਂ
 @msg	name is empty	ਨਾਮ ਖ਼ਾਲੀ ਹੈ
 @msg	name the file	ਫ਼ਾਈਲ ਨੂੰ ਨਾਮ ਦਿਓ
 @msg	no CSS to copy: select objects with CSS of their own	ਕਾਪੀ ਕਰਨ ਲਈ CSS ਨਹੀਂ: ਆਪਣੇ CSS ਵਾਲੀਆਂ ਵਸਤੂਆਂ ਚੁਣੋ
@@ -4967,7 +4624,6 @@
 @msg	no files to place	ਕੋਈ ਰੱਖਣ ਲਈ ਫ਼ਾਈਲ ਨਹੀਂ
 @msg	no format to export to	ਨਿਰਯਾਤ ਲਈ ਕੋਈ ਫਾਰਮੈਟ ਨਹੀਂ
 @msg	no free recovery area	ਕੋਈ ਖ਼ਾਲੀ ਮੁੜ ਪ੍ਰਾਪਤੀ ਖੇਤਰ ਨਹੀਂ
-@msg	no gradient stop or freeform point is selected	ਕੋਈ ਗ੍ਰੇਡੀਐਂਟ ਸਟਾਪ ਜਾਂ ਖੁੱਲ੍ਹੀ ਸ਼ਕਲ ਦਾ ਬਿੰਦੂ ਚੁਣਿਆ ਨਹੀਂ
 @msg	no graphic style `{name}`	ਕੋਈ ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ `{name}` ਨਹੀਂ
 @msg	no graphic style `{n}`	ਕੋਈ ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ `{n}` ਨਹੀਂ
 @msg	no history to clear	ਸਾਫ਼ ਕਰਨ ਲਈ ਕੋਈ ਇਤਿਹਾਸ ਨਹੀਂ
@@ -4982,7 +4638,6 @@
 @msg	no plug-in {0} is installed	ਕੋਈ ਪਲੱਗਇਨ {0} ਇੰਸਟਾਲ ਨਹੀਂ ਹੈ
 @msg	no plug-in {id} is installed	ਕੋਈ ਪਲੱਗਇਨ {id} ਇੰਸਟਾਲ ਨਹੀਂ ਹੈ
 @msg	no point {i} (the gradient has {_1})	ਕੋਈ ਬਿੰਦੂ {i} ਨਹੀਂ (ਗ੍ਰੇਡੀਐਂਟ ਵਿੱਚ {_1} ਹਨ)
-@msg	no preset editor	ਕੋਈ ਪ੍ਰੀਸੈੱਟ ਸੰਪਾਦਕ ਨਹੀਂ
 @msg	no previous transform	ਕੋਈ ਪਿਛਲਾ ਰੂਪਾਂਤਰ ਨਹੀਂ
 @msg	no print preset named `{base}`	`{base}` ਨਾਮ ਦਾ ਕੋਈ ਛਪਾਈ ਪ੍ਰੀਸੈੱਟ ਨਹੀਂ
 @msg	no print preset named `{name}`	`{name}` ਨਾਮ ਦਾ ਕੋਈ ਛਪਾਈ ਪ੍ਰੀਸੈੱਟ ਨਹੀਂ
@@ -5035,7 +4690,6 @@
 @msg	not a font file	ਫ਼ੌਂਟ ਫ਼ਾਈਲ ਨਹੀਂ ਹੈ
 @msg	not a graphic style library (format `{_1}`)	ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ ਲਾਇਬ੍ਰੇਰੀ ਨਹੀਂ ਹੈ (ਫਾਰਮੈਟ `{_1}`)
 @msg	not a shortcut set: the text doesn't start with a slash name and an opening brace	ਸ਼ਾਰਟਕੱਟ ਸੈੱਟ ਨਹੀਂ ਹੈ: ਲਿਖਤ ਸਲੈਸ਼-ਨਾਮ ਅਤੇ ਖੁੱਲ੍ਹਦੀ ਬਰੇਸ ਨਾਲ ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦੀ
-@msg	not a stored central record	ਸਟੋਰ ਕੀਤਾ ਕੇਂਦਰੀ ਰਿਕਾਰਡ ਨਹੀਂ ਹੈ
 @msg	not a valid plug-in module: {0}	ਵੈਧ ਪਲੱਗਇਨ ਮੋਡੀਊਲ ਨਹੀਂ ਹੈ: {0}
 @msg	not an EMF or WMF file	EMF ਜਾਂ WMF ਫ਼ਾਈਲ ਨਹੀਂ ਹੈ
 @msg	not found	ਨਹੀਂ ਮਿਲਿਆ
@@ -5060,17 +4714,12 @@
 @msg	object {id} is not a selected top-level object	ਵਸਤੂ {id} ਚੁਣੀ ਉੱਪਰਲੇ ਪੱਧਰ ਦੀ ਵਸਤੂ ਨਹੀਂ ਹੈ
 @msg	objects can't be nested more than 32 deep	ਵਸਤੂਆਂ 32 ਤੋਂ ਵੱਧ ਡੂੰਘਾਈ ਤੱਕ ਨੇਸਟ ਨਹੀਂ ਹੋ ਸਕਦੀਆਂ
 @msg	objects inside a blend, envelope, repeat or Intertwine group can't be attached to a path	ਮਿਲਾਵਟ, ਐਨਵਲਪ, ਦੁਹਰਾਅ ਜਾਂ ਗੁੰਥੇ ਸਮੂਹ ਦੀਆਂ ਵਸਤੂਆਂ ਪਾਥ ਨਾਲ ਨਹੀਂ ਜੋੜੀਆਂ ਜਾ ਸਕਦੀਆਂ
-@msg	objects with several fills or strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	ਕਈ ਭਰਾਈਆਂ ਜਾਂ ਸਟ੍ਰੋਕਾਂ, ਪ੍ਰਭਾਵਾਂ ਜਾਂ ਬਰਸ਼ਾਂ ਵਾਲੀਆਂ ਵਸਤੂਆਂ ਆਪਣੀ ਬਣੀ ਦਿੱਖ ਵਜੋਂ ਆਈਆਂ ({_1}): ਉਨ੍ਹਾਂ ਦੀ ਦਿੱਖ ਹਾਲੇ ਸੋਧਣਯੋਗ ਨਹੀਂ ਹੈ
-@msg	only a dock group above or below others collapses, not one beside another	ਸਿਰਫ਼ ਹੋਰਾਂ ਦੇ ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਵਾਲਾ ਡੌਕ ਸਮੂਹ ਸਮੇਟਿਆ ਜਾਂਦਾ ਹੈ, ਨਾਲ ਵਾਲਾ ਨਹੀਂ
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸਿਰਫ਼ http, https ਅਤੇ mailto URL ਖੁੱਲ੍ਹਦੇ ਹਨ, “{url}” ਨਹੀਂ
 @msg	onto must name a floating panel	onto ਤੈਰਦੇ ਪੈਨਲ ਦਾ ਨਾਮ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	onto must name a panel floating in another group	onto ਹੋਰ ਸਮੂਹ ਵਿੱਚ ਤੈਰਦੇ ਪੈਨਲ ਦਾ ਨਾਮ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	open a document with data sets	ਡਾਟਾ ਸੈੱਟਾਂ ਵਾਲਾ ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹੋ
 @msg	page size {w} × {h}	ਸਫ਼ੇ ਦਾ ਆਕਾਰ {w} × {h}
 @msg	page {0} does not exist (the PDF has {1})	ਸਫ਼ਾ {0} ਮੌਜੂਦ ਨਹੀਂ ਹੈ (PDF ਵਿੱਚ {1} ਹਨ)
-@msg	panel floats; collapse its group with window.panel.float {panel, collapsed}	ਪੈਨਲ ਤੈਰਦਾ ਹੈ; window.panel.float {panel, collapsed} ਨਾਲ ਇਸ ਦਾ ਸਮੂਹ ਸਮੇਟੋ
-@msg	panel group is empty	ਪੈਨਲ ਸਮੂਹ ਖ਼ਾਲੀ ਹੈ
-@msg	panel is not in a dock group	ਪੈਨਲ ਡੌਕ ਸਮੂਹ ਵਿੱਚ ਨਹੀਂ ਹੈ
 @msg	panel must name a registered panel	panel ਰਜਿਸਟਰ ਕੀਤੇ ਪੈਨਲ ਦਾ ਨਾਮ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	part of the program isn't valid PostScript text	ਪ੍ਰੋਗਰਾਮ ਦਾ ਕੁਝ ਹਿੱਸਾ ਵੈਧ PostScript ਲਿਖਤ ਨਹੀਂ ਹੈ
 @msg	paste unavailable	ਚਿਪਕਾਉਣਾ ਉਪਲਬਧ ਨਹੀਂ
@@ -5098,7 +4747,6 @@
 @msg	recovery copy `{file}`: {e}	ਮੁੜ ਪ੍ਰਾਪਤੀ ਕਾਪੀ `{file}`: {e}
 @msg	resolutions must be between 1 and 2400 ppi	ਰੈਜ਼ੋਲਿਊਸ਼ਨ 1 ਅਤੇ 2400 ppi ਦੇ ਵਿਚਕਾਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ
 @msg	result would exceed the canvas (coordinates out of range)	ਨਤੀਜਾ ਕੈਨਵਸ ਤੋਂ ਬਾਹਰ ਜਾਵੇਗਾ (ਕੋਆਰਡੀਨੇਟ ਰੇਂਜ ਤੋਂ ਬਾਹਰ)
-@msg	saved panel layout is invalid; reset the workspace first	ਸੰਭਾਲਿਆ ਪੈਨਲ ਖਾਕਾ ਅਵੈਧ ਹੈ; ਪਹਿਲਾਂ ਕਾਰਜ-ਖੇਤਰ ਮੁੜ ਸੈੱਟ ਕਰੋ
 @msg	scale must be a number from {_1} to {_2}, not {_3}	scale {_1} ਤੋਂ {_2} ਤੱਕ ਦਾ ਅੰਕ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, {_3} ਨਹੀਂ
 @msg	scale must be a number from {_1} to {_2}, not {s}	scale {_1} ਤੋਂ {_2} ਤੱਕ ਦਾ ਅੰਕ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, {s} ਨਹੀਂ
 @msg	searching a folder isn't available on the web	ਫੋਲਡਰ ਖੋਜਣਾ ਵੈੱਬ 'ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ
@@ -5106,7 +4754,6 @@
 @msg	select a Live Paint group	ਲਾਈਵ ਪੇਂਟ ਸਮੂਹ ਚੁਣੋ
 @msg	select a blend	ਮਿਲਾਵਟ ਚੁਣੋ
 @msg	select a blend or give `id`	ਮਿਲਾਵਟ ਚੁਣੋ ਜਾਂ `id` ਦਿਓ
-@msg	select a clip group	ਕਲਿੱਪ ਸਮੂਹ ਚੁਣੋ
 @msg	select a gradient mesh	ਗ੍ਰੇਡੀਐਂਟ ਜਾਲ ਚੁਣੋ
 @msg	select a linked image: an embedded one has no file	ਲਿੰਕ ਕੀਤਾ ਚਿੱਤਰ ਚੁਣੋ: ਇੰਬੈਡ ਕੀਤੇ ਦੀ ਫ਼ਾਈਲ ਨਹੀਂ ਹੁੰਦੀ
 @msg	select a repeat	ਦੁਹਰਾਅ ਚੁਣੋ
@@ -5125,7 +4772,6 @@
 @msg	select paths or anchor points	ਪਾਥ ਜਾਂ ਐਂਕਰ ਬਿੰਦੂ ਚੁਣੋ
 @msg	select paths to join	ਜੋੜਨ ਲਈ ਪਾਥ ਚੁਣੋ
 @msg	select some type first	ਪਹਿਲਾਂ ਕੁਝ ਲਿਖਤ ਚੁਣੋ
-@msg	select the art to export first	ਪਹਿਲਾਂ ਨਿਰਯਾਤ ਲਈ ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ
 @msg	select the art to repeat	ਦੁਹਰਾਉਣ ਲਈ ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ
 @msg	select the artwork to warp	ਵਾਰਪ ਕਰਨ ਲਈ ਕਲਾਕ੍ਰਿਤੀ ਚੁਣੋ
 @msg	select the objects to transform in perspective	ਪਰਸਪੈਕਟਿਵ ਵਿੱਚ ਰੂਪਾਂਤਰ ਲਈ ਵਸਤੂਆਂ ਚੁਣੋ
@@ -5140,7 +4786,6 @@
 @msg	span must be "object" or "selection", got {v}	span "object" ਜਾਂ "selection" ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, {v} ਮਿਲਿਆ
 @msg	span: "selection" places a `gradient`, not a swatch	span: "selection" ਇੱਕ `gradient` ਰੱਖਦਾ ਹੈ, ਸਵਾਚ ਨਹੀਂ
 @msg	span: "selection" places a gradient: give `gradient`	span: "selection" ਗ੍ਰੇਡੀਐਂਟ ਰੱਖਦਾ ਹੈ: `gradient` ਦਿਓ
-@msg	span: "selection" places a linear or radial gradient, not a freeform one	span: "selection" ਲੀਨੀਅਰ ਜਾਂ ਰੇਡੀਅਲ ਗ੍ਰੇਡੀਐਂਟ ਰੱਖਦਾ ਹੈ, ਖੁੱਲ੍ਹੀ ਸ਼ਕਲ ਵਾਲਾ ਨਹੀਂ
 @msg	span: "selection" places the gradient itself: leave out `start` and `end` (they already place it in document coordinates)	span: "selection" ਗ੍ਰੇਡੀਐਂਟ ਆਪ ਰੱਖਦਾ ਹੈ: `start` ਅਤੇ `end` ਨਾ ਦਿਓ (ਉਹ ਇਸ ਨੂੰ ਪਹਿਲਾਂ ਹੀ ਦਸਤਾਵੇਜ਼ ਦੇ ਕੋਆਰਡੀਨੇਟਾਂ ਵਿੱਚ ਰੱਖਦੇ ਹਨ)
 @msg	stop {i} needs `offset`	ਸਟਾਪ {i} ਲਈ `offset` ਲੋੜੀਂਦਾ ਹੈ
 @msg	stop {i} needs a valid `color`	ਸਟਾਪ {i} ਲਈ ਵੈਧ `color` ਲੋੜੀਂਦਾ ਹੈ
@@ -5150,7 +4795,6 @@
 @msg	the Color Picker is not open	ਰੰਗ ਚੋਣਕਾਰ ਖੁੱਲ੍ਹਾ ਨਹੀਂ ਹੈ
 @msg	the EMF header is damaged	EMF ਹੈਡਰ ਖ਼ਰਾਬ ਹੈ
 @msg	the PDF has no pages	PDF ਵਿੱਚ ਸਫ਼ੇ ਨਹੀਂ ਹਨ
-@msg	the PDF is no longer loaded	PDF ਹੁਣ ਲੋਡ ਨਹੀਂ ਹੈ
 @msg	the PDF is password-protected: give its password	PDF ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਹੈ: ਇਸ ਦਾ ਪਾਸਵਰਡ ਦਿਓ
 @msg	the PDF password is wrong	PDF ਦਾ ਪਾਸਵਰਡ ਗਲਤ ਹੈ
 @msg	the PSD file has an unknown colour mode ({m})	PSD ਫ਼ਾਈਲ ਦਾ ਰੰਗ ਮੋਡ ਅਣਜਾਣ ਹੈ ({m})
@@ -5160,7 +4804,6 @@
 @msg	the PSD file's image data uses an unknown compression ({m})	PSD ਫ਼ਾਈਲ ਦਾ ਚਿੱਤਰ ਡਾਟਾ ਅਣਜਾਣ ਸੰਕੁਚਨ ਵਰਤਦਾ ਹੈ ({m})
 @msg	the PSD image is too large to read ({_1} × {_2} pixels)	PSD ਚਿੱਤਰ ਪੜ੍ਹਨ ਲਈ ਬਹੁਤ ਵੱਡਾ ਹੈ ({_1} × {_2} ਪਿਕਸਲ)
 @msg	the SVG's elements are nested more than {0} deep	SVG ਦੇ ਐਲੀਮੈਂਟ {0} ਤੋਂ ਵੱਧ ਡੂੰਘਾਈ ਤੱਕ ਨੇਸਟ ਹਨ
-@msg	the Save PDF dialog didn't open	PDF ਸੰਭਾਲਣ ਦਾ ਡਾਇਲਾਗ ਨਹੀਂ ਖੁੱਲ੍ਹਿਆ
 @msg	the Simplify slider is not open	ਸਧਾਰਨ ਬਣਾਓ ਸਲਾਈਡਰ ਖੁੱਲ੍ਹਾ ਨਹੀਂ ਹੈ
 @msg	the WMF header is damaged	WMF ਹੈਡਰ ਖ਼ਰਾਬ ਹੈ
 @msg	the action has no steps	ਕਾਰਵਾਈ ਦੇ ਕਦਮ ਨਹੀਂ ਹਨ
@@ -5174,7 +4817,6 @@
 @msg	the background worker stopped	ਪਿੱਛੋਕੜ ਵਰਕਰ ਰੁਕ ਗਿਆ
 @msg	the blend has no spine	ਮਿਲਾਵਟ ਦੀ ਰੀੜ੍ਹ ਨਹੀਂ ਹੈ
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	ਸੰਕੁਚਿਤ ਫ਼ਾਈਲ ਖੋਲ੍ਹਣ 'ਤੇ VectorCraft ਦੀ ਪੜ੍ਹਨ ਸਮਰੱਥਾ ਤੋਂ ਵੱਧ ਹੋ ਜਾਂਦੀ ਹੈ (ਦਸਤਾਵੇਜ਼ ਦੇ {_1} MB, ਹਰ ਚਿੱਤਰ ਦੇ {_2} MB)
-@msg	the compressed file unpacks to more than {_1} MB	ਸੰਕੁਚਿਤ ਫ਼ਾਈਲ ਖੋਲ੍ਹਣ 'ਤੇ {_1} MB ਤੋਂ ਵੱਧ ਹੋ ਜਾਂਦੀ ਹੈ
 @msg	the document has never been saved	ਦਸਤਾਵੇਜ਼ ਕਦੇ ਸੰਭਾਲਿਆ ਨਹੀਂ ਗਿਆ
 @msg	the document has no artboard	ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਆਰਟਬੋਰਡ ਨਹੀਂ ਹੈ
 @msg	the document has no artboards	ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਆਰਟਬੋਰਡ ਨਹੀਂ ਹਨ
@@ -5183,7 +4825,6 @@
 @msg	the document has no symbols	ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਚਿੰਨ੍ਹ ਨਹੀਂ ਹਨ
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	ਦਸਤਾਵੇਜ਼ ਸੰਕੁਚਿਤ ਰੂਪ ਵਿੱਚ ਸੰਭਾਲਣ ਲਈ ਬਹੁਤ ਵੱਡਾ ਹੈ ({0}): ਸੰਕੁਚਨ ਵਰਤੋ ਬੰਦ ਕਰਕੇ ਸੰਭਾਲੋ
 @msg	the drawing has no layout `{_1}` (it has {_2})	ਡਰਾਇੰਗ ਵਿੱਚ ਖਾਕਾ `{_1}` ਨਹੀਂ ਹੈ (ਇਸ ਵਿੱਚ {_2} ਹਨ)
-@msg	the drawing is no longer loaded	ਡਰਾਇੰਗ ਹੁਣ ਲੋਡ ਨਹੀਂ ਹੈ
 @msg	the drawing is too large to open	ਡਰਾਇੰਗ ਖੋਲ੍ਹਣ ਲਈ ਬਹੁਤ ਵੱਡੀ ਹੈ
 @msg	the export region is empty	ਨਿਰਯਾਤ ਖੇਤਰ ਖ਼ਾਲੀ ਹੈ
 @msg	the export region is not finite	ਨਿਰਯਾਤ ਖੇਤਰ ਸੀਮਿਤ ਨਹੀਂ ਹੈ
@@ -5195,7 +4836,6 @@
 @msg	the file's layers weren't read ({_1}): it comes in as its page, in one layer	ਫ਼ਾਈਲ ਦੀਆਂ ਪਰਤਾਂ ਨਹੀਂ ਪੜ੍ਹੀਆਂ ਗਈਆਂ ({_1}): ਇਹ ਇੱਕ ਪਰਤ ਵਿੱਚ ਇਸ ਦੇ ਸਫ਼ੇ ਵਜੋਂ ਆਉਂਦੀ ਹੈ
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	ਫ਼ਾਈਲ ਦੀਆਂ ਪਰਤਾਂ ਸੋਧ ਡਾਟੇ ਤੋਂ ਨਹੀਂ ਪੜ੍ਹੀਆਂ ਗਈਆਂ ({_1}): ਉਹ ਇਸ ਦੇ PDF ਹਿੱਸੇ ਤੋਂ ਆਉਂਦੀਆਂ ਹਨ
 @msg	the file's preview header points outside the file	ਫ਼ਾਈਲ ਦਾ ਝਲਕ ਹੈਡਰ ਫ਼ਾਈਲ ਤੋਂ ਬਾਹਰ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ
-@msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them	ਫ਼ਾਈਲ ਦੇ ਵੇਰੀਏਬਲ ਅਤੇ ਡਾਟਾ ਸੈੱਟ ਨਹੀਂ ਪੜ੍ਹੇ ਗਏ (ਵੇਰੀਏਬਲ: {variables}, ਡਾਟਾ ਸੈੱਟ: {data_sets}): ਵੇਰੀਏਬਲ ਪੈਨਲ ਉਨ੍ਹਾਂ ਨੂੰ ਸੂਚੀਬੱਧ ਨਹੀਂ ਕਰਦਾ
 @msg	the files come to more than 1 GB: add fewer at a time	ਫ਼ਾਈਲਾਂ ਦਾ ਜੋੜ 1 GB ਤੋਂ ਵੱਧ ਹੈ: ਇੱਕ ਵਾਰ ਵਿੱਚ ਘੱਟ ਜੋੜੋ
 @msg	the guide is on a hidden or locked layer	ਗਾਈਡ ਲੁਕੀ ਜਾਂ ਲਾਕ ਪਰਤ 'ਤੇ ਹੈ
 @msg	the image can't be read as a texture	ਚਿੱਤਰ ਟੈਕਸਚਰ ਵਜੋਂ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ
@@ -5246,16 +4886,12 @@
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	ਇਹ ਫ਼ਾਈਲ PDF ਅਨੁਕੂਲਤਾ ਤੋਂ ਬਿਨਾਂ ਸੰਭਾਲੀ ਸੀ ਅਤੇ ਇਸ ਦਾ ਸੋਧ ਡਾਟਾ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	ਇਸ ਫ਼ਾਈਲ ਦਾ PostScript ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	ਇਹ ਫਾਰਮੈਟ ਇੱਕ ਆਰਟਬੋਰਡ ਰੱਖਦਾ ਹੈ: ਕਈ ਆਰਟਬੋਰਡ PDF ਵਜੋਂ ਜਾਂ document.exportForScreens ਨਾਲ ਨਿਰਯਾਤ ਕਰੋ
-@msg	this is a DWG drawing, which can't be read: save it from the CAD app as an ASCII DXF and open that	ਇਹ DWG ਡਰਾਇੰਗ ਹੈ, ਜੋ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕਦੀ: CAD ਐਪ ਤੋਂ ASCII DXF ਵਜੋਂ ਸੰਭਾਲੋ ਅਤੇ ਉਹ ਖੋਲ੍ਹੋ
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), not a PDF: File › Open and File › Place read it as EPS	ਇਹ PostScript ਫ਼ਾਈਲ ਹੈ (ਪੁਰਾਣੇ ਫਾਰਮੈਟ ਵਿੱਚ ਜਾਂ PDF ਅਨੁਕੂਲਤਾ ਤੋਂ ਬਿਨਾਂ ਸੰਭਾਲੀ .ai ਜਾਂ EPS ਫ਼ਾਈਲ), PDF ਨਹੀਂ: ਫ਼ਾਈਲ › ਖੋਲ੍ਹੋ ਅਤੇ ਫ਼ਾਈਲ › ਰੱਖੋ ਇਸ ਨੂੰ EPS ਵਜੋਂ ਪੜ੍ਹਦੇ ਹਨ
-@msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), which can't be opened yet: save it as PDF, PDF-compatible .ai or SVG	ਇਹ PostScript ਫ਼ਾਈਲ ਹੈ (ਪੁਰਾਣੇ ਫਾਰਮੈਟ ਵਿੱਚ ਜਾਂ PDF ਅਨੁਕੂਲਤਾ ਤੋਂ ਬਿਨਾਂ ਸੰਭਾਲੀ .ai ਜਾਂ EPS ਫ਼ਾਈਲ), ਜੋ ਹਾਲੇ ਖੋਲ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕਦੀ: PDF, PDF-ਅਨੁਕੂਲ .ai ਜਾਂ SVG ਵਜੋਂ ਸੰਭਾਲੋ
 @msg	this is not a PostScript file	ਇਹ PostScript ਫ਼ਾਈਲ ਨਹੀਂ ਹੈ
 @msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead	ਇਹ ਇਕਸਾਰ ਰੰਗਾਂ ਵਾਲਾ ਲੋਗੋ ਨਹੀਂ ਹੈ (ਇਸ ਦੇ ਠੋਸ ਖੇਤਰਾਂ ਦਾ {_1}% ਕੁਝ ਇਕਸਾਰ ਰੰਗਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ), ਇਸ ਲਈ Flat Logo ਮੋਡ ਇਸ ਦੇ ਗ੍ਰੇਡੀਐਂਟਾਂ ਨੂੰ ਧੱਬਿਆਂ ਵਿੱਚ ਬਦਲ ਦੇਵੇਗਾ: ਇਸ ਦੀ ਬਜਾਏ Color ਮੋਡ ਵਰਤੋ
-@msg	this kind of brush has no options dialog yet	ਇਸ ਕਿਸਮ ਦੇ ਬਰਸ਼ ਦਾ ਹਾਲੇ ਵਿਕਲਪ ਡਾਇਲਾਗ ਨਹੀਂ ਹੈ
 @msg	this system has no screen color sampler	ਇਸ ਸਿਸਟਮ ਵਿੱਚ ਸਕ੍ਰੀਨ ਤੋਂ ਰੰਗ ਦਾ ਨਮੂਨਾ ਲੈਣ ਵਾਲਾ ਨਹੀਂ ਹੈ
 @msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset	ਇਸ ਟ੍ਰੇਸ ਨਾਲ {max} ਤੋਂ ਵੱਧ ਐਂਕਰ ਬਿੰਦੂ ਬਣਨਗੇ, ਦਸਤਾਵੇਜ਼ ਦੀ ਨਰਮ ਦਿੱਖ ਸਮਰੱਥਾ ਤੋਂ ਵੱਧ: ਨੋਇਜ਼ ਵਧਾਓ, ਪਾਥ ਜਾਂ ਰੰਗ ਘਟਾਓ ਜਾਂ ਘੱਟ ਸਹੀਪਣ ਵਾਲਾ ਪ੍ਰੀਸੈੱਟ ਚੁਣੋ
 @msg	thumbnail: no page {n} (the file has 1)	ਥੰਬਨੇਲ: ਸਫ਼ਾ {n} ਨਹੀਂ ਹੈ (ਫ਼ਾਈਲ ਵਿੱਚ 1 ਹੈ)
-@msg	too many library panels were opened in this session	ਇਸ ਸੈਸ਼ਨ ਵਿੱਚ ਬਹੁਤ ਜ਼ਿਆਦਾ ਲਾਇਬ੍ਰੇਰੀ ਪੈਨਲ ਖੋਲ੍ਹੇ ਗਏ
 @msg	tool (a tool id) is required	tool (ਟੂਲ ਪਛਾਣਕਰਤਾ) ਲੋੜੀਂਦਾ ਹੈ
 @msg	tool shortcuts must be a single key (optionally with Shift)	ਟੂਲ ਸ਼ਾਰਟਕੱਟ ਇੱਕ ਕੁੰਜੀ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ (ਚੋਣਵੇਂ ਤੌਰ 'ਤੇ Shift ਨਾਲ)
 @msg	truncated	ਅਧੂਰਾ
@@ -5265,7 +4901,6 @@
 @msg	unknown format	ਅਣਜਾਣ ਫਾਰਮੈਟ
 @msg	unknown format `{f}` (Save writes {_1})	ਅਣਜਾਣ ਫਾਰਮੈਟ `{f}` (ਸੰਭਾਲੋ {_1} ਲਿਖਦਾ ਹੈ)
 @msg	unknown freeform mode `{m}` (points, lines)	ਅਣਜਾਣ ਖੁੱਲ੍ਹੀ ਸ਼ਕਲ ਮੋਡ `{m}` (points, lines)
-@msg	unknown gradient kind `{k}` (linear, radial, freeform)	ਅਣਜਾਣ ਗ੍ਰੇਡੀਐਂਟ ਕਿਸਮ `{k}` (linear, radial, freeform)
 @msg	unknown highlight `{h}`	ਅਣਜਾਣ ਉਭਾਰ `{h}`
 @msg	unknown option `{path}.{k}`	ਅਣਜਾਣ ਵਿਕਲਪ `{path}.{k}`
 @msg	unknown overprints `{o}` (preserve, simulate or discard)	ਅਣਜਾਣ ਓਵਰਪ੍ਰਿੰਟ `{o}` (preserve, simulate ਜਾਂ discard)
@@ -5279,12 +4914,10 @@
 @msg	unknown preset `{name}` (see flattener.presets.list)	ਅਣਜਾਣ ਪ੍ਰੀਸੈੱਟ `{name}` (flattener.presets.list ਵੇਖੋ)
 @msg	unknown preset `{name}` (see webExport.presets.list)	ਅਣਜਾਣ ਪ੍ਰੀਸੈੱਟ `{name}` (webExport.presets.list ਵੇਖੋ)
 @msg	unknown side `{other}` (left|right|top|bottom)	ਅਣਜਾਣ ਪਾਸਾ `{other}` (left|right|top|bottom)
-@msg	unknown snap option `{key}` (use {options})	ਅਣਜਾਣ ਸਨੈਪ ਵਿਕਲਪ `{key}` ({options} ਵਰਤੋ)
 @msg	unknown tool `{tool}`	ਅਣਜਾਣ ਟੂਲ `{tool}`
 @msg	unknown tool `{t}`	ਅਣਜਾਣ ਟੂਲ `{t}`
 @msg	unknown tool or command `{key}`	ਅਣਜਾਣ ਟੂਲ ਜਾਂ ਕਮਾਂਡ `{key}`
 @msg	unknown workspace (one of {_1})	ਅਣਜਾਣ ਕਾਰਜ-ਖੇਤਰ ({_1} ਵਿੱਚੋਂ ਇੱਕ)
-@msg	unsupported native docking operation	ਅਸਮਰਥਿਤ ਮੂਲ ਡੌਕਿੰਗ ਕਾਰਵਾਈ
 @msg	unsupported: {0}	ਅਸਮਰਥਿਤ: {0}
 @msg	variables are locked	ਵੇਰੀਏਬਲ ਲਾਕ ਹਨ
 @msg	variables that aren't text were left out: {kinds}	ਗ਼ੈਰ-ਲਿਖਤ ਵੇਰੀਏਬਲ ਛੱਡੇ ਗਏ: {kinds}
@@ -5292,11 +4925,8 @@
 @msg	width and height are at least 1 pixel	ਚੌੜਾਈ ਅਤੇ ਉਚਾਈ ਘੱਟੋ-ਘੱਟ 1 ਪਿਕਸਲ ਹਨ
 @msg	workspace name can't be empty	ਕਾਰਜ-ਖੇਤਰ ਦਾ ਨਾਮ ਖ਼ਾਲੀ ਨਹੀਂ ਹੋ ਸਕਦਾ
 @msg	x and y must be finite	x ਅਤੇ y ਸੀਮਿਤ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ
-@msg	x and y must be provided together	x ਅਤੇ y ਇਕੱਠੇ ਦੇਣੇ ਚਾਹੀਦੇ ਹਨ
 @msg	x and y must both be numbers	x ਅਤੇ y ਦੋਵੇਂ ਅੰਕ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ
-@msg	zipped 32-bit PSD image data with prediction can't be read	ਪ੍ਰਿਡਿਕਸ਼ਨ ਵਾਲਾ zipped 32-ਬਿਟ PSD ਚਿੱਤਰ ਡਾਟਾ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ
 @msg	zone must be a string	zone ਸਟਰਿੰਗ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ
-@msg	zone must be tab, center, left, right, top or bottom	zone tab, center, left, right, top ਜਾਂ bottom ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	{C}: no effect at index {from}	{C}: ਸੂਚਕ {from} 'ਤੇ ਕੋਈ ਪ੍ਰਭਾਵ ਨਹੀਂ
 @msg	{_1} failed: {e}	{_1} ਅਸਫਲ: {e}
 @msg	{_1} files	{_1} ਫ਼ਾਈਲਾਂ
@@ -5307,10 +4937,7 @@
 @msg	{_1} is a live effect (Effect › Plug-ins)	{_1} ਲਾਈਵ ਪ੍ਰਭਾਵ ਹੈ (ਪ੍ਰਭਾਵ › ਪਲੱਗਇਨ)
 @msg	{_1} is already used by {_2}	{_1} ਪਹਿਲਾਂ ਹੀ {_2} ਵਰਤ ਰਿਹਾ ਹੈ
 @msg	{_1} is an exporter (File › Export › Export As…)	{_1} ਨਿਰਯਾਤਕ ਹੈ (ਫ਼ਾਈਲ › ਨਿਰਯਾਤ › ਇਸ ਰੂਪ ਵਿੱਚ ਨਿਰਯਾਤ ਕਰੋ…)
-@msg	{_1} linked file(s) can't be read here: their previews show	{_1} ਲਿੰਕ ਕੀਤੀਆਂ ਫ਼ਾਈਲਾਂ ਇੱਥੇ ਪੜ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕਦੀਆਂ: ਉਨ੍ਹਾਂ ਦੀਆਂ ਝਲਕਾਂ ਦਿਸਦੀਆਂ ਹਨ
-@msg	{_1} linked image(s) changed on disk: Update Links shows the new versions	{_1} ਲਿੰਕ ਕੀਤੇ ਚਿੱਤਰ ਡਿਸਕ 'ਤੇ ਬਦਲੇ ਹਨ: ਲਿੰਕ ਅੱਪਡੇਟ ਕਰੋ ਨਵੇਂ ਰੂਪ ਦਿਖਾਉਂਦਾ ਹੈ
 @msg	{_1}: not saved, so not closed	{_1}: ਸੰਭਾਲਿਆ ਨਹੀਂ, ਇਸ ਲਈ ਬੰਦ ਨਹੀਂ ਕੀਤਾ
-@msg	{bpp}-bit bitmaps can't be read	{bpp}-ਬਿਟ ਬਿਟਮੈਪ ਪੜ੍ਹੇ ਨਹੀਂ ਜਾ ਸਕਦੇ
 @msg	{command} didn't create an object	{command} ਨੇ ਕੋਈ ਵਸਤੂ ਨਹੀਂ ਬਣਾਈ
 @msg	{depth}-bit PSD files in this colour mode can't be read	ਇਸ ਰੰਗ ਮੋਡ ਵਿੱਚ {depth}-ਬਿਟ PSD ਫ਼ਾਈਲਾਂ ਪੜ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕਦੀਆਂ
 @msg	{id} opens another app: only the person at the keyboard can run it	{id} ਹੋਰ ਐਪ ਖੋਲ੍ਹਦਾ ਹੈ: ਸਿਰਫ਼ ਕੀਬੋਰਡ 'ਤੇ ਬੈਠਾ ਵਿਅਕਤੀ ਇਸ ਨੂੰ ਚਲਾ ਸਕਦਾ ਹੈ
@@ -5318,7 +4945,6 @@
 @msg	{key} must be [x, y] with finite coordinates	{key} ਸੀਮਿਤ ਕੋਆਰਡੀਨੇਟਾਂ ਵਾਲਾ [x, y] ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	{key} must be a finite coordinate	{key} ਸੀਮਿਤ ਕੋਆਰਡੀਨੇਟ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 @msg	{key} must be an array of non-negative integer object ids	{key} ਗ਼ੈਰ-ਰਿਣਾਤਮਕ ਪੂਰਨ ਅੰਕ ਵਸਤੂ ਪਛਾਣਕਰਤਾਵਾਂ ਦੀ ਐਰੇ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ
-@msg	{label} currently requires a path or compound path. Convert type, images and groups to paths first.	{label} ਲਈ ਇਸ ਵੇਲੇ ਪਾਥ ਜਾਂ ਸੰਯੁਕਤ ਪਾਥ ਲੋੜੀਂਦਾ ਹੈ. ਪਹਿਲਾਂ ਲਿਖਤ, ਚਿੱਤਰ ਅਤੇ ਸਮੂਹ ਪਾਥਾਂ ਵਿੱਚ ਬਦਲੋ.
 @msg	{label} keeps 1 of the document's {n} artboards: the file reopens with one. Turn on Preserve Editing Capabilities to keep them all.	{label} ਦਸਤਾਵੇਜ਼ ਦੇ {n} ਆਰਟਬੋਰਡਾਂ ਵਿੱਚੋਂ 1 ਰੱਖਦਾ ਹੈ: ਫ਼ਾਈਲ ਇੱਕ ਨਾਲ ਮੁੜ ਖੁੱਲ੍ਹਦੀ ਹੈ. ਸਭ ਰੱਖਣ ਲਈ ਸੋਧਣ ਦੀਆਂ ਸਮਰੱਥਾਵਾਂ ਬਰਕਰਾਰ ਰੱਖੋ ਚਾਲੂ ਕਰੋ.
 @msg	{label} produced an empty result	{label} ਨੇ ਖ਼ਾਲੀ ਨਤੀਜਾ ਦਿੱਤਾ
 @msg	{label} requires a shape with at least two anchors	{label} ਲਈ ਘੱਟੋ-ਘੱਟ ਦੋ ਐਂਕਰਾਂ ਵਾਲੀ ਸ਼ਕਲ ਲੋੜੀਂਦੀ ਹੈ
@@ -5326,12 +4952,9 @@
 @msg	{label}: select paths	{label}: ਪਾਥ ਚੁਣੋ
 @msg	{label}: select paths, compound paths, groups or text	{label}: ਪਾਥ, ਸੰਯੁਕਤ ਪਾਥ, ਸਮੂਹ ਜਾਂ ਲਿਖਤ ਚੁਣੋ
 @msg	{label}…	{label}…
-@msg	{name}: CRC mismatch	{name}: CRC ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ
 @msg	{name}: no local header	{name}: ਸਥਾਨਕ ਹੈਡਰ ਨਹੀਂ ਹੈ
 @msg	{name}: no such recovery entry	{name}: ਅਜਿਹੀ ਮੁੜ ਪ੍ਰਾਪਤੀ ਐਂਟਰੀ ਨਹੀਂ ਹੈ
 @msg	{n} font file(s) are now in {folder}	{n} ਫ਼ੌਂਟ ਫ਼ਾਈਲਾਂ ਹੁਣ {folder} ਵਿੱਚ ਹਨ
-@msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} ਫ਼ੌਂਟ ਫ਼ਾਈਲਾਂ ਹੁਣ {folder} ਵਿੱਚ ਹਨ; {failed} ਜੋੜੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ: {reason}
-@msg	{n} font(s) aren't available here: their text shows in another font	{n} ਫ਼ੌਂਟ ਇੱਥੇ ਉਪਲਬਧ ਨਹੀਂ ਹਨ: ਉਨ੍ਹਾਂ ਦੀ ਲਿਖਤ ਹੋਰ ਫ਼ੌਂਟ ਵਿੱਚ ਦਿਸਦੀ ਹੈ
 @msg	{path} can't be found: relink it first	{path} ਨਹੀਂ ਮਿਲ ਸਕਦਾ: ਪਹਿਲਾਂ ਮੁੜ ਲਿੰਕ ਕਰੋ
 @msg	{path} is not a folder	{path} ਫੋਲਡਰ ਨਹੀਂ ਹੈ
 @msg	{path}: no file system here (pass dataBase64 to open; omit the path to get dataBase64)	{path}: ਇੱਥੇ ਫ਼ਾਈਲ ਸਿਸਟਮ ਨਹੀਂ (ਖੋਲ੍ਹਣ ਲਈ dataBase64 ਦਿਓ; dataBase64 ਲੈਣ ਲਈ ਪਾਥ ਨਾ ਦਿਓ)
@@ -5340,21 +4963,17 @@
 @msg	{status} ({e})	{status} ({e})
 @msg	{tool} isn't in a toolbar group of several tools	{tool} ਕਈ ਟੂਲਾਂ ਵਾਲੇ ਟੂਲਬਾਰ ਸਮੂਹ ਵਿੱਚ ਨਹੀਂ ਹੈ
 @msg	“{name}” is not a file	“{name}” ਫ਼ਾਈਲ ਨਹੀਂ ਹੈ
-@plural	Color Table ({n} color)|Color Table ({n} colors)	ਰੰਗ ਟੇਬਲ ({n} ਰੰਗ)|ਰੰਗ ਟੇਬਲ ({n} ਰੰਗ)
 @plural	Delete this {n} graphic style?|Delete these {n} graphic styles?	ਇਹ {n} ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀ ਮਿਟਾਉਣੀ ਹੈ?|ਇਹ {n} ਗ੍ਰਾਫਿਕ ਸ਼ੈਲੀਆਂ ਮਿਟਾਉਣੀਆਂ ਹਨ?
-@plural	agrees with {n} default shortcut|agrees with {n} default shortcuts	{n} ਮੂਲ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ|{n} ਮੂਲ ਸ਼ਾਰਟਕੱਟਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ
 @plural	{n} Layer|{n} Layers	{n} ਪਰਤ|{n} ਪਰਤਾਂ
 @plural	{n} Object|{n} Objects	{n} ਵਸਤੂ|{n} ਵਸਤੂਆਂ
 @plural	{n} PR|{n} PRs	{n} PR|{n} PR
 @plural	{n} area highlighted|{n} areas highlighted	{n} ਖੇਤਰ ਉਭਾਰਿਆ|{n} ਖੇਤਰ ਉਭਾਰੇ
-@plural	{n} color|{n} colors	{n} ਰੰਗ|{n} ਰੰਗ
 @plural	{n} commit|{n} commits	{n} ਕਮਿਟ|{n} ਕਮਿਟ
 @plural	{n} fill|{n} fills	{n} ਭਰਾਈ|{n} ਭਰਾਈਆਂ
 @plural	{n} glyph|{n} glyphs	{n} ਗਲਿਫ਼|{n} ਗਲਿਫ਼
 @plural	{n} item|{n} items	{n} ਆਈਟਮ|{n} ਆਈਟਮਾਂ
 @plural	{n} more export waiting|{n} more exports waiting	{n} ਹੋਰ ਨਿਰਯਾਤ ਉਡੀਕ ਵਿੱਚ|{n} ਹੋਰ ਨਿਰਯਾਤ ਉਡੀਕ ਵਿੱਚ
 @plural	{n} object highlighted|{n} objects highlighted	{n} ਵਸਤੂ ਉਭਾਰੀ|{n} ਵਸਤੂਆਂ ਉਭਾਰੀਆਂ
-@plural	{n} part of the file wasn't read|{n} parts of the file weren't read	ਫ਼ਾਈਲ ਦਾ {n} ਹਿੱਸਾ ਨਹੀਂ ਪੜ੍ਹਿਆ ਗਿਆ|ਫ਼ਾਈਲ ਦੇ {n} ਹਿੱਸੇ ਨਹੀਂ ਪੜ੍ਹੇ ਗਏ
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} ਸ਼ਾਰਟਕੱਟ ਇੱਕ ਤੋਂ ਵੱਧ ਵਾਰ ਨਿਰਧਾਰਤ ਹੈ|{n} ਸ਼ਾਰਟਕੱਟ ਇੱਕ ਤੋਂ ਵੱਧ ਵਾਰ ਨਿਰਧਾਰਤ ਹਨ
 @plural	{n} star|{n} stars	{n} ਤਾਰਾ|{n} ਤਾਰੇ
 @plural	{n} step|{n} steps	{n} ਕਦਮ|{n} ਕਦਮ
