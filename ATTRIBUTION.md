@@ -853,3 +853,10 @@ Two AI-assisted refinements of existing Hebrew drafts, retaining the original co
 ## DesignCraft: distinguish page transitions from page breaks
 
 Two AI-assisted refinements of migrated Hebrew values, retaining their original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/engine/src/cmd/transitions.rs (page.transition and page.transitions) and crates/doc/src/page.rs (PageTransition and TransitionKind), define timed visual effects for interactive PDF, not page breaks. The two existing keys are now marked as drafts pending independent Hebrew review; no new catalog keys or other changes. No third-party product localization consulted or copied. Installed RTL review remains pending.
+## DesignCraft: built-in mojikumi set names (designcraft#3618)
+
+Adds four rows to `locales/ja/designcraft.tsv`: the names of DesignCraft's built-in mojikumi sets
+(`Half-Width Line-End Punctuation`, `Full-Width Line-End Punctuation`,
+`Simplified Chinese Punctuation` and `Traditional Chinese Punctuation`). They were drafted by
+@con3code with AI assistance from the plain meaning of the English, and reviewed by them as a
+native speaker.
