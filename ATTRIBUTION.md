@@ -625,6 +625,11 @@ Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 
+## WordCraft: Polish Linux app chooser diagnostics
+
+@wojko6 contributed four Polish translations of Linux app chooser errors, written from the
+English source with OpenAI ChatGPT assistance. Independent native-speaker review is pending.
+
 ## WordCraft recent document dates
 
 OpenAI Codex assisted with four translations in each of the 38 WordCraft catalogs

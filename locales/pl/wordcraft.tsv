@@ -2706,6 +2706,10 @@ preview	Title	Tytuł
 	Diagram	Diagram
 	Insert Diagram	Wstaw diagram
 	Diagram Design	Projektowanie diagramu
+	no name on the session bus	brak nazwy połączenia na magistrali sesji D-Bus
+	the app chooser reported an error	okno wyboru aplikacji zgłosiło błąd
+	the app chooser's service stopped	usługa wyboru aplikacji przestała działać
+	the portal closed without answering	połączenie z portalem zostało zamknięte bez odpowiedzi
 	Diagram Styles	Style diagramu
 	Decorative Text	Tekst ozdobny
 	Decorative Text Styles	Style tekstu ozdobnego
