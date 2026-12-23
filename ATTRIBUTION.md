@@ -667,3 +667,10 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Japanese Up and Down
+
+One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of `Up` "上へ"), the names of the
+Up and Down keys (`kbd.up`, `kbd.down`) and WordCraft's own `Down`, which keeps its present wording. Written by
+@mOqOm with Claude Code, AI-assisted, from the plain meaning of the English; no other product's localisation
+was consulted. Not yet reviewed by a native speaker.
