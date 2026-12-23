@@ -2805,3 +2805,73 @@ spacing	Open	Luźne
 	Update automatically	Aktualizuj automatycznie
 @id	unsaved.closing	Czy chcesz zapisać zmiany w dokumencie „{name}” przed jego zamknięciem?
 	Check your browser for the font download page.	Sprawdź, czy w przeglądarce otworzyła się strona pobierania czcionki.
+	Reclaim temporary save backups	Usuń tymczasowe kopie zapasowe
+	Highlighter off: {error}	Wyłączono zakreślacz: {error}
+	This link is not a valid web or email address	Ten link nie jest prawidłowym adresem strony ani adresem e-mail
+	Radio choice	Przycisk opcji
+	Radio choices will become locked labels in the Word copy.	W kopii w formacie programu Word przyciski opcji staną się etykietami bez możliwości edycji.
+	Export radio choices	Eksport przycisków opcji
+	Save as ODT to keep the radio groups editable.	Zapisz dokument w formacie ODT, aby nadal móc edytować grupy przycisków opcji.
+	Export copy	Eksportuj kopię
+	Reclaim temporary save backups?	Usunąć tymczasowe kopie zapasowe?
+	{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched.	Poprzednie wersje przechowywane w tych samych folderach co dokumenty zostaną trwale usunięte. Liczba wersji do usunięcia: {count}. Zapisane dokumenty pozostaną bez zmian.
+	Reclaim	Usuń kopie
+	This object holds {name}.	Ten obiekt zawiera plik {name}.
+	Embedded file	Plik osadzony
+	Opening embedded files isn't available on this system yet. You can save a copy.	Ten system nie obsługuje jeszcze otwierania plików osadzonych. Możesz zapisać kopię.
+	This kind of file can only be saved, not opened from the document.	Plik tego typu można zapisać, ale nie można go otworzyć bezpośrednio z dokumentu.
+	Open With shows your system's list of apps to choose from. Save As saves a copy.	Polecenie „Otwórz za pomocą” wyświetla systemową listę aplikacji do wyboru. Polecenie „Zapisz jako” zapisuje kopię pliku.
+	Open With…	Otwórz za pomocą…
+	{name} (embedded)	{name} (plik osadzony)
+	That is an open document. Choose another name for the embedded file.	Pod tą nazwą jest już otwarty dokument. Wybierz inną nazwę dla pliku osadzonego.
+	Saved {path}	Zapisano plik: {path}
+	The document changed. Choose Export again to confirm the current document.	Dokument się zmienił. Wybierz ponownie polecenie „Eksportuj”, aby potwierdzić eksport bieżącej wersji.
+	The selection changed before the embedded file could be saved. Select the object and try again.	Zaznaczenie zmieniło się przed zapisaniem pliku osadzonego. Zaznacz obiekt i spróbuj ponownie.
+	Downloading {name}	Pobieranie pliku: {name}
+	Highlighter off	Wyłączono zakreślacz
+	Opening embedded files isn't available on this system yet. Save a copy instead.	Ten system nie obsługuje jeszcze otwierania plików osadzonych. Zamiast tego zapisz kopię.
+	Couldn't make a copy to open: {error}	Nie udało się utworzyć kopii pliku do otwarcia: {error}
+	Choose an app to open the file with.	Wybierz aplikację, w której chcesz otworzyć plik.
+	Couldn't show the app chooser ({error}). Use Save As instead.	Nie udało się wyświetlić listy aplikacji ({error}). Użyj polecenia „Zapisz jako”.
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Gdy ta opcja jest włączona, przed słowami wklejanymi tuż po kropce, wykrzykniku lub znaku zapytania zostanie dodana brakująca spacja. Wyłącz tę opcję, aby wklejać kod, adresy lub dane bez zmian.
+	{n} pt and above	od {n} pkt
+	{n} characters	{n} zn.
+	Contextual	Kontekstowe
+	Historical	Historyczne
+	Discretionary	Uznaniowe
+	Kerning for fonts	Kerning czcionek
+	Emphasis mark	Znak wyróżnienia
+	Ligatures	Ligatury
+	Snap to grid	Przyciąganie do siatki
+	Symbol font	Czcionka symboli
+	Character border	Obramowanie znaków
+	Hidden in web view	Ukryte w widoku internetowym
+	Don't check spelling or grammar	Nie sprawdzaj pisowni ani gramatyki
+	Right-to-left text	Tekst od prawej do lewej
+	Complex script	Pismo złożone
+	Complex-script language	Język pisma złożonego
+	East Asian language	Język wschodnioazjatycki
+	East Asian theme font	Czcionka motywu dla tekstu wschodnioazjatyckiego
+	East Asian typography	Typografia wschodnioazjatycka
+	Text effects	Efekty tekstowe
+	Linked style	Styl połączony
+	Left indent (characters)	Wcięcie z lewej (w znakach)
+	Right indent (characters)	Wcięcie z prawej (w znakach)
+	First line (characters)	Wcięcie pierwszego wiersza (w znakach)
+	Space before (lines)	Odstęp przed akapitem (w wierszach)
+	Space after (lines)	Odstęp po akapicie (w wierszach)
+	Automatic space before	Automatyczny odstęp przed akapitem
+	Automatic space after	Automatyczny odstęp po akapicie
+	Adjust right indent for document grid	Dostosuj prawe wcięcie do siatki dokumentu
+	Text alignment	Wyrównanie tekstu
+	Kinsoku line breaking	Łamanie wierszy według reguł kinsoku
+	Break Latin words at line end	Dziel wyrazy zapisane alfabetem łacińskim na końcu wiersza
+	Hanging punctuation	Interpunkcja wisząca
+	Compress punctuation at line start	Ścieśniaj znaki interpunkcyjne na początku wiersza
+	Space between East Asian and Latin text	Odstęp między tekstem wschodnioazjatyckim a tekstem zapisanym alfabetem łacińskim
+	Space between East Asian text and numbers	Odstęp między tekstem wschodnioazjatyckim a liczbami
+	List item level	Poziom elementu listy
+	Dot above	Kropka nad znakiem
+	Comma above	Przecinek nad znakiem
+	Circle above	Kółko nad znakiem
+	Dot below	Kropka pod znakiem
