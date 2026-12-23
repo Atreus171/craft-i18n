@@ -731,3 +731,6 @@ Contributor: @nocturney.
 
 4 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
 Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
+## PhotoCraft: Italian rows for strings added since storytold/craft-i18n#267
+
+Fabio D'Alessandro (@fabiodalez-dev) wrote 253 new Italian (`it`) rows in `locales/it/photocraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at PhotoCraft `e20e9a9` and are not already proposed in storytold/craft-i18n#264, #267 or #289. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Penna, Sfumino, Tavola da disegno, Set di dati, Cronologia); no other product's localisation was consulted or copied.
