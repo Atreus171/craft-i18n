@@ -714,3 +714,14 @@ preset from File > Open. Its meaning is taken from WordCraft's current
 `crates/ui-egui/src/ribbon/design.rs` contextual lookup, not another product's
 translation. Drafted with AI assistance from the English meaning; independent
 native-speaker review and a live WordCraft screenshot have not been performed.
+## WordCraft Hebrew: paragraph spacing fields and citation provider controls (2026-11-22)
+
+Four additional WordCraft ribbon UI strings from the current English sources in
+`crates/ui-egui/src/ribbon/layout.rs` (Before, After) and
+`crates/ui-egui/src/ribbon/references.rs` (Provider, Citation Provider).
+Original clean-room Hebrew wording was drafted with ChatGPT (OpenAI) using the
+English meanings and inspected in their actual UI contexts. No other product's
+translation assets were copied. Exact-key presence, uniqueness and placeholders
+were checked against the existing Hebrew WordCraft and common catalogs.
+Independent native-speaker review, hosted Rust CI and live WordCraft RTL UI
+verification have not been completed. This is a translation source proposal only.
