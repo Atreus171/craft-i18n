@@ -703,3 +703,7 @@ indent measured in characters (storytold/wordcraft#6530), beside each catalog's 
 word in its "Characters" rows. Contributor: @Nghiathan13 with Claude Code (Opus 5.5), AI-assisted:
 written from the plain meaning of the English and the catalogs' own wording, with no other
 product's localisation consulted. **No native speaker has reviewed these rows.**
+## PhotoCraft: Hebrew photographic warming and cooling filter names (2026-11-21)
+
+5 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
+Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
