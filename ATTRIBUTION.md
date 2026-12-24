@@ -1008,3 +1008,6 @@ Nine original Hebrew translations from the official English source in [FilmCraft
 ## FilmCraft: Hebrew Dolby Vision base-layer names (2026-12-12)
 
 Seven clean-room Hebrew translations authored by ChatGPT for contributor nocturney, from the English names in [craft-media at f1ae750](https://github.com/storytold/craft-libs/blob/f1ae750aa7124907fc6a84412735114f83b2a135/crates/media/src/dolby_vision.rs), used by [FilmCraft #5750](https://github.com/storytold/filmcraft/pull/5750). No other product localisation consulted or copied. Independent native-speaker and rendered RTL review remain pending; all seven keys are listed in the FilmCraft draft list.
+## PdfCraft: Hebrew image optimization label (2026-12-12)
+
+One clean-room Hebrew translation authored by ChatGPT for contributor nocturney, from the English label in [PdfCraft #9739](https://github.com/storytold/pdfcraft/pull/9739) at [optimize_ui.rs:425](https://github.com/storytold/pdfcraft/blob/58129601742e03edacaaff37b8d1579b25750a46/crates/ui-egui/src/workflows/optimize_ui.rs#L425). No other product localisation consulted or copied. Independent native-speaker and rendered RTL review remain pending; the key is listed in the PdfCraft draft list.
