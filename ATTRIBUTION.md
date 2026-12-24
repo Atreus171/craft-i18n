@@ -1030,6 +1030,7 @@ Two clean-room Hebrew translations authored by ChatGPT for contributor nocturney
 @lachyboy used OpenAI Codex to translate 521 Craft Launcher, 209 VectorCraft, 165 CADCraft and
 51 FilmCraft strings from English and correct the FilmCraft Script panel name. The contributor
 is a native Slovak speaker. These changes have not had manual native-speaker review.
+
 ## StencilCraft and TextureCraft: French rows other locales had (2026-12-11)
 
 13 rows: 12 in `locales/fr/stencilcraft.tsv` (Action, Character spacing, Contour, Delete Points,
