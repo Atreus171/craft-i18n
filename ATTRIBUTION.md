@@ -994,3 +994,6 @@ because it is proposed in [craft-i18n#657](https://github.com/storytold/craft-i1
 Three rows were added to `locales/he/filmcraft.tsv` from the English command labels in
 [FilmCraft keyboard commands](https://github.com/storytold/filmcraft/blob/c8f425c7b17d596c73b60b2f9e68e79a69dd67d4/crates/ui-egui/src/panels/keyboard.rs). ChatGPT assisted with these clean-room drafts; no other product localization was consulted.
 Native-speaker review is pending, and all three keys are listed in `drafts/he/filmcraft.tsv`.
+## FilmCraft: Hebrew system information dialog (2026-12-12)
+
+Nine original Hebrew translations from the official English source in [FilmCraft #6005](https://github.com/storytold/filmcraft/pull/6005), checked at `filmcraft@f7a4084618d760aafe7b594de3e9016644325199`, AI-authored by ChatGPT for the contributing account nocturney, from the English meaning without consulting another product localization (clean room); no human translation authorship is claimed. Independent native-speaker and rendered RTL review pending; all nine keys are listed in `drafts/he/filmcraft.tsv`.
