@@ -741,3 +741,10 @@ corrections were AI-assisted. vectorcraft#12810 does not state AI assistance, ho
 the wording was prepared, or a native-speaker review, and no native speaker
 reviewed these rows during the port. All 650 rows are listed as Drafts in
 `drafts/zh-hans/vectorcraft.tsv` and `drafts/zh-hant/vectorcraft.tsv`.
+
+## WordCraft: French Paragraph dialog labels
+
+@marlon353 contributed twelve French rows for the shared Paragraph dialog
+(storytold/craft-i18n#730), drafted with AI assistance from the English labels
+in `craft-libs@823197fc` and the existing French terminology. Native-speaker
+review is not recorded.
