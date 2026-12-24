@@ -215,7 +215,6 @@ column	Latest	Nejnovější
 	Latest version	Nejnovější verze
 	latest {version}	nejnovější {version}
 	Launch options…	Možnosti spuštění…
-	Launcher	Launcher
 	Launcher version	Verze spouštěče
 @id	launcher.dismiss	Zavřít
 @id	launcher.download	Stáhnout
@@ -469,7 +468,6 @@ wordcraft	Writing and document design	Psaní a návrh dokumentů
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	Aplikace {name} byla nainstalována z repozitáře {repo} nebo z AUR ({pkg}). Aktualizujte ji příkazem {cmd} nebo sudo pacman -Syu
 @msg	{name} was removed	Aplikace {name} byla odebrána
 	{name} wasn't opened: a quote in its launch options isn't closed.	Aplikace {name} nebyla otevřena: uvozovky v jejích možnostech spuštění nejsou uzavřené.
-	{name} {version}	{name} {version}
 	{name} {v} is available	Je k dispozici {name} {v}
 @plural	{n} app|{n} apps	{n} aplikace|{n} aplikace|{n} aplikací
 @plural	{n} day ago|{n} days ago	před {n} dnem|před {n} dny|před {n} dny

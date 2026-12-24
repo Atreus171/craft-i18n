@@ -212,7 +212,6 @@ column	Latest	Последняя
 	Latest version	Последняя версия
 	latest {version}	последняя {version}
 	Launch options…	Параметры запуска…
-	Launcher	Launcher
 	Launcher version	Версия лаунчера
 @id	launcher.dismiss	Закрыть
 @id	launcher.download	Скачать
@@ -464,7 +463,6 @@ wordcraft	Writing and document design	Тексты и оформление до�
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	Приложение {name} установлено из репозитория {repo} или из AUR ({pkg}). Обновите его командой {cmd} или sudo pacman -Syu
 @msg	{name} was removed	Приложение {name} удалено
 	{name} wasn't opened: a quote in its launch options isn't closed.	{name} не открыто: в параметрах запуска не закрыта кавычка.
-	{name} {version}	{name} {version}
 	{name} {v} is available	Доступно обновление {name} {v}
 @plural	{n} app|{n} apps	{n} приложение|{n} приложения|{n} приложений
 @plural	{n} day ago|{n} days ago	{n} день назад|{n} дня назад|{n} дней назад

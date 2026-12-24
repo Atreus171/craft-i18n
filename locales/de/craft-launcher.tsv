@@ -31,8 +31,6 @@ artcraft	AI image and video creation	KI-Bild- und Videoerstellung
 	Allow font downloads	Schriftdownloads erlauben
 	Announcements	Ankündigungen
 @plural	Announcements, {n} unread|Announcements, {n} unread	Ankündigungen, {n} ungelesen|Ankündigungen, {n} ungelesen
-	App	App
-column	App	App
 	App details	App-Details
 @id	app.download	Für {os} herunterladen
 @id	app.github	GitHub-Repository
@@ -208,7 +206,6 @@ column	Latest	Neueste
 	Latest version	Neueste Version
 	latest {version}	neueste {version}
 	Launch options…	Startoptionen…
-	Launcher	Launcher
 	Launcher version	Launcher-Version
 @id	launcher.dismiss	Ausblenden
 @id	launcher.download	Herunterladen
@@ -407,7 +404,6 @@ vectorcraft	Vector illustration	Vektorillustration
 	Verifying checksum…	Prüfsumme wird geprüft…
 	Verifying…	Integrität wird geprüft…
 	Version pinned to {version}. Click to unlock.	Version auf {version} festgelegt. Zum Entsperren klicken.
-	Version {latest}	Version {latest}
 	Version {version} installed	Version {version} installiert
 filmcraft	Video editing, color and sound	Videoschnitt, Farbe und Ton
 	View announcement	Mitteilung öffnen
@@ -454,7 +450,6 @@ wordcraft	Writing and document design	Schreiben und Dokumentgestaltung
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} wurde aus dem Repository {repo} oder dem AUR installiert ({pkg}). Aktualisiere die App mit {cmd} oder sudo pacman -Syu
 @msg	{name} was removed	{name} wurde entfernt
 	{name} wasn't opened: a quote in its launch options isn't closed.	{name} wurde nicht geöffnet: Ein Anführungszeichen in den Startoptionen wird nicht geschlossen.
-	{name} {version}	{name} {version}
 	{name} {v} is available	{name} {v} ist verfügbar
 @plural	{n} app|{n} apps	{n} App|{n} Apps
 @plural	{n} day ago|{n} days ago	vor {n} Tag|vor {n} Tagen

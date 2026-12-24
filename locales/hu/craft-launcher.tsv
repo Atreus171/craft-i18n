@@ -216,7 +216,6 @@ column	Latest	Legújabb
 	Latest version	Legújabb verzió
 	latest {version}	legújabb: {version}
 	Launch options…	Indítási beállítások…
-	Launcher	Launcher
 	Launcher version	Az indító verziója
 @id	launcher.dismiss	Elrejtés
 @id	launcher.download	Letöltés
@@ -466,7 +465,6 @@ wordcraft	Writing and document design	Írás és dokumentumtervezés
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} a(z) {repo} tárolóból vagy az AUR-ból lett telepítve ({pkg}). Frissítsd ezzel: {cmd} vagy sudo pacman -Syu
 @msg	{name} was removed	{name} eltávolítva
 	{name} wasn't opened: a quote in its launch options isn't closed.	A(z) {name} nem nyílt meg: az indítási beállításaiban egy idézőjel nincs lezárva.
-	{name} {version}	{name} {version}
 	{name} {v} is available	Elérhető: {name} {v}
 @plural	{n} app|{n} apps	{n} alkalmazás|{n} alkalmazás
 @plural	{n} day ago|{n} days ago	{n} napja|{n} napja

@@ -212,7 +212,6 @@ column	Latest	Última
 	Latest version	Última versión
 	latest {version}	última {version}
 	Launch options…	Opciones de inicio…
-	Launcher	Launcher
 	Launcher version	Versión del iniciador
 @id	launcher.dismiss	Descartar
 @id	launcher.download	Descargar
@@ -463,7 +462,6 @@ wordcraft	Writing and document design	Escritura y diseño de documentos
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} se instaló desde el repositorio {repo} o AUR ({pkg}). Actualízala con {cmd} o con sudo pacman -Syu
 @msg	{name} was removed	Se quitó {name}
 	{name} wasn't opened: a quote in its launch options isn't closed.	{name} no se abrió: hay unas comillas sin cerrar en sus opciones de inicio.
-	{name} {version}	{name} {version}
 	{name} {v} is available	{name} {v} está disponible
 @plural	{n} app|{n} apps	{n} aplicación|{n} aplicaciones
 @plural	{n} day ago|{n} days ago	hace {n} día|hace {n} días

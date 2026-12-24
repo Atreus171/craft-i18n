@@ -216,7 +216,6 @@ column	Latest	最新版本
 	Latest version	最新版本
 	latest {version}	最新 {version}
 	Launch options…	启动选项…
-	Launcher	Launcher
 	Launcher version	启动器版本
 @id	launcher.dismiss	忽略
 @id	launcher.download	下载
@@ -472,7 +471,6 @@ wordcraft	Writing and document design	写作与文档设计
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} 是从 {repo} 软件仓库或 AUR 安装的（{pkg}）。请使用 {cmd} 或 sudo pacman -Syu 更新。
 @msg	{name} was removed	{name} 已卸载
 	{name} wasn't opened: a quote in its launch options isn't closed.	未打开 {name}：其启动选项中有引号未闭合。
-	{name} {version}	{name} {version}
 	{name} {v} is available	{name} {v} 已可更新
 @plural	{n} app|{n} apps	{n} 个应用
 @plural	{n} day ago|{n} days ago	{n} 天前

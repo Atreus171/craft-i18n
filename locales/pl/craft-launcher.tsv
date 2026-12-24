@@ -218,7 +218,6 @@ column	Latest	Najnowsza
 	Latest version	Najnowsza wersja
 	latest {version}	najnowsza {version}
 	Launch options…	Opcje uruchamiania…
-	Launcher	Launcher
 	Launcher version	Wersja programu uruchamiającego
 @id	launcher.dismiss	Zamknij
 @id	launcher.download	Pobierz
@@ -227,7 +226,6 @@ column	Latest	Najnowsza
 	Learn more	Więcej
 	Let AI agents use Craft apps	Pozwól agentom AI używać aplikacji Craft
 	Like {name}	Wzorowane na {name}
-	link	link
 @id	linux.preferred_kind	Instaluj nowe aplikacje jako
 materialcraft	Live previews	Podgląd na żywo
 	Loading ArtCraft Launcher…	Ładowanie ArtCraft Launcher…
@@ -477,7 +475,6 @@ wordcraft	Writing and document design	Pisanie i projektowanie dokumentów
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} została zainstalowana z repozytorium {repo} lub AUR ({pkg}). Zaktualizuj ją poleceniem {cmd} lub sudo pacman -Syu
 @msg	{name} was removed	Usunięto {name}
 	{name} wasn't opened: a quote in its launch options isn't closed.	Nie otwarto aplikacji {name}: cudzysłów w jej opcjach uruchamiania nie jest zamknięty.
-	{name} {version}	{name} {version}
 	{name} {v} is available	Dostępna jest nowa wersja {name} {v}
 @plural	{n} app|{n} apps	{n} aplikacja|{n} aplikacje|{n} aplikacji
 @plural	{n} day ago|{n} days ago	{n} dzień temu|{n} dni temu|{n} dni temu

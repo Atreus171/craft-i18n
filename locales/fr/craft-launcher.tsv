@@ -66,7 +66,6 @@ month	Apr	avr.
 	Ask for permission once when updating all apps	Demander l'autorisation une seule fois lors de la mise à jour de toutes les applications
 month	Aug	août
 column	Author	Auteur
-	Auto	Auto
 	Automatically download and install updates	Télécharger et installer les mises à jour automatiquement
 	Available in Developer Builds	Disponible dans Developer Builds
 	Available to install	Disponible à l'installation
@@ -214,7 +213,6 @@ column	Latest	Dernière
 	Latest version	Dernière version
 	latest {version}	dernière {version}
 	Launch options…	Options de lancement…
-	Launcher	Launcher
 	Launcher version	Version du lanceur
 @id	launcher.dismiss	Ignorer
 @id	launcher.download	Télécharger
@@ -416,9 +414,7 @@ anicraft	Vector animation on a timeline you know.	Animation vectorielle sur une 
 vectorcraft	Vector illustration	Illustration vectorielle
 	Verifying checksum…	Vérification de la somme de contrôle…
 	Verifying…	Vérification…
-column	Version	Version
 	Version pinned to {version}. Click to unlock.	Version fixée à {version}. Cliquez pour la déverrouiller.
-	Version {latest}	Version {latest}
 	Version {version} installed	Version {version} installée
 filmcraft	Video editing, color and sound	Montage vidéo, étalonnage et son
 	View announcement	Voir l’annonce
@@ -465,7 +461,6 @@ wordcraft	Writing and document design	Rédaction et mise en forme de documents
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} a été installé depuis le dépôt {repo} ou l'AUR ({pkg}). Mettez-le à jour avec {cmd} ou avec sudo pacman -Syu
 @msg	{name} was removed	{name} a été supprimé
 	{name} wasn't opened: a quote in its launch options isn't closed.	{name} n'a pas été ouvert : un guillemet n'est pas fermé dans ses options de lancement.
-	{name} {version}	{name} {version}
 	{name} {v} is available	{name} {v} est disponible
 @plural	{n} app|{n} apps	{n} application|{n} applications
 @plural	{n} day ago|{n} days ago	il y a {n} jour|il y a {n} jours

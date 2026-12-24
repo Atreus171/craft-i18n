@@ -214,7 +214,6 @@ column	Latest	Najnovije
 	Latest version	Najnovija verzija
 	latest {version}	najnovija {version}
 	Launch options…	Opcije pokretanja…
-	Launcher	Launcher
 	Launcher version	Verzija Launchera
 @id	launcher.dismiss	Odbaci
 @id	launcher.download	Preuzmi
@@ -368,7 +367,6 @@ anicraft	Stage, tools, timeline, layers, keyframes, Properties and Library sit w
 	Suite order	Redoslijed u paketu
 	System default	Zadano sistemom
 	System package (recommended)	Sistemski paket (preporučeno)
-	Tarball (.tar.gz)	Tarball (.tar.gz)
 	Text size	Veličina teksta
 	The app will be moved to the Trash. Your documents and settings stay.	Aplikacija će biti premještena u Smeće. Vaši dokumenti i postavke ostaju.
 	The app will be removed. Your documents and settings stay.	Aplikacija će biti uklonjena. Vaši dokumenti i postavke ostaju.
@@ -465,7 +463,6 @@ wordcraft	Writing and document design	Pisanje i dizajn dokumenata
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} je instaliran iz repozitorija {repo} ili AUR-a ({pkg}). Ažurirajte ga pomoću {cmd} ili sudo pacman -Syu
 @msg	{name} was removed	{name} je uklonjen
 	{name} wasn't opened: a quote in its launch options isn't closed.	{name} nije otvoren: navodnik u opcijama pokretanja nije zatvoren.
-	{name} {version}	{name} {version}
 	{name} {v} is available	Dostupno je {name} {v}
 @plural	{n} app|{n} apps	{n} aplikacija|{n} aplikacije|{n} aplikacija
 @plural	{n} day ago|{n} days ago	prije {n} dan|prije {n} dana|prije {n} dana
