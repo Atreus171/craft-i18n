@@ -1014,3 +1014,10 @@ One clean-room Hebrew translation authored by ChatGPT for contributor nocturney,
 ## FilmCraft: fit oversized media (2026-12-13)
 
 ChatGPT independently drafted this Hebrew row from the English source in FilmCraft at `5254e46e13bbaa9ed9853734c0ee7011a66ef38d` (#6064); @nocturney is the submitting contributor. No other product localization was consulted or copied, and no separate human translator or native-speaker or rendered RTL review is recorded. The row is listed in `drafts/he/filmcraft.tsv`.
+## PdfCraft: Hebrew monochrome printing controls (2026-12-13)
+
+Two clean-room Hebrew translations authored by ChatGPT for contributor nocturney from the official English source of [PdfCraft #8183](https://github.com/storytold/pdfcraft/pull/8183), merged at [59475f8](https://github.com/storytold/pdfcraft/commit/59475f8574a37070cf2987c3bca7922b1f8528c7), in the advanced print settings. No other product localisation was consulted. Both keys are listed as drafts; independent native-speaker review and rendered RTL verification remain pending.
+
+## PdfCraft: Hebrew duplex printing controls (2026-12-15)
+
+- Four draft Hebrew labels by @nocturney, with ChatGPT assistance, from the English meaning and source context in storytold/craft-libs@9888a585552d872ec94734daf064f96a0a25c41e (crates/print/src/ui/panel.rs), pinned by PdfCraft at fff65e898fca8aabfd169efb0c7f2032b75f55c4. No other product localization was used as a translation source. Native-speaker and rendered RTL review pending. Existing Page Setup proposal in craft-i18n#582 is intentionally not duplicated.
