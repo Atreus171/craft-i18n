@@ -3257,3 +3257,6 @@
 	{count} matches lie outside their source and are not listed.	התאמות שלא מוצגות מפני שהן חורגות מגבולות המקור: {count}.
 	{count} results · {sources} transcribed · {missing} not transcribed	תוצאות: {count} · מקורות עם תמלול: {sources} · מקורות ללא תמלול: {missing}
 	{count} words over 8 KB were not searched.	מילים שלא נכללו בחיפוש (מעל 8 KB): {count}.
+	Full Screen Program Monitor	מוניטור התוכנית במסך מלא
+	Full Screen on Monitor	מסך מלא בצג נבחר
+	Restore Program Monitor	החזרת מוניטור התוכנית למיקומו

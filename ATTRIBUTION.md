@@ -989,3 +989,8 @@ assisted with drafting these clean-room translations; no other product localizat
 consulted. Native-speaker review is pending, and all sixteen keys are listed in
 `drafts/he/filmcraft.tsv`. The shared `Searching…` key is intentionally excluded
 because it is proposed in [craft-i18n#657](https://github.com/storytold/craft-i18n/pull/657).
+## FilmCraft: Hebrew monitor display commands (2026-12-12)
+
+Three rows were added to `locales/he/filmcraft.tsv` from the English command labels in
+[FilmCraft keyboard commands](https://github.com/storytold/filmcraft/blob/c8f425c7b17d596c73b60b2f9e68e79a69dd67d4/crates/ui-egui/src/panels/keyboard.rs). ChatGPT assisted with these clean-room drafts; no other product localization was consulted.
+Native-speaker review is pending, and all three keys are listed in `drafts/he/filmcraft.tsv`.
