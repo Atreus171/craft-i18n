@@ -467,9 +467,10 @@ Written by Lucas Batista (@batistalucasv) with AI assistance from the plain mean
 `locales/pt-br/vectorcraft.tsv` takes the wording of storytold/vectorcraft#6337 and
 storytold/vectorcraft#6338 by @williangauze, a native Brazilian Portuguese speaker, under MIT OR
 Apache-2.0: labels in sentence case and one term for each concept (path is "caminho", artboard is
-"prancheta", stroke is "traçado", Image Trace is "traçado de imagem"). 2,069 rows change and 1,390
-VectorCraft rows are added, 190 of them overriding a shared row. 47 rows that now match the shared
-catalog are removed. @dotCooCoo ported the rows and corrected about 350 of them (proper nouns, key
+"prancheta", stroke is "traçado", Image Trace is "traçado de imagem"). "Minus Back" and "Minus Front"
+are kept in English on purpose, as in that wording. 2,092 rows change and 1,390
+VectorCraft rows are added, 190 of them overriding a shared row. 48 rows that now match the shared
+catalog are removed. @dotCooCoo ported the rows and corrected about 420 of them (proper nouns, key
 names, menu paths and the terms above). The port and those corrections were AI-assisted.
 No native-speaker review of the port or of those corrections is recorded.
 

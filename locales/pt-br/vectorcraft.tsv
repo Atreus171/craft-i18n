@@ -29,7 +29,7 @@
 	 keeps its proportions)	 mantém suas proporções)
 	 near a selected pin to rotate  |  	 perto de um pino selecionado para girar  |  
 	 on the canvas to create one	 na tela para criar um
-	 on the canvas to create one (	 na tela de pintura para criar um (
+	 on the canvas to create one (	 na tela para criar uma (
 	 out from a highlighted edge to place its dimension  |  	 para fora a partir de uma borda destacada para posicionar a cota  |  
 	 over paths to roughen their outlines  |  	 sobre caminhos para enrugar seus contornos  |  
 	 over paths, and hold still to keep going  |  	 sobre caminhos, e mantenha parado para continuar  |  
@@ -150,7 +150,7 @@ swatch	[Registration]	[Registro]
 @msg	`at` must be [x, y]	`at` deve ser [x, y]
 @msg	`color` must be a colour	`color` deve ser uma cor
 @msg	`command` must be a command whose menu item opens a dialog (see ui.menuDialog)	`command` deve ser um comando cujo item de menu abre uma caixa de diálogo (veja ui.menuDialog)
-@msg	`corners` must be an array of anchor indices, not {v}	`corners` deve ser uma matriz de índices de âncora, não {v}
+@msg	`corners` must be an array of anchor indices, not {v}	`corners` deve ser uma matriz de índices de pontos de ancoragem, não {v}
 @msg	`dither` applies to gradient fills (paint.setFill)	`dither` aplica-se a preenchimentos de degradê (paint.setFill)
 @msg	`dither` applies to gradient fills (stroke: false)	`dither` aplica-se a preenchimentos de degradê (stroke: false)
 @msg	`dither` must be true or false	`dither` deve ser verdadeiro ou falso
@@ -388,13 +388,13 @@ swatch	[Registration]	[Registro]
 	Align to Path	Alinhar ao caminho
 	Align to Pixel Grid	Alinhar à grade de pixels
 	Align to Selection	Alinhar à seleção
-	Align To:	Alinhar A:
+	Align To:	Alinhar a:
 	Align Top	Alinhar em cima
 	Align:	Alinhar:
 	Alignment Guides	Guias de alinhamento
 	All	Tudo
 	All Affected Objects	Todos os objetos afetados
-	All Anchors	Todas as âncoras
+	All Anchors	Todos os pontos de ancoragem
 	All Artboards	Todas as pranchetas
 	All Artwork Above	Toda a arte acima
 	All Categories	Todas as categorias
@@ -449,7 +449,7 @@ swatch	Amber	Âmbar
 	Anchor/Path Labels	Rótulos de ancoragem/caminho
 	Anchors	Pontos de ancoragem
 	Anchors at Standard Positions	Pontos de ancoragem em posições padrão
-	Anchors:	Âncoras:
+	Anchors:	Pontos de ancoragem:
 	Angled Flat	Chato chanfrado
 	Angled Round	Redondo chanfrado
 	Angled Strokes	Traçados angulares
@@ -493,7 +493,7 @@ swatch	Amber	Âmbar
 	Apply SVG Filter…	Aplicar filtro SVG…
 	Apply the preferences in a file Export Preferences saved	Aplicar as preferências de um arquivo salvo com Exportar preferências
 	Apply to All	Aplicar a todos
-	Apply to All ({count} more missing)	Aplicar a Todos ({count} mais faltando)
+	Apply to All ({count} more missing)	Aplicar a todos ({count} mais faltando)
 @plural	Apply to All ({n} more missing)|Apply to All ({n} more missing)	Aplicar a todos ({n} mais faltando)|Aplicar a todos ({n} mais faltando)
 	Apply to Selected Anchors	Aplicar aos pontos de ancoragem selecionados
 	Apply to Strokes	Aplicar aos traçados
@@ -606,9 +606,9 @@ swatch	Aqua	Aqua
 @msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{v}`	axis deve ser "vertical", "horizontal" ou um ângulo em graus, não `{v}`
 	Axis side	Lado do eixo
 	Axis:	Eixo:
-swatch	Azure	Azul celeste
-	Azure Glow	Brilho azure
-	Azure to Violet	Azure a violeta
+swatch	Azure	Azul-celeste
+	Azure Glow	Brilho azul-celeste
+	Azure to Violet	Azul-celeste a violeta
 	B4	B4
 	B5	B5
 	Back	Traseira
@@ -616,7 +616,7 @@ swatch	Azure	Azul celeste
 	Back to Skills	Voltar às habilidades
 	Background Color:	Cor do plano de fundo:
 	Background Contents	Conteúdo do plano de fundo
-	Background Contents:	Conteúdo do Plano de Fundo:
+	Background Contents:	Conteúdo do plano de fundo:
 	Background Level	Nível de fundo
 @msg	background {other}: transparent, white, black or a colour such as "#ff8800"	plano de fundo {other}: transparent, white, black ou uma cor como "#ff8800"
 	Background:	Plano de fundo:
@@ -753,7 +753,7 @@ swatch	Brown	Marrom
 	Brush Definition	Definição do pincel
 	Brush Detail	Detalhe do pincel
 	Brush Libraries	Bibliotecas de pincéis
-	Brush Libraries (on the roadmap)	Bibliotecas de Pincéis (no roadmap)
+	Brush Libraries (on the roadmap)	Bibliotecas de pincéis (no roadmap)
 	Brush Libraries Menu	Menu de bibliotecas de pincéis
 	Brush Library	Biblioteca de pincéis
 	Brush Options…	Opções de pincel…
@@ -953,7 +953,7 @@ swatch	Chocolate	Chocolate
 	Close the circular ends of open profiles. Partial sweeps keep their cut sides open.	Fecha as extremidades circulares dos perfis abertos. Giros parciais mantêm as faces de corte abertas.
 	Closed	Fechado
 	Closing bracket with no opening one	Delimitador de fechamento sem abertura
-@msg	closing needs three anchors	fechar exige três âncoras
+@msg	closing needs three anchors	fechar exige três pontos de ancoragem
 	Clumped	Aglomerado
 	Cluster Width	Largura do grupo
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	textos, imagens, retângulos, elipses, caminhos de recorte e outros objetos do CMX que o VectorCraft ainda não lê foram omitidos
@@ -1201,7 +1201,7 @@ swatch	Copper	Cobre
 	Create Clipping Mask	Criar máscara de recorte
 	Create Compound Path From Ellipses	Criar caminho composto a partir das elipses
 	Create Dimension	Criar cota
-	Create Document	Criar Documento
+	Create Document	Criar documento
 	Create from Guides	Criar a partir de guias
 @msg	Create from Guides: the document has no artboard	Criar a partir de guias: o documento não tem prancheta
 @msg	Create from Guides: the guides make more than {MAX_PIECES} slices	Criar a partir de guias: as guias formam mais de {MAX_PIECES} fatias
@@ -1283,7 +1283,7 @@ swatch	Cyan Green	Verde-ciano
 	Dark Rough	Áspero escuro
 	Dark Strokes	Traçados escuros
 	Dark Strokes…	Traçados escuros…
-	Darken Veil	Véu escurecer
+	Darken Veil	Véu de escurecimento
 	dash	traço
 	Dash Dot	Traço-ponto
 	Dash Pattern	Padrão de tracejado
@@ -1307,7 +1307,7 @@ swatch	Cyan Green	Verde-ciano
 	Decrease Font Size	Diminuir tamanho da fonte
 	Decrease Font Size by Five Steps	Diminuir tamanho da fonte em cinco incrementos
 	Deep Amber	Âmbar profundo
-	Deep Azure	Azure profundo
+	Deep Azure	Azul-celeste profundo
 	Deep Blue	Azul profundo
 	Deep Cyan	Ciano profundo
 	Deep Green	Verde profundo
@@ -1401,7 +1401,7 @@ swatch	Cyan Green	Verde-ciano
 	Delete Transparency Flattener Preset	Excluir predefinido de achatamento de transparência
 	Delete Variable	Excluir variável
 	Delete Variables	Excluir variáveis
-	Delete View	Excluir exibição
+	Delete View	Excluir visualização
 	Delete Width Point	Excluir ponto de largura
 	Delete Workspace	Excluir espaço de trabalho
 	Delete {kind} Style	Excluir estilo de {kind}
@@ -1666,7 +1666,7 @@ swatch	Cyan Green	Verde-ciano
 	Edit Theme	Editar tema
 	Edit theme	Editar tema
 	Edit Toolbar	Editar barra de ferramentas
-	Edit Views	Editar exibições
+	Edit Views	Editar visualizações
 	Edit Views…	Editar visualizações…
 	Editable	Editável
 	Effect Gallery	Galeria de efeitos
@@ -1684,7 +1684,7 @@ swatch	Cyan Green	Verde-ciano
 	Em Box Center	Centro da caixa eme
 	Em Box Height	Altura da caixa eme
 	Em Box Top/Right	Topo/direita da caixa eme
-	Em Space	Espaço em
+	Em Space	Espaço eme
 	Embed Fonts (for other applications)	Incorporar fontes (para outros aplicativos)
 	Embed Fonts (Glyphs Used)	Incorporar fontes (glifos usados)
 	Embed ICC Profile	Incorporar perfil ICC
@@ -1706,9 +1706,9 @@ swatch	Emerald	Esmeralda
 	Empty Text	Texto vazio
 	Empty Text Paths	Caminhos de texto vazios
 	Emulsion:	Emulsão:
-	En Dash	Travessão en
-	En Space	Espaço en
-	En, Em Dashes	Travessões en e em
+	En Dash	Travessão ene
+	En Space	Espaço ene
+	En, Em Dashes	Travessões ene e eme
 	Enable Background Export	Habilitar exportação em segundo plano
 	Enable Background Save	Habilitar salvamento em segundo plano
 	Enable Contextual Task Bar	Habilitar barra de tarefas contextual
@@ -1757,7 +1757,7 @@ swatch	Espresso	Espresso
 	Essentials Classic	Essenciais (clássico)
 	Even	Igual
 	Even Fields	Campos pares
-	Even-Numbered Anchors	Âncoras pares
+	Even-Numbered Anchors	Pontos de ancoragem pares
 	Event:	Evento:
 	Every (minutes)	A cada (minutos)
 @msg	every numbered name for it is taken in the Fonts folder	todos os nomes numerados para ele já estão em uso na pasta Fontes
@@ -1765,7 +1765,7 @@ swatch	Espresso	Espresso
 	Every option is at its default.	Todas as opções estão no padrão.
 	Every option matches {base}.	Todas as opções correspondem a {base}.
 @msg	every search thread stopped on an internal error (please report this bug)	todos os processos de pesquisa pararam por um erro interno (relate este bug)
-	Every-line Composer	Compositor de Todas as Linhas
+	Every-line Composer	Compositor de todas as linhas
 	Exact dash lengths	Comprimentos de tracejado exatos
 	Example: {name}	Exemplo: {name}
 	Exceptions (comma separated)	Exceções (separadas por vírgula)
@@ -1945,7 +1945,7 @@ swatch	Espresso	Espresso
 	Fine Liner	Traço fino
 	Fine Nib	Pena fina
 	Fine noise hides banding in the gradient fill	Ruído fino oculta listras no preenchimento de degradê
-	Fine Pen	Pena fina
+	Fine Pen	Caneta fina
 	Finish Tutorial	Concluir tutorial
 	First Artboard	Primeira prancheta
 	First Baseline	Primeira linha de base
@@ -2087,7 +2087,7 @@ file-filter	Flattener presets	Predefinidos de achatamento
 	GIF, 128 colours	GIF, 128 cores
 @msg	give a fraction `t` from 0 to 1	informe uma fração `t` de 0 a 1
 @msg	give both `start` and `end` [x, y] (or neither)	informe `start` e `end` [x, y] (ou nenhum dos dois)
-@msg	give corners of the path: anchors between two straight sides	informe cantos do caminho: âncoras entre dois lados retos
+@msg	give corners of the path: anchors between two straight sides	informe cantos do caminho: pontos de ancoragem entre dois lados retos
 @msg	give corners of the path: anchors where its sides meet at an angle	informe os cantos do caminho: pontos de ancoragem onde os lados se encontram em ângulo
 @msg	give horizontal or vertical	informe horizontal ou vertical
 @msg	give only one of onto, below and above	informe apenas um entre onto, below e above
@@ -2302,7 +2302,7 @@ effect	Horizontal	Horizontal
 	Horizontal:	Horizontal:
 	How colours outside the press's gamut are separated.	Como as cores fora do gamut da impressora são separadas.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	Quantos minutos passam entre cópias de recuperação enquanto Salvar dados de recuperação automaticamente está ativado.
-	How many of the fonts used last, from 1 to 15, Type › Recent Fonts and the font lists show, newest first.	Quantas das últimas fontes usadas, de 1 a 15, Fontes recentes e as listas de fontes mostram, da mais recente para a mais antiga.
+	How many of the fonts used last, from 1 to 15, Type › Recent Fonts and the font lists show, newest first.	Quantas das últimas fontes usadas, de 1 a 15, Texto › Fontes recentes e as listas de fontes mostram, da mais recente para a mais antiga.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Em quantas partes cada quadrado principal da grade é dividido; Ajustar à grade ajusta a essas partes, mesmo quando o zoom esconde as linhas delas.
 	How near, in pixels, a point must come to an anchor or ruler guide for Snap to Point to snap it; with Smart Guides on, Smart Guides' Snapping Tolerance applies instead.	Quão perto, em pixels, um ponto precisa chegar de um ponto de ancoragem ou guia de régua para que Ajustar ao ponto o ajuste; com as Guias inteligentes ativadas, vale a Tolerância de ajuste delas.
 	HP-GL Options Dialog	Diálogo de opções HP-GL
@@ -2557,7 +2557,7 @@ mark-style	Japanese	Japonesas
 	Keep visible surfaces only when expanding	Manter apenas as superfícies visíveis ao expandir
 	Keep {name} as spot	Manter {name} como spot
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Mantém o documento editável: o VectorCraft reabre o PDF sem perder nada. Para arquivos que você vai editar de novo.
-	Kerning (0 = Auto)	Entrelinhamento (0 = Automático)
+	Kerning (0 = Auto)	Kerning (0 = Automático)
 	Key Color:	Cor-chave:
 	Keyboard Increment	Incremento do teclado
 	Keyboard Shortcut Conflicts	Conflitos de atalhos de teclado
@@ -2764,7 +2764,7 @@ variable-kind	Linked File	Arquivo vinculado
 	Long Strokes	Traçados longos
 	Longest:	Mais longo:
 	Lossless	Sem perdas
-	Lossless (lossy WebP isn't available yet)	Sem Perdas (WebP com perdas ainda não está disponível)
+	Lossless (lossy WebP isn't available yet)	Sem perdas (WebP com perdas ainda não está disponível)
 	Lossy	Com perdas
 	Lossy:	Com perdas:
 	Low Color	Poucas cores
@@ -2941,7 +2941,7 @@ swatch	Magenta	Magenta
 	Move Action Step	Mover etapa da ação
 	Move All Objects	Mover todos os objetos
 	Move Anchor Point	Mover ponto de ancoragem
-	Move Anchors	Mover âncoras
+	Move Anchors	Mover pontos de ancoragem
 	Move Appearance	Mover aparência
 	Move Artboard	Mover prancheta
 	Move Artboard Up/Down	Mover pranchetas para cima/baixo
@@ -2984,7 +2984,7 @@ swatch	Magenta	Magenta
 	Multiple Files	Vários arquivos
 	Multiple objects	Vários objetos
 @msg	multiple windows land with M11.5	várias janelas chegam com o M11.5
-	Multiply Tint	Tinta multiplicar
+	Multiply Tint	Tom multiplicado
 	Muted	Apagadas
 	My Themes	Meus temas
 	N pt per	N pt por
@@ -3036,7 +3036,7 @@ swatch	Magenta	Magenta
 	New Data Set	Novo conjunto de dados
 	New Data Set…	Novo conjunto de dados…
 	New Design	Novo design
-	New Document from State	Novo documento do estado
+	New Document from State	Novo documento a partir do estado
 	New Document Presets	Novos predefinidos de documento
 @msg	New Document profiles need the preferences folder, which this run doesn't have	Os perfis de Novo documento precisam da pasta de preferências, que esta execução não tem
 	New file	Novo arquivo
@@ -3073,7 +3073,7 @@ swatch	Magenta	Magenta
 	New type takes this language while Document Setup's language is English: USA; type already in a document keeps its own language.	O texto novo recebe este idioma enquanto o idioma da Configuração do documento for Inglês: EUA; o texto que já está em um documento mantém o próprio idioma.
 	New Variable	Nova variável
 	New Variable…	Nova variável…
-	New View	Nova exibição
+	New View	Nova visualização
 	New View…	Nova visualização…
 @msg	New Window isn't available yet: a document opens in one window	Nova janela ainda não está disponível: um documento abre em uma única janela
 	New Without Dialog	Novo sem diálogo
@@ -3142,7 +3142,7 @@ swatch	Magenta	Magenta
 @msg	no file writer	sem gravador de arquivos
 @msg	no files to place	nenhum arquivo para inserir
 	No filter plug-ins installed	Nenhum filtro plug-in instalado
-@msg	no folder: pass `path` or set Preferences › Plug-ins & Scratch Disks › Additional Plug-ins Folder	nenhuma pasta: passe `path` ou defina Preferências › Plug-ins & discos de cópia › Pasta adicional de plug-ins
+@msg	no folder: pass `path` or set Preferences › Plug-ins & Scratch Disks › Additional Plug-ins Folder	nenhuma pasta: passe `path` ou defina Preferências › Plug-ins e discos de trabalho › Pasta adicional de plug-ins
 	No fonts are available.	Nenhuma fonte disponível.
 @msg	No fonts are missing in this document	Nenhuma fonte está ausente neste documento
 @msg	no format to export to	nenhum formato para exportar
@@ -3194,8 +3194,8 @@ swatch	Magenta	Magenta
 @msg	No saved selections (Select → Save Selection…)	Nenhuma seleção salva (Selecionar → Salvar seleção…)
 	No saved themes	Sem temas salvos
 @msg	no saved themes	nenhum tema salvo
-	No saved views (View → New View…)	Nenhuma exibição salva (Exibir → Nova visualização…)
-@msg	No saved views (View → New View…)	Nenhuma vista salva (Exibir → Nova visualização…)
+	No saved views (View → New View…)	Nenhuma visualização salva (Exibir → Nova visualização…)
+@msg	No saved views (View → New View…)	Nenhuma visualização salva (Exibir → Nova visualização…)
 @msg	no segment {segment} on line {line}	nenhum segmento {segment} na linha {line}
 @msg	no selected slice in the image: select slices, or save all of them	nenhuma fatia selecionada na imagem: selecione fatias ou salve todas
 	No Selection	Sem seleção
@@ -3205,7 +3205,7 @@ swatch	Magenta	Magenta
 @msg	no slice selected	nenhuma fatia selecionada
 	No Slices	Nenhuma fatia
 @msg	no such action	ação inexistente
-@msg	no such anchor	âncora inexistente
+@msg	no such anchor	ponto de ancoragem inexistente
 @msg	no such artboard	prancheta inexistente
 @msg	no such document	documento inexistente
 @msg	no such layer or object	camada ou objeto inexistente
@@ -3220,7 +3220,7 @@ swatch	Magenta	Magenta
 @msg	no such spine segment	segmento da coluna inexistente
 @msg	no such subpath	subcaminho inexistente
 @msg	no such user library	biblioteca do usuário inexistente
-@msg	no such view	vista inexistente
+@msg	no such view	visualização inexistente
 @msg	no such width point	ponto de largura inexistente
 	No Suggestions	Nenhuma sugestão
 @msg	no swatch `{name}`	nenhuma amostra `{name}`
@@ -3325,13 +3325,13 @@ swatch	Magenta	Magenta
 	Objects on Path Options	Opções de objetos no caminho
 	Objects on Path Tool	Ferramenta Objetos no caminho
 	Objects using them keep their look but are no longer linked.	Os objetos que os usam mantêm sua aparência, mas não estão mais vinculados.
-@msg	objects with several fills or strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	objetos com vários preenchimentos ou traços, efeitos ou pincéis entraram com a aparência desenhada ({_1}): sua aparência ainda não é editável
+@msg	objects with several fills or strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	objetos com vários preenchimentos ou traçados, efeitos ou pincéis entraram com a aparência desenhada ({_1}): sua aparência ainda não é editável
 @msg	objects with several fills or strokes, variable-width strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	objetos com vários preenchimentos ou traçados, traçados de largura variável, efeitos ou pincéis entraram com a aparência desenhada ({_1}): sua aparência ainda não é editável
 swatch	Ocean	Oceano
 	Ocean Ripple	Ondulação oceânica
 	Ocean Ripple…	Ondulação oceânica…
 	Odd Fields	Campos ímpares
-	Odd-Numbered Anchors	Âncoras ímpares
+	Odd-Numbered Anchors	Pontos de ancoragem ímpares
 	of	de
 	of characters used	dos caracteres usados
 	of {count}	de {count}
@@ -3410,7 +3410,7 @@ swatch	Ocean	Oceano
 	Open Graphic Style Library	Abrir biblioteca de estilos gráficos
 	Open Location after Export	Abrir local após exportação
 	Open password:	Senha de abertura:
-	Open Paths	Abrir caminhos
+	Open Paths	Caminhos abertos
 	Open Recent File 1	Abrir arquivo recente 1
 	Open Recent File 10	Abrir arquivo recente 10
 	Open Recent File 11	Abrir arquivo recente 11
@@ -3504,7 +3504,7 @@ imageTrace	Outline	Contorno
 	Overlap	Sobreposição
 	Overlapping	Sobreposto
 	Overlay Edge	Sobrepor borda
-	Overlay Glaze	Veladura sobrepor
+	Overlay Glaze	Veladura de sobreposição
 	Overprint	Sobreimpressão
 	Overprint and Transparency Flattener	Sobreimpressão e achatamento de transparência
 	Overprint and Transparency Flattener Options	Opções de sobreimpressão e achatamento de transparência
@@ -3585,7 +3585,7 @@ imageTrace	Outline	Contorno
 	Paste without Formatting	Colar sem formatação
 	Pasted	Colado
 	Pastel Amber	Âmbar pastel
-	Pastel Azure	Azure pastel
+	Pastel Azure	Azul-celeste pastel
 	Pastel Blue	Azul pastel
 	Pastel Cyan	Ciano pastel
 	Pastel Green	Verde pastel
@@ -3614,7 +3614,7 @@ imageTrace	Outline	Contorno
 	Pathfinders:	Pathfinders:
 @msg	paths contain invalid coordinates	os caminhos contêm coordenadas inválidas
 @msg	paths: give at least one file	paths: informe pelo menos um arquivo
-	Paths: {paths}    Anchors: {anchors}    Colors: {colors}	Caminhos: {paths}    Âncoras: {anchors}    Cores: {colors}
+	Paths: {paths}    Anchors: {anchors}    Colors: {colors}	Caminhos: {paths}    Pontos de ancoragem: {anchors}    Cores: {colors}
 	Pattern Borders	Bordas de padrão
 	Pattern Brush	Pincel de padrão
 	Pattern Brush Options	Opções de pincel de padrão
@@ -3656,7 +3656,7 @@ file-filter	PDF-compatible .ai	.ai compatível com PDF
 	Perceptual	Perceptual
 	Perceptual Scales	Escalas perceptuais
 	Perforation Line	Linha de perfuração
-	Performance & Storage	Desempenho e Armazenamento
+	Performance & Storage	Desempenho e armazenamento
 	Permissions	Permissões
 	Permissions password:	Senha de permissões:
 	Persistent	Persistente
@@ -3736,7 +3736,7 @@ swatch	Pink	Rosa
 	Plug-in Panel Event	Evento do painel do plug-in
 @msg	plug-in parameters: {0}	parâmetros do plug-in: {0}
 @msg	plug-in trapped: {0}	o plug-in encontrou uma trap: {0}
-	Plug-ins & Scratch Disks	Plug-ins & discos de cópia
+	Plug-ins & Scratch Disks	Plug-ins e discos de trabalho
 	Plug-in…	Plug-in…
 	Plum and Lime	Ameixa e lima
 	Plum to Olive	Ameixa a oliva
@@ -3799,7 +3799,7 @@ effect	Points	Pontos
 	Press a key…	Pressione uma tecla…
 	Press Play Current Selection in the Actions panel to go on.	Para continuar, pressione Reproduzir seleção atual no painel Ações.
 	Press Quality	Qualidade gráfica
-	Pressure Pen	Pena de pressão
+	Pressure Pen	Caneta de pressão
 	Preview	Visualização
 	Preview (1 inch on the page)	Visualização (1 polegada na página)
 	Preview All Layers	Visualizar todas as camadas
@@ -4084,7 +4084,7 @@ effect	Regular	Regular
 	Rename Style	Renomear estilo
 	Rename Toolbar	Renomear barra de ferramentas
 	Rename Variable	Renomear variável
-	Rename View	Renomear exibição
+	Rename View	Renomear visualização
 	Rename Workspace	Renomear espaço de trabalho
 diagnostics	render	renderização
 	Render Threads (-1 = Automatic)	Threads de renderização (-1 = automático)
@@ -4126,24 +4126,24 @@ diagnostics	render	renderização
 	Reset all	Redefinir tudo
 	Reset all 3D settings to their defaults.	Redefinir todas as configurações 3D para os padrões.
 	Reset all Revolve settings to their defaults.	Restaurar os valores padrão de todas as configurações de revolução.
-	Reset Automation	Redefinir Automation
+	Reset Automation	Redefinir Automação
 	Reset Bar Actions	Redefinir ações da barra
 	Reset Bar Position	Redefinir posição da barra
 	Reset Bounding Box	Redefinir caixa delimitadora
 	Reset Envelope Mesh	Redefinir malha do envelope
 	Reset Envelope Shape	Redefinir forma do envelope
-	Reset Essentials	Redefinir Essentials
-	Reset Essentials Classic	Redefinir Essentials Classic
+	Reset Essentials	Redefinir Essenciais
+	Reset Essentials Classic	Redefinir Essenciais (clássico)
 	Reset Fold Angle	Redefinir ângulo de dobra
 	Reset Horizontal Scale	Redefinir escala horizontal
 	Reset Keyboard Shortcuts	Redefinir atalhos de teclado
 	Reset Layout	Redefinir Layout
 	Reset Learn Progress	Redefinir progresso de aprendizagem
 	Reset OpenType Features	Redefinir recursos OpenType
-	Reset Painting	Redefinir Painting
+	Reset Painting	Redefinir Pintura
 	Reset Panel	Redefinir painel
 	Reset Preferences	Redefinir preferências
-	Reset Printing and Proofing	Redefinir Printing and Proofing
+	Reset Printing and Proofing	Redefinir Impressão e prova
 	Reset Profiles	Redefinir perfis
 	Reset Retype Panel	Redefinir painel Redigitar
 	Reset Rotate View	Redefinir visualização girada
@@ -4156,11 +4156,11 @@ diagnostics	render	renderização
 	Reset to Defaults	Redefinir para os padrões
 	Reset to White, Black	Redefinir para branco, preto
 	Reset Toolbar Position	Redefinir posição da barra de ferramentas
-	Reset Tracing	Redefinir Tracing
+	Reset Tracing	Redefinir Traçado de imagem
 	Reset Tracking and Kerning	Redefinir rastreamento e kerning
 	Reset Transform	Redefinir transformação
 	Reset Transformation	Redefinir transformação
-	Reset Typography	Redefinir Typography
+	Reset Typography	Redefinir Tipografia
 	Reset Web	Redefinir Web
 	Reset with Mesh	Redefinir com malha
 	Reset with Mesh…	Redefinir com malha…
@@ -4263,7 +4263,7 @@ swatch	Rose	Rosê
 	Round Curve	Curva redonda
 	Round Fan	Leque redondo
 	Round Join	Junção redonda
-	Round Pen	Pena redonda
+	Round Pen	Caneta redonda
 	Round Point	Ponta redonda
 	Rounded	Arredondado
 3d	Rounded	Arredondado
@@ -4475,9 +4475,8 @@ swatch	Sand	Areia
 	Scatter:	Dispersão:
 	Scissors	Tesoura
 	Scissors Tool	Ferramenta Tesoura
-	Scratch Disks	Discos de cópia
 	Screen (72 ppi)	Tela (72 ppi)
-	Screen Light	Luz tela
+	Screen Light	Luz de tela
 	Screen Mode	Modo de tela
 	Screen Mode Controls	Controles de modo de tela
 	Screens	Telas
@@ -4532,7 +4531,7 @@ swatch	Sand	Areia
 @msg	select an Intertwine group	selecione um grupo entrelaçado
 @msg	select an object in perspective	selecione um objeto em perspectiva
 @msg	select an Objects on Path group	selecione um grupo de objetos no caminho
-	Select Anchors	Selecionar âncoras
+	Select Anchors	Selecionar pontos de ancoragem
 	Select Appearance Item	Selecionar item de aparência
 	Select Art	Selecionar arte
 	Select art and choose Object › Pattern › Make.	Selecione arte e escolha Objeto › Padrão › Criar.
@@ -4559,7 +4558,7 @@ swatch	Sand	Areia
 @msg	select objects, not layers	selecione objetos, não camadas
 	Select Object…	Selecionar objeto…
 @msg	select one path, or give its `id`	selecione um caminho ou informe seu `id`
-	Select outlined text, then Find Matching Fonts.	Selecione texto contornado e depois Localizar fontes correspondentes.
+	Select outlined text, then Find Matching Fonts.	Selecione texto contornado e depois use Localizar fontes correspondentes.
 	Select Path	Selecionar caminho
 @msg	select paths or anchor points	selecione caminhos ou pontos de ancoragem
 @msg	select paths to join	selecione caminhos para unir
@@ -4605,7 +4604,7 @@ swatch	Sand	Areia
 	Selected Swatches Only (0)	Somente amostras selecionadas (0)
 	Selected Symbols Only	Somente símbolos selecionados
 	Selected Text Only	Somente texto selecionado
-	Selection & Anchor Display	Exibição de seleção e âncora
+	Selection & Anchor Display	Exibição de seleção e pontos de ancoragem
 	Selection Colors	Cores da seleção
 @msg	selection has no bounds	a seleção não tem limites
 	Selection Only	Somente seleção
@@ -4628,7 +4627,7 @@ swatch	Sand	Areia
 	Set Alignment, Keep Position	Definir alinhamento, manter posição
 	Set Alignment, Keep Position:	Definir alinhamento, manter posição:
 	Set Anchor	Definir ponto de ancoragem
-	Set Anchors	Definir âncoras
+	Set Anchors	Definir pontos de ancoragem
 	Set as Default	Definir como padrão
 	Set base color	Definir cor base
 	Set base color to the current color	Definir cor base para a cor atual
@@ -4836,7 +4835,7 @@ swatch	Sand	Areia
 	Single Right Quotation Mark	Aspa direita única
 	Single Width Only	Somente uma largura
 	Single Word Justification:	Justificação de palavra única:
-	Single-line Composer	Compositor de Linha Única
+	Single-line Composer	Compositor de linha única
 	Sixth Space	Espaço de sexto
 	Size Tile to Art	Dimensionar bloco para a arte
 	Size/Leading	Tamanho/entrelinhamento
@@ -4913,13 +4912,13 @@ swatch	Sand	Areia
 	Soft	Macio
 effect	Soft	Suave
 	Soft Amber	Âmbar suave
-	Soft Azure	Azure suave
+	Soft Azure	Azul-celeste suave
 	Soft Blue	Azul suave
 	Soft Cyan	Ciano suave
 	Soft Dome	Cúpula suave
 	Soft Green	Verde suave
 	Soft Light	Luz suave
-	Soft Light Wash	Aguada luz suave
+	Soft Light Wash	Aguada de luz suave
 	Soft Lime	Lima suave
 	Soft Magenta	Magenta suave
 	Soft Mix	Mistura suave
@@ -5044,7 +5043,7 @@ effect	Soft	Suave
 @msg	stop {i} needs `offset`	a parada {i} precisa de `offset`
 @msg	stop {i} needs a valid `color`	a parada {i} precisa de uma `color` válida
 @msg	stop {i}: `{k}` must be a number	parada {i}: `{k}` deve ser um número
-	Stops the Pen tool from deleting the anchor you click on a selected path, or adding one where you click its segment.	Impede que a ferramenta Caneta exclua a âncora clicada em um caminho selecionado ou adicione uma onde você clica no segmento dele.
+	Stops the Pen tool from deleting the anchor you click on a selected path, or adding one where you click its segment.	Impede que a ferramenta Caneta exclua o ponto de ancoragem clicado em um caminho selecionado ou adicione um onde você clica no segmento dele.
 	Straight Line	Linha reta
 	Straight or Curved Segment	Segmento reto ou curvo
 	Stray Points	Pontos soltos
@@ -5121,7 +5120,7 @@ file-filter	Swatch libraries	Bibliotecas de amostras
 	Switch x/y	Alternar x/y
 	Symbol Instance	Instância de símbolo
 	Symbol Libraries	Bibliotecas de símbolos
-	Symbol Libraries (on the roadmap)	Bibliotecas de Símbolos (no roadmap)
+	Symbol Libraries (on the roadmap)	Bibliotecas de símbolos (no roadmap)
 	Symbol Libraries Menu	Menu de bibliotecas de símbolos
 	Symbol Library	Biblioteca de símbolos
 	Symbol Options	Opções de símbolo
@@ -5174,7 +5173,7 @@ swatch	Tan	Canela
 swatch	Teal	Verde-azulado
 	Teal and Gold	Verde-azulado e ouro
 	Teal Glow	Brilho verde-azulado
-	Teal to Azure	Verde-azulado a azure
+	Teal to Azure	Verde-azulado a azul-celeste
 	Technical Drawing	Desenho técnico
 	Temperature/Tint	Temperatura/tom
 	Temperature/Tint…	Temperatura/tom…
@@ -5456,7 +5455,7 @@ file-filter	Templates	Modelos
 	Touch Type Tool	Ferramenta Texto de toque
 	Trace	Traçar
 	Trace the image with the Default preset	Traçar a imagem com a predefinição padrão
-	Tracing	Vetorização
+	Tracing	Traçado de imagem
 	Tracing Presets	Predefinições de traçado
 file-filter	Tracing presets	Predefinições de traçado
 	Tracing Presets…	Predefinições de traçado…
@@ -5769,10 +5768,10 @@ effect	Vertical	Vertical
 	Video Ruler Pixel Aspect Ratio:	Proporção de pixel das réguas de vídeo:
 	Video Thumbnail 1280×720	Miniatura de vídeo 1280×720
 	View Artboard Contents Only	Exibir somente o conteúdo da prancheta
-	View Artboard Only	Exibir Somente a Mesa de Trabalho
+	View Artboard Only	Exibir somente a prancheta
 	View Opacity Mask	Exibir máscara de opacidade
 	View PDF after saving	Exibir PDF após salvar
-	View {n}	Exibição {n}
+	View {n}	Visualização {n}
 	View:	Exibição:
 	Viewing Angle:	Ângulo de visualização:
 	Viewing Distance:	Distância de visualização:
@@ -5784,7 +5783,7 @@ swatch	Violet	Violeta
 	Visible Layers	Camadas visíveis
 	Vivid	Vívidas
 	Vivid Amber	Âmbar vívido
-	Vivid Azure	Azure vívido
+	Vivid Azure	Azul-celeste vívido
 	Vivid Blue	Azul vívido
 	Vivid Cyan	Ciano vívido
 	Vivid Green	Verde vívido
@@ -5925,7 +5924,7 @@ swatch	Yellow Green	Verde-amarelado
 	{count} linked image(s) changed since this document was saved. Show the new versions?	{count} imagem(ns) vinculada(s) alterada(s) desde que este documento foi salvo. Mostrar as novas versões?
 	{count} more rules: Export writes every one.	{count} regras a mais: a Exportação escreve cada uma.
 	{count} of {total} artboards	{count} de {total} pranchetas
-	{count} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	{count} objetos sem nome deixados de fora: nomeie-os, ou ative Objetos Sem Nome no menu do painel.
+	{count} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	{count} objetos sem nome deixados de fora: nomeie-os, ou ative Objetos sem nome no menu do painel.
 @msg	{C}: no effect at index {from}	{C}: nenhum efeito no índice {from}
 @msg	{depth}-bit PSD files in this colour mode can't be read	arquivos PSD de {depth} bits neste modo de cor não podem ser lidos
 	{effect} is already applied	{effect} já está aplicado
