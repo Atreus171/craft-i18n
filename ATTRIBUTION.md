@@ -433,6 +433,7 @@ their labels. After review in craft-i18n#211, Diagram in `ar`, `bg`, `de`, `et` 
 was changed to a schema/scheme word so it no longer repeats the Chart label. In `sv` it
 equals Chart ("Diagram") by choice, confirmed by @FredApps, a native speaker, in
 craft-i18n#211. In `da` and `hu` it still equals Chart, pending a native speaker's choice.
+
 ## PhotoCraft: Rotate View Left and Right from photocraft#4931
 
 Photocraft #4931, submitted by @FredApps, carried translations of "Rotate View Left" and
@@ -469,6 +470,7 @@ The two panel layout recovery messages were migrated from PhotoCraft commit `786
 - Partial catalog: 368 app-specific rows covering the 219 revised UI values, all 148 prepared additional strings and the corrected capture-inventory noun phrase. 0 equivalent rows are supplied by the existing Italian common catalog and are not duplicated.
 - Keys, placeholders, escapes and trailing ellipses are preserved; technical terms stay in English. Written from the meaning of the English, without consulting another product's localisation.
 - These rows do not wire Craft Anything to craft-i18n or update its release pin. They become visible only after the app adopts/syncs this catalog through the upstream workflow.
+
 ## DesignCraft: Adjust Layout (designcraft#2811)
 
 Adds `locales/<code>/designcraft.tsv` for DesignCraft's 15 non-English interface locales
@@ -621,6 +623,7 @@ AI-assisted from the plain meaning of the English and this repository's
 existing catalog terminology. No other product's localisation was consulted.
 These 24 translations have not been reviewed by native speakers and are listed
 in the corresponding PhotoCraft Draft lists.
+
 ## VectorCraft: Hebrew technical message terminology review (2026-12-10)
 
 32 existing `@msg` translations introduced by @dotCooCoo in
@@ -793,6 +796,7 @@ One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of 
 Up and Down keys (`kbd.up`, `kbd.down`) and WordCraft's own `Down`, which keeps its present wording. Written by
 @mOqOm with Claude Code, AI-assisted, from the plain meaning of the English; no other product's localisation
 was consulted. Not yet reviewed by a native speaker.
+
 ## WordCraft: the indent unit in characters (storytold/wordcraft#6065)
 
 One row in `wordcraft.tsv`: `ch`, the unit WordCraft's Paragraph dialog shows and accepts for an
@@ -801,10 +805,12 @@ indent measured in characters (storytold/wordcraft#6530), beside each catalog's 
 word in its "Characters" rows. Contributor: @Nghiathan13 with Claude Code (Opus 5.5), AI-assisted:
 written from the plain meaning of the English and the catalogs' own wording, with no other
 product's localisation consulted. **No native speaker has reviewed these rows.**
+
 ## PhotoCraft: Hebrew photographic warming and cooling filter names (2026-11-21)
 
 5 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
 Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
+
 ## WordCraft Hebrew paragraph spacing preset: Open (2026-11-22)
 
 One original Hebrew `spacing / Open` catalog row distinguishes the Paragraph Spacing
@@ -813,6 +819,7 @@ preset from File > Open. Its meaning is taken from WordCraft's current
 translation. Drafted with AI assistance from the English meaning; independent
 native-speaker review and a live WordCraft screenshot have not been performed.
 Contributor: @nocturney.
+
 ## WordCraft Hebrew: paragraph spacing fields and citation provider controls (2026-11-22)
 
 Four additional WordCraft ribbon UI strings from the current English sources in
@@ -825,16 +832,20 @@ were checked against the existing Hebrew WordCraft and common catalogs.
 Independent native-speaker review, hosted Rust CI and live WordCraft RTL UI
 verification have not been completed. This is a translation source proposal only.
 Contributor: @nocturney.
+
 ## PhotoCraft: Hebrew import, export, layer cleanup and constraints (2026-11-21)
 
 4 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
 Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
+
 ## PhotoCraft: Italian rows for strings added since storytold/craft-i18n#267
 
 Fabio D'Alessandro (@fabiodalez-dev) wrote 253 new Italian (`it`) rows in `locales/it/photocraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at PhotoCraft `e20e9a9` and are not already proposed in storytold/craft-i18n#264, #267 or #289. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Penna, Sfumino, Tavola da disegno, Set di dati, Cronologia); no other product's localisation was consulted or copied.
+
 ## WordCraft: Italian rows for strings added since storytold/craft-i18n#267
 
 Fabio D'Alessandro (@fabiodalez-dev) wrote 114 new Italian (`it`) rows in `locales/it/wordcraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at WordCraft `8a047c33` and are not already proposed in storytold/craft-i18n#267. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Revisioni, Stampa unione, Tabella Design, Record); no other product's localisation was consulted or copied.
+
 ## DesignCraft: Hebrew Adjust Layout (designcraft#2811)
 
 Adds seven Hebrew rows in `locales/he/designcraft.tsv` for the Adjust Layout
@@ -940,6 +951,7 @@ Two AI-assisted refinements of existing Hebrew drafts, retaining the original co
 ## DesignCraft: distinguish page transitions from page breaks
 
 Two AI-assisted refinements of migrated Hebrew values, retaining their original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/engine/src/cmd/transitions.rs (page.transition and page.transitions) and crates/doc/src/page.rs (PageTransition and TransitionKind), define timed visual effects for interactive PDF, not page breaks. The two existing keys are now marked as drafts pending independent Hebrew review; no new catalog keys or other changes. No third-party product localization consulted or copied. Installed RTL review remains pending.
+
 ## DesignCraft: built-in mojikumi set names (designcraft#3618)
 
 Adds four rows to `locales/ja/designcraft.tsv`: the names of DesignCraft's built-in mojikumi sets
@@ -969,9 +981,11 @@ reviewed these rows during the port. All 650 rows are listed as Drafts in
 (storytold/craft-i18n#730), drafted with AI assistance from the English labels
 in `craft-libs@823197fc` and the existing French terminology. Native-speaker
 review is not recorded.
+
 ## Hebrew PhotoCraft built-in brush presets (2026-12-10)
 
 37 original Hebrew rows (34 preset names and three group names) from `photocraft@892970771c8b07b26d0aac62b40eadcff07bed2e`, following photocraft#21158. Existing catalog entries and credits are unchanged. Written by @nocturney with ChatGPT (OpenAI) AI assistance from the English source and existing Craft Hebrew terminology; no other product localization was consulted. Independent native-speaker review and installed Hebrew RTL UI verification are pending; the new rows are listed in `drafts/he/photocraft.tsv`.
+
 ## VectorCraft: Hebrew terminology and UI wording review (2026-12-10)
 
 23 existing interface translations introduced by @dotCooCoo in
@@ -992,6 +1006,7 @@ this follow-up therefore adds 19 distinct wording corrections, for 74 in total i
 Physical packaging panels were distinguished from UI panels. All original credit, source keys,
 placeholders and draft entries are retained. No new coverage or native-speaker review is claimed;
 independent native-speaker and live RTL validation are pending.
+
 ## FilmCraft: Hebrew camera RAW source settings and hardware encoder controls (2026-12-10)
 
 18 original Hebrew rows by @nocturney with ChatGPT assistance, written from the plain meaning of the English in FilmCraft at `a8cd4562540f1298bc172e3b51acac5076600852` (source: `crates/ui-egui/src/panels/menu_dialogs.rs` and `crates/ui-egui/src/panels/export_mode/settings.rs`). Coverage lead: craft-i18n#701; no wording from other locales was used. Existing Hebrew wording and credits retained. All added rows are listed as Drafts; independent native-speaker review and installed RTL verification remain pending.
@@ -1003,15 +1018,19 @@ Two additional original Hebrew rows by @nocturney (ChatGPT-assisted), from FilmC
 ## FilmCraft: Hebrew stabilization controls and status (2026-12-11)
 
 Three original Hebrew rows by @nocturney with ChatGPT assistance, independently drafted from the English in FilmCraft at `649f2768dcfa3dfd41bbff4d8b8321d9b7393ab0`: `crates/ui-egui/src/panels/effect_controls.rs` and `crates/ui-egui/src/app/frame.rs`. Existing Hebrew rows and credits retained. All three are listed as Drafts; independent native-speaker and installed RTL review remain pending.
+
 ## PhotoCraft: Hebrew Character panel menu (2026-12-12)
 
 Eight original clean-room Hebrew translations by @nocturney with ChatGPT assistance, from the English command labels in the official PhotoCraft source at `b6fb933bda10fc95f1cb6a070247ee5380bcfd17` ([photocraft#20369](https://github.com/storytold/photocraft/pull/20369)), `crates/ui-egui/src/tools/type_tool/character_menu_ui.rs`. Existing translations are unchanged. Independent native-speaker review and live RTL validation are pending; new rows eligible for the Draft list are listed there.
+
 ## FilmCraft: Hebrew transcript export (2026-12-12)
 
 Ten original clean-room Hebrew rows by @nocturney (AI-assisted, ChatGPT), from official English source at filmcraft@7fb9700f4e04fdb334c4006a14fac9f21000737a; previously proposed in filmcraft#5062 (comment 7632872651). No third-party product localization consulted. Independent native-speaker and rendered RTL review pending; rows listed as drafts.
+
 ## FilmCraft: Hebrew transition controls
 
 Six Hebrew FilmCraft transition-control rows in `locales/he/filmcraft.tsv` were drafted by nocturney with ChatGPT assistance directly from the official English source and context in `storytold/filmcraft@f348f0f09769d7fba1c21ae7e20db03ce4260c08`, following the prior coordinated proposal in filmcraft #5062 (comment 7629793854). No third-party translation was copied. Independent native-speaker and rendered RTL review remain pending; the keys are listed in `drafts/he/filmcraft.tsv`.
+
 ## FilmCraft: Hebrew project transcript search (2026-12-12)
 
 Sixteen rows were added to `locales/he/filmcraft.tsv` from the plain meaning of the
@@ -1021,23 +1040,29 @@ assisted with drafting these clean-room translations; no other product localizat
 consulted. Native-speaker review is pending, and all sixteen keys are listed in
 `drafts/he/filmcraft.tsv`. The shared `Searching…` key is intentionally excluded
 because it is proposed in [craft-i18n#657](https://github.com/storytold/craft-i18n/pull/657).
+
 ## FilmCraft: Hebrew monitor display commands (2026-12-12)
 
 Three rows were added to `locales/he/filmcraft.tsv` from the English command labels in
 [FilmCraft keyboard commands](https://github.com/storytold/filmcraft/blob/c8f425c7b17d596c73b60b2f9e68e79a69dd67d4/crates/ui-egui/src/panels/keyboard.rs). ChatGPT assisted with these clean-room drafts; no other product localization was consulted.
 Native-speaker review is pending, and all three keys are listed in `drafts/he/filmcraft.tsv`.
+
 ## FilmCraft: Hebrew system information dialog (2026-12-12)
 
 Nine original Hebrew translations from the official English source in [FilmCraft #6005](https://github.com/storytold/filmcraft/pull/6005), checked at `filmcraft@f7a4084618d760aafe7b594de3e9016644325199`, AI-authored by ChatGPT for the contributing account nocturney, from the English meaning without consulting another product localization (clean room); no human translation authorship is claimed. Independent native-speaker and rendered RTL review pending; all nine keys are listed in `drafts/he/filmcraft.tsv`.
+
 ## FilmCraft: Hebrew Dolby Vision base-layer names (2026-12-12)
 
 Seven clean-room Hebrew translations authored by ChatGPT for contributor nocturney, from the English names in [craft-media at f1ae750](https://github.com/storytold/craft-libs/blob/f1ae750aa7124907fc6a84412735114f83b2a135/crates/media/src/dolby_vision.rs), used by [FilmCraft #5750](https://github.com/storytold/filmcraft/pull/5750). No other product localisation consulted or copied. Independent native-speaker and rendered RTL review remain pending; all seven keys are listed in the FilmCraft draft list.
+
 ## PdfCraft: Hebrew image optimization label (2026-12-12)
 
 One clean-room Hebrew translation authored by ChatGPT for contributor nocturney, from the English label in [PdfCraft #9739](https://github.com/storytold/pdfcraft/pull/9739) at [optimize_ui.rs:425](https://github.com/storytold/pdfcraft/blob/58129601742e03edacaaff37b8d1579b25750a46/crates/ui-egui/src/workflows/optimize_ui.rs#L425). No other product localisation consulted or copied. Independent native-speaker and rendered RTL review remain pending; the key is listed in the PdfCraft draft list.
+
 ## FilmCraft: fit oversized media (2026-12-13)
 
 ChatGPT independently drafted this Hebrew row from the English source in FilmCraft at `5254e46e13bbaa9ed9853734c0ee7011a66ef38d` (#6064); @nocturney is the submitting contributor. No other product localization was consulted or copied, and no separate human translator or native-speaker or rendered RTL review is recorded. The row is listed in `drafts/he/filmcraft.tsv`.
+
 ## PdfCraft: Hebrew monochrome printing controls (2026-12-13)
 
 Two clean-room Hebrew translations authored by ChatGPT for contributor nocturney from the official English source of [PdfCraft #8183](https://github.com/storytold/pdfcraft/pull/8183), merged at [59475f8](https://github.com/storytold/pdfcraft/commit/59475f8574a37070cf2987c3bca7922b1f8528c7), in the advanced print settings. No other product localisation was consulted. Both keys are listed as drafts; independent native-speaker review and rendered RTL verification remain pending.
@@ -1045,6 +1070,7 @@ Two clean-room Hebrew translations authored by ChatGPT for contributor nocturney
 ## PdfCraft: Hebrew duplex printing controls (2026-12-15)
 
 - Four draft Hebrew labels by @nocturney, with ChatGPT assistance, from the English meaning and source context in storytold/craft-libs@9888a585552d872ec94734daf064f96a0a25c41e (crates/print/src/ui/panel.rs), pinned by PdfCraft at fff65e898fca8aabfd169efb0c7f2032b75f55c4. No other product localization was used as a translation source. Native-speaker and rendered RTL review pending. Existing Page Setup proposal in craft-i18n#582 is intentionally not duplicated.
+
 ## Slovak additions for four apps
 
 @lachyboy used OpenAI Codex to translate 521 Craft Launcher, 209 VectorCraft, 165 CADCraft and
@@ -1065,9 +1091,11 @@ French catalogs already use ("Répartir", "Espacement des caractères", "Fichier
 other product's localisation was consulted. "Contour" (the panel listing a shape's contours) is
 "Contours", so it differs from "Stroke", which the shared catalog translates "Contour". @barust-a, a native
 speaker, reviewed every row.
-### Hebrew FontCraft Browse catalog additions (2026-12-21)
+
+## Hebrew FontCraft Browse catalog additions (2026-12-21)
 
 55 rows from the English FontCraft source `edb80a5e25f00508b16aca0c1eed45003dd118c2`, AI-assisted (OpenAI ChatGPT), clean-room. Qwen Compact terminology suggestions were reviewed; no model-generated translation batch was accepted. 54 app-specific rows are listed as Drafts; `Browse` is shared in other locales and cannot be listed as an app Draft. Three placeholder-only templates intentionally preserve the source formatting. Independent native-speaker review and live RTL validation remain pending.
+
 ## Simplified Chinese PhotoCraft selection menu
 
 Five Simplified Chinese (`zh-hans`) rows in `locales/zh-hans/photocraft.tsv` for the right-click menus of the
@@ -1076,6 +1104,7 @@ selection tools (`Add To Selection`, `Subtract From Selection`, `Intersect Selec
 English source in `storytold/photocraft` (`crates/ui-egui/src/canvas/canvas_tool_menu.rs`) with the words the catalog
 already uses for selections, inverting and work paths. No native-speaker review is recorded; the rows are listed in
 `drafts/zh-hans/photocraft.tsv`.
+
 ## Hebrew EffectCraft: shared catalog migration
 
 Migrates 30 existing original Hebrew translations from storytold/effectcraft#3438
@@ -1114,9 +1143,11 @@ Five new AI-assisted Hebrew camera tool labels by @nocturney (ChatGPT), written 
 - 6 December 2026: reviewed seven newly migrated EffectCraft labels for terminology consistency with the preserved 270-row catalog. @nocturney with ChatGPT assistance aligned Keyframe, Anchor Point, Pixel Aspect Ratio and Transform terminology and corrected one incomplete count label. Source keys checked against current official EffectCraft UI table (blob e23d26f25f4ded81525a14a889bb1dbdd857a341) or official EffectCraft catalog inventory (blob f878dfaa91502fa19eaa995393c1dffd8b68aea8). All source keys, context variants, previous 270 rows, placeholders and original @hrb9 translation credit retained. Independent native-speaker and installed RTL review pending; no runtime or cutover changes.
 
 - 7 December 2026: @nocturney with ChatGPT assistance corrected four Track Matte rows (including the menu context and picker hint) to distinguish masks sourced from another layer from motion tracking. Source: official EffectCraft commit `8e24f38425976aa8f56c286099bb960da7b1ab7b`, `crates/ui-egui/src/panels/timeline.rs` blob `d42f0933acf2d5fbd814c5df8ba3e0fed1e2d24b` (lines 3253–3297). All 1,818 catalog rows, source keys and original contributor credits retained; the four revised rows are listed as drafts. Independent native-speaker and installed RTL review pending; no runtime or cutover changes.
+
 ## Persian VectorCraft catalog coverage additions
 
 OpenAI Codex added 1,347 rows to `locales/fa/vectorcraft.tsv`, using the plain meaning of the English keys already present in the corresponding catalogs across locales in this repository and following existing Persian terminology. This clean-room comparison excludes keys covered by the Persian shared catalog and is not a fresh extraction from the latest app source. No native speaker has reviewed these additions or corrections. The 1,345 eligible additions are listed in `drafts/fa/vectorcraft.tsv` for review. The two remaining additions are `@id` labels (`object.pathfinder.outline` and `pathfinder.outline`); Weblate does not offer them for review and they likewise await native-speaker review.
+
 ## Persian GridCraft catalog
 
 OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv` from the plain meaning of GridCraft's English keys, reusing and adapting this repository's existing Persian terminology. The source is `storytold/gridcraft@d72108677929c225ff39fa6aee0a36da84a64563`: the interface catalogs under `crates/ui-egui/src/i18n/`, function-argument help in `crates/functions/src/params.rs`, and the live function registry exposed by `gridcraft_engine::cmd::formulas::function_list`. The inventory contains 2,198 distinct context/source keys, including 480 function descriptions and 286 argument names; every one resolves through the Persian app or shared catalog. The earlier Quick Analysis entries held here are retained. No other product's translation was consulted or copied. No native speaker has reviewed these additions. The 1,992 eligible app rows are listed in `drafts/fa/gridcraft.tsv`; the 3 shared-key overrides are ineligible for Weblate draft lists and likewise await native-speaker review.
