@@ -647,3 +647,8 @@ swatch	[Registration]
 @msg	{var_key} must be at most {most}
 @msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)
 @msg	{w} × {h} pixels take {rgba} bytes as RGBA
+@msg	Converting {name}
+@msg	Opening {name}
+	Page {n} of {total}
+	Reading the file…
+@plural	{n} more file waiting|{n} more files waiting

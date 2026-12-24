@@ -2440,6 +2440,7 @@ file-filter	Composite fonts	复合字体
 	Convert to Straight Lines	转换为直线
 	Convert to Text	转换为文本
 	Convert to Working Space	转换为工作空间
+@msg	Converting {name}	正在转换 {name}
 	Convert {name} to process	将 {name} 转换为印刷色
 	Convert:	转换：
 	Converts the artwork and artboards on the canvas to the display's color profile where the system does not already do so; off, the canvas is drawn in sRGB.	在系统尚未进行转换时，将画布上的图稿和画板转换为显示器的颜色配置文件；关闭此项后，画布以 sRGB 绘制。
@@ -6153,6 +6154,7 @@ digits	Odia	奥里亚数字
 	Open {app}	打开 {app}
 @msg	Opened {url}	已打开 {url}
 	Opening Files	打开文件
+@msg	Opening {name}	正在打开 {name}
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	打开时略去了 VectorCraft 尚无法读取的内容（{what}），替换该文件会永久丢失这些内容。要保留它们，请以其他名称存储。
 	Opens files in other apps	在其他应用中打开文件
 	Opens network connections	打开网络连接
@@ -6278,6 +6280,7 @@ imageTrace	Outline	轮廓
 @msg	page art is missing pattern {name}	页面图稿缺少图案 {name}
 @msg	page art is missing swatch {name}	页面图稿缺少色板 {name}
 	Page Cover 1640×624	主页封面 1640×624
+	Page {n} of {total}	页面 {n} / {total}
 	Page information	页面信息
 	Page Isolated Blending	页面隔离混合
 	Page Knockout Group	页面挖空组
@@ -6813,6 +6816,7 @@ swatch	Radial White, Black	径向 白色、黑色
 	Read Shortcut Set File	读取快捷键组文件
 	Read the objects it is given	读取交给它的对象
 	Read the objects it is given, and the document's settings, artboards, layers and swatches	读取交给它的对象，以及文档的设置、画板、图层和色板
+	Reading the file…	正在读取文件…
 @msg	read-only field '{field}' changed	只读字段 '{field}' 已更改
 	Reads or sets environment variables	读取或设置环境变量
 	Real World:	真实世界：
@@ -10419,6 +10423,7 @@ variable-list-two	{0}, {1}	{0}和{1}
 	{n} match	{n} 个匹配项
 	{n} matches	{n} 个匹配项
 @plural	{n} more export waiting|{n} more exports waiting	另有 {n} 个导出等待中
+@plural	{n} more file waiting|{n} more files waiting	另有 {n} 个文件等待中
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	另有 {n} 条规则：导出时会全部写出。
 @plural	{n} more save waiting|{n} more saves waiting	另有 {n} 个保存等待中
 @plural	{n} object highlighted|{n} objects highlighted	已标示 {n} 个对象
