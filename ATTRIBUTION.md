@@ -37,7 +37,7 @@ catalog came from (`<app>@<sha>`). Translations are contributed under the reposi
 | `ka` | WordCraft: Davit Matchakhelidze (@devius), native speaker, with Claude Code; VectorCraft: Davit Matchakhelidze (@devius), native speaker, with Claude Code; CADCraft: Davit Matchakhelidze (@devius), native speaker, with Claude Code; PhotoCraft: Davit Matchakhelidze (@devius), native speaker, with Claude Code; FilmCraft: Davit Matchakhelidze (@devius), native speaker, with Claude Code; ArtCraft Launcher: Davit Matchakhelidze (@devius), native speaker, with Claude Code; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; LightCraft (lightcraft#3975, "Golden Ratio"): @P2Hdontusegithub with Claude Code, AI-assisted, written from the plain meaning of the English; not reviewed by a native speaker; StencilCraft (stencilcraft catalog added in craft-i18n#554, AI-drafted; 17 rows reworded): Davit Matchakhelidze (@devius), native speaker, with Claude Code; native-speaker-directed review of every row of the existing AI catalog, not a translation from scratch; terminology and doubtful strings decided by the translator, individual rows not reviewed line by line | `wordcraft@23d1092`, `vectorcraft@589f0ea`, `cadcraft@f9cb705`, `photocraft@2772ac1`, `filmcraft@1d44220`, `craft-launcher@d78d248`, `pdfcraft#5699`, `lightcraft#3975`, `craft-i18n#554` |
 | `kk` | PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PdfCraft (pdfcraft#162, redaction messages): @eliets2, AI assistance not stated, not reviewed by a native speaker; PdfCraft (pdfcraft#2298, "Coming soon"): @snipeTR, AI assistance not stated, not recorded as native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | `pdfcraft@ecdd1e6`, `pdfcraft#162`, `pdfcraft#2298`, `pdfcraft#5880`, `pdfcraft#5699` |
 | `kn` | PhotoCraft (photocraft.tsv, 4,320 rows): by @ruchirguitar with Claude Code (Opus 5.6), AI-assisted, clean-room, written from the plain meaning of the English, using the GridCraft catalog's terms where the meaning is the same; not yet reviewed by a native speaker (listed as drafts) | — (written here) |
-| `ko` | WordCraft: @taxjung85 (87 rows added from WordCraft PR 1946; AI assistance not stated; no independent native-speaker review recorded); earlier WordCraft translations: no individual credit recorded upstream; PhotoCraft: PhotoCraft contributors; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed, AI-drafted; FilmCraft: FilmCraft contributors; CADCraft: @huk082 (AI-assisted); PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; GridCraft (gridcraft#795, Quick Analysis): @vangel76 with Claude Code, AI-assisted, not reviewed by a native speaker; Korean terminology via @writingdeveloper (original 28-item patch in pdfcraft#1976, follow-up 12 terms credited in pdfcraft#5358 and migrated at craft-i18n 31f1ab5); 18 additional PdfCraft entries by @writingdeveloper, AI-assisted from English and awaiting independent native-speaker review | `wordcraft@67a0e72`, `wordcraft@c10637f`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `filmcraft@48088e3`, `cadcraft@c4d9e6a`, `pdfcraft@ecdd1e6`, `pdfcraft#5880`, `pdfcraft#5699`, `gridcraft#795`, `pdfcraft#1976`, `pdfcraft#5358`, `craft-i18n#290` |
+| `ko` | WordCraft: @taxjung85 (87 rows added from WordCraft PR 1946; AI assistance not stated; no independent native-speaker review recorded); earlier WordCraft translations: no individual credit recorded upstream; PhotoCraft: PhotoCraft contributors; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed, AI-drafted; FilmCraft: FilmCraft contributors; CADCraft: @huk082 (AI-assisted); PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; GridCraft (gridcraft#795, Quick Analysis): @vangel76 with Claude Code, AI-assisted, not reviewed by a native speaker; Korean terminology via @writingdeveloper (original 28-item patch in pdfcraft#1976, follow-up 12 terms credited in pdfcraft#5358 and migrated at craft-i18n 31f1ab5); 18 additional PdfCraft entries by @writingdeveloper, AI-assisted from English and awaiting independent native-speaker review; VectorCraft (vectorcraft#3338, 252 rows: preset, print, PDF, swatch and dialog names): AKY (@arksky1), AI assistance not stated; ported by @dotCooCoo, AI-assisted, with about 30 rows reworded to match the catalog's terms; no native-speaker review recorded | `wordcraft@67a0e72`, `wordcraft@c10637f`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `filmcraft@48088e3`, `cadcraft@c4d9e6a`, `pdfcraft@ecdd1e6`, `pdfcraft#5880`, `pdfcraft#5699`, `gridcraft#795`, `pdfcraft#1976`, `pdfcraft#5358`, `craft-i18n#290`, `vectorcraft#3338` |
 | `lo` | PdfCraft: @bounkirdni-2025, clean-room; later additions AI-assisted, not separately native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; FilmCraft (filmcraft#2123): @bounkirdni-2025, contributor-original clean-room Lao translations of FilmCraft's English labels; AI assistance not stated, not recorded as native-reviewed; VectorCraft (vectorcraft#2222): @bounkirdni-2025 (Bone NI), a native Lao speaker, translated and reviewed these rows, contributor-original clean-room Lao translations of VectorCraft's English labels, carried over unchanged | `pdfcraft@ecdd1e6`, `pdfcraft#5880`, `pdfcraft#5699`, `filmcraft#2123`, `filmcraft@c83a6e9`, `vectorcraft#2222`, `vectorcraft@d9f80b0` |
 | `lt` | PdfCraft: PdfCraft contributors, clean-room, original catalog reviewed by a native speaker; later additions AI-assisted, not separately native-reviewed; PdfCraft (pdfcraft#162, redaction messages): @eliets2, AI assistance not stated, not reviewed by a native speaker; PdfCraft (pdfcraft#2298, "Coming soon"): @snipeTR, AI assistance not stated, not recorded as native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | `pdfcraft@ecdd1e6`, `pdfcraft#162`, `pdfcraft#2298`, `pdfcraft#5880`, `pdfcraft#5699` |
 | `lv` | Shared catalog, ArtCraft Launcher, PdfCraft and WordCraft: @grigals with Claude Code (Opus 5.5), AI-translated from the plain meaning of the English; reviewed by @grigals, a native speaker; not every row was read line by line; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | — (written here), `pdfcraft#5699` |
@@ -464,6 +464,18 @@ format has no `@msgplural` context.
 
 Written by Lucas Batista (@batistalucasv) with AI assistance from the plain meaning of the English text and existing `pt-br` catalog terminology (`photocraft.tsv`, `vectorcraft.tsv`, `cadcraft.tsv`), reviewed by the contributor (a native speaker). No third-party product's localisation was consulted.
 
+## VectorCraft: `pt-br` sentence case and terms
+
+`locales/pt-br/vectorcraft.tsv` takes the wording of storytold/vectorcraft#6337 and
+storytold/vectorcraft#6338 by @williangauze, a native Brazilian Portuguese speaker, under MIT OR
+Apache-2.0: labels in sentence case and one term for each concept (path is "caminho", artboard is
+"prancheta", stroke is "traçado", Image Trace is "traçado de imagem"). "Minus Back" and "Minus Front"
+are kept in English on purpose, as in that wording. 2,092 rows change and 1,390
+VectorCraft rows are added, 190 of them overriding a shared row. 48 rows that now match the shared
+catalog are removed. @dotCooCoo ported the rows and corrected about 420 of them (proper nouns, key
+names, menu paths and the terms above). The port and those corrections were AI-assisted.
+No native-speaker review of the port or of those corrections is recorded.
+
 ## VectorCraft Persian catalog
 
 `locales/fa/vectorcraft.tsv` is a new catalog of 11,339 rows covering VectorCraft's interface strings at
@@ -729,3 +741,24 @@ were checked against the existing Hebrew WordCraft and common catalogs.
 Independent native-speaker review, hosted Rust CI and live WordCraft RTL UI
 verification have not been completed. This is a translation source proposal only.
 Contributor: @nocturney.
+
+## VectorCraft Chinese interface additions (vectorcraft#12810)
+
+Ported 323 Simplified Chinese and 327 Traditional Chinese rows contributed by
+@oksandao in [VectorCraft #12810](https://github.com/storytold/vectorcraft/pull/12810)
+under MIT OR Apache-2.0. The port preserves the existing shared and VectorCraft
+catalog entries, and the contributor's wording except in 5 `zh-hans` and 14
+`zh-hant` rows that @dotCooCoo corrected, either to the terms the catalogs already
+use (`光晕` and `光暈` for flares, and in `zh-hant` `字體` for font, `靠齊` for snap
+and `相符項目` for match) or to the meaning of the English. The port and those
+corrections were AI-assisted. vectorcraft#12810 does not state AI assistance, how
+the wording was prepared, or a native-speaker review, and no native speaker
+reviewed these rows during the port. All 650 rows are listed as Drafts in
+`drafts/zh-hans/vectorcraft.tsv` and `drafts/zh-hant/vectorcraft.tsv`.
+
+## WordCraft: French Paragraph dialog labels
+
+@marlon353 contributed twelve French rows for the shared Paragraph dialog
+(storytold/craft-i18n#730), drafted with AI assistance from the English labels
+in `craft-libs@823197fc` and the existing French terminology. Native-speaker
+review is not recorded.
