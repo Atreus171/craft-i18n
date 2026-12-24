@@ -1021,3 +1021,8 @@ Two clean-room Hebrew translations authored by ChatGPT for contributor nocturney
 ## PdfCraft: Hebrew duplex printing controls (2026-12-15)
 
 - Four draft Hebrew labels by @nocturney, with ChatGPT assistance, from the English meaning and source context in storytold/craft-libs@9888a585552d872ec94734daf064f96a0a25c41e (crates/print/src/ui/panel.rs), pinned by PdfCraft at fff65e898fca8aabfd169efb0c7f2032b75f55c4. No other product localization was used as a translation source. Native-speaker and rendered RTL review pending. Existing Page Setup proposal in craft-i18n#582 is intentionally not duplicated.
+## Slovak additions for four apps
+
+@lachyboy used OpenAI Codex to translate 521 Craft Launcher, 209 VectorCraft, 165 CADCraft and
+51 FilmCraft strings from English and correct the FilmCraft Script panel name. The contributor
+is a native Slovak speaker. These changes have not had manual native-speaker review.
