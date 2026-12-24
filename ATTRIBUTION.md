@@ -1055,3 +1055,6 @@ French catalogs already use ("Répartir", "Espacement des caractères", "Fichier
 other product's localisation was consulted. "Contour" (the panel listing a shape's contours) is
 "Contours", so it differs from "Stroke", which the shared catalog translates "Contour". @barust-a, a native
 speaker, reviewed every row.
+### Hebrew FontCraft Browse catalog additions (2026-12-21)
+
+55 rows from the English FontCraft source `edb80a5e25f00508b16aca0c1eed45003dd118c2`, AI-assisted (OpenAI ChatGPT), clean-room. Qwen Compact terminology suggestions were reviewed; no model-generated translation batch was accepted. 54 app-specific rows are listed as Drafts; `Browse` is shared in other locales and cannot be listed as an app Draft. Three placeholder-only templates intentionally preserve the source formatting. Independent native-speaker review and live RTL validation remain pending.
