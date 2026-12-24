@@ -1005,3 +1005,6 @@ Native-speaker review is pending, and all three keys are listed in `drafts/he/fi
 ## FilmCraft: Hebrew system information dialog (2026-12-12)
 
 Nine original Hebrew translations from the official English source in [FilmCraft #6005](https://github.com/storytold/filmcraft/pull/6005), checked at `filmcraft@f7a4084618d760aafe7b594de3e9016644325199`, AI-authored by ChatGPT for the contributing account nocturney, from the English meaning without consulting another product localization (clean room); no human translation authorship is claimed. Independent native-speaker and rendered RTL review pending; all nine keys are listed in `drafts/he/filmcraft.tsv`.
+## FilmCraft: Hebrew Dolby Vision base-layer names (2026-12-12)
+
+Seven clean-room Hebrew translations authored by ChatGPT for contributor nocturney, from the English names in [craft-media at f1ae750](https://github.com/storytold/craft-libs/blob/f1ae750aa7124907fc6a84412735114f83b2a135/crates/media/src/dolby_vision.rs), used by [FilmCraft #5750](https://github.com/storytold/filmcraft/pull/5750). No other product localisation consulted or copied. Independent native-speaker and rendered RTL review remain pending; all seven keys are listed in the FilmCraft draft list.
