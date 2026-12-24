@@ -1068,7 +1068,6 @@ numerals	Context	संदर्भानुसार
 	Flat OpenDocument Text (*.fodt)	सपाट OpenDocument मजकूर (*.fodt)
 	Float	तरंगते ठेवा
 	Floor	फ्लोअर
-	Focus	फोकस
 	Folder agents can open from	एजंट जेथून फाइल उघडू शकतात ते फोल्डर
 	Folder agents can save to	एजंट जेथे फाइल जतन करू शकतात ते फोल्डर
 	Folder path	फोल्डरचा मार्ग
@@ -2513,7 +2512,7 @@ spacing	Open	मोकळे
 	Show all	सर्व दाखवा
 	Show all formatting marks	सर्व स्वरूपण चिन्हे दाखवा
 	Show All Levels	सर्व स्तर दाखवा
-	Show all revisions inline	सर्व पुनरावृत्त्या ओळीतच दाखवा
+	Show all revisions inline	सर्व सुधारणा ओळीतच दाखवा
 	Show changes at:	बदल या स्तरावर दाखवा:
 	Show changes in:	बदल यात दाखवा:
 	Show Comments	टिप्पण्या दाखवा
@@ -2549,7 +2548,7 @@ spacing	Open	मोकळे
 	Show or Hide Style	शैली दाखवा किंवा लपवा
 	Show Quick Access Toolbar	जलद प्रवेश टूलबार दाखवा
 	Show replace	बदलून टाकण्याचे पर्याय दाखवा
-	Show revisions in balloons	पुनरावृत्त्या फुग्यांमध्ये दाखवा
+	Show revisions in balloons	सुधारणा फुग्यांमध्ये दाखवा
 	Show similar fonts	समान फॉन्ट दाखवा
 	Show styles	शैली दाखवा
 	Show Text Formatting	मजकूर स्वरूपण दाखवा
