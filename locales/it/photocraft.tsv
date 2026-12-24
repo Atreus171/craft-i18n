@@ -1876,8 +1876,8 @@ colorRange	Invert	Inverti
 	Invert All	Inverti tutto
 	Invert has no settings.	Inverti non ha impostazioni.
 	Invert Selection	Inverti selezione
-	Invert Source 1	Inverti origine 1
-	Invert Source 2	Inverti origine 2
+	Invert Source 1	Inverti sorgente 1
+	Invert Source 2	Inverti sorgente 2
 	Invert…	Inverti…
 	Iris Blur	Sfocatura diaframma
 	Iris Blur…	Sfocatura diaframma…
@@ -3405,8 +3405,8 @@ curves	Smooth	Leviga
 	Some notes are placed outside the canvas.	Alcune note si trovano fuori dal quadro.
 	Some settings could not be saved; the raws stay open	Alcune impostazioni non sono state salvate; i raw restano aperti
 	Sort By Name	Ordina per nome
-	Source 1 Channel	Canale origine 1
-	Source 2 Channel	Canale origine 2
+	Source 1 Channel	Canale sorgente 1
+	Source 2 Channel	Canale sorgente 2
 	Source Channel	Canale sorgente
 	Source Files	File di origine
 	Source Folder	Cartella di origine
@@ -3418,7 +3418,7 @@ curves	Smooth	Leviga
 	Source2 Channel	Canale sorgente 2
 	Source2 Invert	Inverti sorgente 2
 	Source:	Sorgente:
-	Source: document closed	Origine: documento chiuso
+	Source: document closed	Sorgente: documento chiuso
 	Source: not set ({key}-click with Clone Stamp)	Sorgente: non impostata ({key}-clic con Timbro clone)
 	Source: set	Sorgente: impostata
 	Source: {name}	Sorgente: {name}

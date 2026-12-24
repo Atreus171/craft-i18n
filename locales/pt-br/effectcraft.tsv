@@ -129,7 +129,7 @@
 	Ask User	Perguntar ao usuário
 	Assign Profile	Atribuir perfil
 	Assign Shortcut to 3D View	Atribuir atalho à vista 3D
-	Assign Shortcut to Workspace	Atribuir atalho à área de trabalho
+	Assign Shortcut to Workspace	Atribuir atalho ao espaço de trabalho
 	Assume this frame rate	Assumir esta taxa de quadros
 	Attach Point	Ponto de fixação
 	Audio Hardware	Hardware de áudio
@@ -241,8 +241,10 @@
 	Closed	Fechado
 	Collect Files...	Coletar arquivos...
 	Color Balance (HLS)	Equilíbrio de cores (HLS)
+	Color Burn	Superexposição de cores
 	Color Correction	Correção de cor
 	Color Depth: {}	Profundidade de cor: {}
+	Color Dodge	Subexposição de cores
 	Color Grading	Gradação de cores
 	Color Link	Vínculo de cor
 	Color Neutralizer	Neutralizador de cor
@@ -559,12 +561,12 @@
 	Satin	Acetinado
 	Save Animation Preset...	Salvar predefinição de animação...
 	Save As...	Salvar como...
-	Save Changes to this Workspace	Salvar alterações nesta área de trabalho
+	Save Changes to this Workspace	Salvar alterações neste espaço de trabalho
 	Save Current Preview...	Salvar pré-visualização atual...
 	Save Frame As	Salvar quadro como
 	Save a Copy As XML...	Salvar cópia como XML...
 	Save a Copy...	Salvar uma cópia...
-	Save as New Workspace...	Salvar como nova área de trabalho...
+	Save as New Workspace...	Salvar como novo espaço de trabalho...
 	Save as Template...	Salvar como modelo...
 	Save from #{}	Salvar a partir de #{}
 	Saved {}	Salvo {}
