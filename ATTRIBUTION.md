@@ -303,14 +303,12 @@ The 85 translated values are in the locale catalogs, for example
 [`locales/de/lightcraft.tsv`](locales/de/lightcraft.tsv). The [draft lists](docs/catalog-format.md#draft-lists)
 identify those rows by context and English source for review in Weblate.
 
-## FilmCraft Script window
+## Italian: AniCraft catalog
 
-The Spanish, Japanese, Brazilian Portuguese and Simplified Chinese Script window
-translations came from [FilmCraft #2726](https://github.com/storytold/filmcraft/pull/2726)
-at [657ada39](https://github.com/storytold/filmcraft/tree/657ada3937b2d7ffd634e4c58392e0e24831f3a1/crates/ui-egui/src/i18n),
-under MIT OR Apache-2.0. The existing wording is AI-assisted and based on the English
-keys. No native-speaker review is recorded. FilmCraft's `zh-cn` rows are in
-`zh-hans/filmcraft.tsv`; five identical translations resolve through the shared catalogs.
+`locales/it/anicraft.tsv`, 2,961 rows: every AniCraft string that `scripts/i18n-extract.sh`
+listed as missing for `it` at `anicraft@ea2b059` (the Italian `common.tsv` already covers the
+rest). @ktfnz4ynbs-arco with Claude Code, AI-assisted, clean-room (written from the meaning of
+the English), not recorded as native-reviewed.
 
 ## PhotoCraft: Content-Aware Fill Sampling Brush tooltips (storytold/photocraft#10404)
 
