@@ -980,3 +980,12 @@ Ten original clean-room Hebrew rows by @nocturney (AI-assisted, ChatGPT), from o
 ## FilmCraft: Hebrew transition controls
 
 Six Hebrew FilmCraft transition-control rows in `locales/he/filmcraft.tsv` were drafted by nocturney with ChatGPT assistance directly from the official English source and context in `storytold/filmcraft@f348f0f09769d7fba1c21ae7e20db03ce4260c08`, following the prior coordinated proposal in filmcraft #5062 (comment 7629793854). No third-party translation was copied. Independent native-speaker and rendered RTL review remain pending; the keys are listed in `drafts/he/filmcraft.tsv`.
+## FilmCraft: Hebrew project transcript search (2026-12-12)
+
+Sixteen rows were added to `locales/he/filmcraft.tsv` from the plain meaning of the
+English lookup keys in [FilmCraft project transcript search](https://github.com/storytold/filmcraft/blob/301848aedade37d73e4670983d2c5a3c2a450417/crates/ui-egui/src/panels/text/search.rs)
+(merged feature [filmcraft#5580](https://github.com/storytold/filmcraft/pull/5580)). ChatGPT
+assisted with drafting these clean-room translations; no other product localization was
+consulted. Native-speaker review is pending, and all sixteen keys are listed in
+`drafts/he/filmcraft.tsv`. The shared `Searching…` key is intentionally excluded
+because it is proposed in [craft-i18n#657](https://github.com/storytold/craft-i18n/pull/657).
