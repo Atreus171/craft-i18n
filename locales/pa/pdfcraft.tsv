@@ -37,7 +37,7 @@
 	1 difference found	1 ਫ਼ਰਕ ਮਿਲਿਆ
 	1 file done	1 ਫ਼ਾਈਲ ਪੂਰੀ ਹੋਈ
 	1 file needs attention	1 ਫ਼ਾਈਲ ਵੱਲ ਧਿਆਨ ਦੇਣ ਦੀ ਲੋੜ ਹੈ
-	1 instance	1 ਉਦਾਹਰਨ
+	1 instance	1 ਮੇਲ
 	1 issue	1 ਸਮੱਸਿਆ
 	1 line	1 ਲਾਈਨ
 	1 mark	1 ਨਿਸ਼ਾਨ
@@ -152,7 +152,7 @@
 	Add field	ਖੇਤਰ ਜੋੜੋ
 	Add fields	ਖੇਤਰ ਜੋੜੋ
 	Add file attachment	ਫ਼ਾਈਲ ਨੱਥੀ ਜੋੜੋ
-	Add files to combine	ਜੋੜਨ ਲਈ ਫ਼ਾਈਲਾਂ ਜੋੜੋ
+	Add files to combine	ਮਿਲਾਉਣ ਲਈ ਫ਼ਾਈਲਾਂ ਜੋੜੋ
 	Add files…	ਫ਼ਾਈਲਾਂ ਜੋੜੋ…
 	Add folder	ਫੋਲਡਰ ਜੋੜੋ
 	Add folder and subfolders	ਫੋਲਡਰ ਅਤੇ ਉਸ ਦੇ ਅੰਦਰਲੇ ਫੋਲਡਰ ਜੋੜੋ
@@ -187,7 +187,7 @@
 	Add text box	ਲਿਖਤ ਬਾਕਸ ਜੋੜੋ
 	Add text field table	ਲਿਖਤ ਖੇਤਰਾਂ ਦਾ ਟੇਬਲ ਜੋੜੋ
 	Add the choices people pick from.	ਲੋਕਾਂ ਵੱਲੋਂ ਚੁਣੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਚੋਣਾਂ ਜੋੜੋ.
-	Add the files to combine	ਜੋੜਨ ਲਈ ਫ਼ਾਈਲਾਂ ਜੋੜੋ
+	Add the files to combine	ਮਿਲਾਉਣ ਲਈ ਫ਼ਾਈਲਾਂ ਜੋੜੋ
 	Add the steps this action runs, in order.	ਇਸ ਕਾਰਵਾਈ ਦੇ ਕਦਮ ਉਹਨਾਂ ਦੇ ਕ੍ਰਮ ਅਨੁਸਾਰ ਜੋੜੋ.
 	Add to Trusted Certificates	ਭਰੋਸੇਯੋਗ ਸਰਟੀਫਿਕੇਟਾਂ ਵਿੱਚ ਜੋੜੋ
 	Add to trusted certificates	ਭਰੋਸੇਯੋਗ ਸਰਟੀਫਿਕੇਟਾਂ ਵਿੱਚ ਜੋੜੋ
@@ -491,11 +491,11 @@
 	Column {n}	ਕਾਲਮ {n}
 	Comb of	ਖਾਨਿਆਂ ਦੀ ਗਿਣਤੀ
 	Comb of characters	ਅੱਖਰਾਂ ਲਈ ਵੱਖਰੇ ਖਾਨੇ
-	Combine engines	ਇੰਜਣ ਜੋੜੋ
-	Combine files	ਫ਼ਾਈਲਾਂ ਜੋੜੋ
-	Combine files…	ਫ਼ਾਈਲਾਂ ਜੋੜੋ…
-	Combine the rest	ਬਾਕੀ ਜੋੜੋ
-	Combined {n} files	{n} ਫ਼ਾਈਲਾਂ ਜੋੜੀਆਂ ਗਈਆਂ
+	Combine engines	ਇੰਜਣ ਮਿਲਾਓ
+	Combine files	ਫ਼ਾਈਲਾਂ ਮਿਲਾਓ
+	Combine files…	ਫ਼ਾਈਲਾਂ ਮਿਲਾਓ…
+	Combine the rest	ਬਾਕੀ ਮਿਲਾਓ
+	Combined {n} files	{n} ਫ਼ਾਈਲਾਂ ਮਿਲਾਈਆਂ ਗਈਆਂ
 	Combo	ਕੰਬੋ
 	Coming soon	ਜਲਦੀ ਆ ਰਿਹਾ ਹੈ
 	Comment and form data	ਟਿੱਪਣੀ ਅਤੇ ਫ਼ਾਰਮ ਡਾਟਾ
@@ -562,7 +562,7 @@
 	Could not save: {e}	ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {e}
 	Couldn't add {name}: {e}	{name} ਜੋੜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {e}
 	Couldn't attach the file	ਫ਼ਾਈਲ ਨੱਥੀ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ
-	Couldn't combine files: {e}	ਫ਼ਾਈਲਾਂ ਜੋੜੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ: {e}
+	Couldn't combine files: {e}	ਫ਼ਾਈਲਾਂ ਮਿਲਾਈਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ: {e}
 	Couldn't copy the image: {e}	ਚਿੱਤਰ ਕਾਪੀ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ: {e}
 	Couldn't create a PDF: {e}	PDF ਬਣਾਈ ਨਹੀਂ ਜਾ ਸਕੀ: {e}
 	Couldn't download the text recognition models: {e}	ਲਿਖਤ ਪਛਾਣ ਮਾਡਲ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕੇ: {e}
@@ -602,7 +602,7 @@
 	Counting words… {n} pages read	ਸ਼ਬਦ ਗਿਣੇ ਜਾ ਰਹੇ ਹਨ… {n} ਸਫ਼ੇ ਪੜ੍ਹੇ ਗਏ
 	Country/Region	ਦੇਸ਼/ਖੇਤਰ
 	Create & Edit	ਬਣਾਓ ਅਤੇ ਸੋਧੋ
-	Create Custom Stamp	ਪਸੰਦੀਦਾ ਮੋਹਰ ਬਣਾਓ
+	Create Custom Stamp	ਕਸਟਮ ਮੋਹਰ ਬਣਾਓ
 	Create Link	ਲਿੰਕ ਬਣਾਓ
 	Create Link…	ਲਿੰਕ ਬਣਾਓ…
 	Create PDF Comment Summary	PDF ਟਿੱਪਣੀ ਸਾਰ ਬਣਾਓ
@@ -617,7 +617,7 @@
 	Create a PDF	PDF ਬਣਾਓ
 	Create a new Digital ID (self-signed, saved to a password-protected file)	ਨਵੀਂ ਡਿਜ਼ਿਟਲ ID ਬਣਾਓ (ਆਪਣੇ ਦਸਤਖ਼ਤਾਂ ਵਾਲੀ, ਪਾਸਵਰਡ-ਸੁਰੱਖਿਅਤ ਫ਼ਾਈਲ ਵਿੱਚ ਸੰਭਾਲੀ ਹੋਈ)
 	Create accessibility report	ਪਹੁੰਚਯੋਗਤਾ ਰਿਪੋਰਟ ਬਣਾਓ
-	Create custom stamp…	ਪਸੰਦੀਦਾ ਮੋਹਰ ਬਣਾਓ…
+	Create custom stamp…	ਕਸਟਮ ਮੋਹਰ ਬਣਾਓ…
 	Create from	ਇਸ ਤੋਂ ਬਣਾਓ
 	Create link	ਲਿੰਕ ਬਣਾਓ
 	Create links	ਲਿੰਕ ਬਣਾਓ
@@ -644,15 +644,15 @@
 	Current page ({n})	ਮੌਜੂਦਾ ਸਫ਼ਾ ({n})
 	Current page only	ਸਿਰਫ਼ ਮੌਜੂਦਾ ਸਫ਼ਾ
 	Current page — type a page number or label (such as iv) and press Enter	ਮੌਜੂਦਾ ਸਫ਼ਾ — ਸਫ਼ਾ ਨੰਬਰ ਜਾਂ ਲੇਬਲ (ਜਿਵੇਂ iv) ਟਾਈਪ ਕਰਕੇ Enter ਦਬਾਓ
-	Custom font	ਪਸੰਦੀਦਾ ਫ਼ੌਂਟ
-	Custom scale	ਪਸੰਦੀਦਾ ਪੈਮਾਨਾ
-	Custom scale:	ਪਸੰਦੀਦਾ ਪੈਮਾਨਾ:
-	Custom size	ਪਸੰਦੀਦਾ ਆਕਾਰ
-	Custom stamps arrive on the web with file pickers for images	ਵੈੱਬ ਉੱਤੇ ਪਸੰਦੀਦਾ ਮੋਹਰਾਂ ਚਿੱਤਰਾਂ ਦੇ ਫ਼ਾਈਲ ਚੋਣਕਾਰਾਂ ਨਾਲ ਆਉਣਗੀਆਂ
-	Custom text:	ਪਸੰਦੀਦਾ ਲਿਖਤ:
-	Custom:	ਪਸੰਦੀਦਾ:
+	Custom font	ਕਸਟਮ ਫ਼ੌਂਟ
+	Custom scale	ਕਸਟਮ ਪੈਮਾਨਾ
+	Custom scale:	ਕਸਟਮ ਪੈਮਾਨਾ:
+	Custom size	ਕਸਟਮ ਆਕਾਰ
+	Custom stamps arrive on the web with file pickers for images	ਵੈੱਬ ਉੱਤੇ ਕਸਟਮ ਮੋਹਰਾਂ ਚਿੱਤਰਾਂ ਦੇ ਫ਼ਾਈਲ ਚੋਣਕਾਰਾਂ ਨਾਲ ਆਉਣਗੀਆਂ
+	Custom text:	ਕਸਟਮ ਲਿਖਤ:
+	Custom:	ਕਸਟਮ:
 	Customize & Automate	ਅਨੁਕੂਲ ਬਣਾਓ ਅਤੇ ਸਵੈਚਾਲਿਤ ਕਰੋ
-	Custom…	ਪਸੰਦੀਦਾ…
+	Custom…	ਕਸਟਮ…
 	Cut Image	ਚਿੱਤਰ ਕੱਟੋ
 	Cut and stack	ਕੱਟੋ ਅਤੇ ਢੇਰੀ ਲਗਾਓ
 	Cut marks	ਕਟਾਈ ਦੇ ਨਿਸ਼ਾਨ
@@ -973,8 +973,8 @@
 	File name	ਫ਼ਾਈਲ ਦਾ ਨਾਮ
 	File size	ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ
 	Filename	ਫ਼ਾਈਲ ਦਾ ਨਾਮ
-	Files are combined from top to bottom. Leave Pages empty to take every page.	ਫ਼ਾਈਲਾਂ ਉੱਪਰੋਂ ਹੇਠਾਂ ਜੋੜੀਆਂ ਜਾਂਦੀਆਂ ਹਨ. ਹਰ ਸਫ਼ਾ ਲੈਣ ਲਈ ਸਫ਼ੇ ਖਾਲੀ ਛੱਡੋ.
-	Files are combined in the order shown. Drag them to change it.	ਫ਼ਾਈਲਾਂ ਦਿਖਾਏ ਕ੍ਰਮ ਵਿੱਚ ਜੋੜੀਆਂ ਜਾਂਦੀਆਂ ਹਨ. ਕ੍ਰਮ ਬਦਲਣ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ ਖਿੱਚੋ.
+	Files are combined from top to bottom. Leave Pages empty to take every page.	ਫ਼ਾਈਲਾਂ ਉੱਪਰੋਂ ਹੇਠਾਂ ਮਿਲਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ. ਹਰ ਸਫ਼ਾ ਲੈਣ ਲਈ ਸਫ਼ੇ ਖਾਲੀ ਛੱਡੋ.
+	Files are combined in the order shown. Drag them to change it.	ਫ਼ਾਈਲਾਂ ਦਿਖਾਏ ਕ੍ਰਮ ਵਿੱਚ ਮਿਲਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ. ਕ੍ਰਮ ਬਦਲਣ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ ਖਿੱਚੋ.
 	Files for {name}	{name} ਲਈ ਫ਼ਾਈਲਾਂ
 	Files you open in PdfCraft appear here. Drop a PDF anywhere to open it.	PdfCraft ਵਿੱਚ ਖੋਲ੍ਹੀਆਂ ਫ਼ਾਈਲਾਂ ਇੱਥੇ ਦਿਖਦੀਆਂ ਹਨ. PDF ਖੋਲ੍ਹਣ ਲਈ ਕਿਤੇ ਵੀ ਸੁੱਟੋ.
 	Fill & Sign	ਭਰੋ ਅਤੇ ਦਸਤਖ਼ਤ ਕਰੋ
@@ -1545,7 +1545,7 @@
 	Opened from a CAdES signature envelope — read-only.	CAdES ਦਸਤਖ਼ਤ ਲਿਫ਼ਾਫ਼ੇ ਤੋਂ ਖੋਲ੍ਹਿਆ ਗਿਆ — ਸਿਰਫ਼ ਪੜ੍ਹਨ ਲਈ.
 	Opened from a detached CAdES signature — read-only.	ਵੱਖਰੇ CAdES ਦਸਤਖ਼ਤਾਂ ਤੋਂ ਖੋਲ੍ਹਿਆ ਗਿਆ — ਸਿਰਫ਼ ਪੜ੍ਹਨ ਲਈ.
 	Opened with	ਇਸ ਨਾਲ ਖੋਲ੍ਹਿਆ ਗਿਆ
-	Opened, but its security settings don't allow combining. Enter the permissions password.	ਖੋਲ੍ਹਿਆ ਗਿਆ, ਪਰ ਇਸ ਦੀਆਂ ਸੁਰੱਖਿਆ ਸੈਟਿੰਗਾਂ ਜੋੜਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੰਦੀਆਂ. ਅਧਿਕਾਰਾਂ ਦਾ ਪਾਸਵਰਡ ਦਰਜ ਕਰੋ.
+	Opened, but its security settings don't allow combining. Enter the permissions password.	ਖੋਲ੍ਹਿਆ ਗਿਆ, ਪਰ ਇਸ ਦੀਆਂ ਸੁਰੱਖਿਆ ਸੈਟਿੰਗਾਂ ਮਿਲਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੰਦੀਆਂ. ਅਧਿਕਾਰਾਂ ਦਾ ਪਾਸਵਰਡ ਦਰਜ ਕਰੋ.
 	Opening local files from JavaScript is unavailable on the web	ਵੈੱਬ ਉੱਤੇ JavaScript ਤੋਂ ਸਥਾਨਕ ਫ਼ਾਈਲਾਂ ਖੋਲ੍ਹਣਾ ਉਪਲਬਧ ਨਹੀਂ ਹੈ
 	Opening the browser's print dialog…	ਬ੍ਰਾਊਜ਼ਰ ਦਾ ਛਪਾਈ ਸੰਵਾਦ ਖੋਲ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ…
 	Opening {name}…	{name} ਖੋਲ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ…
@@ -1656,7 +1656,7 @@
 	Pages Panel and Page	ਸਫ਼ੇ ਪੈਨਲ ਅਤੇ ਸਫ਼ਾ
 	Pages counted	ਗਿਣੇ ਗਏ ਸਫ਼ੇ
 	Pages from	ਇਸ ਤੋਂ ਸਫ਼ੇ
-	Pages of {name} to combine, e.g. 1-3, 6	ਜੋੜਨ ਲਈ {name} ਦੇ ਸਫ਼ੇ, ਜਿਵੇਂ 1-3, 6
+	Pages of {name} to combine, e.g. 1-3, 6	ਮਿਲਾਉਣ ਲਈ {name} ਦੇ ਸਫ਼ੇ, ਜਿਵੇਂ 1-3, 6
 	Pages per file	ਹਰੇਕ ਫ਼ਾਈਲ ਵਿੱਚ ਸਫ਼ੇ
 	Pages per sheet:	ਹਰੇਕ ਸ਼ੀਟ ਉੱਤੇ ਸਫ਼ੇ:
 	Pages selected	ਚੁਣੇ ਸਫ਼ੇ
@@ -1782,7 +1782,7 @@
 	Protect a PDF	PDF ਸੁਰੱਖਿਅਤ ਕਰੋ
 	Protect using password…	ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਕਰੋ…
 	Protect with password	ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਕਰੋ
-	Protected: the combined file won't keep its security settings	ਸੁਰੱਖਿਅਤ: ਜੋੜੀ ਫ਼ਾਈਲ ਇਸ ਦੀਆਂ ਸੁਰੱਖਿਆ ਸੈਟਿੰਗਾਂ ਨਹੀਂ ਰੱਖੇਗੀ
+	Protected: the combined file won't keep its security settings	ਸੁਰੱਖਿਅਤ: ਮਿਲਾਈ ਫ਼ਾਈਲ ਇਸ ਦੀਆਂ ਸੁਰੱਖਿਆ ਸੈਟਿੰਗਾਂ ਨਹੀਂ ਰੱਖੇਗੀ
 	Provider	ਪ੍ਰਦਾਤਾ
 	Public key	ਜਨਤਕ ਕੁੰਜੀ
 	Quality:	ਗੁਣਵੱਤਾ:
@@ -2514,7 +2514,7 @@
 	There are no redaction marks (mark text, areas or pages first)	ਸੰਵੇਦਨਸ਼ੀਲ ਸਮੱਗਰੀ ਹਟਾਉਣ ਦੇ ਨਿਸ਼ਾਨ ਨਹੀਂ ਹਨ (ਪਹਿਲਾਂ ਲਿਖਤ, ਖੇਤਰ ਜਾਂ ਸਫ਼ਿਆਂ ਉੱਤੇ ਨਿਸ਼ਾਨ ਲਗਾਓ)
 	There are no redaction marks to apply	ਲਾਗੂ ਕਰਨ ਲਈ ਸੰਵੇਦਨਸ਼ੀਲ ਸਮੱਗਰੀ ਹਟਾਉਣ ਦੇ ਨਿਸ਼ਾਨ ਨਹੀਂ ਹਨ
 	There is no folder to save the digital ID in.	ਡਿਜ਼ਿਟਲ ID ਸੰਭਾਲਣ ਲਈ ਕੋਈ ਫੋਲਡਰ ਨਹੀਂ ਹੈ.
-	These files can't be read, so they won't be in the combined PDF:	ਇਹ ਫ਼ਾਈਲਾਂ ਪੜ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕਦੀਆਂ, ਇਸ ਲਈ ਜੋੜੀ PDF ਵਿੱਚ ਨਹੀਂ ਹੋਣਗੀਆਂ:
+	These files can't be read, so they won't be in the combined PDF:	ਇਹ ਫ਼ਾਈਲਾਂ ਪੜ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕਦੀਆਂ, ਇਸ ਲਈ ਮਿਲਾਈ PDF ਵਿੱਚ ਨਹੀਂ ਹੋਣਗੀਆਂ:
 	These objects could not be moved. Select them again and try a smaller move.	ਇਹ ਆਬਜੈਕਟ ਹਿਲਾਏ ਨਹੀਂ ਜਾ ਸਕੇ. ਮੁੜ ਚੁਣੋ ਅਤੇ ਘੱਟ ਦੂਰੀ ਤੱਕ ਹਿਲਾ ਕੇ ਵੇਖੋ.
 	Thick	ਮੋਟਾ
 	Thin	ਪਤਲਾ
@@ -2577,7 +2577,7 @@
 	Tile scale:	ਟਾਇਲ ਪੈਮਾਨਾ:
 	Timed responses	ਸਮਾਂ-ਸੀਮਤ ਜਵਾਬ
 	Timestamp	ਸਮਾਂ-ਚਿੰਨ੍ਹ
-	To change locked fields, also set Locked to No.	ਲਾਕ ਕੀਤੇ ਖੇਤਰ ਬਦਲਣ ਲਈ ਲਾਕ ਕੀਤਾ ਨੂੰ ਨਹੀਂ ਵੀ ਸੈੱਟ ਕਰੋ.
+	To change locked fields, also set Locked to No.	ਲਾਕ ਕੀਤੇ ਖੇਤਰ ਬਦਲਣ ਲਈ, “ਲਾਕ ਕੀਤਾ ਹੋਇਆ” ਨੂੰ ਵੀ “ਨਹੀਂ” ਉੱਤੇ ਸੈੱਟ ਕਰੋ.
 	To print this large file, load all of it first with Load to edit.	ਇਹ ਵੱਡੀ ਫ਼ਾਈਲ ਛਾਪਣ ਲਈ ਪਹਿਲਾਂ ਸੋਧਣ ਲਈ ਲੋਡ ਕਰੋ ਨਾਲ ਪੂਰੀ ਲੋਡ ਕਰੋ.
 	To:	ਨੂੰ:
 	Today	ਅੱਜ
@@ -2632,7 +2632,7 @@
 	Unlock {name}	{name} ਦਾ ਤਾਲਾ ਖੋਲ੍ਹੋ
 	Unlock {n} files	{n} ਫ਼ਾਈਲਾਂ ਦੇ ਤਾਲੇ ਖੋਲ੍ਹੋ
 	Unlocked {n} of {m} files	{m} ਵਿੱਚੋਂ {n} ਫ਼ਾਈਲਾਂ ਦੇ ਤਾਲੇ ਖੋਲ੍ਹੇ ਗਏ
-	Unlocked: the combined file won't be password-protected	ਤਾਲਾ ਖੁੱਲ੍ਹਾ: ਜੋੜੀ ਫ਼ਾਈਲ ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹੋਵੇਗੀ
+	Unlocked: the combined file won't be password-protected	ਤਾਲਾ ਖੁੱਲ੍ਹਾ: ਮਿਲਾਈ ਫ਼ਾਈਲ ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹੋਵੇਗੀ
 	Unlock…	ਤਾਲਾ ਖੋਲ੍ਹੋ…
 	Unpin	ਪਿੰਨ ਹਟਾਓ
 	Unpin from Home	ਮੁੱਖ ਸਕ੍ਰੀਨ ਤੋਂ ਪਿੰਨ ਹਟਾਓ
@@ -2658,7 +2658,7 @@
 	Use a Digital ID from a device (smart card, USB token or cloud certificate)	ਡਿਵਾਈਸ ਦੀ ਡਿਜ਼ਿਟਲ ID ਵਰਤੋ (ਸਮਾਰਟ ਕਾਰਡ, USB ਟੋਕਨ ਜਾਂ ਕਲਾਊਡ ਸਰਟੀਫਿਕੇਟ)
 	Use a Digital ID from a file	ਫ਼ਾਈਲ ਦੀ ਡਿਜ਼ਿਟਲ ID ਵਰਤੋ
 	Use a certificate	ਸਰਟੀਫਿਕੇਟ ਵਰਤੋ
-	Use custom DPI	ਪਸੰਦੀਦਾ DPI ਵਰਤੋ
+	Use custom DPI	ਕਸਟਮ DPI ਵਰਤੋ
 	Use each image's embedded DPI; use 72 DPI when it is absent.	ਹਰੇਕ ਚਿੱਤਰ ਦਾ ਏਮਬੈੱਡ ਕੀਤਾ DPI ਵਰਤੋ; ਨਾ ਹੋਣ ਉੱਤੇ 72 DPI ਵਰਤੋ.
 	Use guided actions	ਸੇਧ ਵਾਲੀਆਂ ਕਾਰਵਾਈਆਂ ਵਰਤੋ
 	Use image resolution	ਚਿੱਤਰ ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਵਰਤੋ
@@ -2713,7 +2713,7 @@
 	Welcome to PdfCraft	PdfCraft ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ
 	What takes up the space in this file, by kind of content.	ਸਮੱਗਰੀ ਦੀ ਕਿਸਮ ਅਨੁਸਾਰ ਇਸ ਫ਼ਾਈਲ ਵਿੱਚ ਥਾਂ ਕਿਸ ਚੀਜ਼ ਨੇ ਲਈ ਹੈ.
 	What word or phrase would you like to search for?	ਤੁਸੀਂ ਕਿਹੜਾ ਸ਼ਬਦ ਜਾਂ ਵਾਕੰਸ਼ ਖੋਜਣਾ ਚਾਹੁੰਦੇ ਹੋ?
-	What you want to end up with (order, extract, split, combine)	ਅੰਤ ਵਿੱਚ ਤੁਸੀਂ ਕੀ ਚਾਹੁੰਦੇ ਹੋ (ਕ੍ਰਮ, ਕੱਢਣਾ, ਵੰਡਣਾ, ਜੋੜਨਾ)
+	What you want to end up with (order, extract, split, combine)	ਅੰਤ ਵਿੱਚ ਤੁਸੀਂ ਕੀ ਚਾਹੁੰਦੇ ਹੋ (ਕ੍ਰਮ, ਕੱਢਣਾ, ਵੰਡਣਾ, ਮਿਲਾਉਣਾ)
 	White on black	ਕਾਲੇ ਉੱਤੇ ਚਿੱਟਾ
 	Whole words only	ਸਿਰਫ਼ ਪੂਰੇ ਸ਼ਬਦ
 	Widen the page to make room	ਥਾਂ ਬਣਾਉਣ ਲਈ ਸਫ਼ਾ ਚੌੜਾ ਕਰੋ
@@ -2891,7 +2891,7 @@
 	{names} and {last}	{names} ਅਤੇ {last}
 	{name} (default)	{name} (ਮੂਲ)
 	{name} (you)	{name} (ਤੁਸੀਂ)
-	{name} can't be combined: {why}	{name} ਜੋੜਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ: {why}
+	{name} can't be combined: {why}	{name} ਮਿਲਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ: {why}
 	{name} has no action	{name} ਦੀ ਕੋਈ ਕਾਰਵਾਈ ਨਹੀਂ ਹੈ
 	{name} is read-only	{name} ਸਿਰਫ਼ ਪੜ੍ਹਨ ਲਈ ਹੈ
 	{name} is too large for a word list (at most 1 MB).	{name} ਸ਼ਬਦ ਸੂਚੀ ਲਈ ਬਹੁਤ ਵੱਡਾ ਹੈ (ਵੱਧ ਤੋਂ ਵੱਧ 1 MB).
@@ -2905,7 +2905,7 @@
 	{n} fields selected	{n} ਖੇਤਰ ਚੁਣੇ ਗਏ
 	{n} files done	{n} ਫ਼ਾਈਲਾਂ ਮੁਕੰਮਲ
 	{n} files need attention	{n} ਫ਼ਾਈਲਾਂ ਨੂੰ ਧਿਆਨ ਦੇਣ ਦੀ ਲੋੜ ਹੈ
-	{n} instances	{n} ਉਦਾਹਰਨਾਂ
+	{n} instances	{n} ਮੇਲ
 	{n} issues	{n} ਸਮੱਸਿਆਵਾਂ
 	{n} lines	{n} ਲਾਈਨਾਂ
 	{n} marks	{n} ਨਿਸ਼ਾਨ

@@ -23,13 +23,13 @@
 	16 Bits/Channel	16 ਬਿਟ/ਚੈਨਲ
 	16 bit	16 ਬਿਟ
 	180°	180°
-	2-up Horizontal	2 ਚਿੱਤਰ ਨਾਲੋ-ਨਾਲ
-	2-up Vertical	2 ਚਿੱਤਰ ਉੱਪਰ-ਹੇਠਾਂ
+	2-up Horizontal	2 ਚਿੱਤਰ ਲੇਟਵੇਂ
+	2-up Vertical	2 ਚਿੱਤਰ ਖੜ੍ਹਵੇਂ
 	200%	200%
 	24 bits/pixel	24 ਬਿਟ/ਪਿਕਸਲ
 	3 by 3 Average	3 ਗੁਣਾ 3 ਦੀ ਔਸਤ
 	3 x 3	3 x 3
-	3-up Horizontal	3 ਚਿੱਤਰ ਨਾਲੋ-ਨਾਲ
+	3-up Horizontal	3 ਚਿੱਤਰ ਲੇਟਵੇਂ
 	3-up Stacked	3 ਚਿੱਤਰ ਉੱਪਰ-ਹੇਠਾਂ
 	3-up Vertical	3 ਚਿੱਤਰ ਖੜ੍ਹਵੇਂ
 	30 frames @ 30 fps	30 ਫਰੇਮ @ 30 fps
@@ -751,14 +751,14 @@
 	Curve Splits	ਵਕਰ ਦੇ ਵੰਡ-ਬਿੰਦੂ
 	Curves	ਵਕਰ
 	Curves…	ਵਕਰ…
-	Custom Pattern:	ਪਸੰਦੀਦਾ ਪੈਟਰਨ:
-	Custom Pixel Aspect Ratio	ਪਸੰਦੀਦਾ ਪਿਕਸਲ ਆਕਾਰ ਅਨੁਪਾਤ
-	Custom Pixel Aspect Ratio…	ਪਸੰਦੀਦਾ ਪਿਕਸਲ ਆਕਾਰ ਅਨੁਪਾਤ…
-	Custom Shape Tool	ਪਸੰਦੀਦਾ ਸ਼ਕਲ ਟੂਲ
-	Custom Shapes	ਪਸੰਦੀਦਾ ਸ਼ਕਲਾਂ
+	Custom Pattern:	ਕਸਟਮ ਪੈਟਰਨ:
+	Custom Pixel Aspect Ratio	ਕਸਟਮ ਪਿਕਸਲ ਆਕਾਰ ਅਨੁਪਾਤ
+	Custom Pixel Aspect Ratio…	ਕਸਟਮ ਪਿਕਸਲ ਆਕਾਰ ਅਨੁਪਾਤ…
+	Custom Shape Tool	ਕਸਟਮ ਸ਼ਕਲ ਟੂਲ
+	Custom Shapes	ਕਸਟਮ ਸ਼ਕਲਾਂ
 	Custom background color	ਪਿੱਛੋਕੜ ਦਾ ਚੁਣਿਆ ਰੰਗ
-	Custom pattern	ਪਸੰਦੀਦਾ ਪੈਟਰਨ
-	Custom…	ਪਸੰਦੀਦਾ…
+	Custom pattern	ਕਸਟਮ ਪੈਟਰਨ
+	Custom…	ਕਸਟਮ…
 	Cutout	ਕੱਟ-ਆਉਟ
 	Cw	ਘੜੀ ਦੀ ਦਿਸ਼ਾ
 	Cyan	ਸਾਇਨ
@@ -818,8 +818,8 @@
 	Define	ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ
 	Define Brush Preset	ਬਰਸ਼ ਪ੍ਰੀਸੈੱਟ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ
 	Define Brush Preset…	ਬਰਸ਼ ਪ੍ਰੀਸੈੱਟ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ…
-	Define Custom Shape	ਪਸੰਦੀਦਾ ਸ਼ਕਲ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ
-	Define Custom Shape…	ਪਸੰਦੀਦਾ ਸ਼ਕਲ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ…
+	Define Custom Shape	ਕਸਟਮ ਸ਼ਕਲ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ
+	Define Custom Shape…	ਕਸਟਮ ਸ਼ਕਲ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ…
 	Define Pattern	ਪੈਟਰਨ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ
 	Define Pattern…	ਪੈਟਰਨ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ…
 	Define at least one variable first.	ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵੇਰੀਏਬਲ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ.
@@ -1944,7 +1944,7 @@
 	No Vector Mask	ਕੋਈ ਵੈਕਟਰ ਮਾਸਕ ਨਹੀਂ
 	No character style	ਕੋਈ ਅੱਖਰ ਸ਼ੈਲੀ ਨਹੀਂ
 	No contributor data was built into this copy.	ਇਸ ਕਾਪੀ ਵਿੱਚ ਕੋਈ ਯੋਗਦਾਨੀ ਡਾਟਾ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਗਿਆ.
-	No custom shape "{name}": pick one in the options bar or Window › Shapes	{name} ਨਾਮ ਦੀ ਕੋਈ ਪਸੰਦੀਦਾ ਸ਼ਕਲ ਨਹੀਂ: ਵਿਕਲਪ ਪੱਟੀ ਜਾਂ ਵਿੰਡੋ › ਸ਼ਕਲਾਂ ਵਿੱਚੋਂ ਚੁਣੋ
+	No custom shape "{name}": pick one in the options bar or Window › Shapes	{name} ਨਾਮ ਦੀ ਕੋਈ ਕਸਟਮ ਸ਼ਕਲ ਨਹੀਂ: ਵਿਕਲਪ ਪੱਟੀ ਜਾਂ ਵਿੰਡੋ › ਸ਼ਕਲਾਂ ਵਿੱਚੋਂ ਚੁਣੋ
 	No document	ਕੋਈ ਦਸਤਾਵੇਜ਼ ਨਹੀਂ
 	No document open	ਕੋਈ ਦਸਤਾਵੇਜ਼ ਖੁੱਲ੍ਹਾ ਨਹੀਂ
 	No layers	ਕੋਈ ਪਰਤ ਨਹੀਂ
@@ -2577,7 +2577,7 @@
 	Seed	ਸੀਡ
 	Select All Layers	ਸਭ ਪਰਤਾਂ ਚੁਣੋ
 	Select Bottom Layer	ਸਭ ਤੋਂ ਹੇਠਲੀ ਪਰਤ ਚੁਣੋ
-	Select Custom Color…	ਪਸੰਦੀਦਾ ਰੰਗ ਚੁਣੋ…
+	Select Custom Color…	ਕਸਟਮ ਰੰਗ ਚੁਣੋ…
 	Select Data Points	ਡਾਟਾ ਬਿੰਦੂ ਚੁਣੋ
 	Select Data Points…	ਡਾਟਾ ਬਿੰਦੂ ਚੁਣੋ…
 	Select Folder…	ਫੋਲਡਰ ਚੁਣੋ…
@@ -3006,7 +3006,7 @@
 	Timeline	ਟਾਈਮਲਾਈਨ
 	Timing	ਸਮਾਂ-ਨਿਰਧਾਰਨ
 	Tint	ਰੰਗ ਝਲਕ
-	Tint Color	ਝਲਕ ਦਾ ਰੰਗ
+	Tint Color	ਰੰਗ ਝਲਕ ਦਾ ਰੰਗ
 	Tiny	ਬਹੁਤ ਛੋਟਾ
 	Titling Alternates	ਸਿਰਲੇਖਾਂ ਲਈ ਬਦਲਵੇਂ ਅੱਖਰ
 	To	ਤੱਕ

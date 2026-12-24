@@ -96,7 +96,7 @@
 	Add Audio Submix Track	ਆਡੀਓ ਸਬਮਿਕਸ ਟ੍ਰੈਕ ਜੋੜੋ
 	Add Caption at Playhead	ਪਲੇਹੈੱਡ ਉੱਤੇ ਉਪਸਿਰਲੇਖ ਜੋੜੋ
 	Add Chapter Marker…	ਅਧਿਆਇ ਮਾਰਕਰ ਜੋੜੋ…
-	Add Custom Color	ਪਸੰਦੀਦਾ ਰੰਗ ਜੋੜੋ
+	Add Custom Color	ਕਸਟਮ ਰੰਗ ਜੋੜੋ
 	Add Edit	ਕੱਟ ਜੋੜੋ
 	Add Edit to All Tracks	ਸਾਰੇ ਟ੍ਰੈਕਾਂ ਵਿੱਚ ਕੱਟ ਜੋੜੋ
 	Add Flash Cue Marker…	Flash ਕਿਊ ਮਾਰਕਰ ਜੋੜੋ…
@@ -119,8 +119,8 @@
 	Add caption at playhead	ਪਲੇਹੈੱਡ ਉੱਤੇ ਉਪਸਿਰਲੇਖ ਜੋੜੋ
 	Add captions	ਉਪਸਿਰਲੇਖ ਜੋੜੋ
 	Add color	ਰੰਗ ਜੋੜੋ
-	Add custom color	ਪਸੰਦੀਦਾ ਰੰਗ ਜੋੜੋ
-	Add custom color…	ਪਸੰਦੀਦਾ ਰੰਗ ਜੋੜੋ…
+	Add custom color	ਕਸਟਮ ਰੰਗ ਜੋੜੋ
+	Add custom color…	ਕਸਟਮ ਰੰਗ ਜੋੜੋ…
 	Add keyframe	ਕੀਫਰੇਮ ਜੋੜੋ
 	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	ਆਪਣੇ ਪ੍ਰੋਜੈਕਟ ਵਿੱਚ ਮੀਡੀਆ ਜੋੜੋ. ਫ਼ਾਈਲਾਂ ਜਾਂ ਫੋਲਡਰ ਵਿੰਡੋ ਵਿੱਚ ਕਿਤੇ ਵੀ ਸੁੱਟੋ, ਜਾਂ ਹੇਠਾਂ ਸਰੋਤ ਚੁਣੋ.
 	Add to Favorites	ਮਨਪਸੰਦ ਵਿੱਚ ਜੋੜੋ
@@ -729,11 +729,11 @@
 	Curvature	ਵਕਰਤਾ
 	Curve	ਵਕਰ
 	Curves	ਵਕਰ
-	Custom ({n} points)	ਪਸੰਦੀਦਾ ({n} ਬਿੰਦੂ)
-	Custom ({ratio})	ਪਸੰਦੀਦਾ ({ratio})
-	Custom Color	ਪਸੰਦੀਦਾ ਰੰਗ
-	Custom Color…	ਪਸੰਦੀਦਾ ਰੰਗ…
-	Custom Setup	ਪਸੰਦੀਦਾ ਸੈਟਅੱਪ
+	Custom ({n} points)	ਕਸਟਮ ({n} ਬਿੰਦੂ)
+	Custom ({ratio})	ਕਸਟਮ ({ratio})
+	Custom Color	ਕਸਟਮ ਰੰਗ
+	Custom Color…	ਕਸਟਮ ਰੰਗ…
+	Custom Setup	ਕਸਟਮ ਸੈਟਅੱਪ
 	Cut to Camera 1	ਕੈਮਰਾ 1 ਉੱਤੇ ਕੱਟ ਕਰੋ
 	Cut to Camera 2	ਕੈਮਰਾ 2 ਉੱਤੇ ਕੱਟ ਕਰੋ
 	Cut to Camera 3	ਕੈਮਰਾ 3 ਉੱਤੇ ਕੱਟ ਕਰੋ
@@ -958,7 +958,7 @@
 	Edit Caption Text	ਉਪਸਿਰਲੇਖ ਪਾਠ ਸੋਧੋ
 	Edit Columns	ਕਾਲਮ ਸੋਧੋ
 	Edit Columns…	ਕਾਲਮ ਸੋਧੋ…
-	Edit Custom Color	ਪਸੰਦੀਦਾ ਰੰਗ ਸੋਧੋ
+	Edit Custom Color	ਕਸਟਮ ਰੰਗ ਸੋਧੋ
 	Edit Marker	ਮਾਰਕਰ ਸੋਧੋ
 	Edit Marker…	ਮਾਰਕਰ ਸੋਧੋ…
 	Edit Narration	ਵਰਣਨ-ਬੋਲੀ ਸੋਧੋ
@@ -3013,7 +3013,7 @@
 	Timeline: (no sequences)	ਟਾਈਮਲਾਈਨ: (ਕੋਈ ਸੀਕਵੈਂਸ ਨਹੀਂ)
 	Timeline…	ਟਾਈਮਲਾਈਨ…
 	Tint	ਰੰਗ ਝਲਕ
-	Tint Color	ਝਲਕ ਦਾ ਰੰਗ
+	Tint Color	ਰੰਗ ਝਲਕ ਦਾ ਰੰਗ
 	Title Color	ਸਿਰਲੇਖ ਦਾ ਰੰਗ
 	Title Safe Area	ਸਿਰਲੇਖ ਸੁਰੱਖਿਅਤ ਖੇਤਰ
 	Title Size	ਸਿਰਲੇਖ ਦਾ ਆਕਾਰ

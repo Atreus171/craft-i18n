@@ -14,7 +14,7 @@
 # Review: expanded entries were sample-reviewed, not comprehensively reviewed line by line by a native speaker.
 
 	(All)	(ਸਭ)
-	(Custom)	(ਪਸੰਦੀਦਾ)
+	(Custom)	(ਕਸਟਮ)
 	(no style)	(ਕੋਈ ਸ਼ੈਲੀ ਨਹੀਂ)
 	(no suggestions)	(ਕੋਈ ਸੁਝਾਅ ਨਹੀਂ)
 	(not matched)	(ਮੇਲ ਨਹੀਂ ਮਿਲਿਆ)
@@ -519,7 +519,7 @@
 	Conference	ਕਾਨਫ਼ਰੰਸ
 	Conference paper	ਕਾਨਫ਼ਰੰਸ ਲੇਖ
 	Confirm password:	ਪਾਸਵਰਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ:
-	Connect Shapes	ਆਕਾਰ ਜੋੜੋ
+	Connect Shapes	ਆਕਾਰਾਂ ਨੂੰ ਕਨੈਕਟ ਕਰੋ
 	Container Title	ਸੰਗ੍ਰਹਿ ਦਾ ਸਿਰਲੇਖ
 	Contains	ਸ਼ਾਮਲ ਹੈ
 	Content Control Properties	ਸਮੱਗਰੀ ਕੰਟਰੋਲ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ
@@ -597,14 +597,14 @@
 	Current style: {style}	ਮੌਜੂਦਾ ਸ਼ੈਲੀ: {style}
 	Curved Arrow Connector	ਵਕਰ ਤੀਰ ਕਨੈਕਟਰ
 	Curved Connector	ਵਕਰ ਕਨੈਕਟਰ
-	Custom Margins…	ਪਸੰਦੀਦਾ ਹਾਸ਼ੀਏ…
-	Custom Table of Contents…	ਪਸੰਦੀਦਾ ਵਿਸ਼ਾ-ਸੂਚੀ…
-	Custom Watermark	ਪਸੰਦੀਦਾ ਵਾਟਰਮਾਰਕ
-	Custom Watermark…	ਪਸੰਦੀਦਾ ਵਾਟਰਮਾਰਕ…
-	Custom dictionary	ਪਸੰਦੀਦਾ ਸ਼ਬਦਕੋਸ਼
-	Custom mark:	ਪਸੰਦੀਦਾ ਨਿਸ਼ਾਨ:
-	Custom range	ਪਸੰਦੀਦਾ ਰੇਂਜ
-	Custom size	ਪਸੰਦੀਦਾ ਆਕਾਰ
+	Custom Margins…	ਕਸਟਮ ਹਾਸ਼ੀਏ…
+	Custom Table of Contents…	ਕਸਟਮ ਵਿਸ਼ਾ-ਸੂਚੀ…
+	Custom Watermark	ਕਸਟਮ ਵਾਟਰਮਾਰਕ
+	Custom Watermark…	ਕਸਟਮ ਵਾਟਰਮਾਰਕ…
+	Custom dictionary	ਕਸਟਮ ਸ਼ਬਦਕੋਸ਼
+	Custom mark:	ਕਸਟਮ ਨਿਸ਼ਾਨ:
+	Custom range	ਕਸਟਮ ਰੇਂਜ
+	Custom size	ਕਸਟਮ ਆਕਾਰ
 	Customize	ਆਪਣੇ ਮੁਤਾਬਕ ਬਣਾਓ
 	Customize Keyboard	ਕੀਬੋਰਡ ਆਪਣੇ ਮੁਤਾਬਕ ਬਣਾਓ
 	Customize Quick Access Toolbar	ਤੁਰੰਤ ਪਹੁੰਚ ਟੂਲਬਾਰ ਆਪਣੇ ਮੁਤਾਬਕ ਬਣਾਓ
@@ -1953,7 +1953,7 @@
 	Remove Space After Paragraph	ਪੈਰੇ ਤੋਂ ਬਾਅਦ ਦਾ ਫ਼ਾਸਲਾ ਹਟਾਓ
 	Remove Table of Contents	ਵਿਸ਼ਾ-ਸੂਚੀ ਹਟਾਓ
 	Remove Watermark	ਵਾਟਰਮਾਰਕ ਹਟਾਓ
-	Remove every custom tab and group and show all tabs again?	ਹਰ ਪਸੰਦੀਦਾ ਟੈਬ ਅਤੇ ਸਮੂਹ ਹਟਾ ਕੇ ਸਾਰੀਆਂ ਟੈਬਾਂ ਮੁੜ ਦਿਖਾਉਣੀਆਂ ਹਨ?
+	Remove every custom tab and group and show all tabs again?	ਹਰ ਕਸਟਮ ਟੈਬ ਅਤੇ ਸਮੂਹ ਹਟਾ ਕੇ ਸਾਰੀਆਂ ਟੈਬਾਂ ਮੁੜ ਦਿਖਾਉਣੀਆਂ ਹਨ?
 	Remove field	ਖੇਤਰ ਹਟਾਓ
 	Remove from Quick Access Toolbar	ਤੁਰੰਤ ਪਹੁੰਚ ਟੂਲਬਾਰ ਤੋਂ ਹਟਾਓ
 	Remove my name from comments, changes and file properties when saving	ਸੰਭਾਲਣ ਵੇਲੇ ਟਿੱਪਣੀਆਂ, ਤਬਦੀਲੀਆਂ ਅਤੇ ਫ਼ਾਈਲ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵਿੱਚੋਂ ਮੇਰਾ ਨਾਮ ਹਟਾਓ
@@ -2143,7 +2143,7 @@
 	Set as Default Language	ਮੂਲ ਭਾਸ਼ਾ ਵਜੋਂ ਸੈੱਟ ਕਰੋ
 	Set as default	ਮੂਲ ਵਜੋਂ ਸੈੱਟ ਕਰੋ
 	Set left- and first-indent with tabs and backspaces	ਟੈਬਾਂ ਅਤੇ Backspace ਨਾਲ ਖੱਬਾ ਅਤੇ ਪਹਿਲੀ ਲਾਈਨ ਦਾ ਅੰਦਰਲਾ ਹਾਸ਼ੀਆ ਸੈੱਟ ਕਰੋ
-	Set the colors in the Text Pane to use custom colors.	ਪਸੰਦੀਦਾ ਰੰਗ ਵਰਤਣ ਲਈ ਲਿਖਤ ਪੈਨ ਵਿੱਚ ਰੰਗ ਸੈੱਟ ਕਰੋ.
+	Set the colors in the Text Pane to use custom colors.	ਕਸਟਮ ਰੰਗ ਵਰਤਣ ਲਈ ਲਿਖਤ ਪੈਨ ਵਿੱਚ ਰੰਗ ਸੈੱਟ ਕਰੋ.
 	Setting:	ਸੈਟਿੰਗ:
 	Settings…	ਸੈਟਿੰਗਾਂ…
 	Shading	ਰੰਗਤ
@@ -2498,7 +2498,7 @@
 	Thin	ਪਤਲਾ
 	This cannot be undone. Your original file stays unchanged.	ਇਹ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ. ਤੁਹਾਡੀ ਮੂਲ ਫ਼ਾਈਲ ਜਿਵੇਂ ਦੀ ਤਿਵੇਂ ਰਹਿੰਦੀ ਹੈ.
 	This document	ਇਹ ਦਸਤਾਵੇਜ਼
-	This document has no custom properties.	ਇਸ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਕੋਈ ਪਸੰਦੀਦਾ ਵਿਸ਼ੇਸ਼ਤਾ ਨਹੀਂ ਹੈ.
+	This document has no custom properties.	ਇਸ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਕੋਈ ਕਸਟਮ ਵਿਸ਼ੇਸ਼ਤਾ ਨਹੀਂ ਹੈ.
 	This document only?	ਸਿਰਫ਼ ਇਹ ਦਸਤਾਵੇਜ਼?
 	This field has no options.	ਇਸ ਖੇਤਰ ਦੀਆਂ ਕੋਈ ਚੋਣਾਂ ਨਹੀਂ.
 	This folder can't be read: {error}	ਇਹ ਫੋਲਡਰ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ: {error}
@@ -2640,7 +2640,7 @@
 	View Alt Text…	ਵਿਕਲਪੀ ਲਿਖਤ ਵੇਖੋ…
 	View Gridlines	ਗ੍ਰਿਡ ਰੇਖਾਵਾਂ ਵੇਖੋ
 	View State	ਦ੍ਰਿਸ਼ ਦੀ ਹਾਲਤ
-	View and edit the document's custom properties.	ਦਸਤਾਵੇਜ਼ ਦੀਆਂ ਪਸੰਦੀਦਾ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵੇਖੋ ਅਤੇ ਸੋਧੋ.
+	View and edit the document's custom properties.	ਦਸਤਾਵੇਜ਼ ਦੀਆਂ ਕਸਟਮ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵੇਖੋ ਅਤੇ ਸੋਧੋ.
 	Views	ਦ੍ਰਿਸ਼
 	Violet	ਜਾਮਨੀ
 	Visual effects	ਦਿੱਖ ਪ੍ਰਭਾਵ

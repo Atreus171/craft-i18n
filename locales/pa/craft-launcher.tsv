@@ -46,7 +46,7 @@
 	Couldn't change the login item: {e}	ਲੌਗਇਨ ਆਈਟਮ ਬਦਲੀ ਨਹੀਂ ਜਾ ਸਕੀ: {e}
 	Couldn't check for updates: {f}	ਅੱਪਡੇਟਾਂ ਦੀ ਜਾਂਚ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ: {f}
 	Craft App Suite	Craft App Suite
-	Custom folders use AppImage on Linux.	Linux ਉੱਤੇ ਪਸੰਦੀਦਾ ਫੋਲਡਰ AppImage ਵਰਤਦੇ ਹਨ.
+	Custom folders use AppImage on Linux.	Linux ਉੱਤੇ ਕਸਟਮ ਫੋਲਡਰ AppImage ਵਰਤਦੇ ਹਨ.
 	Debian package (.deb)	Debian ਪੈਕੇਜ (.deb)
 	Descending	ਉਤਰਦਾ ਕ੍ਰਮ
 	Discard download	ਡਾਊਨਲੋਡ ਹਟਾਓ
@@ -124,7 +124,7 @@
 	Not installed	ਇੰਸਟਾਲ ਨਹੀਂ ਕੀਤਾ ਹੋਇਆ
 	Offline	ਆਫਲਾਈਨ
 	Older launcher versions require a manual reinstall.	ਲਾਂਚਰ ਦੇ ਪੁਰਾਣੇ ਵਰਜਨਾਂ ਲਈ ਹੱਥੀਂ ਮੁੜ ਇੰਸਟਾਲ ਕਰਨਾ ਲਾਜ਼ਮੀ ਹੈ.
-	On Linux, custom folders use AppImage format.	Linux ਉੱਤੇ ਪਸੰਦੀਦਾ ਫੋਲਡਰ AppImage ਫਾਰਮੈਟ ਵਰਤਦੇ ਹਨ.
+	On Linux, custom folders use AppImage format.	Linux ਉੱਤੇ ਕਸਟਮ ਫੋਲਡਰ AppImage ਫਾਰਮੈਟ ਵਰਤਦੇ ਹਨ.
 	Only when I ask	ਸਿਰਫ਼ ਜਦੋਂ ਮੈਂ ਕਹਾਂ
 	Open ArtCraft Launcher to update.	ਅੱਪਡੇਟ ਕਰਨ ਲਈ ArtCraft Launcher ਖੋਲ੍ਹੋ.
 	Open Source Tools for Creatives, Makers, and Builders	ਰਚਨਾਕਾਰਾਂ, ਬਣਾਉਣ ਵਾਲਿਆਂ ਅਤੇ ਨਿਰਮਾਤਿਆਂ ਲਈ ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਵਾਲੇ ਟੂਲ
@@ -226,8 +226,8 @@
 @msg	Couldn't open {name}: {e}	{name} ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {e}
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	{path} ਨੂੰ ਰੱਦੀ ਵਿੱਚ ਨਹੀਂ ਭੇਜਿਆ ਜਾ ਸਕਿਆ ({reason}). ਇਸ ਦੀ ਬਜਾਏ Finder ਵਿੱਚ ਹਟਾਓ.
 @msg	couldn't use install folder {path}: {reason}	ਇੰਸਟਾਲ ਫੋਲਡਰ {path} ਵਰਤਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {reason}
-@msg	custom install folders aren't supported on this system	ਇਸ ਸਿਸਟਮ ਉੱਤੇ ਪਸੰਦੀਦਾ ਇੰਸਟਾਲ ਫੋਲਡਰ ਸਮਰਥਿਤ ਨਹੀਂ ਹਨ
-@msg	this release has no AppImage for a custom install folder	ਇਸ ਰਿਲੀਜ਼ ਵਿੱਚ ਪਸੰਦੀਦਾ ਇੰਸਟਾਲ ਫੋਲਡਰ ਲਈ ਕੋਈ AppImage ਨਹੀਂ ਹੈ
+@msg	custom install folders aren't supported on this system	ਇਸ ਸਿਸਟਮ ਉੱਤੇ ਕਸਟਮ ਇੰਸਟਾਲ ਫੋਲਡਰ ਸਮਰਥਿਤ ਨਹੀਂ ਹਨ
+@msg	this release has no AppImage for a custom install folder	ਇਸ ਰਿਲੀਜ਼ ਵਿੱਚ ਕਸਟਮ ਇੰਸਟਾਲ ਫੋਲਡਰ ਲਈ ਕੋਈ AppImage ਨਹੀਂ ਹੈ
 @msg	{name} is running. Quit it, then try again.	{name} ਚੱਲ ਰਿਹਾ ਹੈ. ਇਸਨੂੰ ਬੰਦ ਕਰੋ, ਫਿਰ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ.
 @msg	{name} updated to {version}	{name} ਨੂੰ {version} ਨਾਲ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ
 @msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})	{name} AUR ({pkg}) ਤੋਂ ਇੰਸਟਾਲ ਕੀਤਾ ਗਿਆ ਸੀ. ਆਪਣੇ AUR ਸਹਾਇਕ ਨਾਲ ਇਸਨੂੰ ਅੱਪਡੇਟ ਕਰੋ (ਉਦਾਹਰਨ ਲਈ: yay -S {pkg})
