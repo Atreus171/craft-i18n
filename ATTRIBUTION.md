@@ -736,7 +736,8 @@ under MIT OR Apache-2.0. The port preserves the existing shared and VectorCraft
 catalog entries, and the contributor's wording except in 5 `zh-hans` and 14
 `zh-hant` rows that @dotCooCoo corrected, either to the terms the catalogs already
 use (`光晕` and `光暈` for flares, and in `zh-hant` `字體` for font, `靠齊` for snap
-and `相符項目` for match) or to the meaning of the English. vectorcraft#12810 does
-not state AI assistance, how the wording was prepared, or a native-speaker review,
-and no native speaker reviewed these rows during the port. All 650 rows are listed
-as Drafts in `drafts/zh-hans/vectorcraft.tsv` and `drafts/zh-hant/vectorcraft.tsv`.
+and `相符項目` for match) or to the meaning of the English. The port and those
+corrections were AI-assisted. vectorcraft#12810 does not state AI assistance, how
+the wording was prepared, or a native-speaker review, and no native speaker
+reviewed these rows during the port. All 650 rows are listed as Drafts in
+`drafts/zh-hans/vectorcraft.tsv` and `drafts/zh-hant/vectorcraft.tsv`.
