@@ -824,7 +824,7 @@
 	Define Pattern…	ਪੈਟਰਨ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ…
 	Define at least one variable first.	ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵੇਰੀਏਬਲ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ.
 	Define…	ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ…
-	Definition	ਪਰਿਭਾਸ਼ਾ
+	Definition	ਸਪਸ਼ਟਤਾ
 	Defringe	ਕਿਨਾਰੇ ਦਾ ਰੰਗੀਨ ਘੇਰਾ ਹਟਾਓ
 	Defringe…	ਕਿਨਾਰੇ ਦਾ ਰੰਗੀਨ ਘੇਰਾ ਹਟਾਓ…
 	Degrees	ਡਿਗਰੀ
@@ -2371,7 +2371,7 @@
 	Remove Background	ਪਿੱਛੋਕੜ ਹਟਾਓ
 	Remove Black Matte	ਕਾਲਾ ਮੈਟ ਹਟਾਓ
 	Remove Planes	ਸਮਤਲ ਹਟਾਓ
-	Remove Tool	ਟੂਲ ਹਟਾਓ
+	Remove Tool	ਹਟਾਉਣ ਵਾਲਾ ਟੂਲ
 	Remove Warp Split	ਵਾਰਪ ਵੰਡ ਹਟਾਓ
 	Remove White Matte	ਚਿੱਟਾ ਮੈਟ ਹਟਾਓ
 	Remove after each stroke	ਹਰ ਸਟ੍ਰੋਕ ਤੋਂ ਬਾਅਦ ਹਟਾਓ
@@ -2433,7 +2433,7 @@
 	Reset to defaults	ਮੂਲ ਮੁੱਲ ਮੁੜ ਲਾਓ
 	Resize Windows to Fit	ਫਿੱਟ ਕਰਨ ਲਈ ਵਿੰਡੋਆਂ ਦਾ ਆਕਾਰ ਬਦਲੋ
 	Resize image during place	ਰੱਖਣ ਵੇਲੇ ਚਿੱਤਰ ਦਾ ਆਕਾਰ ਬਦਲੋ
-	Resolution: {dpi} pixels/inch	ਰੈਜ਼ੋਲਿਊਸ਼ਨ: {dpi} pixels/inch
+	Resolution: {dpi} pixels/inch	ਰੈਜ਼ੋਲਿਊਸ਼ਨ: {dpi} ਪਿਕਸਲ/ਇੰਚ
 	Response curve	ਪ੍ਰਤੀਕਿਰਿਆ ਵਕਰ
 	Restart	ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ
 	Restore All	ਸਭ ਮੁੜ ਬਹਾਲ ਕਰੋ

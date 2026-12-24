@@ -893,7 +893,7 @@
 	Define Perspective Grid	ਪਰਸਪੈਕਟਿਵ ਗ੍ਰਿਡ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ
 	Define Perspective Grid…	ਪਰਸਪੈਕਟਿਵ ਗ੍ਰਿਡ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ…
 	Define a variable first	ਪਹਿਲਾਂ ਵੇਰੀਏਬਲ ਪਰਿਭਾਸ਼ਿਤ ਕਰੋ
-	Definition	ਪਰਿਭਾਸ਼ਾ
+	Definition	ਸਪਸ਼ਟਤਾ
 	Delete All	ਸਭ ਮਿਟਾਓ
 	Delete All Slices	ਸਭ ਸਲਾਈਸ ਮਿਟਾਓ
 	Delete Anchor Point	ਐਂਕਰ ਬਿੰਦੂ ਮਿਟਾਓ
@@ -2110,7 +2110,7 @@
 	Millimeters	ਮਿਲੀਮੀਟਰ
 	Minify	ਛੋਟਾ ਸੰਖੇਪ ਰੂਪ ਬਣਾਓ
 	Minimal	ਘੱਟੋ-ਘੱਟ
-	Minimum must not exceed Desired, nor Desired Maximum.	ਘੱਟੋ-ਘੱਟ ਚਾਹੀਦੇ ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ, ਨਾ ਹੀ ਚਾਹੀਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਤੋਂ ਵੱਧ ਹੋਵੇ.
+	Minimum must not exceed Desired, nor Desired Maximum.	'ਘੱਟੋ-ਘੱਟ' ਦਾ ਮੁੱਲ 'ਚਾਹੀਦਾ' ਤੋਂ, ਅਤੇ 'ਚਾਹੀਦਾ' ਮੁੱਲ 'ਵੱਧ ਤੋਂ ਵੱਧ' ਤੋਂ ਵੱਡਾ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ.
 	Minimum:	ਘੱਟੋ-ਘੱਟ:
 	Minus Back	ਪਿਛਲਾ ਹਿੱਸਾ ਘਟਾਓ
 	Minus Front	ਮੂਹਰਲਾ ਹਿੱਸਾ ਘਟਾਓ
@@ -4935,7 +4935,7 @@
 @msg	{_1} font families available	{_1} ਫ਼ੌਂਟ ਪਰਿਵਾਰ ਉਪਲਬਧ
 @msg	{_1} has no {_2} style	{_1} ਵਿੱਚ {_2} ਸ਼ੈਲੀ ਨਹੀਂ ਹੈ
 @msg	{_1} is a live effect (Effect › Plug-ins)	{_1} ਲਾਈਵ ਪ੍ਰਭਾਵ ਹੈ (ਪ੍ਰਭਾਵ › ਪਲੱਗਇਨ)
-@msg	{_1} is already used by {_2}	{_1} ਪਹਿਲਾਂ ਹੀ {_2} ਵਰਤ ਰਿਹਾ ਹੈ
+@msg	{_1} is already used by {_2}	{_1} ਨੂੰ ਪਹਿਲਾਂ ਹੀ {_2} ਵਰਤ ਰਿਹਾ ਹੈ
 @msg	{_1} is an exporter (File › Export › Export As…)	{_1} ਨਿਰਯਾਤਕ ਹੈ (ਫ਼ਾਈਲ › ਨਿਰਯਾਤ › ਇਸ ਰੂਪ ਵਿੱਚ ਨਿਰਯਾਤ ਕਰੋ…)
 @msg	{_1}: not saved, so not closed	{_1}: ਸੰਭਾਲਿਆ ਨਹੀਂ, ਇਸ ਲਈ ਬੰਦ ਨਹੀਂ ਕੀਤਾ
 @msg	{command} didn't create an object	{command} ਨੇ ਕੋਈ ਵਸਤੂ ਨਹੀਂ ਬਣਾਈ

@@ -99,7 +99,7 @@
 	Latest release	ਸਭ ਤੋਂ ਨਵੀਂ ਰਿਲੀਜ਼
 	Latest version	ਸਭ ਤੋਂ ਨਵਾਂ ਵਰਜਨ
 	Launch options…	ਖੋਲ੍ਹਣ ਦੀਆਂ ਚੋਣਾਂ…
-	Launcher	Launcher
+	Launcher	ਲਾਂਚਰ
 	Launcher version	ਲਾਂਚਰ ਦਾ ਵਰਜਨ
 	Loading ArtCraft Launcher…	ArtCraft Launcher ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…
 	Loading pictures…	ਚਿੱਤਰ ਲੋਡ ਹੋ ਰਹੇ ਹਨ…
@@ -213,7 +213,7 @@
 	{done} of {total} downloaded	{total} ਵਿੱਚੋਂ {done} ਡਾਊਨਲੋਡ ਹੋਇਆ
 	{installed} installed · latest {latest}	{installed} ਇੰਸਟਾਲ ਕੀਤਾ · ਨਵਾਂ ਵਰਜਨ {latest}
 	{latest} is out, but ArtCraft Launcher can't install it over this copy.	{latest} ਆ ਗਿਆ ਹੈ, ਪਰ ArtCraft Launcher ਇਸਨੂੰ ਇਸ ਕਾਪੀ ਉੱਤੇ ਇੰਸਟਾਲ ਨਹੀਂ ਕਰ ਸਕਦਾ.
-	{month} {day}, {year}	{month} {day}, {year}
+	{month} {day}, {year}	{day} {month}, {year}
 	{name} details	{name} ਦੇ ਵੇਰਵੇ
 	{name} icon	{name} ਦਾ ਆਈਕਨ
 	{name} launch options	{name} ਖੋਲ੍ਹਣ ਦੀਆਂ ਚੋਣਾਂ

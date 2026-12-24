@@ -33,7 +33,7 @@
 	+Bin	+ਬਾਈਨਰੀ
 	+LOC	+ਕੋਡ ਲਾਈਨਾਂ
 	, Expires:	, ਮਿਆਦ ਪੁੱਗਣ ਦੀ ਤਾਰੀਖ:
-	, Expires: 	, ਮਿਆਦ ਪੁੱਗਣ ਦੀ ਤਾਰੀਖ: 
+	, Expires: 	, ਮਿਆਦ ਪੁੱਗਣ ਦੀ ਤਾਰੀਖ: 
 	1 difference found	1 ਫ਼ਰਕ ਮਿਲਿਆ
 	1 file done	1 ਫ਼ਾਈਲ ਪੂਰੀ ਹੋਈ
 	1 file needs attention	1 ਫ਼ਾਈਲ ਵੱਲ ਧਿਆਨ ਦੇਣ ਦੀ ਲੋੜ ਹੈ
@@ -358,8 +358,8 @@
 	Cancelled — {n} words were read on {m} of {t} pages; the rest were not read	ਰੱਦ ਕੀਤਾ ਗਿਆ — {t} ਵਿੱਚੋਂ {m} ਸਫ਼ਿਆਂ ਉੱਤੇ {n} ਸ਼ਬਦ ਪੜ੍ਹੇ ਗਏ; ਬਾਕੀ ਨਹੀਂ ਪੜ੍ਹੇ ਗਏ
 	Cancelling…	ਰੱਦ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…
 	Case-sensitive	ਵੱਡੇ ਅਤੇ ਛੋਟੇ ਅੱਖਰਾਂ ਵਿੱਚ ਫ਼ਰਕ ਕਰੋ
-	Center Footer Text	ਫੁੱਟਰ ਦੀ ਲਿਖਤ ਵਿਚਕਾਰ ਰੱਖੋ
-	Center Header Text	ਹੈਡਰ ਦੀ ਲਿਖਤ ਵਿਚਕਾਰ ਰੱਖੋ
+	Center Footer Text	ਵਿਚਕਾਰਲੇ ਫੁੱਟਰ ਦੀ ਲਿਖਤ
+	Center Header Text	ਵਿਚਕਾਰਲੇ ਹੈਡਰ ਦੀ ਲਿਖਤ
 	Center horizontally	ਲੇਟਵੇਂ ਤੌਰ ਉੱਤੇ ਵਿਚਕਾਰ ਰੱਖੋ
 	Center vertically	ਖੜ੍ਹਵੇਂ ਤੌਰ ਉੱਤੇ ਵਿਚਕਾਰ ਰੱਖੋ
 	Center window on screen	ਵਿੰਡੋ ਸਕ੍ਰੀਨ ਦੇ ਵਿਚਕਾਰ ਰੱਖੋ
@@ -659,7 +659,7 @@
 	Cut pages	ਸਫ਼ੇ ਕੱਟੋ
 	Cut {what}	{what} ਕੱਟੋ
 	Cuts each page to its printed area, turns it upright and fits it to the sheet without stretching. One label per sheet.	ਹਰੇਕ ਸਫ਼ੇ ਨੂੰ ਇਸ ਦੇ ਛਪੇ ਖੇਤਰ ਤੱਕ ਕੱਟਦਾ ਹੈ, ਸਿੱਧਾ ਕਰਦਾ ਹੈ ਅਤੇ ਬਿਨਾਂ ਖਿੱਚੇ ਸ਼ੀਟ ਉੱਤੇ ਫਿੱਟ ਕਰਦਾ ਹੈ. ਹਰੇਕ ਸ਼ੀਟ ਉੱਤੇ ਇੱਕ ਲੇਬਲ.
-	DN: 	DN: 
+	DN: 	DN: 
 	DPI sets the printed page size without resampling the image.	DPI ਚਿੱਤਰ ਨੂੰ ਮੁੜ ਸੈਂਪਲ ਕੀਤੇ ਬਿਨਾਂ ਛਪੇ ਸਫ਼ੇ ਦਾ ਆਕਾਰ ਤੈਅ ਕਰਦਾ ਹੈ.
 	Dark PDF pages	ਗੂੜ੍ਹੇ PDF ਸਫ਼ੇ
 	Dark page	ਗੂੜ੍ਹਾ ਸਫ਼ਾ
@@ -667,7 +667,7 @@
 	Dark theme	ਗੂੜ੍ਹੀ ਥੀਮ
 	Data Encipherment	ਡਾਟਾ ਇਨਕ੍ਰਿਪਟ ਕਰਨਾ
 	Date field	ਤਾਰੀਖ਼ ਖੇਤਰ
-	Date: 	ਤਾਰੀਖ਼: 
+	Date: 	ਤਾਰੀਖ਼: 
 	Date: {date}	ਤਾਰੀਖ਼: {date}
 	December	ਦਸੰਬਰ
 	Decimal	ਦਸ਼ਮਲਵ
@@ -1219,7 +1219,7 @@
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	ਬੇਤਰਤੀਬ ਸਾਰਣੀਆਂ ਸੈੱਲ ਨੈਵੀਗੇਸ਼ਨ ਵਿੱਚ ਉਲਝਣ ਪਾਉਂਦੀਆਂ ਹਨ. ਹਰ ਕਤਾਰ ਵਿੱਚ ਸੈੱਲਾਂ ਦੀ ਇੱਕੋ ਗਿਣਤੀ ਰੱਖੋ (ਫੈਲੇ ਹੋਏ ਸੈੱਲਾਂ ਨੂੰ ਗਿਣ ਕੇ).
 	Issued by	ਜਾਰੀ ਕਰਨ ਵਾਲਾ
 	Issued by:	ਜਾਰੀ ਕਰਨ ਵਾਲਾ:
-	Issued by: 	ਜਾਰੀ ਕਰਨ ਵਾਲਾ: 
+	Issued by: 	ਜਾਰੀ ਕਰਨ ਵਾਲਾ: 
 	Issued to	ਜਿਸ ਨੂੰ ਜਾਰੀ ਕੀਤਾ ਗਿਆ
 	Issuer	ਜਾਰੀਕਰਤਾ
 	Item List	ਚੀਜ਼ਾਂ ਦੀ ਸੂਚੀ
@@ -1247,7 +1247,7 @@
 	Key usage	ਕੁੰਜੀ ਦੀ ਵਰਤੋਂ
 	Keyboard shortcuts	ਕੀਬੋਰਡ ਸ਼ਾਰਟਕੱਟ
 	Keychain  ·	ਕੀਚੇਨ  ·
-	Keychain  ·  	ਕੀਚੇਨ  ·  
+	Keychain  ·  	ਕੀਚੇਨ  ·  
 	LI must be a child of L	LI, L ਦੇ ਅਧੀਨ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ
 	LOW (< 70%)	ਘੱਟ (< 70%)
 	LOW-CONFIDENCE WORDS	ਘੱਟ ਭਰੋਸੇ ਵਾਲੇ ਸ਼ਬਦ
@@ -1304,7 +1304,7 @@
 	Loading {name}…	{name} ਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…
 	Loading…	ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…
 	Local cross-PDF links require the desktop app	ਸਥਾਨਕ PDF-ਤੋਂ-PDF ਲਿੰਕਾਂ ਲਈ ਡੈਸਕਟਾਪ ਐਪ ਚਾਹੀਦੀ ਹੈ
-	Location: 	ਟਿਕਾਣਾ: 
+	Location: 	ਟਿਕਾਣਾ: 
 	Lock and save	ਪੱਕਾ ਲਾਕ ਕਰਕੇ ਸੰਭਾਲੋ
 	Lock comment	ਟਿੱਪਣੀ ਲਾਕ ਕਰੋ
 	Lock into the page when saving	ਸੰਭਾਲਣ ਵੇਲੇ ਸਫ਼ੇ ਵਿੱਚ ਪੱਕਾ ਲਾਕ ਕਰੋ
@@ -1325,7 +1325,7 @@
 	Make accessible	ਪਹੁੰਚਯੋਗ ਬਣਾਓ
 	Make properties default	ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਮੂਲ ਬਣਾਓ
 	Make scans searchable, then make them smaller.	ਸਕੈਨਾਂ ਨੂੰ ਖੋਜਯੋਗ ਬਣਾਓ, ਫਿਰ ਛੋਟੇ ਕਰੋ.
-	Manage embedded index	ਏਮਬੈੱਡ ਕੀਤਾ ਸੂਚਕਾਂਕ ਸੰਭਾਲੋ
+	Manage embedded index	ਏਮਬੈੱਡ ਕੀਤੇ ਸੂਚਕਾਂਕ ਦਾ ਪ੍ਰਬੰਧ ਕਰੋ
 	March	ਮਾਰਚ
 	Mark Page Range	ਸਫ਼ਾ ਰੇਂਜ ਉੱਤੇ ਨਿਸ਼ਾਨ ਲਗਾਓ
 	Mark all	ਸਭ ਉੱਤੇ ਨਿਸ਼ਾਨ ਲਗਾਓ
@@ -1813,7 +1813,7 @@
 	Reads {name}, which calculates later, so it shows an old value.	{name} ਨੂੰ ਪੜ੍ਹਦਾ ਹੈ, ਜਿਸ ਦੀ ਗਣਨਾ ਬਾਅਦ ਵਿੱਚ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਇਹ ਪੁਰਾਣਾ ਮੁੱਲ ਦਿਖਾਉਂਦਾ ਹੈ.
 	Reads {name}, which the form doesn't have, so it gets no value there.	{name} ਨੂੰ ਪੜ੍ਹਦਾ ਹੈ, ਜੋ ਫ਼ਾਰਮ ਵਿੱਚ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਉੱਥੇ ਕੋਈ ਮੁੱਲ ਨਹੀਂ ਮਿਲਦਾ.
 	Reason	ਕਾਰਨ
-	Reason: 	ਕਾਰਨ: 
+	Reason: 	ਕਾਰਨ: 
 	Recent colours	ਹਾਲੀਆ ਰੰਗ
 	Recent files to keep	ਰੱਖਣ ਲਈ ਹਾਲੀਆ ਫ਼ਾਈਲਾਂ
 	Recognize Text	ਲਿਖਤ ਪਛਾਣੋ
@@ -2680,9 +2680,9 @@
 	Valid from	ਇਸ ਤੋਂ ਵੈਧ
 	Valid from {from} to {to}	{from} ਤੋਂ {to} ਤੱਕ ਵੈਧ
 	Valid to	ਇਸ ਤੱਕ ਵੈਧ
-	Validate	ਪ੍ਰਮਾਣਿਤ ਕਰੋ
-	Validate all	ਸਭ ਪ੍ਰਮਾਣਿਤ ਕਰੋ
-	Validate all signatures	ਸਾਰੇ ਦਸਤਖ਼ਤ ਪ੍ਰਮਾਣਿਤ ਕਰੋ
+	Validate	ਵੈਧਤਾ ਜਾਂਚੋ
+	Validate all	ਸਭ ਦੀ ਵੈਧਤਾ ਜਾਂਚੋ
+	Validate all signatures	ਸਾਰੇ ਦਸਤਖ਼ਤਾਂ ਦੀ ਵੈਧਤਾ ਜਾਂਚੋ
 	Validity ends	ਵੈਧਤਾ ਖ਼ਤਮ ਹੁੰਦੀ ਹੈ
 	Validity starts	ਵੈਧਤਾ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ
 	Validity unknown	ਵੈਧਤਾ ਅਣਜਾਣ
@@ -2720,7 +2720,7 @@
 	Width between lines	ਰੇਖਾਵਾਂ ਵਿਚਕਾਰ ਚੌੜਾਈ
 	Window Options	ਵਿੰਡੋ ਦੀਆਂ ਚੋਣਾਂ
 	Windows store  ·	Windows ਭੰਡਾਰ  ·
-	Windows store  ·  	Windows ਭੰਡਾਰ  ·  
+	Windows store  ·  	Windows ਭੰਡਾਰ  ·  
 	Word	ਸ਼ਬਦ
 	Word count	ਸ਼ਬਦ ਗਿਣਤੀ
 	Word count…	ਸ਼ਬਦ ਗਿਣਤੀ…
