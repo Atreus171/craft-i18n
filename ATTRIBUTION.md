@@ -728,6 +728,20 @@ Independent native-speaker review, hosted Rust CI and live WordCraft RTL UI
 verification have not been completed. This is a translation source proposal only.
 Contributor: @nocturney.
 
+## VectorCraft Chinese interface additions (vectorcraft#12810)
+
+Ported 323 Simplified Chinese and 327 Traditional Chinese rows contributed by
+@oksandao in [VectorCraft #12810](https://github.com/storytold/vectorcraft/pull/12810)
+under MIT OR Apache-2.0. The port preserves the existing shared and VectorCraft
+catalog entries, and the contributor's wording except in 5 `zh-hans` and 14
+`zh-hant` rows that @dotCooCoo corrected, either to the terms the catalogs already
+use (`光晕` and `光暈` for flares, and in `zh-hant` `字體` for font, `靠齊` for snap
+and `相符項目` for match) or to the meaning of the English. The port and those
+corrections were AI-assisted. vectorcraft#12810 does not state AI assistance, how
+the wording was prepared, or a native-speaker review, and no native speaker
+reviewed these rows during the port. All 650 rows are listed as Drafts in
+`drafts/zh-hans/vectorcraft.tsv` and `drafts/zh-hant/vectorcraft.tsv`.
+
 ## WordCraft: French Paragraph dialog labels
 
 @marlon353 contributed twelve French rows for the shared Paragraph dialog
