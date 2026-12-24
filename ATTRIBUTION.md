@@ -935,6 +935,15 @@ the wording was prepared, or a native-speaker review, and no native speaker
 reviewed these rows during the port. All 650 rows are listed as Drafts in
 `drafts/zh-hans/vectorcraft.tsv` and `drafts/zh-hant/vectorcraft.tsv`.
 
+## VectorCraft: Chinese texts of the Opening window (vectorcraft#14709)
+
+Five Simplified Chinese and five Traditional Chinese rows by @dotCooCoo,
+AI-assisted, for the window that VectorCraft shows while it opens a file. They
+are the same as the rows in
+[VectorCraft #14709](https://github.com/storytold/vectorcraft/pull/14709). No
+native speaker has reviewed them. All ten rows are listed as Drafts in
+`drafts/zh-hans/vectorcraft.tsv` and `drafts/zh-hant/vectorcraft.tsv`.
+
 ## WordCraft: French Paragraph dialog labels
 
 @marlon353 contributed twelve French rows for the shared Paragraph dialog
