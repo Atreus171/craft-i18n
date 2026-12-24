@@ -20,6 +20,7 @@
 	0 or More Characters	0 caractère ou plus
 	1. Formatting restrictions	1. Restrictions de mise en forme
 	1.5 Line Spacing	Interligne 1,5
+	1.5 lines	1,5 ligne
 	1/4 Em Space	Espace quart de cadratin
 	100%	100 %
 	1×2 Empty Matrix	Matrice vide 1×2
@@ -121,6 +122,7 @@
 	Advanced Find	Recherche avancée
 	Advanced Find…	Recherche avancée…
 	After	Après
+	After text	Après le texte
 	After:	Après :
 	Agents	Agents
 	Agents can't open or save files: there is no agent folder. Choose one below.	Les agents ne peuvent ni ouvrir ni enregistrer de fichiers : il n’y a pas de dossier pour les agents. Choisissez-en un ci-dessous.
@@ -203,6 +205,7 @@
 	Asian Typography	Typographie asiatique
 	Assistant	Assistant
 	Assistant Suggestions	Suggestions de l'assistant
+	At	À
 	At least	Au moins
 	At least {n}	Au moins {n}
 	Atelier	Atelier
@@ -258,6 +261,7 @@
 	Basic Venn	Venn de base
 	Bayes' rule	Théorème de Bayes
 	Before	Avant
+	Before text	Avant le texte
 	Before:	Avant :
 	Beginning of Word	Début de mot
 	Behind Text	Derrière le texte
@@ -315,6 +319,7 @@
 	Built-in styles can't be deleted.	Les styles intégrés ne peuvent pas être supprimés.
 	Bullet Library	Galerie de puces
 	Bullets	Puces
+	By	De
 	By author	Par auteur
 	Calendar	Calendrier
 	Can't be deleted	Suppression impossible
@@ -579,17 +584,20 @@
 	Fit One Page	Ajuster à une page
 	Flat OpenDocument Text (*.fodt)	Texte OpenDocument à plat (*.fodt)
 	Get the Missing Fonts	Obtenir les polices manquantes
+	Hanging	Suspendu
 	Ignore Once	Ignorer une fois
 	Indent from left	Retrait à gauche
 	Insert Blank Paragraphs Between	Insérer des paragraphes vides entre les paragraphes
 	Inserted	Inséré
 	Item Color	Couleur des éléments
+	Justify low	Justification faible
 	Language packs aren't available in the browser	Les packs de langue ne sont pas disponibles dans le navigateur
 	Languages	Langues
 	Lasso selection	Sélection au lasso
 	Layout & Properties	Disposition et propriétés
 	Missing Fonts	Polices manquantes
 	Missing fonts	Polices manquantes
+	Multiple	Multiple
 	Navigation views	Vues de navigation
 	No line	Aucun trait
 	Number of columns	Nombre de colonnes
@@ -618,6 +626,7 @@
 	Reopen this comment to recover its draft.	Rouvrez ce commentaire pour récupérer son brouillon.
 	Repeated word	Mot répété
 	Row height is	La hauteur de ligne est
+	Sample Text	Texte d’exemple
 	Screen Paper Color	Couleur du papier à l’écran
 	Screen Text Smoothing	Lissage du texte à l’écran
 	Select a shape, text box or drawing canvas to format it.	Sélectionnez une forme, une zone de texte ou une zone de dessin pour la mettre en forme.
@@ -627,6 +636,8 @@
 	Sheets	Feuilles
 	Show {row}	Afficher {row}
 	Solid line	Trait plein
+	Spacing after	Espacement après
+	Spacing before	Espacement avant
 	Specify height	Spécifier la hauteur
 	Status count	Compteur de la barre d’état
 	Stop color	Couleur du point de dégradé
@@ -651,6 +662,7 @@
 	Vertical alignment	Alignement vertical
 	Word template	Modèle Word
 	Zoom to	Zoomer à
+	{field} must be from {min} to {max}	{field} doit être compris entre {min} et {max}
 	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} commence une nouvelle page. Bien plus propre que d’appuyer sur Entrée jusqu’à ce que ça arrive.
 	{key} finds and replaces text, formatting and special characters.	{key} recherche et remplace du texte, des mises en forme et des caractères spéciaux.
 	{key} turns the selected text into a link.	{key} transforme le texte sélectionné en lien.
