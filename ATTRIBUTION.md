@@ -470,8 +470,8 @@ Apache-2.0: labels in sentence case and one term for each concept (path is "cami
 "prancheta", stroke is "traçado", Image Trace is "traçado de imagem"). 2,069 rows change and 1,390
 VectorCraft rows are added, 190 of them overriding a shared row. 47 rows that now match the shared
 catalog are removed. @dotCooCoo ported the rows and corrected about 350 of them (proper nouns, key
-names, menu paths and the terms above). No native-speaker review of the port or of those corrections
-is recorded.
+names, menu paths and the terms above). The port and those corrections were AI-assisted.
+No native-speaker review of the port or of those corrections is recorded.
 
 ## VectorCraft Persian catalog
 
