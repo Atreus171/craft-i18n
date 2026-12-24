@@ -1058,3 +1058,11 @@ speaker, reviewed every row.
 ### Hebrew FontCraft Browse catalog additions (2026-12-21)
 
 55 rows from the English FontCraft source `edb80a5e25f00508b16aca0c1eed45003dd118c2`, AI-assisted (OpenAI ChatGPT), clean-room. Qwen Compact terminology suggestions were reviewed; no model-generated translation batch was accepted. 54 app-specific rows are listed as Drafts; `Browse` is shared in other locales and cannot be listed as an app Draft. Three placeholder-only templates intentionally preserve the source formatting. Independent native-speaker review and live RTL validation remain pending.
+## Simplified Chinese PhotoCraft selection menu
+
+Five Simplified Chinese (`zh-hans`) rows in `locales/zh-hans/photocraft.tsv` for the right-click menus of the
+selection tools (`Add To Selection`, `Subtract From Selection`, `Intersect Selection`, `Select Inverse` and
+`Make Work Path…`), contributed by @Bolinberg and drafted with Claude Code (AI-assisted). They were written from the
+English source in `storytold/photocraft` (`crates/ui-egui/src/canvas/canvas_tool_menu.rs`) with the words the catalog
+already uses for selections, inverting and work paths. No native-speaker review is recorded; the rows are listed in
+`drafts/zh-hans/photocraft.tsv`.
