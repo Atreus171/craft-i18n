@@ -3201,7 +3201,7 @@ swatch	Emerald	翡翠綠
 	Enable Contextual Task Bar	啟用快捷工作列
 	Enable copying of text, images and other content	啟用複製文字、影像與其他內容
 	Enable Guides for 9-Slice Scaling	啟用 9-slice 縮放參考線
-	Enable In-Menu Font Previews	啟用選單內字型預覽
+	Enable In-Menu Font Previews	啟用選單內字體預覽
 	Enable in-menu font previews	啟用選單內字體預覽
 	Enable Missing Glyph Protection	啟用遺失字符保護
 	Enable on Re-launch	下次啟動時啟用
@@ -3346,7 +3346,7 @@ swatch	Espresso	濃縮咖啡色
 	Export EPS	匯出 EPS
 	Export Export Presets	匯出轉存預設集
 	Export for Screens	匯出為螢幕適用
-	Export for Screens also shows Export Preset with Save and Delete buttons, Folders in place of Create Sub-folders, Insert for filename tokens, Start at, an example file name and a Preset list for the format rows; off, it shows the standard controls only.	「匯出為螢幕適用」還會在格式行中顯示帶「儲存」和「刪除」按鈕的匯出預設、「資料夾」而非「建立子資料夾」、「插入」檔名標記、「起始於」、範例檔名和預設清單；關閉後，僅顯示標準控制項。
+	Export for Screens also shows Export Preset with Save and Delete buttons, Folders in place of Create Sub-folders, Insert for filename tokens, Start at, an example file name and a Preset list for the format rows; off, it shows the standard controls only.	「匯出為螢幕適用」還會顯示帶「儲存」和「刪除」按鈕的「轉存預設集」、取代「建立子資料夾」的「資料夾」、用於檔名標記的「插入」、「起始編號」、範例檔名，以及格式列的「預設集」清單；關閉後，僅顯示標準控制項。
 	Export for Screens Settings	匯出為螢幕適用設定
 @msg	Export for Screens writes png, png8, jpg, webp, gif, tiff, bmp, tga, psd, svg, svgz, pdf, eps, ai or vectorcraft	「匯出為螢幕適用」可寫入 png、png8、jpg、webp、gif、tiff、bmp、tga、psd、svg、svgz、pdf、eps、ai 或 vectorcraft
 	Export for Screens: Show Extended Options	匯出為螢幕適用：顯示擴充選項
@@ -4569,7 +4569,7 @@ digits	Kannada	坎那達數字
 	Language Level 3	語言層級 3
 	Language Packs	語言套件
 	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.	語言套件為英文以外的語言新增拼字與連字號支援。它們與其他 Craft 應用程式共用。
-	Language packs aren't available: there is no font store folder for this user.	語言套件無法使用：此使用者沒有字型存放區資料夾。
+	Language packs aren't available: there is no font store folder for this user.	語言套件無法使用：此使用者沒有字體存放區資料夾。
 	Language packs can't be installed in the browser yet: only English is spell-checked here.	瀏覽器中尚無法安裝語言套件：此處僅提供英文拼字檢查。
 	Language unavailable	語言無法使用
 	Lantern String	燈籠串
@@ -6011,7 +6011,7 @@ digits	Odia	歐利亞數字
 	Open a document to see its history.	開啟文件以檢視其步驟記錄。
 	Open a document to see its swatches.	開啟文件以檢視其色票。
 @msg	open a document with data sets	請開啟含有資料集的文件
-	Open arcs with a slope between 0 and 100, or 0 and −100, leave their ends partly along the line between the ends, so they turn less sharply there and a thick stroke shows less of a hook. When off, each end leaves along its base axis.	斜率在 0 到 100 之間或 0 到 −100 之間的開放圓弧，會讓其端點沿兩端點連線方向稍微延伸，因此該處轉彎不那麼急，粗筆畫也不會出現明顯的鉤狀。關閉後，每個端點都會沿其基礎軸離開。
+	Open arcs with a slope between 0 and 100, or 0 and −100, leave their ends partly along the line between the ends, so they turn less sharply there and a thick stroke shows less of a hook. When off, each end leaves along its base axis.	斜率在 0 到 100 之間或 0 到 −100 之間的開放圓弧，其兩端離開端點的方向會部分偏向兩端點的連線，因此該處轉彎不那麼急，粗筆畫也不會出現明顯的鉤狀。關閉後，每個端點都會沿其基礎軸離開。
 	Open Arrow	空心箭頭
 	Open Brush Library	開啟筆刷資料庫
 	Open Document	開啟文件
@@ -7545,7 +7545,7 @@ liquify-tool	Scallop	扇形化
 	Select Gradient Stop	選取漸層色標
 	Select Guides	選取參考線
 @msg	Select horizontal point or area type whose text fits	請選取文字能完整容納的橫排點文字或區域文字
-	Select Inside Unfilled Shapes	選取未填色形狀的內部
+	Select Inside Unfilled Shapes	按一下未填色形狀內部時選取該形狀
 @msg	select instances of one symbol	請選取同一符號的實體
 	Select Last Selection Tool	切換到上次使用的選取工具
 	Select Linked	選取已連結
@@ -7646,7 +7646,7 @@ liquify-tool	Scallop	扇形化
 @msg	select type on a path	請選取路徑文字
 @msg	select type on a path or area type	請選取路徑文字或區域文字
 	Select Unused	選取未使用項目
-	Select what the drawing and type tools make: shapes, arcs, spirals, flares, Pencil, Paintbrush and Blob Brush strokes, Smart Connector lines, Pen and Curvature paths once you finish them, and type once you stop typing, including from a size dialog. Turn this off to keep the previous selection instead.	選取繪圖和文字工具建立的物件：形狀、圓弧、螺旋線、星芒，鉛筆、繪圖筆刷和點滴筆刷的筆畫，智慧型連接線，完成後的筆型和曲率路徑，以及停止輸入後的文字（包括在大小對話方塊中輸入的文字）。關閉後，則保留之前的選取。
+	Select what the drawing and type tools make: shapes, arcs, spirals, flares, Pencil, Paintbrush and Blob Brush strokes, Smart Connector lines, Pen and Curvature paths once you finish them, and type once you stop typing, including from a size dialog. Turn this off to keep the previous selection instead.	選取繪圖和文字工具建立的物件（包括透過大小對話方塊建立的物件）：形狀、圓弧、螺旋線、光暈，鉛筆、繪圖筆刷和點滴筆刷的筆畫，智慧型連接線，以筆型工具和曲線工具完成的路徑，以及停止輸入後的文字。關閉後，則保留之前的選取。
 	Select › Same › Fill Color, Stroke Color and Fill & Stroke match only the same tint of a global or spot swatch, not any tint of it.	選取 › 相同 › 填色顏色、筆畫顏色和填色與筆畫只符合全域色票或特別色色票的相同色調，而不是其任意色調。
 	Selected Artboards: {n}	選取的工作區域：{n}
 	Selected Artwork	選取的圖稿
@@ -7910,7 +7910,7 @@ antiAlias	Sharp	銳利
 	Shows Centerline in the Path Precision Tools menu; automation can still use the command while it is hidden.	在「路徑精確工具」選單中顯示「中心線」；即使隱藏，自動化仍可使用此指令。
 	Shows direction handles when more than one anchor is selected; off, they show only while a single anchor is selected.	選取多個錨點時顯示方向控制把手；關閉時，僅在只選取一個錨點時顯示。
 	Shows distances, angles and how far art has moved next to the pointer while you draw or move it.	繪製或移動時，在指標旁顯示距離、角度和圖稿移動的距離。
-	Shows document tab names in the regular semibold interface face instead of the narrower condensed face. Large Tabs are not affected.	以一般半粗體介面字型顯示文件分頁名稱，而不是較窄的壓縮字型。「大型頁籤」不受影響。
+	Shows document tab names in the regular semibold interface face instead of the narrower condensed face. Large Tabs are not affected.	以一般半粗體介面字體顯示文件分頁名稱，而不是較窄的壓縮字體。「大型頁籤」不受影響。
 	Shows each slice's number in a box at its top left on the canvas; off, the slice outlines still show.	在畫布上於每個切片左上角的方框中顯示其編號；關閉時，切片輪廓仍會顯示。
 	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	在工具列中將每個工具組的名稱顯示在其工具上方；關閉此選項時，各組依序排列，中間沒有任何內容。
 	Shows lines where art lines up with an edge or center, and dotted guides where art meets a gridline. With this off, Snap to Glyph does not apply.	在圖稿與邊緣或中心對齊的位置顯示線條，並在圖稿與格線相交的位置顯示虛線參考線。關閉此項後，「靠齊字符」不適用。
@@ -9619,7 +9619,7 @@ variable-kind	Unknown	未知
 	Use document bleed settings	使用文件的出血設定
 	Use Document Raster Effects Resolution	使用文件點陣效果設定的解析度
 	Use Even-Odd Fill Rule	使用奇偶填色規則
-	Use Fonts Embedded in Imported PDFs	使用匯入 PDF 內嵌的字型
+	Use Fonts Embedded in Imported PDFs	使用匯入 PDF 內嵌的字體
 	Use Japanese Crop Marks	使用日式裁切標記
 	Use Library Item	使用資料庫項目
 	Use Low Resolution Proxy for Linked EPS	連結的 EPS 使用低解析度代理
@@ -9691,7 +9691,7 @@ variable-kind	Unknown	未知
 	User Symbol Library 8	使用者符號資料庫 8
 	User Symbol Library 9	使用者符號資料庫 9
 	Uses 96 SVG pixels per inch. Pixel-sized and unitless artwork opens at 75% of its legacy size when neither root dimension is physical.	每英吋使用 96 個 SVG 像素。當兩個根尺寸都不是物理單位時，以像素為單位及無單位的圖稿會按舊版大小的 75% 開啟。
-	Uses a PDF's embedded glyphs for imported text when its font is missing; off, it uses the fallback font.	字型遺失時，為匯入的文字使用 PDF 內嵌的字符；關閉後，使用後備字型。
+	Uses a PDF's embedded glyphs for imported text when its font is missing; off, it uses the fallback font.	字體遺失時，為匯入的文字使用 PDF 內嵌的字符；關閉後，使用後備字體。
 	Uses enclosed shapes and glyph outlines to find visual centers for Align and Distribute.	使用封閉形狀和字符外框為「對齊」和「均分」尋找視覺中心。
 	Uses every data set of the open document.	使用開啟文件的每個資料集。
 	Uses higher contrast for interface text, keyboard focus indicators, and outlines of selected controls.	為介面文字、鍵盤焦點指示符和所選控制項的輪廓使用更高對比度。
@@ -9859,7 +9859,7 @@ liquify-tool	Warp	彎曲
 	When on, a number typed without a unit into a field in picas is read in points.	開啟後，在以派卡為單位的欄位中輸入的不含單位數字以點讀取。
 	When Pasting Text	貼上文字時
 	When pasting text	貼上文字時
-	When Snap to Grid is on, always use the nearest grid line. Turn this off to snap only within two pixels on screen.	開啟「靠齊格點」時，一律使用最近的格線。關閉此項後，僅在螢幕上兩個像素範圍內吸附。
+	When Snap to Grid is on, always use the nearest grid line. Turn this off to snap only within two pixels on screen.	開啟「靠齊格點」時，一律使用最近的格線。關閉此項後，僅在螢幕上兩個像素範圍內靠齊。
 	When you change the font or font style of text, characters the new font has no glyph for keep the font they had.	變更文字的字體或字體樣式時，新字體中沒有字符的字元會保留原來的字體。
 	When you drag a curved segment, both of its handles keep their directions and only change length; a handle pushed through its anchor makes that anchor a corner. Shift-drag overrides this and bends perpendicular to the chord, which can change both handle directions.	拖曳曲線段時，其兩個控制把手都保持方向不變，只變更長度；將控制把手推過錨點會使該錨點變為尖角。按住 Shift 拖曳會覆寫此行為，並沿垂直於弦線的方向彎曲，這可能會變更兩個控制把手的方向。
 	When you move anchor points, each curve with one moved end keeps its shape relative to its ends.	移動錨點時，只有一端移動的每條曲線都會保持其相對於兩端的形狀。
@@ -9868,10 +9868,10 @@ liquify-tool	Warp	彎曲
 	Whether the Selection tool's box selects objects it touches or only those fully inside; Drag Direction selects those inside on a drag to the right. E reverses it mid-drag.	選取工具的框選取它接觸到的物件，還是只選取完全在框內的物件；拖曳方向在向右拖曳時選取框內的物件。拖曳時按 E 可反轉規則。
 	Which way the interface is laid out: Language follows the interface language, right to left for Arabic, Hebrew and Persian; Left to Right and Right to Left keep one direction for every language.	介面的排版方向：「跟隨語言」會隨介面語言調整，阿拉伯語、希伯來語和波斯語由右至左排列；「由左至右」和「由右至左」會為所有語言固定一種方向。
 	While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/VectorCraft.	開啟「允許 AI 代理使用此視窗」和「允許代理控制」後，此電腦上的 AI 應用程式可以透過 vectorcraft-cli mcp 使用此視窗。代理只能在其代理資料夾中開啟和儲存檔案，預設位置為 Documents/ArtCraft/Agents/VectorCraft。
-	While you drag a bracket of type on a circle or an ellipse, shows a tick every 5 degrees around it and snaps the bracket to a nearby tick.	在圓或橢圓上拖曳文字括號時，會在其周圍每隔 5 度顯示一個刻度，並將括號吸附到附近的刻度。
+	While you drag a bracket of type on a circle or an ellipse, shows a tick every 5 degrees around it and snaps the bracket to a nearby tick.	在圓或橢圓上拖曳路徑文字的控點時，會在其周圍每隔 5 度顯示一個刻度，並將控點靠齊附近的刻度。
 	While you draw, points snap to lines at the chosen Angles through the point the segment or shape starts from.	繪製時，點會靠齊到通過線段或形狀起點、依所選角度延伸的線上。
 	While you hold Cmd/Ctrl with a drawing tool, Switch Selection Tools changes the temporary selection tool. Release Cmd/Ctrl to reset the choice.	使用繪圖工具時按住 Cmd/Ctrl，「切換選取工具」會變更暫時選取工具。釋放 Cmd/Ctrl 即可重設該選取。
-	While you rotate art or guides by dragging, shows a tick every 5° around the pivot and snaps the turn to a tick the pointer comes near.	拖曳旋轉圖稿或參考線時，會在旋轉中心周圍每隔 5° 顯示一個刻度，並在指標靠近時將旋轉吸附到刻度。
+	While you rotate art or guides by dragging, shows a tick every 5° around the pivot and snaps the turn to a tick the pointer comes near.	拖曳旋轉圖稿或參考線時，會在旋轉中心周圍每隔 5° 顯示一個刻度，並在指標接近刻度時將旋轉靠齊該刻度。
 swatch	White	白色
 	White Fade	白色漸隱
 	White to Black	白到黑
@@ -10241,8 +10241,8 @@ variable-list-two	{0}, {1}	{0}和{1}
 @plural	{n} linked image changed on disk. Show the new version?|{n} linked images changed on disk. Show the new versions?	有 {n} 個連結影像已在磁碟上變更。要顯示新版本嗎？
 @plural	{n} linked image changed since this document was saved. Show the new version?|{n} linked images changed since this document was saved. Show the new versions?	自儲存此文件後，有 {n} 個連結影像已變更。要顯示新版本嗎？
 @msg	{n} locked objects	{n} 個鎖定的物件
-	{n} match	{n} 個匹配項
-	{n} matches	{n} 個匹配項
+	{n} match	{n} 個相符項目
+	{n} matches	{n} 個相符項目
 @plural	{n} more export waiting|{n} more exports waiting	另有 {n} 個匯出等待中
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	另有 {n} 條規則：匯出時會全部寫出。
 @plural	{n} more save waiting|{n} more saves waiting	另有 {n} 個儲存等待中

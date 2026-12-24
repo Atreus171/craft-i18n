@@ -3408,7 +3408,7 @@ swatch	Espresso	浓缩咖啡色
 	Export EPS	导出 EPS
 	Export Export Presets	导出导出预设
 	Export for Screens	导出为屏幕所用格式
-	Export for Screens also shows Export Preset with Save and Delete buttons, Folders in place of Create Sub-folders, Insert for filename tokens, Start at, an example file name and a Preset list for the format rows; off, it shows the standard controls only.	“导出为屏幕所用格式”还会在格式行中显示带“保存”和“删除”按钮的导出预设、“文件夹”而非“创建子文件夹”、“插入”文件名标记、“起始于”、示例文件名和预设列表；关闭后，仅显示标准控件。
+	Export for Screens also shows Export Preset with Save and Delete buttons, Folders in place of Create Sub-folders, Insert for filename tokens, Start at, an example file name and a Preset list for the format rows; off, it shows the standard controls only.	“导出为屏幕所用格式”还会显示带“保存”和“删除”按钮的“导出预设”、代替“创建子文件夹”的“文件夹”、用于文件名标记的“插入”、“起始编号”、示例文件名，以及格式行的“预设”列表；关闭后，仅显示标准控件。
 	Export for Screens Settings	导出为屏幕所用格式设置
 @msg	Export for Screens writes png, png8, jpg, webp, gif, tiff, bmp, tga, psd, svg, svgz, pdf, eps, ai or vectorcraft	导出为屏幕所用格式可写出 png、png8、jpg、webp、gif、tiff、bmp、tga、psd、svg、svgz、pdf、eps、ai 或 vectorcraft
 	Export for Screens: Show Extended Options	导出为屏幕所用格式：显示扩展选项
@@ -6101,7 +6101,7 @@ digits	Odia	奥里亚数字
 	Open a document to see its history.	打开文档以查看其历史记录。
 	Open a document to see its swatches.	打开文档以查看其色板。
 @msg	open a document with data sets	请打开包含数据集的文档
-	Open arcs with a slope between 0 and 100, or 0 and −100, leave their ends partly along the line between the ends, so they turn less sharply there and a thick stroke shows less of a hook. When off, each end leaves along its base axis.	斜率在 0 到 100 之间或 0 到 −100 之间的开放圆弧，会让其端点沿两端点连线方向稍微延伸，因此该处转弯不那么急，粗描边也不会出现明显的钩状。关闭后，每个端点都会沿其基础轴离开。
+	Open arcs with a slope between 0 and 100, or 0 and −100, leave their ends partly along the line between the ends, so they turn less sharply there and a thick stroke shows less of a hook. When off, each end leaves along its base axis.	斜率在 0 到 100 之间或 0 到 −100 之间的开放圆弧，其两端离开端点的方向会部分偏向两端点的连线，因此该处转弯不那么急，粗描边也不会出现明显的钩状。关闭后，每个端点都会沿其基础轴离开。
 	Open Arrow	空心箭头
 	Open Brush Library	打开画笔库
 	Open Document	打开文档
@@ -7672,7 +7672,7 @@ liquify-tool	Scallop	扇贝
 	Select Gradient Stop	选择渐变色标
 	Select Guides	选择参考线
 @msg	Select horizontal point or area type whose text fits	请选择文本能完全容纳的横排点文字或区域文字
-	Select Inside Unfilled Shapes	选择未填充形状的内部
+	Select Inside Unfilled Shapes	单击未填充形状内部时选择该形状
 @msg	select instances of one symbol	请选择同一符号的实例
 	Select Last Selection Tool	切换到上次使用的选择工具
 	Select Linked	选择已链接
@@ -7773,7 +7773,7 @@ liquify-tool	Scallop	扇贝
 @msg	select type on a path	请选择路径文字
 @msg	select type on a path or area type	请选择路径文字或区域文字
 	Select Unused	选择未使用项
-	Select what the drawing and type tools make: shapes, arcs, spirals, flares, Pencil, Paintbrush and Blob Brush strokes, Smart Connector lines, Pen and Curvature paths once you finish them, and type once you stop typing, including from a size dialog. Turn this off to keep the previous selection instead.	选择绘图和文字工具创建的对象：形状、圆弧、螺旋线、星芒，铅笔、画笔和斑点画笔的描边，智能连接线，完成后的钢笔和曲率路径，以及停止输入后的文字（包括在大小对话框中输入的文字）。关闭后，则保留之前的选择。
+	Select what the drawing and type tools make: shapes, arcs, spirals, flares, Pencil, Paintbrush and Blob Brush strokes, Smart Connector lines, Pen and Curvature paths once you finish them, and type once you stop typing, including from a size dialog. Turn this off to keep the previous selection instead.	选择绘图和文字工具创建的对象（包括通过大小对话框创建的对象）：形状、圆弧、螺旋线、光晕，铅笔、画笔和斑点画笔的描边，智能连接线，完成后的钢笔和曲率路径，以及停止输入后的文字。关闭后，则保留之前的选择。
 	Select › Same › Fill Color, Stroke Color and Fill & Stroke match only the same tint of a global or spot swatch, not any tint of it.	选择 › 相同 › 填色、描边颜色和填色和描边只匹配全局色板或专色色板的相同色调，而不是其任意色调。
 	Selected Artboards: {n}	选定的画板：{n}
 	Selected Artwork	所选图稿
@@ -10042,7 +10042,7 @@ liquify-tool	Warp	变形
 	Whether the Selection tool's box selects objects it touches or only those fully inside; Drag Direction selects those inside on a drag to the right. E reverses it mid-drag.	选择工具的框选择它接触到的对象，还是只选择完全在框内的对象；拖动方向在向右拖动时选择框内的对象。拖动时按 E 可反转规则。
 	Which way the interface is laid out: Language follows the interface language, right to left for Arabic, Hebrew and Persian; Left to Right and Right to Left keep one direction for every language.	界面的排版方向：“跟随语言”会随界面语言调整，阿拉伯语、希伯来语和波斯语从右到左排列；“从左到右”和“从右到左”会为所有语言固定一种方向。
 	While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/VectorCraft.	开启“允许 AI 智能体使用此窗口”和“允许智能体控制”后，此计算机上的 AI 应用可以通过 vectorcraft-cli mcp 使用此窗口。智能体只能在其智能体文件夹中打开和保存文件，默认位置为 Documents/ArtCraft/Agents/VectorCraft。
-	While you drag a bracket of type on a circle or an ellipse, shows a tick every 5 degrees around it and snaps the bracket to a nearby tick.	在圆或椭圆上拖动文字括号时，会在其周围每隔 5 度显示一个刻度，并将括号吸附到附近的刻度。
+	While you drag a bracket of type on a circle or an ellipse, shows a tick every 5 degrees around it and snaps the bracket to a nearby tick.	在圆或椭圆上拖动路径文字的手柄时，会在其周围每隔 5 度显示一个刻度，并将手柄吸附到附近的刻度。
 	While you draw, points snap to lines at the chosen Angles through the point the segment or shape starts from.	绘制时，点会吸附到经过线段或形状起点、按所选角度延伸的线上。
 	While you hold Cmd/Ctrl with a drawing tool, Switch Selection Tools changes the temporary selection tool. Release Cmd/Ctrl to reset the choice.	使用绘图工具时按住 Cmd/Ctrl，“切换选择工具”会更改临时选择工具。释放 Cmd/Ctrl 即可重置该选择。
 	While you rotate art or guides by dragging, shows a tick every 5° around the pivot and snaps the turn to a tick the pointer comes near.	拖动旋转图稿或参考线时，会在旋转中心周围每隔 5° 显示一个刻度，并在指针靠近时将旋转吸附到刻度。
