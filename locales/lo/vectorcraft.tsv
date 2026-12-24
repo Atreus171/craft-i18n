@@ -204,7 +204,7 @@
 	Add Freeform Line	ເພີ່ມເສັ້ນຮູບແບບອິດສະຫຼະ
 	Add Freeform Point	ເພີ່ມຈຸດຮູບແບບອິດສະຫຼະ
 	Add Guide	ເພີ່ມເສັ້ນແນະນຳ
-	Add Guides	ເພີ່ມເສັ້ນນຳສາຍຕາ
+	Add Guides	ເພີ່ມເສັ້ນແນະນຳ
 	Add Mesh Line	ເພີ່ມເສັ້ນຕາໜ່າງເມຊ
 	Add New	ເພີ່ມໃໝ່
 	Add New Effect	ເພີ່ມເອັບເຟັກໃໝ່
@@ -2397,7 +2397,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 @msg	nothing selected	ບໍ່ມີລາຍການທີ່ເລືອກ
 @msg	nothing to align	ບໍ່ມີຫຍັງໃຫ້ຈັດລຽງ
 @msg	nothing to distort	ບໍ່ມີຫຍັງໃຫ້ບິດຮູບ
-@msg	nothing to export: the document has no visible art (or turn on Use Artboards)	ບໍ່ມີຫຍັງໃຫ້ສົ່ງອອກ: ເອກະສານບໍ່ມີງານສິລະປະທີ່ມອງເຫັນໄດ້ (ຫຼື ເປີດໃຊ້ Use Artboards)
+@msg	nothing to export: the document has no visible art (or turn on Use Artboards)	ບໍ່ມີຫຍັງໃຫ້ສົ່ງອອກ: ເອກະສານບໍ່ມີງານສິລະປະທີ່ມອງເຫັນໄດ້ (ຫຼື ເປີດ 'ໃຊ້ອາດບອດ')
 @msg	nothing to preview	ບໍ່ມີຫຍັງໃຫ້ສະແດງຕົວຢ່າງ
 	Nothing to print	ບໍ່ມີລາຍການທີ່ຈະພິມ
 @msg	nothing to print	ບໍ່ມີຫຍັງໃຫ້ພິມ
@@ -2981,7 +2981,7 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Remove blank lines between paragraphs	ລຶບແຖວວ່າງລະຫວ່າງວັກຕອນ
 	Remove Brush Stroke	ລຶບຮອຍແປງອອກ
 	Remove Effect	ລຶບເອັບເຟັກອອກ
-	Remove Guide	ລຶບເສັ້ນນຳສາຍຕາອອກ
+	Remove Guide	ລຶບເສັ້ນແນະນຳອອກ
 	Remove Item	ລຶບລາຍການອອກ
 	Remove Plug-in	ລຶບປລັກອິນອອກ
 	Remove Selected Assets	ລຶບຊັບສິນທີ່ເລືອກອອກ
@@ -3566,7 +3566,7 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Smart Blur…	ມົວອັດສະລິຍະ…
 	Smart Guides	ເສັ້ນແນະນຳອັດສະລິຍະ
 	Smart Guides (View → Smart Guides)	ເສັ້ນແນະນຳອັດສະລິຍະ (ເບິ່ງ → ເສັ້ນແນະນຳອັດສະລິຍະ)
-	Smart Guides (⌘U)	ເສັ້ນນຳສາຍຕາອັດສະລິຍະ (⌘U)
+	Smart Guides (⌘U)	ເສັ້ນແນະນຳອັດສະລິຍະ (⌘U)
 	Smart Punctuation…	ເຄື່ອງໝາຍວັກຕອນອັດສະລິຍະ…
 	Smooth	ຮຽບນຽນ
 	Smooth Color	ສີທີ່ລຽບນຽນ
@@ -3598,7 +3598,7 @@ effect	Soft	ນຸ່ມນວນ
 	Space Before Paragraph	ໄລຍະຫ່າງກ່ອນວັກຕອນ
 	Spaces	ຍະຫວ່າງ
 	Spacing	ໄລຍະຫ່າງ
-	Spacing Guides	ເສັ້ນນຳໄລຍະຫ່າງ
+	Spacing Guides	ເສັ້ນແນະນຳໄລຍະຫ່າງ
 	Spacing:	ໄລຍະຫ່າງ:
 	Spanish	Español
 	Spatter	ສີຟຸ້ງກະຈາຍ
@@ -3881,13 +3881,13 @@ effect	Soft	ນຸ່ມນວນ
 @msg	this is a DWG drawing, which can't be read: save it from the CAD app as an ASCII DXF and open that	ໄຟລ໌ນີ້ເປັນແບບແຕ້ມ DWG ເຊິ່ງບໍ່ສາມາດອ່ານໄດ້: ກະລຸນາບັນທຶກຈາກແອັບ CAD ເປັນ ASCII DXF ແລ້ວເປີດໃໝ່
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), which can't be opened yet: save it as PDF, PDF-compatible .ai or SVG	ໄຟລ໌ນີ້ເປັນ PostScript (ໄຟລ໌ .ai ເວີຊັນເກົ່າ ຫຼື ບໍ່ມີການຮອງຮັບ PDF, ຫຼື ໄຟລ໌ EPS) ເຊິ່ງຍັງບໍ່ສາມາດເປີດໄດ້: ກະລຸນາບັນທຶກເປັນ PDF, .ai ທີ່ຮອງຮັບ PDF ຫຼື SVG
 @msg	this is not a PostScript file	ບໍ່ແມ່ນໄຟລ໌ PostScript
-@msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead	ນີ້ບໍ່ແມ່ນໂລໂກ້ສີດຽວ (ພື້ນທີ່ສີແຂງ {_1}% ກົງກັບສີດຽວພຽງເລັກນ້ອຍ) ສະນັ້ນ ໂໝດ Flat Logo ຈະປ່ຽນສີໄລ່ລະດັບໃຫ້ກາຍເປັນຮອຍດ່າງ: ກະລຸນາໃຊ້ໂໝດ Color ແທນ
+@msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead	ນີ້ບໍ່ແມ່ນໂລໂກ້ສີດຽວ (ພື້ນທີ່ສີແຂງ {_1}% ກົງກັບສີດຽວພຽງເລັກນ້ອຍ) ສະນັ້ນ ໂໝດ 'ໂລໂກ້ແບບຮາບພຽງ' ຈະປ່ຽນສີໄລ່ລະດັບໃຫ້ກາຍເປັນຮອຍດ່າງ: ກະລຸນາໃຊ້ໂໝດ 'ສີ' ແທນ
 	This library is empty	ຄັງນີ້ຫວ່າງເປົ່າ
 	This library is empty.	ຄັງນີ້ຫວ່າງເປົ່າ.
 	This panel is on the roadmap (see the parity plan).	ແຜງຄວບຄຸມນີ້ຢູ່ໃນແຜນພັດທະນາ (ເບິ່ງແຜນການສ້າງຄວາມເທົ່າທຽມ).
 @msg	this PostScript file can't be read ({why}): save it as PDF or SVG in the app that made it	ບໍ່ສາມາດອ່ານໄຟລ໌ PostScript ນີ້ໄດ້ ({why}): ກະລຸນາບັນທຶກເປັນ PDF ຫຼື SVG ໃນແອັບທີ່ສ້າງຂຶ້ນ
 @msg	This shortcut file is in a form VectorCraft can't read.	ໄຟລ໌ປຸ່ມລັດນີ້ຢູ່ໃນຮູບແບບທີ່ VectorCraft ບໍ່ສາມາດອ່ານໄດ້.
-@msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset	ການແປງຮູບນີ້ຈະສ້າງຈຸດຍຶດເກີນ {max} ຈຸດ ເຊິ່ງເກີນກວ່າທີ່ເອກະສານຈະສະແດງຜົນໄດ້ຢ່າງຮາບຮື່ນ: ກະລຸນາເພີ່ມ Noise, ຫຼຸດ Paths ຫຼື Colors ລົງ, ຫຼື ເລືອກຄ່າທີ່ຕັ້ງໄວ້ລ່ວງໜ້າທີ່ມີຄວາມລະອຽດຕ່ຳລົງ
+@msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset	ການແປງຮູບນີ້ຈະສ້າງຈຸດຍຶດເກີນ {max} ຈຸດ ເຊິ່ງເກີນກວ່າທີ່ເອກະສານຈະສະແດງຜົນໄດ້ຢ່າງຮາບຮື່ນ: ກະລຸນາເພີ່ມ 'ສິ່ງລົບກວນ (Noise)', ຫຼຸດ 'ເສັ້ນພາດ' ຫຼື 'ສີ' ລົງ, ຫຼື ເລືອກຄ່າທີ່ຕັ້ງໄວ້ລ່ວງໜ້າທີ່ມີຄວາມລະອຽດຕ່ຳລົງ
 	Threaded Text	ຂໍ້ຄວາມເຊື່ອມຕໍ່ກັນ
 	Threads	ເທຣດ
 	Three Point	3 ຈຸດ
@@ -4330,7 +4330,7 @@ effect	Vertical	ລວງຕັ້ງ
 	Symbol Library	ຄັງສັນຍະລັກ
 @id	pathfinder.add	ຮວມເຂົ້າກັນ
 @plural	Apply to All ({n} more missing)|Apply to All ({n} more missing)	ນຳໃຊ້ກັບທັງໝົດ (ຂາດອີກ {n} ລາຍການ)
-@plural	Delete this {n} swatch or group?|Delete these {n} swatches and groups?	ລຶບ {n} ແຜ່ນສີຕົວຢ່າງ ແລະ ກຸ່ມເຫຼົ່ານີ້ແທ້ຫຼືບໍ່?
+@plural	Delete this {n} swatch or group?|Delete these {n} swatches and groups?	ລຶບແຜ່ນສີຕົວຢ່າງ ຫຼື ກຸ່ມ {n} ລາຍການນີ້ແທ້ບໍ່?
 @plural	{n} folder skipped, such as another app's or the system's folder or a hidden one|{n} folders skipped, such as other apps' and the system's folders and hidden ones	ຂ້າມໄປ {n} ໂຟລເດີ ເຊັ່ນ: ໂຟລເດີຂອງແອັບອື່ນ, ໂຟລເດີລະບົບ ແລະ ໂຟລເດີທີ່ເຊື່ອງໄວ້
 @plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read	ບໍ່ສາມາດອ່ານໄດ້ {n} ໂຟລເດີ ຫຼື ໄຟລ໌
 @plural	{n} file in {folder} {note}. Show the package folder?|{n} files in {folder} {note}. Show the package folder?	ມີ {n} ໄຟລ໌ ໃນ {folder} {note}. ສະແດງໂຟລເດີແພັກເກດບໍ່?
@@ -4343,5 +4343,5 @@ effect	Vertical	ລວງຕັ້ງ
 @plural	{n} linked image changed since this document was saved. Show the new version?|{n} linked images changed since this document was saved. Show the new versions?	ຮູບພາບທີ່ເຊື່ອມໂຍງ {n} ຮູບ ມີການປ່ຽນແປງຕັ້ງແຕ່ບັນທຶກເອກະສານນີ້. ສະແດງເວີຊັນໃໝ່ບໍ່?
 @plural	{n} linked image changed on disk. Show the new version?|{n} linked images changed on disk. Show the new versions?	ຮູບພາບທີ່ເຊື່ອມໂຍງ {n} ຮູບ ໃນດິສກ໌ມີການປ່ຽນແປງ. ສະແດງເວີຊັນໃໝ່ບໍ່?
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	ມີອີກ {n} ກົດເກນ: ການສົ່ງອອກຈະຂຽນທັງໝົດ.
-@plural	{n} unnamed object left out: name it, or turn on Unnamed Objects in the panel menu.|{n} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	ວັດຖຸທີ່ບໍ່ມີຊື່ {n} ອັນຖືກລະເວັ້ນ: ຕັ້ງຊື່ໃຫ້ພວກມັນ ຫຼື ເປີດ 'ວັດຖຸທີ່ບໍ່ມີຊື່' ໃນເມນູແຜງຄວບຄຸມ.
+@plural	{n} unnamed object left out: name it, or turn on Unnamed Objects in the panel menu.|{n} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	ວັດຖຸທີ່ບໍ່ມີຊື່ {n} ອັນຖືກລະເວັ້ນ: ຕັ້ງຊື່ໃຫ້ມັນ ຫຼື ເປີດ 'ວັດຖຸທີ່ບໍ່ມີຊື່' ໃນເມນູແຜງຄວບຄຸມ.
 @msg	All colors are within the CMYK gamut	ທຸກສີຢູ່ໃນຂອບເຂດສີ CMYK

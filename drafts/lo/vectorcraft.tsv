@@ -10,6 +10,7 @@
 	 over paths to roughen their outlines  |  
 	 right or left to zoom in or out  |  
 	 the art to add a pin  |  
+	Add Guides
 	Art Optimized
 	Artboards: {n}
 	Brush Library
@@ -70,6 +71,7 @@
 	Release Selection
 	Release to Layers (Build)
 	Release to Layers (Sequence)
+	Remove Guide
 	Save each artboard to a separate file
 	Scale Artwork with Artboard
 	Scale to Fit Artboard
@@ -80,6 +82,8 @@
 	Show Layers Only
 	Skip Blank Artboards
 	Smart Guides (View → Smart Guides)
+	Smart Guides (⌘U)
+	Spacing Guides
 	Symbol Library
 	To Center
 	To Edge
@@ -122,6 +126,7 @@
 @msg	no current layer
 @msg	no such artboard
 @msg	no such layer or object
+@msg	nothing to export: the document has no visible art (or turn on Use Artboards)
 @msg	select objects, not layers
 @msg	the artboard to fit must be a positive size up to {_1} pt
 @msg	the document has no artboard
@@ -132,6 +137,8 @@
 @msg	the layer to flatten into is hidden
 @msg	the target layer is locked or hidden
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens
+@msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead
+@msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset
 @msg	{_1} is a live effect (Effect › Plug-ins)
 @msg	{note}) ({more}
 @plural	Apply to All ({n} more missing)|Apply to All ({n} more missing)
