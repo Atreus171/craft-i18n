@@ -850,7 +850,7 @@ cameraRaw	Contrast	कंट्रास्ट
 	Convert to Working CMYK	वर्किंग CMYK में बदलें
 	Convert to Working Gray	वर्किंग ग्रे में बदलें
 	Convert to Working RGB	वर्किंग RGB में बदलें
-	Convert Tool Presets	टूल प्रीसेट्स बदलें
+	Convert Tool Presets	टूल प्रीसेट्स रूपांतरित करें
 	Converted to a linked Smart Object	लिंक्ड स्मार्ट ऑब्जेक्ट में बदला गया
 	Converted to layers. Smart filters that could not be kept were discarded: {count}	लेयर्स में बदला गया। जो स्मार्ट फ़िल्टर्स रखे नहीं जा सके, वे छोड़ दिए गए: {count}
 	Cool	ठंडा
@@ -2258,7 +2258,7 @@ cameraData	Make	निर्माता
 	Make Symmetry Path	सिमेट्री पाथ बनाएँ
 	Make Work Path	वर्क पाथ बनाएँ
 	Make Work Path…	वर्क पाथ बनाएँ…
-	Make:	निर्माता:
+	Make:	बनाएँ:
 	Makes a selection in the shape of horizontal text.	क्षैतिज टेक्स्ट की आकृति में चयन बनाता है।
 	Makes a selection in the shape of vertical text.	लंबवत टेक्स्ट की आकृति में चयन बनाता है।
 	Malayalam	मलयालम
