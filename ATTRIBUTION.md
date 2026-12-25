@@ -790,6 +790,19 @@ assistance, and no native-speaker review of the row is recorded, so `drafts/fr/v
 as a Draft. The row uses a plain space before the
 colon, as the two neighboring rows of the same warning do here.
 
+## VectorCraft: the Fonts panel in 34 languages (2026-12-24)
+
+169 rows in each of 34 languages by @dotCooCoo, AI-assisted, for the Fonts panel
+that VectorCraft shows: 61 rows in `common.tsv` and 108 in `vectorcraft.tsv`.
+The languages are `ar`, `bg`, `bs`, `ca`, `cs`, `da`, `de`, `el`, `es`, `fa`,
+`fi`, `fr`, `gu`, `he`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `lo`, `nb`,
+`nl`, `pl`, `pt-br`, `ru`, `sv`, `ta`, `tr`, `uk`, `vi`, `zh-hans` and
+`zh-hant`. The `vectorcraft.tsv` files of `ca`, `nb`, `ta` and `tr` start with
+these rows. The rows were written from the plain meaning of the English, with
+the terms each language's catalogs already use. No native speaker has reviewed
+them. All 5,746 rows are listed as Drafts in `drafts/<locale>/common.tsv` and
+`drafts/<locale>/vectorcraft.tsv`.
+
 ## Japanese Up and Down
 
 One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of `Up` "上へ"), the names of the
