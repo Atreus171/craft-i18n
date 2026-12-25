@@ -15,6 +15,7 @@
 # Expanded entries were sample-reviewed; they have not received comprehensive line-by-line native review.
 
 @id	language.name	ਪੰਜਾਬੀ
+	(Custom)	(ਕਸਟਮ)
 	Cancel	ਰੱਦ ਕਰੋ
 	Close	ਬੰਦ ਕਰੋ
 	Copy	ਕਾਪੀ ਕਰੋ
@@ -40,6 +41,7 @@
 	Save	ਸੰਭਾਲੋ
 	Search	ਖੋਜੋ
 	Settings	ਸੈਟਿੰਗਾਂ
+	Tint Color	ਰੰਗ ਝਲਕ ਦਾ ਰੰਗ
 	Undo	ਵਾਪਸ ਕਰੋ
 	View	ਵੇਖੋ
 	Yes	ਹਾਂ
