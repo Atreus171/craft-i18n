@@ -1473,12 +1473,15 @@ file-filter	Flattener presets	Paramètres prédéfinis d’aplatissement
 	Font store	Magasin de polices
 	Font Style:	Style de police :
 	Font:	Police :
+@id	fontPicker.classScript	Scripte
 	Fonts in Document	Polices du document
 	Fonts in Document: {count}	Polices du document : {count}
 	fonts not copied: {fonts}	polices non copiées : {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Les polices qui ne sont pas installées affichent un exemple dès que vous en demandez l’aperçu. Rien n’est téléchargé tant que vous ne l’autorisez pas.
 	Fonts whose licence doesn't allow embedding are not copied.	Les polices dont la licence n’autorise pas l’incorporation ne sont pas copiées.
 	Fonts you install from Browse go here, for every Craft app.	Les polices que vous installez depuis Parcourir arrivent ici, pour toutes les apps Craft.
+@id	fontsBrowse.tabInstalled	Installées
+@id	fontsPanel.display	Titrage
 	For Fractions:	Pour les fractions :
 	Force	Forcer
 	Forced Line Break	Saut de ligne forcé
@@ -1768,10 +1771,12 @@ effect	Horizontal	Horizontal
 	Insert Whitespace Character	Insérer une espace
 	Inserting, deleting and rotating pages	Insertion, suppression et rotation de pages
 	Inspect Object	Inspecter l’objet
+	Install	Installer
 	Install for All Apps	Installer pour toutes les apps
 	Install for Craft Apps Only	Installer pour les apps Craft uniquement
 	Install {family}	Installer {family}
 	Install {style}	Installer {style}
+	Installed	Installée
 	Installed from {source}	Installée depuis {source}
 	Installed on this system	Installée sur ce système
 @msg	Installed plug-in {_1}	Module externe {_1} installé
@@ -3187,6 +3192,7 @@ diagnostics	render	rendu
 	Same file	Même fichier
 	Same item as a later row	Même élément qu’une ligne suivante
 	Same size	Même taille
+	Sample	Exemple
 	Sample Color	Prélever la couleur
 	Sample Color from Screen	Prélever une couleur à l’écran
 	Sample Text	Texte d’exemple

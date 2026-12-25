@@ -1367,12 +1367,15 @@ file-filter	Flattener presets	Набори зведення
 	Font sources	Джерела шрифтів
 	Font store	Сховище шрифтів
 	Font Style:	Накреслення:
+@id	fontPicker.classScript	Каліграфічні
 	Fonts in Document	Шрифти у документі
 	Fonts in Document: {count}	Шрифти у документі: {count}
 	fonts not copied: {fonts}	шрифти не скопійовано: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Зразок невстановленого шрифту з’явиться, коли ви відкриєте його перегляд. Доки ви не дасте дозволу, нічого не завантажується.
 	Fonts whose licence doesn't allow embedding are not copied.	Шрифти, ліцензія яких не допускає використання, не копіюються.
 	Fonts you install from Browse go here, for every Craft app.	Тут з’являються шрифти, які ви встановлюєте на вкладці «Огляд», для всіх програм Craft.
+@id	fontsBrowse.tabInstalled	Встановлені
+@id	fontsPanel.display	Акцидентні
 	For Fractions:	Для дробових частин:
 	Force	Примусово
 	Forced Line Break	Примусовий розрив рядка
@@ -1627,10 +1630,12 @@ axis	Horizontal	Горизонтальна
 	Insert Special Character	Вставити спеціальний символ
 	Insert Whitespace Character	Вставити символ пропуску
 	Inspect Object	Перевірити об’єкт
+	Install	Встановити
 	Install for All Apps	Встановити для всіх програм
 	Install for Craft Apps Only	Встановити лише для програм Craft
 	Install {family}	Встановити {family}
 	Install {style}	Встановити {style}
+	Installed	Встановлено
 	Installed from {source}	Встановлено з джерела {source}
 	Installed on this system	Встановлено в цій системі
 @msg	Installed plug-in {_1}	Встановлено модуль {_1}
@@ -2974,6 +2979,7 @@ diagnostics	render	відмальовування
 	Same file	Той самий файл
 	Same item as a later row	Той самий елемент, що й у рядку нижче
 	Same size	Той самий розмір
+	Sample	Зразок
 	Sample Color	Взяти зразок кольору
 	Sample Color from Screen	Взяти колір з екрана
 	Sample Text	Зразок тексту

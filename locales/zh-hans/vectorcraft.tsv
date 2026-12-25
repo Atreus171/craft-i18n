@@ -2001,6 +2001,7 @@ swatch	Brown	棕色
 @msg	case must be upper|lower|title|sentence	case 必须是 upper|lower|title|sentence
 	Catalan	加泰罗尼亚语
 	Categories	类别
+	Category	类别
 @msg	category `{c}`: one of {_1}	类别 `{c}`：应为 {_1} 之一
 	Category Axis	类别轴
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	未应用 CDR 封套，其中的形状保留原有轮廓
@@ -3732,6 +3733,7 @@ file-filter	Flattener presets	拼合预设
 	Font store	字体存储区
 	Font Style:	字体样式：
 	Font Technology	字体技术
+@id	fontPicker.classScript	手写花体
 	Fonts added in the last 30 days	最近 30 天内添加的字体
 	Fonts in Document	文档中的字体
 	Fonts in Document: {count}	文档中的字体：{count}
@@ -3743,6 +3745,8 @@ file-filter	Flattener presets	拼合预设
 	Fonts used in this document	此文档中使用的字体
 	Fonts whose licence doesn't allow embedding are not copied.	许可证不允许嵌入的字体不会被复制。
 	Fonts you install from Browse go here, for every Craft app.	从“浏览”安装的字体会显示在这里，供所有 Craft 应用使用。
+@id	fontsBrowse.filters	筛选条件
+@id	fontsPanel.display	展示
 	For Fractions:	对于小数部分：
 	For you	为你推荐
 	Force	强制
@@ -7369,6 +7373,7 @@ swatch	Rust	铁锈色
 	Same file	相同文件
 	Same item as a later row	与后面某一行的项目相同
 	Same size	相同大小
+	Sample	示例
 	Sample Color	采样颜色
 	Sample Color from Screen	从屏幕取样颜色
 	Sample Text	示例文本
@@ -8312,6 +8317,7 @@ effect	Soft	柔和
 	Sort Objects…	排序对象…
 	Sort Swatches	排序色板
 	Sort Variables	对变量排序
+	Source	来源
 	Source Folder:	源文件夹：
 	Source Image	源图像
 @msg	source must be the id of a Shaper Group's original shape	source 必须是 Shaper 组中原始形状的 ID

@@ -22,7 +22,9 @@
 	Any language	எந்த மொழியும்
 	Any script	எந்த எழுத்துமுறையும்
 	Available to all apps	எல்லாச் செயலிகளுக்கும் கிடைக்கும்
+	Browse	உலாவு
 	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	{server} முன்காட்சிச் சேவையகத்தை அணுக இயலவில்லை: {error}. அமைப்புகள் → மேம்பட்டவை பகுதியில் முகவரியைச் சரிபார்க்கவும்.
+	Category	வகை
 	Changed since added	சேர்த்த பிறகு மாறியுள்ளது
 	Clear Filters	வடிகட்டிகளை அழி
 	Clear Search	தேடலை அழி
@@ -44,8 +46,11 @@
 	Font previews are unavailable	எழுத்துரு முன்காட்சிகள் கிடைக்கவில்லை
 	Font sources	எழுத்துரு மூலங்கள்
 	Font store	எழுத்துருச் சேமிப்பகம்
+@id	fontPicker.classScript	தொடரெழுத்து
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	நிறுவப்படாத எழுத்துருக்களின் மாதிரி, நீங்கள் அவற்றை முன்காட்சி பார்த்த பிறகு காட்டப்படும். நீங்கள் அனுமதிக்கும் வரை எதுவும் பதிவிறக்கப்படாது.
 	Fonts you install from Browse go here, for every Craft app.	“உலாவு” தாவலிலிருந்து நீங்கள் நிறுவும் எழுத்துருக்கள், எல்லா Craft செயலிகளுக்காகவும் இங்கே இடம்பெறும்.
+@id	fontsBrowse.tabInstalled	நிறுவப்பட்டவை
+@id	fontsPanel.display	தலைப்பு எழுத்து
 	From each font's source, only when you install or preview a font.	ஒவ்வொரு எழுத்துருவின் மூலத்திலிருந்து, நீங்கள் ஓர் எழுத்துருவை நிறுவும்போது அல்லது முன்காட்சி பார்க்கும்போது மட்டும்.
 	Handwriting	கையெழுத்து
 	Index address	அட்டவணை முகவரி
@@ -85,6 +90,7 @@
 	Remove…	அகற்று…
 	Removing	அகற்றுகிறது
 	Retry	மீண்டும் முயல்
+	Sample	மாதிரி
 	Sample Text	மாதிரி உரை
 	Sans serif	சான்ஸ் செரிஃப்
 	Script	எழுத்துமுறை
@@ -94,6 +100,7 @@
 	Sentence	வாக்கியம்
 	Serif	செரிஃப்
 	Show Details	விவரங்களைக் காட்டு
+	Source	மூலம்
 	System fonts are removed with your system's own font tools.	கணினி எழுத்துருக்கள் உங்கள் கணினியின் சொந்த எழுத்துருக் கருவிகளால் அகற்றப்படும்.
 	The Craft apps only setting couldn't be applied: {error}	“Craft செயலிகள் மட்டும்” அமைப்பைப் பயன்படுத்த இயலவில்லை: {error}
 	The download setting couldn't be saved: {error}	பதிவிறக்க அமைப்பைச் சேமிக்க இயலவில்லை: {error}

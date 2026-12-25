@@ -412,7 +412,7 @@ file-filter	All placeable files	Todos os arquivos que podem ser colocados
 	All printer's marks	Todas as marcas de impressora
 	All Rasterized Regions	Todas as regiões rasterizadas
 file-filter	All readable files	Todos os arquivos legíveis
-	All Scripts	Todos os scripts
+	All Scripts	Todas as escritas
 	All shortcuts reset to defaults.	Todos os atalhos foram redefinidos para os padrões.
 	All Slices	Todas as fatias
 	All sources	Todas as origens
@@ -2061,12 +2061,15 @@ file-filter	Flattener presets	Predefinidos de achatamento
 	Font store	Repositório de fontes
 	Font Style:	Estilo de fonte:
 	Font Technology	Tecnologia da fonte
+@id	fontPicker.classScript	Cursiva
 	Fonts in Document	Fontes no documento
 	Fonts in Document: {count}	Fontes no documento: {count}
 	fonts not copied: {fonts}	fontes não copiadas: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	As fontes que não estão instaladas mostram uma amostra depois que você abre a visualização delas. Nada é baixado até você permitir.
 	Fonts whose licence doesn't allow embedding are not copied.	Fontes cuja licença não permite incorporação não são copiadas.
 	Fonts you install from Browse go here, for every Craft app.	As fontes que você instala em Procurar aparecem aqui, para todos os apps Craft.
+@id	fontsBrowse.tabInstalled	Instaladas
+@id	fontsPanel.display	Display
 	For Fractions:	Para frações:
 	Force	Forçar
 	Forced Line Break	Quebra de linha forçada
@@ -2487,12 +2490,14 @@ swatch	Indigo	Índigo
 	Inspect Document	Inspecionar documento
 	Inspect Object	Inspecionar objeto
 	Inspect Plug-in	Inspecionar plug-in
+	Install	Instalar
 	Install for All Apps	Instalar para todos os apps
 	Install for Craft Apps Only	Instalar apenas para os apps Craft
 	Install Plug-in	Instalar plug-in
 	Install Plug-in…	Instalar plug-in…
 	Install {family}	Instalar {family}
 	Install {style}	Instalar {style}
+	Installed	Instalada
 	Installed from {source}	Instalada de {source}
 	Installed on this system	Instalada neste sistema
 @msg	Installed plug-in {_1}	Plug-in {_1} instalado
@@ -4364,6 +4369,7 @@ swatch	Rust	Ferrugem
 	Same file	Mesmo arquivo
 	Same item as a later row	Mesmo item de uma linha posterior
 	Same size	Mesmo tamanho
+	Sample	Amostra
 	Sample Color	Colher cor
 	Sample Color from Screen	Amostrar cor da tela
 	Sample Text	Texto de amostra

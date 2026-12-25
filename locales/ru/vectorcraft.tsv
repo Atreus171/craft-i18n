@@ -1359,12 +1359,15 @@ file-filter	Flattener presets	Наборы объединения
 	Font sources	Источники шрифтов
 	Font store	Хранилище шрифтов
 	Font Style:	Начертание:
+@id	fontPicker.classScript	Каллиграфические
 	Fonts in Document	Шрифты в документе
 	Fonts in Document: {count}	Шрифты в документе: {count}
 	fonts not copied: {fonts}	шрифты не скопированы: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Образец неустановленного шрифта появится, когда вы откроете его просмотр. Пока вы не разрешите скачивание, ничего не скачивается.
 	Fonts whose licence doesn't allow embedding are not copied.	Шрифты, лицензия которых не допускает внедрение, не копируются.
 	Fonts you install from Browse go here, for every Craft app.	Здесь появляются шрифты, установленные на вкладке «Обзор». Они доступны всем приложениям Craft.
+@id	fontsBrowse.tabInstalled	Установленные
+@id	fontsPanel.display	Акцидентные
 	For Fractions:	Для дробных частей:
 	Force	Принудительно
 	Forced Line Break	Принудительный разрыв строки
@@ -1619,10 +1622,12 @@ axis	Horizontal	Горизонтально
 	Insert Special Character	Вставить специальный символ
 	Insert Whitespace Character	Вставить символ пробела
 	Inspect Object	Проверить объект
+	Install	Установить
 	Install for All Apps	Установить для всех приложений
 	Install for Craft Apps Only	Установить только для приложений Craft
 	Install {family}	Установить {family}
 	Install {style}	Установить {style}
+	Installed	Установлено
 	Installed from {source}	Установлено из источника {source}
 	Installed on this system	Установлено в этой системе
 @msg	Installed plug-in {_1}	Установлен модуль {_1}
@@ -2957,6 +2962,7 @@ diagnostics	render	отрисовка
 	Same file	Тот же файл
 	Same item as a later row	Тот же элемент, что и в строке ниже
 	Same size	Тот же размер
+	Sample	Образец
 	Sample Color	Взять образец цвета
 	Sample Color from Screen	Взять цвет с экрана
 	Sample Text	Образец текста

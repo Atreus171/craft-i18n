@@ -1831,6 +1831,7 @@ swatch	Brights	亮色
 	Broken Hatching	斷續排線
 	Bronze	青銅
 swatch	Brown	棕色
+	Browse	瀏覽
 	Browser	瀏覽器
 	Browser storage	瀏覽器儲存空間
 	Brush Affects:	筆刷影響：
@@ -1967,6 +1968,7 @@ swatch	Brown	棕色
 	Case Sensitive	區分大小寫
 	Catalan	加泰隆尼亞文
 	Categories	類別
+	Category	類別
 @msg	category `{c}`: one of {_1}	類別 `{c}`：應為 {_1} 其中之一
 	Category Axis	類別軸
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	未套用 CDR 封套，其中的形狀保留原有外框
@@ -3671,6 +3673,7 @@ file-filter	Flattener presets	平面化預設集
 	Font Style:	字體樣式：
 	Font Technology	字體技術
 	Font:	字體：
+@id	fontPicker.classScript	手寫花體
 	Fonts	字體
 	Fonts added in the last 30 days	最近 30 天內新增的字體
 	Fonts in Document	文件中的字體
@@ -3683,6 +3686,8 @@ file-filter	Flattener presets	平面化預設集
 	Fonts used in this document	此文件中使用的字體
 	Fonts whose licence doesn't allow embedding are not copied.	授權不允許嵌入的字體不會複製。
 	Fonts you install from Browse go here, for every Craft app.	從「瀏覽」安裝的字型會顯示在這裡，供每個 Craft 應用程式使用。
+@id	fontsBrowse.filters	篩選條件
+@id	fontsPanel.display	展示
 	For Fractions:	小數部分：
 	For you	為你推薦
 	Force	強制
@@ -7250,6 +7255,7 @@ swatch	Rust	鐵鏽色
 	Same file	相同檔案
 	Same item as a later row	與後面某一列的項目相同
 	Same size	相同大小
+	Sample	範例
 	Sample Color	取樣顏色
 	Sample Color from Screen	從螢幕取樣顏色
 	Sample Text	範例文字

@@ -1662,7 +1662,7 @@ file-filter	All placeable files	Alla filer som kan placeras
 	All printer's marks	Alla tryckmärken
 	All Rasterized Regions	Alla rastrerade områden
 file-filter	All readable files	Alla läsbara filer
-	All Scripts	Alla skript
+	All Scripts	Alla skriftsystem
 	All shortcuts reset to defaults.	Alla kortkommandon har återställts till standard.
 	All sources	Alla källor
 	All Text Objects	Alla textobjekt
@@ -2315,6 +2315,7 @@ swatch	Brights	Ljusa toner
 	Broken Hatching	Bruten skraffering
 	Bronze	Brons
 swatch	Brown	Brun
+	Browse	Bläddra
 	Browser	Webbläsare
 	Brush Affects:	Penseln påverkar:
 	Brush Art	Penselgrafik
@@ -4491,6 +4492,8 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Font Style	Typsnittsstil
 	Font Style:	Typsnittsstil:
 	Font Technology	Typsnittsteknik
+@id	fontPicker.classScript	Skrivstil
+@id	fontPicker.sample	Prov
 	Fonts added in the last 30 days	Typsnitt som lagts till de senaste 30 dagarna
 	Fonts in Document	Typsnitt i dokumentet
 	Fonts in Document: {count}	Typsnitt i dokumentet: {count}
@@ -4503,6 +4506,9 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Fonts used in this document	Typsnitt som används i det här dokumentet
 	Fonts whose licence doesn't allow embedding are not copied.	Typsnitt vars licens inte tillåter inbäddning kopieras inte.
 	Fonts you install from Browse go here, for every Craft app.	Typsnitt som du installerar från ”Bläddra” hamnar här, för alla Craft-appar.
+@id	fontsBrowse.cardSample	Prov
+@id	fontsBrowse.tabInstalled	Installerade
+@id	fontsPanel.display	Rubriktypsnitt
 	For Fractions	För bråk
 	For Fractions:	För bråkdelar:
 	For you	För dig
