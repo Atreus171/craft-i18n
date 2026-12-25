@@ -2412,6 +2412,7 @@ file-filter	Composite fonts	複合字體
 	Convert to Straight Lines	轉換為直線
 	Convert to Text	轉換為文字
 	Convert to Working Space	轉換為工作空間
+@msg	Converting {name}	正在轉換 {name}
 	Convert {name} to process	將 {name} 轉換為印刷色
 	Convert:	轉換：
 	Converts the artwork and artboards on the canvas to the display's color profile where the system does not already do so; off, the canvas is drawn in sRGB.	在系統尚未進行轉換時，將畫布上的圖稿和工作區域轉換為顯示器的色彩描述檔；關閉此選項時，畫布以 sRGB 繪製。
@@ -6134,6 +6135,7 @@ digits	Odia	歐利亞數字
 	Open {app}	開啟 {app}
 @msg	Opened {url}	已開啟 {url}
 	Opening Files	開啟檔案
+@msg	Opening {name}	正在開啟 {name}
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	開啟時略過了 VectorCraft 尚無法讀取的內容（{what}），取代該檔案會永久遺失這些內容。若要保留，請以其他名稱儲存。
 	Opens files in other apps	在其他應用程式中開啟檔案
 	Opens network connections	開啟網路連線
@@ -6253,6 +6255,7 @@ imageTrace	Outline	輪廓
 @msg	page art is missing image data for {key}	頁面圖稿沒有 {key} 的影像資料
 @msg	page art is missing pattern {name}	頁面圖稿沒有圖樣 {name}
 @msg	page art is missing swatch {name}	頁面圖稿沒有色票 {name}
+	Page {n} of {total}	頁面 {n} / {total}
 	Page information	頁面資訊
 	Page Isolated Blending	頁面隔離混合
 	Page Knockout Group	頁面挖空群組
@@ -6779,6 +6782,7 @@ swatch	Radial White, Black	放射狀 白色、黑色
 	Read Shortcut Set File	讀取快速鍵組檔案
 	Read the objects it is given	讀取交給它的物件
 	Read the objects it is given, and the document's settings, artboards, layers and swatches	讀取交給它的物件，以及文件的設定、工作區域、圖層和色票
+	Reading the file…	正在讀取檔案…
 @msg	read-only field '{field}' changed	唯讀欄位 '{field}' 已變更
 	Reads or sets environment variables	讀取或設定環境變數
 	Real World:	真實世界：
@@ -10352,6 +10356,7 @@ variable-list-two	{0}, {1}	{0}和{1}
 	{n} match	{n} 個相符項目
 	{n} matches	{n} 個相符項目
 @plural	{n} more export waiting|{n} more exports waiting	另有 {n} 個匯出等待中
+@plural	{n} more file waiting|{n} more files waiting	另有 {n} 個檔案等待中
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	另有 {n} 條規則：匯出時會全部寫出。
 @plural	{n} more save waiting|{n} more saves waiting	另有 {n} 個儲存等待中
 @plural	{n} object highlighted|{n} objects highlighted	已標示 {n} 個物件
