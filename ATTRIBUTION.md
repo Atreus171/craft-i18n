@@ -810,6 +810,20 @@ the terms each language's catalogs already use. No native speaker has reviewed
 them. All 5,746 rows are listed as Drafts in `drafts/<locale>/common.tsv` and
 `drafts/<locale>/vectorcraft.tsv`.
 
+## VectorCraft: the Fonts panel's labels in the same 34 languages (2026-12-25)
+
+220 new and 13 corrected rows in `vectorcraft.tsv` by @dotCooCoo, AI-assisted,
+for the short labels of the Fonts panel and the font picker, such as Browse,
+Category, Install, Installed, Sample and Source. The corrections are
+`All Scripts` in `bg`, `bs`, `da`, `fa`, `he`, `id`, `ko`, `nl`, `pl`, `pt-br`
+and `sv`, which now says writing systems, and the hint that quotes the Browse
+tab in `ja` and `lo`. The rows were written from the plain meaning of the English,
+or take the word another catalog of the language already has for the same
+meaning. No native speaker has reviewed them. 105 of the rows are listed as
+Drafts in `drafts/<locale>/vectorcraft.tsv`. A draft list can't name the other
+128, which await review too: 97 `@id` rows, and 31 `Browse`, `Category`,
+`Source` and `System` rows, which are shared strings.
+
 ## Japanese Up and Down
 
 One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of `Up` "上へ"), the names of the

@@ -315,7 +315,7 @@ file-filter	All placeable files	Alle plaatsbare bestanden
 	All printer's marks	Alle drukkerstekens
 	All Rasterized Regions	Alle gerasterde gebieden
 file-filter	All readable files	Alle leesbare bestanden
-	All Scripts	Alle scripts
+	All Scripts	Alle schriften
 	All shortcuts reset to defaults.	Alle sneltoetsen zijn teruggezet op de standaardwaarden.
 	All sources	Alle bronnen
 	All Text Objects	Alle tekstobjecten
@@ -1483,12 +1483,14 @@ file-filter	Flattener presets	Afvlakvoorinstellingen
 	Font sources	Lettertypebronnen
 	Font store	Lettertypeopslag
 	Font Style:	Letterstijl:
+@id	fontPicker.classScript	Schrijfletter
 	Fonts in Document	Lettertypen in document
 	Fonts in Document: {count}	Lettertypen in document: {count}
 	fonts not copied: {fonts}	niet gekopieerde lettertypen: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Lettertypen die niet geïnstalleerd zijn, tonen een voorbeeldtekst zodra je er een voorbeeld van bekijkt. Er wordt niets gedownload totdat je dat toestaat.
 	Fonts whose licence doesn't allow embedding are not copied.	Lettertypen waarvan de licentie insluiten niet toestaat, worden niet gekopieerd.
 	Fonts you install from Browse go here, for every Craft app.	Lettertypen die je via „Bladeren” installeert, komen hier te staan, voor elke Craft-app.
+@id	fontsPanel.display	Voor koppen
 	For Fractions:	Voor breuken:
 	Force	Forceren
 	Forced Line Break	Gedwongen regeleinde
@@ -1776,10 +1778,12 @@ swatch	Indigo	Indigo
 	Insert Whitespace Character	Witruimteteken invoegen
 	Inserting, deleting and rotating pages	Pagina's invoegen, verwijderen en roteren
 	Inspect Object	Object inspecteren
+	Install	Installeren
 	Install for All Apps	Installeren voor alle apps
 	Install for Craft Apps Only	Alleen voor Craft-apps installeren
 	Install {family}	{family} installeren
 	Install {style}	{style} installeren
+	Installed	Geïnstalleerd
 	Installed from {source}	Geïnstalleerd uit {source}
 	Installed on this system	Op dit systeem geïnstalleerd
 @msg	Installed plug-in {_1}	Plug-in {_1} geïnstalleerd
@@ -3189,6 +3193,7 @@ swatch	Rust	Roest
 	Same file	Zelfde bestand
 	Same item as a later row	Zelfde item als een latere rij
 	Same size	Zelfde grootte
+	Sample	Voorbeeldtekst
 	Sample Color	Kleur bemonsteren
 	Sample Color from Screen	Kleur van het scherm opnemen
 	Sample Text	Voorbeeldtekst

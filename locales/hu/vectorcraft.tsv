@@ -1460,12 +1460,14 @@ file-filter	Flattener presets	Lapítási előbeállítások
 	Font sources	Betűtípusforrások
 	Font store	Betűtípustár
 	Font Style:	Betűstílus:
+@id	fontPicker.classScript	Írott
 	Fonts in Document	A dokumentum betűtípusai
 	Fonts in Document: {count}	A dokumentum betűtípusai: {count}
 	fonts not copied: {fonts}	nem másolt betűtípusok: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	A nem telepített betűtípusokhoz akkor jelenik meg minta, ha megnyitja az előnézetüket. Amíg nem engedélyezi, semmi sem töltődik le.
 	Fonts whose licence doesn't allow embedding are not copied.	Azokat a betűtípusokat, amelyek licence nem engedi a beágyazást, a program nem másolja.
 	Fonts you install from Browse go here, for every Craft app.	A Tallózás lapról telepített betűtípusok ide kerülnek, minden Craft-alkalmazás számára.
+@id	fontsPanel.display	Címbetű
 	For Fractions:	Törtrészeknél:
 	Force	Kényszerített
 	Forced Line Break	Kényszerített sortörés
@@ -1749,10 +1751,12 @@ effect	Horizontal	Vízszintes
 	Insert Whitespace Character	Térközkarakter beszúrása
 	Inserting, deleting and rotating pages	Oldalak beszúrása, törlése és elforgatása
 	Inspect Object	Objektum vizsgálata
+	Install	Telepítés
 	Install for All Apps	Telepítés minden alkalmazáshoz
 	Install for Craft Apps Only	Telepítés csak a Craft-alkalmazásokhoz
 	Install {family}	{family} telepítése
 	Install {style}	{style} telepítése
+	Installed	Telepítve
 	Installed from {source}	Telepítve innen: {source}
 	Installed on this system	Telepítve ezen a rendszeren
 @msg	Installed plug-in {_1}	Telepített bővítmény: {_1}
@@ -3158,6 +3162,7 @@ diagnostics	render	renderelés
 	Same file	Azonos fájl
 	Same item as a later row	Ugyanaz az elem, mint egy későbbi sorban
 	Same size	Azonos méret
+	Sample	Minta
 	Sample Color	Szín mintavétele
 	Sample Color from Screen	Szín mintavétele a képernyőről
 	Sample Text	Mintaszöveg

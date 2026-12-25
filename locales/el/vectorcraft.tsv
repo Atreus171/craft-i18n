@@ -1455,12 +1455,15 @@ file-filter	Flattener presets	Προεπιλογές ισοπέδωσης
 	Font sources	Πηγές γραμματοσειρών
 	Font store	Αποθήκη γραμματοσειρών
 	Font Style:	Στυλ γραμματοσειράς:
+@id	fontPicker.classScript	Καλλιγραφικές
 	Fonts in Document	Γραμματοσειρές στο έγγραφο
 	Fonts in Document: {count}	Γραμματοσειρές στο έγγραφο: {count}
 	fonts not copied: {fonts}	γραμματοσειρές που δεν αντιγράφηκαν: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Οι γραμματοσειρές που δεν είναι εγκατεστημένες εμφανίζουν δείγμα αφού δείτε την προεπισκόπησή τους. Δεν γίνεται καμία λήψη μέχρι να την επιτρέψετε.
 	Fonts whose licence doesn't allow embedding are not copied.	Δεν αντιγράφονται γραμματοσειρές των οποίων η άδεια δεν επιτρέπει ενσωμάτωση.
 	Fonts you install from Browse go here, for every Craft app.	Οι γραμματοσειρές που εγκαθιστάτε από την Περιήγηση εμφανίζονται εδώ, για όλες τις εφαρμογές Craft.
+@id	fontsBrowse.tabInstalled	Εγκατεστημένες
+@id	fontsPanel.display	Για τίτλους
 	For Fractions:	Για κλάσματα:
 	Force	Επιβολή
 	Forced Line Break	Υποχρεωτική αλλαγή γραμμής
@@ -1745,10 +1748,12 @@ effect	Horizontal	Οριζόντιο
 	Insert Whitespace Character	Εισαγωγή χαρακτήρα κενού
 	Inserting, deleting and rotating pages	Εισαγωγή, διαγραφή και περιστροφή σελίδων
 	Inspect Object	Επιθεώρηση αντικειμένου
+	Install	Εγκατάσταση
 	Install for All Apps	Εγκατάσταση για όλες τις εφαρμογές
 	Install for Craft Apps Only	Εγκατάσταση μόνο για εφαρμογές Craft
 	Install {family}	Εγκατάσταση της {family}
 	Install {style}	Εγκατάσταση του στυλ {style}
+	Installed	Εγκατεστημένη
 	Installed from {source}	Εγκατεστημένη από {source}
 	Installed on this system	Εγκατεστημένη σε αυτό το σύστημα
 @msg	Installed plug-in {_1}	Εγκαταστάθηκε η επέκταση {_1}
@@ -3152,6 +3157,7 @@ diagnostics	render	απόδοση
 	Same file	Ίδιο αρχείο
 	Same item as a later row	Ίδιο στοιχείο με επόμενη γραμμή
 	Same size	Ίδιο μέγεθος
+	Sample	Δείγμα
 	Sample Color	Δειγματοληψία χρώματος
 	Sample Color from Screen	Δειγματοληψία χρώματος από την οθόνη
 	Sample Text	Δείγμα κειμένου
@@ -3589,6 +3595,7 @@ effect	Soft	Απαλό
 	Sort by Popularity	Ταξινόμηση κατά δημοτικότητα
 	Sort by Status	Ταξινόμηση κατά κατάσταση
 	Sort Swatches	Ταξινόμηση δειγμάτων χρωμάτων
+	Source	Πηγή
 	Source Folder:	Φάκελος προέλευσης:
 	Source Image	Εικόνα πηγής
 	Source Sans 3	Source Sans 3

@@ -3547,6 +3547,7 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 	Font store	مخزن الخطوط
 	Font Style	نمط الخط
 	Font Style:	نمط الخط:
+@id	fontPicker.classScript	خط كتابي
 	Fonts added in the last 30 days	الخطوط المضافة خلال آخر 30 يومًا
 	Fonts in Document	الخطوط في المستند
 @msg	fonts must be a list of composite fonts	يجب أن تكون fonts قائمة بالخطوط المركبة
@@ -3556,6 +3557,8 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 	Fonts used in this document	الخطوط المستخدمة في هذا المستند
 	Fonts whose licence doesn't allow embedding are not copied.	لا تُنسخ الخطوط التي لا يسمح ترخيصها بالتضمين.
 	Fonts you install from Browse go here, for every Craft app.	تظهر هنا الخطوط التي تثبّتها من «تصفح»، لكل تطبيقات Craft.
+@id	fontsBrowse.tabInstalled	المثبّتة
+@id	fontsPanel.display	خط العناوين
 	For Fractions	للكسور
 	For Fractions:	للكسور:
 	For you	لك

@@ -309,7 +309,7 @@ file-filter	All placeable files	Всички файлове за поставя�
 	All printer's marks	Всички печатарски марки
 	All Rasterized Regions	Всички растеризирани области
 file-filter	All readable files	Всички четими файлове
-	All Scripts	Всички скриптове
+	All Scripts	Всички писмености
 	All shortcuts reset to defaults.	Всички бързи клавиши са възстановени по подразбиране.
 	All sources	Всички източници
 	All Text Objects	Всички текстови обекти
@@ -538,6 +538,7 @@ axis	Both	И двете
 	Bristle Density:	Плътност на косъмчетата:
 	Bristle Length:	Дължина на косъма:
 	Bristle Thickness:	Дебелина на косъмчетата:
+	Browse	Разглеждане
 	Browser	Браузър
 	Brush Affects:	Четката влияе върху:
 	Brush Definition	Дефиниция на четка
@@ -1470,12 +1471,15 @@ file-filter	Flattener presets	Предварителни настройки за
 	Font sources	Източници на шрифтове
 	Font store	Хранилище за шрифтове
 	Font Style:	Стил на шрифта:
+@id	fontPicker.classScript	Калиграфски
 	Fonts in Document	Шрифтове в документа
 	Fonts in Document: {count}	Шрифтове в документа: {count}
 	fonts not copied: {fonts}	некопирани шрифтове: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Шрифтовете, които не са инсталирани, показват мостра, след като отворите прегледа им. Нищо не се изтегля, докато не разрешите.
 	Fonts whose licence doesn't allow embedding are not copied.	Шрифтовете, чийто лиценз не позволява вграждане, не се копират.
 	Fonts you install from Browse go here, for every Craft app.	Тук се появяват шрифтовете, които инсталирате от раздела за разглеждане, за всички приложения Craft.
+@id	fontsBrowse.tabInstalled	Инсталирани
+@id	fontsPanel.display	За заглавия
 	For Fractions:	За дробни части:
 	Force	Принудително
 	Forced Line Break	Принудително пренасяне на нов ред
@@ -1759,10 +1763,12 @@ effect	Horizontal	Хоризонтално
 	Insert Whitespace Character	Вмъкване на интервален знак
 	Inserting, deleting and rotating pages	Вмъкване, изтриване и завъртане на страници
 	Inspect Object	Инспектиране на обекта
+	Install	Инсталиране
 	Install for All Apps	Инсталиране за всички приложения
 	Install for Craft Apps Only	Инсталиране само за приложенията Craft
 	Install {family}	Инсталиране на {family}
 	Install {style}	Инсталиране на {style}
+	Installed	Инсталирано
 	Installed from {source}	Инсталирано от {source}
 	Installed on this system	Инсталиран в тази система
 @msg	Installed plug-in {_1}	Инсталирана добавка {_1}
@@ -3168,6 +3174,7 @@ diagnostics	render	рендриране
 	Same file	Същият файл
 	Same item as a later row	Същият елемент като по-късен ред
 	Same size	Същият размер
+	Sample	Мостра
 	Sample Color	Вземане на цвят
 	Sample Color from Screen	Взимане на цвят от екрана
 	Sample Text	Примерен текст

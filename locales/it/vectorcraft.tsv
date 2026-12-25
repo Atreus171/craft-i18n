@@ -1351,6 +1351,7 @@ file-filter	Flattener presets	Preset di appiattimento
 	Font store	Archivio dei font
 	Font Style:	Stile font:
 	Font:	Font:
+@id	fontPicker.classScript	Corsivo calligrafico
 	Fonts	Font
 	Fonts in Document	Font nel documento
 	Fonts in Document: {count}	Font nel documento: {count}
@@ -1358,6 +1359,8 @@ file-filter	Flattener presets	Preset di appiattimento
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	I font non installati mostrano un campione dopo che ne apri l’anteprima. Non viene scaricato nulla finché non lo consenti.
 	Fonts whose licence doesn't allow embedding are not copied.	I font la cui licenza non consente l'incorporamento non vengono copiati.
 	Fonts you install from Browse go here, for every Craft app.	I font che installi da Sfoglia compaiono qui, per tutte le app Craft.
+@id	fontsBrowse.tabInstalled	Installati
+@id	fontsPanel.display	Per titoli
 	For Fractions:	Per le frazioni:
 	Force	Forza
 	Forced Line Break	Interruzione di riga forzata
@@ -1614,10 +1617,12 @@ axis	Horizontal	Orizzontale
 	Insert Whitespace Character	Inserisci carattere spazio
 	Inside	Interno
 	Inspect Object	Ispeziona oggetto
+	Install	Installa
 	Install for All Apps	Installa per tutte le app
 	Install for Craft Apps Only	Installa solo per le app Craft
 	Install {family}	Installa {family}
 	Install {style}	Installa {style}
+	Installed	Installato
 	Installed from {source}	Installata da {source}
 	Installed on this system	Installato in questo sistema
 @msg	Installed plug-in {_1}	Plug-in installato: {_1}
@@ -2952,6 +2957,7 @@ diagnostics	render	rendering
 	Same file	Stesso file
 	Same item as a later row	Stessa voce di una riga successiva
 	Same size	Stesse dimensioni
+	Sample	Campione
 	Sample Color	Campiona colore
 	Sample Color from Screen	Campiona colore dallo schermo
 	Sample Text	Testo di esempio

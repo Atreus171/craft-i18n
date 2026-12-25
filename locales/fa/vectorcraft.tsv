@@ -1668,7 +1668,7 @@ file-filter	All placeable files	همهٔ فایل‌های قابل قرار د�
 	All printer's marks	همهٔ نشانه‌های چاپگر
 	All Rasterized Regions	همهٔ نواحی شطرنجی‌شده
 file-filter	All readable files	همهٔ فایل‌های خواندنی
-	All Scripts	همهٔ اسکریپت‌ها
+	All Scripts	همهٔ خط‌های نوشتاری
 	All shortcuts reset to defaults.	همهٔ میان‌برها به پیش‌فرض بازنشانی شدند.
 	All sources	همهٔ منابع
 	All Text Objects	همهٔ اشیای متنی
@@ -4456,6 +4456,7 @@ file-filter	Flattener presets	پیش‌تنظیم‌های تخت‌ساز
 	Font Style	سبک قلم
 	Font Style:	سبک قلم:
 	Font Technology	فناوری قلم
+@id	fontPicker.classScript	تحریری
 	Fonts added in the last 30 days	قلم‌های افزوده‌شده در ۳۰ روز گذشته
 	Fonts in Document	قلم‌های سند
 	Fonts in Document: {count}	قلم‌های سند: {count}
@@ -4468,6 +4469,7 @@ file-filter	Flattener presets	پیش‌تنظیم‌های تخت‌ساز
 	Fonts used in this document	قلم‌های به‌کاررفته در این سند
 	Fonts whose licence doesn't allow embedding are not copied.	قلم‌هایی که مجوزشان اجازهٔ جاسازی نمی‌دهد رونوشت نمی‌شوند.
 	Fonts you install from Browse go here, for every Craft app.	قلم‌هایی که از «مرور» نصب می‌کنید، برای همهٔ برنامه‌های Craft اینجا قرار می‌گیرند.
+@id	fontsPanel.display	مخصوص تیتر
 	For Fractions	برای کسرها
 	For Fractions:	برای کسرها:
 	For you	برای شما

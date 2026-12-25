@@ -1666,7 +1666,7 @@ file-filter	All placeable files	כל הקבצים הניתנים למיקום
 	All printer's marks	כל סימני הדפוס
 	All Rasterized Regions	כל האזורים שהומרו לרסטר
 file-filter	All readable files	כל הקבצים הקריאים
-	All Scripts	כל הסקריפטים
+	All Scripts	כל הכתבים
 	All shortcuts reset to defaults.	כל קיצורי הדרך אופסו לברירות המחדל.
 	All Slices	כל הפרוסות
 	All sources	כל המקורות
@@ -2336,6 +2336,7 @@ swatch	Brights	צבעים עזים
 	Bronze	ברונזה
 	Brown	חום
 swatch	Brown	חום
+	Browse	עיון
 	Browser	דפדפן
 	Brush Affects:	המברשת משפיעה על:
 	Brush Art	גרפיקת מברשת
@@ -4490,6 +4491,8 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 	Font Style	סגנון גופן
 	Font Style:	סגנון גופן:
 	Font Technology	טכנולוגיית גופן
+@id	fontPicker.classScript	קליגרפי
+@id	fontPicker.sample	דוגמה
 	Fonts added in the last 30 days	גופנים שנוספו ב-30 הימים האחרונים
 	Fonts in Document	גופנים במסמך
 	Fonts in Document: {count}	גופנים במסמך: {count}
@@ -4502,6 +4505,9 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 	Fonts used in this document	גופנים שבשימוש במסמך זה
 	Fonts whose licence doesn't allow embedding are not copied.	גופנים שהרישיון שלהם אינו מתיר הטמעה אינם מועתקים.
 	Fonts you install from Browse go here, for every Craft app.	גופנים שמתקינים מהכרטיסייה 'עיון' מופיעים כאן, לשימוש בכל יישומי Craft.
+@id	fontsBrowse.cardSample	דוגמה
+@id	fontsBrowse.tabInstalled	מותקנים
+@id	fontsPanel.display	גופני ראווה
 	For Fractions	עבור שברים
 	For Fractions:	עבור שברים:
 	For you	בשבילך
@@ -9772,6 +9778,7 @@ effect	Soft	רך
 	Sort Objects…	מיון אובייקטים…
 	Sort Swatches	מיון דוגמיות צבע
 	Sort Variables	מיון משתנים
+	Source	מקור
 	Source code on GitHub	קוד מקור ב-GitHub
 	Source Folder:	תיקיית מקור:
 	Source Image	תמונת מקור
