@@ -164,7 +164,9 @@ craft-anything	Find out how any software works, then craft your own	Zjistěte, j
 	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.	Nenainstalovaná písma zobrazují náhledy z tohoto serveru a instalace jej zkoušejí jako první. Prázdné pole použije výchozí server.
 	Frequently used	Nejčastěji používané
 	Full changelog	Úplný přehled změn
+	GitHub limit hit; back in {min} min	Dosažen limit GitHubu; obnovení za {min} min
 	GitHub repository	Repozitář na GitHubu
+	GitHub's hourly limit was reached; full details return in {min} min	Byl dosažen hodinový limit GitHubu; úplné informace budou znovu dostupné za {min} min
 @id	help.discord	Discord
 @id	help.github	GitHub
 @id	help.website	Web
@@ -215,6 +217,7 @@ column	Latest	Nejnovější
 	Latest version	Nejnovější verze
 	latest {version}	nejnovější {version}
 	Launch options…	Možnosti spuštění…
+	Launcher	Launcher
 	Launcher version	Verze spouštěče
 @id	launcher.dismiss	Zavřít
 @id	launcher.download	Stáhnout
@@ -468,6 +471,7 @@ wordcraft	Writing and document design	Psaní a návrh dokumentů
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	Aplikace {name} byla nainstalována z repozitáře {repo} nebo z AUR ({pkg}). Aktualizujte ji příkazem {cmd} nebo sudo pacman -Syu
 @msg	{name} was removed	Aplikace {name} byla odebrána
 	{name} wasn't opened: a quote in its launch options isn't closed.	Aplikace {name} nebyla otevřena: uvozovky v jejích možnostech spuštění nejsou uzavřené.
+	{name} {version}	{name} {version}
 	{name} {v} is available	Je k dispozici {name} {v}
 @plural	{n} app|{n} apps	{n} aplikace|{n} aplikace|{n} aplikací
 @plural	{n} day ago|{n} days ago	před {n} dnem|před {n} dny|před {n} dny

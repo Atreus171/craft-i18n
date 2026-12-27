@@ -166,7 +166,9 @@ craft-anything	Find out how any software works, then craft your own	あらゆる
 	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.	インストールしていないフォントは、このサーバーからプレビューを表示します。インストール時もまずこのサーバーを試します。空欄の場合は既定のサーバーを使います。
 	Frequently used	よく使う順
 	Full changelog	完全な変更履歴
+	GitHub limit hit; back in {min} min	GitHub の上限に達しました。{min} 分後に復旧します
 	GitHub repository	GitHub リポジトリ
+	GitHub's hourly limit was reached; full details return in {min} min	GitHub の時間あたりの上限に達しました。{min} 分後に詳細が表示されます
 @id	help.discord	Discord
 @id	help.github	GitHub
 @id	help.website	ウェブサイト
@@ -216,6 +218,7 @@ column	Latest	最新バージョン
 	Latest version	最新バージョン
 	latest {version}	最新 {version}
 	Launch options…	起動オプション…
+	Launcher	Launcher
 	Launcher version	ランチャーのバージョン
 @id	launcher.dismiss	閉じる
 @id	launcher.download	ダウンロード
@@ -473,6 +476,7 @@ wordcraft	Writing and document design	文書作成とデザイン
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} は {repo} リポジトリまたは AUR からインストールされています ({pkg})。{cmd} または sudo pacman -Syu で更新してください。
 @msg	{name} was removed	{name} をアンインストールしました
 	{name} wasn't opened: a quote in its launch options isn't closed.	{name} を開けませんでした: 起動オプションの引用符が閉じられていません。
+	{name} {version}	{name} {version}
 	{name} {v} is available	{name} {v} が利用可能です
 @plural	{n} app|{n} apps	{n} 個のアプリ
 @plural	{n} day ago|{n} days ago	{n} 日前

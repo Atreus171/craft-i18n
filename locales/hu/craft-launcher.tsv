@@ -166,7 +166,9 @@ craft-anything	Find out how any software works, then craft your own	Ismerd meg, 
 	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.	A nem telepített betűtípusok előnézete erről a kiszolgálóról jön, és a telepítés is először ezt próbálja. Üresen hagyva az alapértelmezett kiszolgáló.
 	Frequently used	Leggyakrabban használt
 	Full changelog	Teljes változásnapló
+	GitHub limit hit; back in {min} min	GitHub-korlát elérve; újrapróbálás {min} perc múlva
 	GitHub repository	GitHub-tároló
+	GitHub's hourly limit was reached; full details return in {min} min	Elértük a GitHub óránkénti lekérdezési korlátját; a részletes adatok {min} perc múlva lesznek újra elérhetők
 @id	help.discord	Discord
 @id	help.github	GitHub
 @id	help.website	Webhely
@@ -216,6 +218,7 @@ column	Latest	Legújabb
 	Latest version	Legújabb verzió
 	latest {version}	legújabb: {version}
 	Launch options…	Indítási beállítások…
+	Launcher	Launcher
 	Launcher version	Az indító verziója
 @id	launcher.dismiss	Elrejtés
 @id	launcher.download	Letöltés
@@ -465,6 +468,7 @@ wordcraft	Writing and document design	Írás és dokumentumtervezés
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} a(z) {repo} tárolóból vagy az AUR-ból lett telepítve ({pkg}). Frissítsd ezzel: {cmd} vagy sudo pacman -Syu
 @msg	{name} was removed	{name} eltávolítva
 	{name} wasn't opened: a quote in its launch options isn't closed.	A(z) {name} nem nyílt meg: az indítási beállításaiban egy idézőjel nincs lezárva.
+	{name} {version}	{name} {version}
 	{name} {v} is available	Elérhető: {name} {v}
 @plural	{n} app|{n} apps	{n} alkalmazás|{n} alkalmazás
 @plural	{n} day ago|{n} days ago	{n} napja|{n} napja

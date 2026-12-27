@@ -163,7 +163,9 @@ craft-anything	Find out how any software works, then craft your own	Descubre có
 	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.	Las fuentes que no has instalado muestran su vista previa desde este servidor, y las instalaciones lo prueban primero. Vacío: el servidor predeterminado.
 	Frequently used	Más usadas
 	Full changelog	Registro de cambios completo
+	GitHub limit hit; back in {min} min	Límite de GitHub alcanzado; disponible de nuevo en {min} min
 	GitHub repository	Repositorio en GitHub
+	GitHub's hourly limit was reached; full details return in {min} min	Se alcanzó el límite por hora de GitHub; todos los detalles estarán disponibles de nuevo en {min} min
 @id	help.discord	Discord
 @id	help.github	GitHub
 @id	help.website	Sitio web
@@ -212,6 +214,7 @@ column	Latest	Última
 	Latest version	Última versión
 	latest {version}	última {version}
 	Launch options…	Opciones de inicio…
+	Launcher	Launcher
 	Launcher version	Versión del iniciador
 @id	launcher.dismiss	Descartar
 @id	launcher.download	Descargar
@@ -462,6 +465,7 @@ wordcraft	Writing and document design	Escritura y diseño de documentos
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} se instaló desde el repositorio {repo} o AUR ({pkg}). Actualízala con {cmd} o con sudo pacman -Syu
 @msg	{name} was removed	Se quitó {name}
 	{name} wasn't opened: a quote in its launch options isn't closed.	{name} no se abrió: hay unas comillas sin cerrar en sus opciones de inicio.
+	{name} {version}	{name} {version}
 	{name} {v} is available	{name} {v} está disponible
 @plural	{n} app|{n} apps	{n} aplicación|{n} aplicaciones
 @plural	{n} day ago|{n} days ago	hace {n} día|hace {n} días

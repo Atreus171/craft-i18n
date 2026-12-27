@@ -108,7 +108,6 @@ soundcraft	Automation	Automação
 texturecraft	Bake mesh maps and use smart materials.	Gere mapas de malha e use materiais inteligentes.
 	Before resetting	Antes de redefinir
 	Before you reset, copy the settings file from the config folder.	Antes de redefinir, copie o arquivo de configurações da pasta de configuração.
-	Beta	Beta
 	Beta gets features early and can replace your stable installation. Each app can override this.	O canal Beta recebe recursos mais cedo e pode substituir sua instalação estável. Cada aplicativo pode substituir essa escolha.
 	Betas and release candidates can replace your stable installation.	Betas e versões candidatas podem substituir sua instalação estável.
 	Browse by Craft app	Explorar por aplicativo Craft
@@ -207,9 +206,7 @@ month	Dec	dez.
 	Default install folder	Pasta de instalação padrão
 	Density	Densidade
 @msg	Desktop shortcut created for {name}	Atalho na área de trabalho criado para {name}
-	Developer Build	Developer Build
 	Developer build installation is unavailable on this platform.	A instalação de builds de desenvolvedor não está disponível nesta plataforma.
-	Developer Builds	Developer Builds
 	Developer builds are off.	As builds de desenvolvedor estão desativadas.
 	Developer builds are off. Installed copies and their data are kept.	As builds de desenvolvedor estão desativadas. As cópias instaladas e seus dados são mantidos.
 	Developer builds aren't available on this platform yet.	As builds de desenvolvedor ainda não estão disponíveis nesta plataforma.
@@ -486,7 +483,6 @@ month	Oct	out.
 	On this computer	Neste computador
 	On update, switch first party apps when the matching package is available. Otherwise, keep using bundles.	Ao atualizar, migrar os aplicativos da ArtCraft quando o pacote correspondente estiver disponível. Caso contrário, continuar usando pacotes independentes.
 	One prompt covers every app when you update them all.	Um único aviso cobre todos os aplicativos quando você atualiza todos.
-	Online	Online
 	Only apps I choose	Somente os aplicativos que eu escolher
 	Only show apps made by the Craft team.	Mostrar somente aplicativos feitos pela equipe Craft.
 	Only this developer build will be removed. Stable copies and user data are kept.	Somente esta build de desenvolvedor será removida. As cópias estáveis e os dados do usuário são mantidos.
@@ -539,7 +535,6 @@ materialcraft	Preview materials in 2D and on 3D models.	Visualize materiais em 2
 wordcraft	Private	Privado
 materialcraft	Procedural material design	Design de materiais procedurais
 	Program folder	Pasta do programa
-	Proxy	Proxy
 	Publisher	Publicador
 	Publisher (craft.ing)	Publicador (craft.ing)
 	Puts every setting back to its default and clears the download cache. Installed apps and your files stay.	Restaura todas as configurações para o padrão e limpa o cache de downloads. Os aplicativos instalados e seus arquivos permanecem.
@@ -582,7 +577,6 @@ column	Released	Lançamento
 	Saved keys	Chaves salvas
 	Scales interface text.	Ajusta o tamanho do texto da interface.
 	Scales text only. Controls and icons stay the same size.	Ajusta somente o texto. Controles e ícones mantêm o mesmo tamanho.
-	Script	Script
 	Search apps	Buscar aplicativos
 	Search apps, fonts	Pesquisar aplicativos, fontes
 	Search apps, fonts, extensions	Pesquisar aplicativos, fontes e extensões
@@ -776,8 +770,6 @@ wordcraft	Writing and document design	Escrita e design de documentos
 	{app} {version} isn't published any more, so it couldn't be put back if going back fails.	{app} {version} não é mais publicado, então não poderá ser restaurado se a volta falhar.
 	{a} and {b}	{a} e {b}
 	{client} loads its MCP servers only when it starts, so the Craft apps appear after a restart. Restarting closes {client}, including a reply it is still writing.	O {client} só carrega os servidores MCP ao iniciar, então os apps Craft aparecem depois de reiniciá-lo. Reiniciar fecha o {client}, inclusive uma resposta que ele ainda esteja escrevendo.
-	{count} downloads · {size}	{count} downloads · {size}
-@plural	{count} download|{count} downloads	{count} download|{count} downloads
 	{count} extensions	{count} extensões
 	{count} installed	{count} instalados
 	{count} matching on craft.ing	{count} correspondências no craft.ing

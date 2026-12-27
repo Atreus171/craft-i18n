@@ -167,7 +167,9 @@ craft-anything	Find out how any software works, then craft your own	了解任何
 	Frequently used	最常使用
 	Full changelog	完整更新日志
 	General	通用
+	GitHub limit hit; back in {min} min	已达 GitHub 限额；{min} 分钟后恢复
 	GitHub repository	GitHub 仓库
+	GitHub's hourly limit was reached; full details return in {min} min	已达到 GitHub 每小时请求上限；{min} 分钟后可获取完整信息
 @id	help.discord	Discord
 @id	help.github	GitHub
 @id	help.website	网站
@@ -216,6 +218,7 @@ column	Latest	最新版本
 	Latest version	最新版本
 	latest {version}	最新 {version}
 	Launch options…	启动选项…
+	Launcher	Launcher
 	Launcher version	启动器版本
 @id	launcher.dismiss	忽略
 @id	launcher.download	下载
@@ -471,6 +474,7 @@ wordcraft	Writing and document design	写作与文档设计
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} 是从 {repo} 软件仓库或 AUR 安装的（{pkg}）。请使用 {cmd} 或 sudo pacman -Syu 更新。
 @msg	{name} was removed	{name} 已卸载
 	{name} wasn't opened: a quote in its launch options isn't closed.	未打开 {name}：其启动选项中有引号未闭合。
+	{name} {version}	{name} {version}
 	{name} {v} is available	{name} {v} 已可更新
 @plural	{n} app|{n} apps	{n} 个应用
 @plural	{n} day ago|{n} days ago	{n} 天前

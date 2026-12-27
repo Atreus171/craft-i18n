@@ -31,6 +31,8 @@ artcraft	AI image and video creation	KI-Bild- und Videoerstellung
 	Allow font downloads	Schriftdownloads erlauben
 	Announcements	Ankündigungen
 @plural	Announcements, {n} unread|Announcements, {n} unread	Ankündigungen, {n} ungelesen|Ankündigungen, {n} ungelesen
+	App	App
+column	App	App
 	App details	App-Details
 @id	app.download	Für {os} herunterladen
 @id	app.github	GitHub-Repository
@@ -158,7 +160,9 @@ craft-anything	Find out how any software works, then craft your own	Verstehen, w
 	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.	Nicht installierte Schriften zeigen ihre Vorschau von diesem Server, und Installationen versuchen es zuerst dort. Leer: der Standardserver.
 	Frequently used	Am häufigsten genutzt
 	Full changelog	Vollständiges Änderungsprotokoll
+	GitHub limit hit; back in {min} min	GitHub-Limit erreicht; zurück in {min} Min.
 	GitHub repository	GitHub-Repository
+	GitHub's hourly limit was reached; full details return in {min} min	Das Stundenlimit von GitHub ist erreicht; alle Details sind in {min} Min. wieder da
 @id	help.discord	Discord
 @id	help.github	GitHub
 @id	help.website	Website
@@ -206,6 +210,7 @@ column	Latest	Neueste
 	Latest version	Neueste Version
 	latest {version}	neueste {version}
 	Launch options…	Startoptionen…
+	Launcher	Launcher
 	Launcher version	Launcher-Version
 @id	launcher.dismiss	Ausblenden
 @id	launcher.download	Herunterladen
@@ -404,6 +409,7 @@ vectorcraft	Vector illustration	Vektorillustration
 	Verifying checksum…	Prüfsumme wird geprüft…
 	Verifying…	Integrität wird geprüft…
 	Version pinned to {version}. Click to unlock.	Version auf {version} festgelegt. Zum Entsperren klicken.
+	Version {latest}	Version {latest}
 	Version {version} installed	Version {version} installiert
 filmcraft	Video editing, color and sound	Videoschnitt, Farbe und Ton
 	View announcement	Mitteilung öffnen
@@ -450,6 +456,7 @@ wordcraft	Writing and document design	Schreiben und Dokumentgestaltung
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} wurde aus dem Repository {repo} oder dem AUR installiert ({pkg}). Aktualisiere die App mit {cmd} oder sudo pacman -Syu
 @msg	{name} was removed	{name} wurde entfernt
 	{name} wasn't opened: a quote in its launch options isn't closed.	{name} wurde nicht geöffnet: Ein Anführungszeichen in den Startoptionen wird nicht geschlossen.
+	{name} {version}	{name} {version}
 	{name} {v} is available	{name} {v} ist verfügbar
 @plural	{n} app|{n} apps	{n} App|{n} Apps
 @plural	{n} day ago|{n} days ago	vor {n} Tag|vor {n} Tagen
