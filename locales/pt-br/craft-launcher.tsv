@@ -97,6 +97,7 @@ month	Apr	abr.
 month	Aug	ago.
 column	Author	Autor
 	Automatically download and install updates	Baixar e instalar atualizações automaticamente
+soundcraft	Automation	Automação
 	Available in Developer Builds	Disponível em Developer Builds
 	Available to install	Disponível para instalar
 	Available Version	Versão disponível
@@ -157,6 +158,8 @@ materialcraft	Combine noises, patterns and filters.	Combine ruídos, padrões e 
 	Coming later. The launcher shows the connections saved for the Craft apps. It cannot add, change or test one yet.	Em breve. O launcher mostra as conexões salvas para os aplicativos Craft. Ele ainda não pode adicionar, alterar ou testar uma conexão.
 	Coming soon	Em breve
 	Compact	Compacta
+gridcraft	Compatible	Compatível
+figcraft	Components	Componentes
 cadcraft	Computer-aided design and drafting	Desenho técnico e projeto assistido por computador (CAD)
 	Config & logs	Configurações e logs
 	Config file	Arquivo de configuração
@@ -239,8 +242,10 @@ month	Dec	dez.
 	Downloads for {platform}	Downloads para {platform}
 	Downloads running together share your connection, so each one is slower.	Downloads simultâneos compartilham sua conexão, então cada um fica mais lento.
 	Downloads the new version, replaces this one and opens it again	Baixa a nova versão, substitui a atual e abre novamente
+deckcraft	Draw	Desenhar
 	Drive {name}	Unidade {name}
 	Each Nightly installs alongside its Stable app, with separate settings and data.	Cada compilação Nightly é instalada ao lado do seu aplicativo estável, com configurações e dados separados.
+soundcraft	Editing	Edição
 	Empty uses the default server. Installs try it first.	Vazio usa o servidor padrão. As instalações tentam usá-lo primeiro.
 	Enable automatic installs in Settings to follow new nightly builds.	Ative as instalações automáticas nas Configurações para receber as novas versões noturnas.
 	Enable developer builds	Ativar builds de desenvolvedor
@@ -261,11 +266,16 @@ month	Dec	dez.
 	Extensions from other makers	Extensões de outros criadores
 	Extra plugin folder	Pasta extra de plugins
 anicraft	Familiar by design	Design familiar
+designcraft	Fast	Rápido
+gridcraft	Fast	Rápido
+wordcraft	Fast	Rápido
 	Favourites	Favoritas
 	Feature flag	Sinalizador de recurso
 	Featured	Destaque
 	Features	Recursos
+solidcraft	Features	Recursos
 month	Feb	fev.
+solidcraft	Files	Arquivos
 	Files saved by a newer version may not open in an older one.	Arquivos salvos por uma versão mais nova podem não abrir em uma mais antiga.
 	Filter extensions	Filtrar extensões
 @id	filter.all	Todos
@@ -290,7 +300,9 @@ craft-anything	Find out how any software works, then craft your own	Descubra com
 	Full changelog	Histórico completo de alterações
 	Full release notes	Notas de lançamento completas
 	Gallery	Galeria
+	GitHub limit hit; back in {min} min	Limite do GitHub atingido; volta em {min} min
 	GitHub repository	Repositório no GitHub
+	GitHub's hourly limit was reached; full details return in {min} min	O limite por hora do GitHub foi atingido; detalhes completos voltam em {min} min
 	Go back	Voltar
 	Go back to {version}?	Voltar para {version}?
 	Going back to an older version of {app} isn't available for this kind of install yet.	Voltar para uma versão mais antiga do {app} ainda não está disponível para este tipo de instalação.
@@ -343,6 +355,7 @@ filter	Installed	Instalados
 	Installing {version} keeps it pinned.	Instalar a {version} mantém essa versão fixada.
 	Installing, then restarting…	Instalando e reiniciando…
 	Installing…	Instalando…
+artcraft-launcher	Installs and updates the Craft App Suite	Instala e atualiza o Craft App Suite
 figcraft	Interface design and prototyping	Design de interfaces e prototipagem
 	It may have bugs, performance and stability issues, and unfinished work.	Ele pode ter erros, problemas de desempenho e estabilidade, além de recursos inacabados.
 	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.	Ele está na bandeja do sistema: abra-o ou encerre-o pelo ícone, ou desative isso nas configurações.
@@ -485,6 +498,7 @@ month	Oct	out.
 	Open config	Abrir configurações
 	Open Discord	Abrir o Discord
 	Open Extensions	Abrir extensões
+cadcraft	Open files	Arquivos abertos
 	Open fonts folder	Abrir pasta de fontes
 	Open logs	Abrir logs
 	Open models	Abrir modelos
@@ -514,6 +528,7 @@ lightcraft	Photo library and raw development	Biblioteca de fotos e revelação R
 	Pinned to {version}	Fixado na {version}
 	Platform	Plataforma
 	Platforms	Plataformas
+soundcraft	Plugins	Plug-ins
 	Portable (.zip)	Portátil (.zip)
 deckcraft	Presentations and slide shows	Apresentações e slides
 	Preview	Prévia
@@ -521,6 +536,7 @@ materialcraft	Preview materials in 2D and on 3D models.	Visualize materiais em 2
 	Previous app	Aplicativo anterior
 	Previous picture (←)	Imagem anterior (←)
 	Previous verified result is stale. Check again before installing.	O resultado verificado anterior está desatualizado. Verifique novamente antes de instalar.
+wordcraft	Private	Privado
 materialcraft	Procedural material design	Design de materiais procedurais
 	Program folder	Pasta do programa
 	Proxy	Proxy
@@ -749,6 +765,7 @@ stencilcraft	Vinyl, stencil and laser cut studio	Estúdio de vinil, estêncil e 
 	Windows will remove it like any installed program. Your documents and settings stay.	O Windows o removerá como qualquer programa instalado. Seus documentos e configurações serão mantidos.
 	Works with	Funciona com
 	Works with app	Funciona com o aplicativo
+deckcraft	Write	Escrever
 wordcraft	Writing and document design	Escrita e design de documentos
 	You can turn this off at any time without deleting your installed developer builds or their data.	Você pode desativar esta opção a qualquer momento sem excluir os aplicativos preliminares instalados nem seus dados.
 	Your files may not open in older versions.	Seus arquivos podem não abrir em versões antigas.
@@ -786,8 +803,10 @@ wordcraft	Writing and document design	Escrita e design de documentos
 @msg	{name} updated to {version}	{name} atualizado para {version}
 @msg	{name} updated to {version} (this release publishes no checksum, so only its size was checked)	{name} atualizado para {version} (este lançamento não publica soma de verificação, então apenas o tamanho foi verificado)
 @msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})	{name} foi instalado pelo AUR ({pkg}). Atualize-o com seu assistente do AUR (por exemplo: yay -S {pkg})
+	{name} was installed from the AUR ({pkg}). Update it with {cmd}	{name} foi instalado a partir do AUR ({pkg}). Atualize-o com {cmd}
 @msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}	{name} foi instalado pelo AUR ({pkg}). Atualize-o com {cmd}
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg}) or sudo pacman -Syu	{name} foi instalado pelo repositório {repo} ou pelo AUR ({pkg}). Atualize-o com seu assistente do AUR (por exemplo: yay -S {pkg}) ou com sudo pacman -Syu
+	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} foi instalado a partir do repositório {repo} ou do AUR ({pkg}). Atualize-o com {cmd} ou sudo pacman -Syu
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} foi instalado pelo repositório {repo} ou pelo AUR ({pkg}). Atualize-o com {cmd} ou com sudo pacman -Syu
 @msg	{name} was removed	{name} foi removido
 	{name} wasn't opened: a quote in its launch options isn't closed.	{name} não foi aberto: há aspas não fechadas nas opções de inicialização.
