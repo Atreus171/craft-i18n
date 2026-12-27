@@ -84,7 +84,8 @@ references are preserved.
 
 `bs`, `cs`, `de`, `es`, `fr`, `hu`, `ja`, `ka`, `pl`, `ru`, `uk`, `zh-hans` and `zh-hant` gained
 translated rows already present in the app catalogs at `craft-launcher@5c038b4`, imported with
-`tools/sync_app.py`. No individual translator credit, AI-assistance status or native-speaker review
+`tools/sync_app.py`. Rows the app still held in English were not added; existing main rows were
+retained as-is. No individual translator credit, AI-assistance status or native-speaker review
 status is recorded upstream for these imported rows; each locale row above keeps its earlier
 credits and states the new rows' unknown upstream status. The new rows are not reviewed by a
 Reviewer; their eligible rows are listed in `drafts/<locale>/craft-launcher.tsv`. The Draft lists
