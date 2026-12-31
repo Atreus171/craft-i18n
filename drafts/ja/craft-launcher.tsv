@@ -2,6 +2,7 @@
 anicraft	2D vector animation
 texturecraft	3D texture painting
 @msg	A desktop shortcut named {name} already exists
+	A new version is available. Download it to replace this version?
 	A quote isn't closed.
 	About this app
 	Add a community app
@@ -47,10 +48,12 @@ materialcraft	Combine noises, patterns and filters.
 	Couldn't change the font download setting: {e}
 	Couldn't change the font previews setting: {e}
 @msg	Couldn't create the desktop shortcut: {e}
+@msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.
 	Couldn't use this server: {e}
 materialcraft	Create tileable PBR materials and export texture maps.
 	Current Version
 	Custom app icons
+	Custom folders use AppImage on Linux.
 	Density
 @msg	Desktop shortcut created for {name}
 	Developer builds let you try new work early, but they will have bugs and may lose unsaved work.
@@ -71,12 +74,15 @@ craft-anything	Find out how any software works, then craft your own
 	Fonts download from their sources only when you install one. Font previews have their own setting below. Every Craft app shares this setting.
 	Fonts for every Craft app
 	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.
+	Frequently used
 	Hide ArtCraft Launcher from the Dock while in the background
 	Hide community apps
 	Icon size
 	Install version {version}
 	Installation
 	Installed for the Craft apps only: the copy into the system font folder was refused
+	Installing, then restarting…
+	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.
 	latest {version}
 	Launch options…
 	Launcher version
@@ -91,6 +97,7 @@ texturecraft	Mesh maps
 	Migrate Flatpak bundles to ArtCraft OCI (experimental)
 	Move down
 	Move up
+	Name (Z–A)
 	New on craft.ing
 	Next check at {time}
 	Next GitHub check at {time}
@@ -105,6 +112,7 @@ texturecraft	Mesh maps
 materialcraft	Node graphs
 notecraft	Notes, notebooks and canvas pages
 	Older launcher versions require a manual reinstall.
+	On Linux, custom folders use AppImage format.
 	On update, switch first party apps when the matching package is available. Otherwise, keep using bundles.
 	Open Extensions
 	Open {installed} without updating. {latest} stays available.
@@ -123,6 +131,7 @@ materialcraft	Preview materials in 2D and on 3D models.
 materialcraft	Procedural material design
 	Publisher
 	Quick install
+	Recently updated
 	Reorder {name}
 	Reset icon
 	Restart {client}
@@ -146,6 +155,7 @@ anicraft	Stage, tools, timeline, layers, keyframes, Properties and Library sit w
 	The font is no longer installed, so it was not shared
 	The OCI repository is a preview with GPG verification disabled.
 	They install alongside your stable apps with their own settings and data, leaving your stable setup untouched. Always back up important files before opening them in a developer build, as newer saves may not open in stable versions.
+@msg	this release has no AppImage for a custom install folder
 	Top rated
 anicraft	Tweens that ease
 	Unlock version?
@@ -170,6 +180,11 @@ stencilcraft	Vinyl, stencil and laser cut studio
 	{latest} is out, but ArtCraft Launcher can't install it over this copy.
 	{month}/{day}/{year}
 	{name} launch options
+@msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})
+@msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}
+@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg}) or sudo pacman -Syu
+@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu
 	{name} wasn't opened: a quote in its launch options isn't closed.
+@msg	{path} already exists and wasn't installed by ArtCraft Launcher
 	{version} (latest release)
 	↑ ↓ Move   Enter Open   Esc Close

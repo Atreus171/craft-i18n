@@ -182,11 +182,17 @@ stencilcraft	Vinyl, stencil and laser cut studio
 @plural	{count} download|{count} downloads
 	{latest} is out, but ArtCraft Launcher can't install it over this copy.
 	{month}/{day}/{year}
+@msg	{name} installed: {version}
+@msg	{name} installed: {version} (this release publishes no checksum, so only its size was checked)
+@msg	{name} is running. Quit it, then try again.
 	{name} launch options
+@msg	{name} updated to {version}
+@msg	{name} updated to {version} (this release publishes no checksum, so only its size was checked)
 @msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})
 @msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg}) or sudo pacman -Syu
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu
+@msg	{name} was removed
 	{name} wasn't opened: a quote in its launch options isn't closed.
 	{version} (latest release)
 	↑ ↓ Move   Enter Open   Esc Close

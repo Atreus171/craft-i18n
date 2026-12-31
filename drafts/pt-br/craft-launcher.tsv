@@ -3,6 +3,7 @@ anicraft	2D vector animation
 texturecraft	3D texture painting
 	A change applies the next time an AI app connects. One that is running keeps the apps it started with.
 @msg	A desktop shortcut named {name} already exists
+	A new version is available. Download it to replace this version?
 	A quote isn't closed.
 	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.
 	About this app
@@ -48,6 +49,7 @@ artcraft	AI image and video creation
 	ArtCraft apps only · Community apps keep their own icons
 	ArtCraft Launcher can't install version {version} over this copy.
 @msg	ArtCraft Launcher couldn't start its window on {backend}: {e}
+	ArtCraft Launcher is still running
 	Ask for permission once
 	Ask for permission once when updating all apps
 column	Author
@@ -203,6 +205,7 @@ craft-anything	Find out how any software works, then craft your own
 	Fonts for every Craft app
 	Fonts you haven't installed show a preview from the font server.
 	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.
+	Frequently used
 	Full release notes
 	Gallery
 	Go back
@@ -232,6 +235,7 @@ craft-anything	Find out how any software works, then craft your own
 	Installing {version} keeps it pinned.
 artcraft-launcher	Installs and updates the Craft App Suite
 	It may have bugs, performance and stability issues, and unfinished work.
+	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.
 	Keep fonts in Craft apps only
 	Keep running in the tray
 	Key saved
@@ -307,6 +311,7 @@ notecraft	Notes, notebooks and canvas pages
 	Off: installing also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.
 	Official
 	Older launcher versions require a manual reinstall.
+	On Linux, custom folders use AppImage format.
 	On this computer
 	On update, switch first party apps when the matching package is available. Otherwise, keep using bundles.
 	One prompt covers every app when you update them all.
@@ -500,8 +505,12 @@ deckcraft	Write
 	{matched} of {total} fonts
 	{month}/{day}/{year}
 	{name} launch options
+@msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})
 	{name} was installed from the AUR ({pkg}). Update it with {cmd}
+@msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}
+@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg}) or sudo pacman -Syu
 	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu
+@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu
 	{name} wasn't opened: a quote in its launch options isn't closed.
 	{size} free
 	{size} in total

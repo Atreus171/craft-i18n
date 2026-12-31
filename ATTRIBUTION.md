@@ -87,14 +87,16 @@ translated rows already present in the app catalogs at `craft-launcher@5c038b4`,
 `tools/sync_app.py`. Rows the app still held in English were not added; existing main rows were
 retained as-is. No individual translator credit, AI-assistance status or native-speaker review
 status is recorded upstream for these imported rows; each locale row above keeps its earlier
-credits and states the new rows' unknown upstream status. The new rows are not reviewed by a
-Reviewer; their eligible rows are listed in `drafts/<locale>/craft-launcher.tsv`. The Draft lists
-cannot name `@id` rows or app overrides of strings that appear in any locale's `common.tsv`
-(ADR 0007); those exceptions are listed below and left out of the Draft lists. In the 13 imported
-catalogs, every new row is either in its Draft list or one of the documented exceptions; `uk` and
-`zh-hant` keep the proper-name rows `ArtCraft Launcher` and `ArtCraft Launcher {version}` identical
-to English and include them as Drafts. Existing rows whose wording was refreshed from
-`craft-launcher@5c038b4`: 6 in `bs`; 7 in `fr`; 15 in `ja`; 9 in `pt-br`.
+credits and states the new rows' unknown upstream status. The new and refreshed rows are not
+reviewed by a Reviewer; their eligible rows are listed in `drafts/<locale>/craft-launcher.tsv`.
+The Draft lists cannot name `@id` rows or app overrides of strings that appear in any locale's
+`common.tsv` (ADR 0007); those exceptions are listed below and left out of the Draft lists. In the
+13 imported catalogs, every new or refreshed row is either in its Draft list or one of the
+documented exceptions; `uk` and `zh-hant` keep the proper-name rows `ArtCraft Launcher` and
+`ArtCraft Launcher {version}` identical to English and include them as Drafts. Existing rows whose
+wording was refreshed from `craft-launcher@5c038b4` (6 in `bs`; 7 in `fr`; 15 in `ja`; 9 in
+`pt-br`) are listed as Drafts as well, since the changed wording has not been accepted by a
+Reviewer.
 
 ### Brazilian Portuguese
 
@@ -103,8 +105,8 @@ rows and one `@msg` row; the other 20 are shared strings already in `pt-br/commo
 with DeepSeek V4.1 Flash, AI-assisted, not recorded as native-reviewed, plus 175 other translated
 rows imported from the app catalog (no individual upstream credit or review status recorded), for
 497 new translated rows; 9 existing rows were refreshed to the same source revision. Eight rows
-that only repeated the English (`Beta`, `Developer Build`, `Developer Builds`, `Online`, `Proxy`, `Script`, `{count} downloads · {size}`, `@plural` `{count} download|{count} downloads`) were not added. All 493 eligible new rows are
-listed in `drafts/pt-br/craft-launcher.tsv` (510 rows with the 17 earlier Draft rows); the 4 app
+that only repeated the English (`Beta`, `Developer Build`, `Developer Builds`, `Online`, `Proxy`, `Script`, `{count} downloads · {size}`, `@plural` `{count} download|{count} downloads`) were not added. All 493 eligible new rows and the 9 refreshed rows are
+listed in `drafts/pt-br/craft-launcher.tsv` (519 rows with the 17 earlier Draft rows); the 4 app
 overrides of shared strings below are kept in the catalog but cannot be named in the Draft list.
 
 ### Draft list counts and documented exceptions

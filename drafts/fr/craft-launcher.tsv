@@ -20,6 +20,7 @@ artcraft	AI image and video creation
 	Apps agents can reach: {count}
 	ArtCraft Launcher can't install version {version} over this copy.
 @msg	ArtCraft Launcher couldn't start its window on {backend}: {e}
+	ArtCraft Launcher is still running
 	Ask for permission once when updating all apps
 column	Author
 	Available in Developer Builds
@@ -70,11 +71,13 @@ craft-anything	Find out how any software works, then craft your own
 	Fonts download from their sources only when you install one. Font previews have their own setting below. Every Craft app shares this setting.
 	Fonts for every Craft app
 	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.
+	Frequently used
 	Hide ArtCraft Launcher from the Dock while in the background
 	Hide community apps
 	Icon size
 	Install version {version}
 	Installed for the Craft apps only: the copy into the system font folder was refused
+	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.
 	latest {version}
 	Launch options…
 	Launcher version
@@ -87,6 +90,7 @@ mailcraft	Mail, calendar and contacts
 texturecraft	Materials
 texturecraft	Mesh maps
 	Migrate Flatpak bundles to ArtCraft OCI (experimental)
+	More actions for {name}
 	Move down
 	Move up
 	New on craft.ing
@@ -103,6 +107,7 @@ texturecraft	Mesh maps
 materialcraft	Node graphs
 notecraft	Notes, notebooks and canvas pages
 	Older launcher versions require a manual reinstall.
+	On Linux, custom folders use AppImage format.
 	On update, switch first party apps when the matching package is available. Otherwise, keep using bundles.
 	Open Extensions
 	Open {installed} without updating. {latest} stays available.
@@ -121,6 +126,7 @@ materialcraft	Preview materials in 2D and on 3D models.
 materialcraft	Procedural material design
 	Publisher
 	Quick install
+	Recently updated
 	Reorder {name}
 	Reset icon
 	Restart {client}
@@ -134,6 +140,7 @@ materialcraft	Procedural material design
 	Set by {name} in the environment.
 	Set icon
 	Show font previews
+	Show {n} more changes
 	Simultaneous downloads
 anicraft	Stage, tools, timeline, layers, keyframes, Properties and Library sit where animators expect them, with onion skinning for in-betweening.
 	Storage
